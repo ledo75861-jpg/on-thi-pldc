@@ -111,3 +111,516 @@
     - luat: { van_ban: pctn, dieu: 2, khoan: 2, trich: "Tham ô tài sản" }
     - bay: Cùng hành vi, khác khu vực
       md: Nhũng nhiễu vì vụ lợi chỉ là tham nhũng khi người thực hiện thuộc khu vực nhà nước. Nhớ khu vực ngoài nhà nước chỉ có 3 hành vi.
+
+# ===== Phần còn lại của C2 =====
+# --- 2.1 Tội phạm, cấu thành, lỗi ---
+- id: c2-dau-hieu-toi-pham
+  muc: "2.1"
+  tieu_de: Tội phạm là gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Lấy một chiếc kẹo hai nghìn đồng trong tiệm tạp hóa có phải là phạm tội không?
+
+        **Tội phạm** là hành vi **nguy hiểm cho xã hội** được Bộ luật Hình sự quy định, do người có **năng lực trách nhiệm hình sự** (đủ tuổi và đủ tỉnh táo để chịu trách nhiệm, các thẻ sau nói rõ) hoặc pháp nhân thương mại thực hiện, **cố ý hoặc vô ý**. Từ đó có bốn dấu hiệu: nguy hiểm đáng kể cho xã hội, có lỗi, trái pháp luật hình sự (có tên trong Bộ luật Hình sự), phải chịu hình phạt.
+
+        Chữ "đáng kể" là chỗ phân biệt. Luật cân theo tầm quan trọng của thứ bị xâm phạm, mức thiệt hại, thủ đoạn, lỗi, động cơ và nhân thân người làm.
+        - Cậu Tín lấy chiếc kẹo hai nghìn đồng. Thiệt hại rất nhỏ, hành vi nguy hiểm **không đáng kể**, nên không phải tội phạm, chỉ bị nhắc nhở hoặc xử lý biện pháp khác.
+        - Anh Phú lấy trộm chiếc xe máy trị giá 30 triệu đồng của chị Lụa. Thiệt hại lớn, hành vi nguy hiểm **đáng kể**, và có điều luật quy định, nên là tội phạm.
+    - luat: { van_ban: blhs, dieu: 8, khoan: 1, trich: "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự, do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý" }
+    - luat: { van_ban: blhs, dieu: 8, khoan: 2, trich: "Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác." }
+
+- id: c2-cau-thanh-toi-pham
+  muc: "2.1"
+  tieu_de: Bốn yếu tố cấu thành tội phạm
+  loai: khai-niem
+  khoi:
+    - md: |
+        Muốn kết luận một người phạm tội trộm cắp thì phải chứng minh những gì?
+
+        **Cấu thành tội phạm** là tổng thể những dấu hiệu chung đặc trưng cho một tội cụ thể trong luật hình sự. Có bốn yếu tố, thiếu một yếu tố thì chưa đủ để kết tội:
+        - **Khách thể**: quan hệ xã hội mà luật bảo vệ và tội phạm xâm hại (ví dụ quyền sở hữu tài sản).
+        - **Mặt khách quan**: những biểu hiện bên ngoài: hành vi (bắt buộc phải có), hậu quả, mối quan hệ nhân quả giữa hai thứ đó.
+        - **Chủ thể**: người đủ tuổi và có năng lực trách nhiệm hình sự, hoặc pháp nhân thương mại.
+        - **Mặt chủ quan**: lỗi (cố ý hay vô ý), và mục đích nếu tội đòi hỏi.
+
+        Anh Quân, 25 tuổi, tỉnh táo, cạy cửa nhà chị Vy lấy chiếc máy tính trị giá 20 triệu đồng để bán lấy tiền. Khách thể là quyền sở hữu của chị Vy. Mặt khách quan là hành vi cạy cửa lấy máy, chị mất 20 triệu. Chủ thể là Quân. Mặt chủ quan là cố ý, nhằm chiếm đoạt.
+        - Đổi một chi tiết: Quân mới 13 tuổi. Thiếu **chủ thể**, không cấu thành.
+        - Đổi tiếp: Quân vào nhầm nhà, tưởng máy tính là của mình. Thiếu **mặt chủ quan** (không có ý định chiếm đoạt của người khác), không cấu thành tội trộm cắp.
+    - luat: { van_ban: blhs, dieu: 173, khoan: 1, trich: "Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng" }
+
+- id: c2-nang-luc-trach-nhiem-hinh-su
+  muc: "2.1"
+  tieu_de: Người mắc bệnh làm mất khả năng nhận thức
+  loai: khai-niem
+  khoi:
+    - md: |
+        Người bị bệnh tâm thần gây thương tích cho người khác thì có phải đi tù không?
+
+        **Năng lực trách nhiệm hình sự** là khả năng, tại đúng lúc làm hành vi, nhận thức được hành vi đó nguy hiểm và điều khiển được nó. Người mất khả năng này vì bệnh thì không chịu trách nhiệm hình sự, vì không thể coi họ "tự chọn" làm điều sai. Họ có thể bị đưa đi bắt buộc chữa bệnh.
+
+        Ông Sáu mắc bệnh tâm thần. Trong cơn bệnh, ông không phân biệt được người với vật, đẩy ngã hàng xóm. Lúc làm hành vi ông mất khả năng nhận thức nên không chịu trách nhiệm hình sự.
+        - Đổi một chi tiết: lần khác, khi bệnh đã ổn định, ông Sáu tỉnh táo hoàn toàn và cố ý đẩy ngã người đã cãi nhau với mình. Lúc này ông vẫn nhận thức và điều khiển được hành vi, nên **vẫn chịu trách nhiệm hình sự**. Chữ quyết định là tình trạng **tại thời điểm làm**, không phải việc có bệnh trong hồ sơ.
+    - luat: { van_ban: blhs, dieu: 21, trich: "Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần, một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình, thì không phải chịu trách nhiệm hình sự." }
+
+- id: c2-say-ruou-van-chiu-trach-nhiem
+  muc: "2.1"
+  tieu_de: Say rượu không được miễn trách nhiệm
+  loai: bay
+  khoi:
+    - md: |
+        Thẻ trước nói người mất khả năng nhận thức vì **bệnh** thì không chịu trách nhiệm hình sự. Vậy người say rượu đến mất khả năng điều khiển hành vi thì sao?
+    - bay: Say rượu không phải là bệnh
+      md: >-
+        Anh Tư uống rượu đến mức không còn điều khiển được hành vi rồi gây tội. Mất khả năng này do **tự dùng rượu, bia, chất kích thích mạnh** nên anh **vẫn phải chịu trách nhiệm hình sự**. Lý do: người tự đưa mình vào tình trạng đó thì phải gánh hậu quả, nếu không ai cũng có thể uống rượu để thoát tội.
+    - luat: { van_ban: blhs, dieu: 13, trich: "Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình do dùng rượu, bia hoặc chất kích thích mạnh khác, thì vẫn phải chịu trách nhiệm hình sự." }
+
+- id: c2-tuoi-chiu-trach-nhiem
+  muc: "2.1"
+  tieu_de: Tuổi chịu trách nhiệm hình sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Học sinh 15 tuổi lấy trộm điện thoại và học sinh 15 tuổi cướp tài sản, ai bị truy cứu trách nhiệm hình sự?
+
+        Luật chia hai mốc tuổi:
+        - **Từ đủ 16 tuổi**: chịu trách nhiệm hình sự về **mọi tội** (trừ trường hợp luật quy định khác). Vì đến tuổi này người ta đã đủ khả năng hiểu hết các loại hành vi phạm tội.
+        - **Từ đủ 14 đến dưới 16 tuổi**: chỉ chịu trách nhiệm về **tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng** thuộc danh sách các điều luật mà khoản 2 Điều 12 liệt kê. Vì ở tuổi này chỉ những hành vi quá nặng mới chắc chắn bị hiểu là sai trái. Dưới 14 tuổi thì không chịu trách nhiệm hình sự.
+
+        Hai bạn cùng 15 tuổi. Mạnh trộm điện thoại giá 5 triệu đồng (khung "đến 3 năm tù", tội ít nghiêm trọng): **không** phải chịu trách nhiệm hình sự, vì dưới 16 tuổi chỉ chịu về tội rất nghiêm trọng trở lên. Hào cầm dao đe dọa để cướp tài sản (Điều 168 khoản 1: tù từ 3 đến 10 năm, mức cao nhất 10 năm nên là tội rất nghiêm trọng, và Điều 168 nằm trong danh sách): **có** phải chịu trách nhiệm hình sự.
+
+        Nhắc lại thẻ "Bốn loại tội phạm": loại tội xếp theo mức cao nhất của khung hình phạt.
+    - luat: { van_ban: blhs, dieu: 12, khoan: 1, trich: "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm, trừ những tội phạm mà Bộ luật này có quy định khác." }
+    - luat: { van_ban: blhs, dieu: 12, khoan: 2, trich: "Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một trong các điều 123, 134, 141, 142, 143, 144, 150, 151, 168, 169, 170, 171, 173, 178, 248, 249, 250, 251, 252, 265, 266, 286, 287, 289, 290, 299, 303 và 304 của Bộ luật này." }
+
+- id: c2-tuoi-tinh-theo-ngay-sinh
+  muc: "2.1"
+  tieu_de: Tính "đủ 16 tuổi" theo ngày sinh
+  loai: bay
+  khoi:
+    - md: |
+        Cô Hiền sinh ngày 20/12/2010. Ngày 15/12/2026 cô làm một việc phạm pháp.
+    - bay: Còn năm ngày nữa mới đủ 16 tuổi
+      md: >-
+        "Từ đủ 16 tuổi" nghĩa là đã tròn 16 năm tính đến ngày làm hành vi. Ngày 15/12/2026 Hiền mới 15 tuổi 360 ngày, **chưa đủ 16**. Đến ngày 20/12/2026 trở đi mới đủ. Cứ so ngày sinh với **ngày làm hành vi**, không so với ngày bị phát hiện hay ngày xét xử.
+    - luat: { van_ban: blhs, dieu: 12, khoan: 1, trich: "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm" }
+
+- id: c2-su-kien-bat-ngo
+  muc: "2.1"
+  tieu_de: Sự kiện bất ngờ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tài xế chạy đúng luật nhưng có người lao ra đường bị đâm chết, tài xế có phải chịu trách nhiệm hình sự không?
+
+        **Sự kiện bất ngờ** là khi người làm hành vi **không thể thấy trước** hoặc **không buộc phải thấy trước** hậu quả. Người đó không có lỗi nên không chịu trách nhiệm hình sự. Hãy nhớ lỗi cần có "thấy trước" hoặc "đáng lẽ phải thấy trước", thiếu cả hai thì không có lỗi.
+
+        Chị Thu chạy xe máy đúng tốc độ, đúng làn, đèn xanh. Anh Lực nhảy từ trong ngõ tối ra giữa đường ngay trước đầu xe, chị không kịp tránh. Chị Thu không thể thấy trước nên là sự kiện bất ngờ, chị không chịu trách nhiệm hình sự.
+        - Đổi một chi tiết: chị Thu chạy 70 km/h trong khu dân cư, thấy trẻ em chơi sát lề đường mà không giảm tốc, rồi đâm phải một em. Chị **phải thấy trước** và **có thể thấy trước**, nên không còn là bất ngờ mà là lỗi vô ý do cẩu thả.
+    - luat: { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
+    - luat: { van_ban: blhs, dieu: 11, khoan: 2, trich: "không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
+
+- id: c2-bat-ngo-hay-cau-tha
+  muc: "2.1"
+  tieu_de: Bất ngờ hay vô ý do cẩu thả
+  loai: bay
+  khoi:
+    - md: |
+        Cả hai trường hợp đều là "không nghĩ tới hậu quả". Khác nhau ở đâu?
+    - bay: Điểm phân biệt là "phải thấy trước" hay không
+      md: >-
+        Người không nghĩ tới hậu quả mà **đáng lẽ phải nghĩ tới** (có dấu hiệu rõ ràng, có quy tắc an toàn) là **vô ý do cẩu thả**, vẫn chịu trách nhiệm. Người không nghĩ tới mà **không ai bắt buộc phải nghĩ tới** (không có dấu hiệu nào) là **sự kiện bất ngờ**, không chịu trách nhiệm. Hỏi "một người cẩn thận ở đúng hoàn cảnh đó có lường được không?".
+    - luat: { van_ban: blhs, dieu: 20, trich: "không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó" }
+
+- id: c2-giai-doan-pham-toi
+  muc: "2.1"
+  tieu_de: Chuẩn bị, chưa đạt, hoàn thành
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Hưng mới mua kìm cắt khóa để lấy xe của chị Mai, chưa làm gì thì có phạm tội không? Và nếu đang cắt thì bị bảo vệ bắt?
+
+        Một tội cố ý đi qua các giai đoạn, và luật xử khác nhau ở từng giai đoạn:
+        - **Chuẩn bị phạm tội**: tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo điều kiện khác để thực hiện tội.
+        - **Phạm tội chưa đạt**: cố ý thực hiện nhưng **không làm được đến cùng vì nguyên nhân ngoài ý muốn** của người phạm tội.
+        - **Tội phạm hoàn thành**: hành vi đã thỏa mãn các dấu hiệu của cấu thành tội phạm.
+
+        Hình 2.2 vẽ ba giai đoạn của câu chuyện Hưng muốn lấy xe của chị Mai: mua kìm là chuẩn bị, cắt khóa là bắt đầu thực hiện, dắt xe đi được là hoàn thành.
+    - hinh: hinh/giai-doan-pham-toi.svg
+      chu_thich: Hình 2.2. Các giai đoạn khi Hưng định lấy xe của chị Mai, và hai cách dừng giữa chừng.
+    - md: |
+        Đổi một chi tiết: Hưng cắt khóa được nửa chừng thì bảo vệ chạy tới bắt. Hưng bị ngăn bởi chuyện **ngoài ý muốn** nên là **phạm tội chưa đạt**, và vẫn chịu trách nhiệm hình sự về tội chưa đạt. Thẻ sau nói về cách dừng thứ hai.
+    - luat: { van_ban: blhs, dieu: 14, khoan: 1, trich: "Chuẩn bị phạm tội là tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo ra những điều kiện khác để thực hiện tội phạm" }
+    - luat: { van_ban: blhs, dieu: 15, trich: "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội." }
+
+- id: c2-chuan-bi-khong-phai-luc-nao-cung-bi-xu
+  muc: "2.1"
+  tieu_de: Chuẩn bị phạm tội chỉ bị xử với một số tội
+  loai: bay
+  khoi:
+    - md: |
+        Hưng mới mua kìm cắt khóa, chưa làm gì. Có bị xử không?
+    - bay: Chỉ chuẩn bị tội nặng trong danh sách mới bị xử
+      md: >-
+        Luật không xử mọi hành vi chuẩn bị. Chỉ người chuẩn bị phạm tội **nằm trong danh sách điều luật** của khoản 2 Điều 14 (ví dụ giết người, cướp tài sản) mới chịu trách nhiệm hình sự. Trộm cắp tài sản (Điều 173) **không có trong danh sách**, nên Hưng mới mua kìm, chưa làm gì, thì chưa bị xử. Lý do: tội nhẹ thì chuẩn bị chưa đủ nguy hiểm đáng kể để dùng hình phạt.
+    - luat: { van_ban: blhs, dieu: 14, khoan: 2, trich: "Người chuẩn bị phạm tội quy định tại một trong các điều 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 123, 134, 168, 169, 207, 299, 300, 301, 302, 303 và 324 của Bộ luật này thì phải chịu trách nhiệm hình sự." }
+
+- id: c2-tu-y-nua-chung-cham-dut
+  muc: "2.1"
+  tieu_de: Tự ý nửa chừng chấm dứt việc phạm tội
+  loai: khai-niem
+  khoi:
+    - md: |
+        Đang cắt khóa xe thì tự nhiên đổi ý bỏ đi, có còn bị xử như kẻ trộm không?
+
+        **Tự ý nửa chừng chấm dứt việc phạm tội** là **tự mình** không làm đến cùng, **tuy không có gì ngăn cản**. Khác phạm tội chưa đạt ở chỗ: chưa đạt là bị cản bởi chuyện ngoài ý muốn, còn tự ý là chính người đó dừng. Vì người tự dừng cho thấy họ đã từ bỏ ý định, luật khuyến khích họ quay đầu bằng cách **miễn trách nhiệm hình sự về tội định phạm**.
+
+        Vẫn là Hưng và chiếc xe của chị Mai, đổi từng chi tiết:
+        - Hưng cắt khóa được nửa chừng, thấy bảo vệ chạy tới nên bỏ chạy: có ngăn cản, là **phạm tội chưa đạt**.
+        - Hưng cắt khóa được nửa chừng, xung quanh không ai, bỗng thấy hối hận và bỏ đi: không có gì ngăn cản, là **tự ý nửa chừng chấm dứt**, được miễn trách nhiệm về tội trộm cắp.
+        - Nhưng nếu việc Hưng đã làm đủ cấu thành một tội khác (ví dụ đã làm hỏng tài sản của chị Mai nặng tới mức thành tội), thì Hưng vẫn chịu trách nhiệm về tội khác đó.
+    - luat: { van_ban: blhs, dieu: 16, trich: "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản." }
+    - luat: { van_ban: blhs, dieu: 16, trich: "Người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này." }
+
+- id: c2-bi-phat-hien-khong-phai-tu-y
+  muc: "2.1"
+  tieu_de: Dừng vì sợ bị bắt có phải tự ý không
+  loai: bay
+  khoi:
+    - md: |
+        Thẻ trước nói tự ý nửa chừng cần "không có gì ngăn cản".
+    - bay: Có người đang tới, hoặc bị phát hiện là có ngăn cản
+      md: >-
+        Người bỏ dở vì nghe tiếng bảo vệ, vì xe cảnh sát tới, vì nạn nhân kêu cứu đã bị **ngăn cản bởi hoàn cảnh bên ngoài**, nên là **phạm tội chưa đạt**, không được miễn trách nhiệm. Chỉ khi hoàn toàn chủ động từ bỏ, dù vẫn làm tiếp được, mới là tự ý. Mẹo: hỏi "nếu không có chuyện bên ngoài đó, người này có làm tiếp không?" Nếu có thì không phải tự ý.
+    - luat: { van_ban: blhs, dieu: 15, trich: "không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội" }
+
+- id: c2-dong-pham
+  muc: "2.1"
+  tieu_de: Đồng phạm và bốn loại người đồng phạm
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bốn người cùng dính vào một vụ trộm thì mỗi người chịu trách nhiệm thế nào?
+
+        **Đồng phạm** là có **hai người trở lên cố ý cùng thực hiện một tội phạm**. Hai yếu tố: từ hai người trở lên, và cùng **cố ý**. Người đồng phạm gồm bốn loại: **người tổ chức** (chủ mưu, cầm đầu, chỉ huy), **người thực hành** (trực tiếp thực hiện), **người xúi giục** (kích động, dụ dỗ, thúc đẩy người khác phạm tội), **người giúp sức** (tạo điều kiện tinh thần hoặc vật chất).
+
+        Nhóm Tâm, Lộc, Bình, Sơn cùng trộm một kho hàng. Tâm vạch kế hoạch, phân công: **người tổ chức**. Lộc phá khóa, khuân hàng: **người thực hành**. Bình nói "cứ làm đi, mày sợ gì" với Lộc khi Lộc còn do dự: **người xúi giục**. Sơn biết rõ kế hoạch và cho mượn xe tải chở hàng: **người giúp sức**.
+        - Đổi một chi tiết: Sơn cho mượn xe tải chỉ vì Tâm nói đi chở đồ nhà, Sơn **không biết** về vụ trộm. Sơn không cố ý cùng phạm tội nên **không phải đồng phạm**.
+    - luat: { van_ban: blhs, dieu: 17, khoan: 1, trich: "Đồng phạm là trường hợp có hai người trở lên cố ý cùng thực hiện một tội phạm." }
+    - luat: { van_ban: blhs, dieu: 17, khoan: 3, trich: "Người đồng phạm bao gồm người tổ chức, người thực hành, người xúi giục, người giúp sức." }
+
+- id: c2-dong-pham-hanh-vi-vuot-qua
+  muc: "2.1"
+  tieu_de: Hành vi vượt quá của người thực hành
+  loai: bay
+  khoi:
+    - md: |
+        Cả nhóm bàn nhau trộm kho hàng. Lộc, người thực hành, thấy bảo vệ thức giấc nên đánh bảo vệ trọng thương, việc này không nằm trong kế hoạch.
+    - bay: Người đồng phạm khác không chịu trách nhiệm về phần vượt quá
+      md: >-
+        Tâm, Bình, Sơn chỉ cùng cố ý với **kế hoạch trộm**. Việc đánh bảo vệ nằm ngoài ý chí chung của họ, nên họ **không chịu trách nhiệm** về hành vi vượt quá đó. Chỉ Lộc chịu. Lý do: đồng phạm là cùng cố ý, mà họ không cố ý cho việc đánh người.
+    - luat: { van_ban: blhs, dieu: 17, khoan: 4, trich: "Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành." }
+
+- id: c2-thoi-hieu-truy-cuu
+  muc: "2.1"
+  tieu_de: Thời hiệu truy cứu trách nhiệm hình sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Phạm tội cách đây mười năm mà không ai phát hiện, giờ có còn bị truy cứu không?
+
+        **Thời hiệu truy cứu trách nhiệm hình sự** là thời hạn mà hết thời hạn đó thì người phạm tội **không bị truy cứu nữa**. Tội càng nặng thì thời hiệu càng dài, vì tội nặng cần nhiều thời gian hơn để phát hiện, chứng minh, và xã hội không thể bỏ qua sớm. Mốc tính từ **ngày tội phạm được thực hiện**:
+        - 5 năm: tội ít nghiêm trọng.
+        - 10 năm: tội nghiêm trọng.
+        - 15 năm: tội rất nghiêm trọng.
+        - 20 năm: tội đặc biệt nghiêm trọng.
+        (Nhắc lại thẻ "Bốn loại tội phạm": loại tội xếp theo mức cao nhất của khung hình phạt.)
+
+        Chị Hà phạm một tội nghiêm trọng ngày 10/3/2012: thời hiệu 10 năm, hết ngày 10/3/2022. Năm 2026 chị không bị truy cứu nữa. Đổi một chi tiết: anh Khải phạm một tội rất nghiêm trọng ngày 10/3/2012: thời hiệu 15 năm, đến 10/3/2027, nên năm 2026 anh **vẫn bị truy cứu**.
+    - luat: { van_ban: blhs, dieu: 27, khoan: 2, diem: b, trich: "10 năm đối với tội phạm nghiêm trọng" }
+    - luat: { van_ban: blhs, dieu: 27, khoan: 2, diem: c, trich: "15 năm đối với tội phạm rất nghiêm trọng" }
+    - luat: { van_ban: blhs, dieu: 27, khoan: 3, trich: "Thời hiệu truy cứu trách nhiệm hình sự được tính từ ngày tội phạm được thực hiện." }
+
+- id: c2-khong-ap-dung-thoi-hieu
+  muc: "2.1"
+  tieu_de: Có tội không áp dụng thời hiệu
+  loai: bay
+  khoi:
+    - md: |
+        Thẻ trước nói hết thời hiệu thì không bị truy cứu. Có ngoại lệ không?
+    - bay: Một số tội không bao giờ hết thời hiệu
+      md: >-
+        Điều 28 liệt kê các tội không áp dụng thời hiệu, gồm tội xâm phạm an ninh quốc gia, tội phá hoại hòa bình, chống loài người, tội phạm chiến tranh, và tham ô tài sản, nhận hối lộ ở mức nặng (khoản 3 và khoản 4 của các điều 353 và 354). Vì đó là những tội mà xã hội không chấp nhận bỏ qua dù bao lâu.
+    - luat: { van_ban: blhs, dieu: 28, khoan: 1, trich: "Các tội xâm phạm an ninh quốc gia quy định tại Chương XIII của Bộ luật này" }
+    - luat: { van_ban: blhs, dieu: 28, khoan: 3, trich: "Tội tham ô tài sản thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 353 của Bộ luật này; tội nhận hối lộ thuộc trường hợp quy định tại khoản 3 và khoản 4 Điều 354 của Bộ luật này." }
+
+- id: c2-mien-trach-nhiem-hinh-su
+  muc: "2.1"
+  tieu_de: Miễn trách nhiệm hình sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Đã phạm tội mà được hòa giải với người bị hại thì có khỏi bị xử hình sự không?
+
+        **Miễn trách nhiệm hình sự** là không buộc người phạm tội gánh trách nhiệm hình sự dù họ đã phạm tội. Luật chia hai mức: **"được" miễn** (bắt buộc miễn) khi chính sách, pháp luật thay đổi làm hành vi không còn nguy hiểm, hoặc có quyết định đại xá; và **"có thể" được miễn** (Tòa án xem xét) ở các trường hợp còn lại.
+
+        Một trường hợp "có thể": người thực hiện tội **ít nghiêm trọng** hoặc tội **nghiêm trọng do vô ý** gây thiệt hại về tính mạng, sức khỏe, danh dự, nhân phẩm hoặc tài sản của người khác, đã **tự nguyện bồi thường, khắc phục** và được **người bị hại tự nguyện hòa giải và đề nghị miễn**.
+        - Anh Trọng vô ý làm bị thương anh Vĩnh, tội ít nghiêm trọng. Trọng bồi thường đủ, anh Vĩnh hòa giải và làm đơn đề nghị miễn: Trọng **có thể** được miễn trách nhiệm hình sự.
+        - Đổi một chi tiết: anh Vĩnh nhận tiền nhưng không đồng ý hòa giải, không làm đơn đề nghị. Thiếu điều kiện, không thể áp dụng trường hợp này.
+    - luat: { van_ban: blhs, dieu: 29, khoan: 3, trich: "Người thực hiện tội phạm nghiêm trọng do vô ý hoặc tội phạm ít nghiêm trọng gây thiệt hại về tính mạng, sức khỏe, danh dự, nhân phẩm hoặc tài sản của người khác, đã tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả và được người bị hại hoặc người đại diện hợp pháp của người bị hại tự nguyện hòa giải và đề nghị miễn trách nhiệm hình sự, thì có thể được miễn trách nhiệm hình sự." }
+    - luat: { van_ban: blhs, dieu: 29, khoan: 1, trich: "Người phạm tội được miễn trách nhiệm hình sự khi có một trong những căn cứ sau đây" }
+
+- id: c2-phap-nhan-thuong-mai-pham-toi
+  muc: "2.1"
+  tieu_de: Pháp nhân thương mại phạm tội
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty xả thải độc hại thì ai bị xử, công ty hay giám đốc?
+
+        **Pháp nhân thương mại** là tổ chức kinh doanh vì lợi nhuận như công ty. Pháp nhân thương mại chỉ chịu trách nhiệm hình sự khi **đủ cả bốn** điều kiện: hành vi **nhân danh** pháp nhân; **vì lợi ích** của pháp nhân; có sự **chỉ đạo, điều hành hoặc chấp thuận** của pháp nhân; và **chưa hết thời hiệu** truy cứu. Ngoài ra, tội phải thuộc danh sách điều luật mà Điều 76 liệt kê.
+
+        Công ty Sao Mai xả chất thải độc hại trái phép theo chỉ đạo của hội đồng quản trị để tiết kiệm chi phí xử lý: nhân danh công ty, vì lợi ích công ty, có chỉ đạo, nên **pháp nhân phải chịu trách nhiệm hình sự**.
+        - Đổi một chi tiết: một nhân viên vận hành tự xả chất thải vì thù riêng với công ty, hội đồng quản trị không biết. Hành vi không vì lợi ích, không có chỉ đạo hay chấp thuận của pháp nhân, nên **chỉ cá nhân đó** chịu trách nhiệm.
+        Pháp nhân phải chịu trách nhiệm không có nghĩa là cá nhân được loại trừ: người chỉ đạo vẫn có thể bị xử riêng.
+    - luat: { van_ban: blhs, dieu: 75, khoan: 1, diem: c, trich: "Hành vi phạm tội được thực hiện có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân thương mại" }
+    - luat: { van_ban: blhs, dieu: 75, khoan: 2, trich: "Việc pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân." }
+
+# --- 2.2 Hình phạt và quyết định hình phạt ---
+- id: c2-hinh-phat-chinh-bo-sung
+  muc: "2.2"
+  tieu_de: Hình phạt chính và hình phạt bổ sung
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một bản án có thể tuyên bao nhiêu hình phạt cho một tội?
+
+        **Hình phạt** là biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước, do Tòa án quyết định, nhằm tước bỏ hoặc hạn chế quyền, lợi ích của người phạm tội. Có hai loại: **hình phạt chính** tuyên độc lập, và **hình phạt bổ sung** chỉ tuyên kèm hình phạt chính. Với mỗi tội, Tòa án chỉ tuyên **một** hình phạt chính và có thể tuyên **một hoặc một số** hình phạt bổ sung.
+
+        Hình phạt chính gồm cảnh cáo, phạt tiền, cải tạo không giam giữ, trục xuất, tù có thời hạn, tù chung thân và tử hình. Hình phạt bổ sung gồm cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định; cấm cư trú; quản chế; tước một số quyền công dân; tịch thu tài sản; phạt tiền và trục xuất khi không áp dụng là hình phạt chính.
+
+        Ông Thành bị tuyên 4 năm tù (một hình phạt chính), cấm hành nghề 2 năm và phạt tiền 30 triệu đồng (hai hình phạt bổ sung): **đúng luật**. Đổi một chi tiết: bản án tuyên cùng một tội vừa 4 năm tù vừa cải tạo không giam giữ: **sai**, vì mỗi tội chỉ một hình phạt chính.
+    - luat: { van_ban: blhs, dieu: 32, khoan: 3, trich: "Đối với mỗi tội phạm, người phạm tội chỉ bị áp dụng một hình phạt chính và có thể bị áp dụng một hoặc một số hình phạt bổ sung." }
+    - luat: { van_ban: blhs, dieu: 30, trich: "Hình phạt là biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong Bộ luật này, do Tòa án quyết định áp dụng đối với người hoặc pháp nhân thương mại phạm tội nhằm tước bỏ hoặc hạn chế quyền, lợi ích của người, pháp nhân thương mại đó." }
+
+- id: c2-phat-tien-chinh-hay-bo-sung
+  muc: "2.2"
+  tieu_de: Phạt tiền là hình phạt chính hay bổ sung
+  loai: bay
+  khoi:
+    - md: |
+        Phạt tiền xuất hiện ở cả hai danh sách hình phạt. Khi nào thì là loại nào?
+    - bay: Cùng là phạt tiền nhưng vai trò khác nhau
+      md: >-
+        Phạt tiền là **hình phạt chính** với tội ít nghiêm trọng, tội nghiêm trọng do luật quy định (và một số tội rất nghiêm trọng về kinh tế, môi trường, trật tự công cộng). Phạt tiền là **hình phạt bổ sung** với tội về tham nhũng, ma túy và tội khác do luật quy định. Mức phạt không được dưới 1.000.000 đồng. Một người bị tuyên tù về tội tham nhũng kèm phạt tiền thì tiền phạt đó là hình phạt bổ sung, không phải chính.
+    - luat: { van_ban: blhs, dieu: 35, khoan: 2, trich: "Hình phạt tiền được áp dụng là hình phạt bổ sung đối với người phạm tội về tham nhũng, ma túy hoặc những tội phạm khác do Bộ luật này quy định." }
+
+- id: c2-tong-hop-hinh-phat-bo-sung
+  muc: "2.2"
+  tieu_de: Tổng hợp hình phạt bổ sung
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị xử hai tội cùng lúc, mỗi tội có hình phạt bổ sung riêng, gộp lại thế nào?
+
+        Hình phạt bổ sung được tổng hợp **riêng**, không lẫn với hình phạt chính. Hai quy tắc:
+        - **Cùng loại**: tổng hợp trong giới hạn của loại đó (ví dụ cấm hành nghề không quá 5 năm). Riêng **phạt tiền thì cộng lại**, vì tiền cộng được và không có trần.
+        - **Khác loại**: người bị kết án **phải chấp hành tất cả**, mỗi hình phạt một phần.
+
+        Ông Hiếu bị xử hai tội. Tội một: 5 năm tù, phạt tiền 30 triệu đồng. Tội hai: 4 năm tù, phạt tiền 50 triệu đồng và cấm hành nghề 2 năm. Hình phạt chính cộng: 9 năm tù. Phạt tiền (cùng loại): cộng 30 + 50 = 80 triệu đồng. Cấm hành nghề chỉ có ở tội hai, khác loại với phạt tiền: ông **phải chấp hành riêng** 2 năm cấm hành nghề.
+        - Đổi một chi tiết: nếu cả hai tội đều có cấm hành nghề, lần lượt 2 năm và 4 năm, thì hình phạt chung quyết định **trong giới hạn từ 1 đến 5 năm** của loại này, không thể là 6 năm.
+    - luat: { van_ban: blhs, dieu: 55, khoan: 2, diem: a, trich: "Nếu các hình phạt đã tuyên là cùng loại thì hình phạt chung được quyết định trong giới hạn do Bộ luật này quy định đối với loại hình phạt đó; riêng đối với hình phạt tiền thì các khoản tiền phạt được cộng lại thành hình phạt chung" }
+    - luat: { van_ban: blhs, dieu: 55, khoan: 2, diem: b, trich: "Nếu các hình phạt đã tuyên là khác loại thì người bị kết án phải chấp hành tất cả các hình phạt đã tuyên." }
+    - luat: { van_ban: blhs, dieu: 41, trich: "Thời hạn cấm là từ 01 năm đến 05 năm" }
+
+- id: c2-cai-tao-khong-giam-giu
+  muc: "2.2"
+  tieu_de: Cải tạo không giam giữ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị phạt mà vẫn được đi làm, sống ở nhà, thì đó là hình phạt nào?
+
+        **Cải tạo không giam giữ** là hình phạt không đưa người bị kết án vào trại giam. Áp dụng từ **6 tháng đến 3 năm** cho người phạm tội ít nghiêm trọng hoặc nghiêm trọng mà **có nơi làm việc ổn định hoặc nơi cư trú rõ ràng**, xét thấy không cần cách ly khỏi xã hội. Nơi làm việc hoặc chính quyền xã giám sát, giáo dục. Người đó bị **khấu trừ từ 5% đến 20% thu nhập** mỗi tháng để sung quỹ nhà nước.
+
+        Cô Yến bị phạt 18 tháng cải tạo không giam giữ, lương 10 triệu đồng, bị khấu trừ 10%: mỗi tháng nộp 1 triệu đồng và vẫn đi làm.
+        - Đổi một chi tiết: nếu cô Yến không có việc làm và không có nơi cư trú rõ ràng, Tòa án không thể áp dụng hình phạt này, vì luật đòi hỏi có chỗ để giám sát.
+    - luat: { van_ban: blhs, dieu: 36, khoan: 1, trich: "Cải tạo không giam giữ được áp dụng từ 06 tháng đến 03 năm đối với người phạm tội ít nghiêm trọng, phạm tội nghiêm trọng do Bộ luật này quy định mà đang có nơi làm việc ổn định hoặc có nơi cư trú rõ ràng nếu xét thấy không cần thiết phải cách ly người phạm tội khỏi xã hội." }
+    - luat: { van_ban: blhs, dieu: 36, khoan: 3, trich: "bị khấu trừ một phần thu nhập từ 05% đến 20% để sung quỹ nhà nước" }
+
+- id: c2-tam-giam-tru-vao-an
+  muc: "2.2"
+  tieu_de: Một ngày tạm giam bằng mấy ngày án
+  loai: bay
+  khoi:
+    - md: |
+        Anh Đăng bị tạm giam 30 ngày trước khi xét xử, rồi Tòa tuyên án. Thời gian đó được trừ vào án thế nào?
+    - bay: Trừ theo tỷ lệ khác nhau với tù và cải tạo
+      md: >-
+        Nếu án là **tù**: 1 ngày tạm giữ, tạm giam bằng **1 ngày tù**, nên 30 ngày trừ 30 ngày. Nếu án là **cải tạo không giam giữ**: 1 ngày tạm giữ, tạm giam bằng **3 ngày cải tạo**, nên 30 ngày trừ 90 ngày. Lý do: cải tạo không giam giữ nhẹ hơn tù, nên một ngày mất tự do được tính bù thành nhiều ngày cải tạo hơn.
+    - luat: { van_ban: blhs, dieu: 36, trich: "cứ 01 ngày tạm giữ, tạm giam bằng 03 ngày cải tạo không giam giữ" }
+    - luat: { van_ban: blhs, dieu: 38, trich: "cứ 01 ngày tạm giữ, tạm giam bằng 01 ngày tù" }
+
+- id: c2-tu-co-thoi-han
+  muc: "2.2"
+  tieu_de: Tù có thời hạn
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một tội thì tối đa bao nhiêu năm tù có thời hạn, và nhiều tội thì sao?
+
+        **Tù có thời hạn** là buộc người bị kết án chấp hành hình phạt tại cơ sở giam giữ trong một thời hạn nhất định. Với **một tội**, mức tối thiểu là **3 tháng**, tối đa **20 năm**. Khi xử **nhiều tội cùng lúc** và cộng lại thì hình phạt chung không quá **30 năm**. Hai con số khác nhau vì một tội chỉ phản ánh một hành vi, còn nhiều tội thì được cộng thêm nhưng vẫn phải có trần để không thành án vô tận.
+
+        Thời gian tạm giữ, tạm giam được trừ vào án tù, 1 ngày tạm giam bằng 1 ngày tù. Anh Kiên bị tạm giam 4 tháng trước khi xét xử, rồi bị tuyên 2 năm tù: số án còn phải chấp hành là 2 năm trừ 4 tháng, tức **1 năm 8 tháng**.
+    - luat: { van_ban: blhs, dieu: 38, khoan: 1, trich: "Tù có thời hạn đối với người phạm một tội có mức tối thiểu là 03 tháng và mức tối đa là 20 năm." }
+
+- id: c2-khong-phat-tu-lan-dau-vo-y
+  muc: "2.2"
+  tieu_de: Không phạt tù người lần đầu vô ý
+  loai: bay
+  khoi:
+    - md: |
+        Chị Thảo lần đầu phạm tội, vô ý gây thiệt hại nhẹ, có nhà ở ổn định. Có thể tuyên tù cho chị không?
+    - bay: Cần đủ bốn điều kiện cùng lúc
+      md: >-
+        Không áp dụng tù có thời hạn khi **cả bốn**: lần đầu phạm tội, tội **ít nghiêm trọng**, do **vô ý**, và có **nơi cư trú rõ ràng**. Chị Thảo thỏa cả bốn nên không bị phạt tù. Đổi một chi tiết: nếu chị làm do **cố ý**, hoặc đã từng phạm tội trước đó, thì thiếu một điều kiện và Tòa án có thể tuyên tù.
+    - luat: { van_ban: blhs, dieu: 38, khoan: 2, trich: "Không áp dụng hình phạt tù có thời hạn đối với người lần đầu phạm tội ít nghiêm trọng do vô ý và có nơi cư trú rõ ràng." }
+
+- id: c2-thoi-han-hinh-phat-bo-sung
+  muc: "2.2"
+  tieu_de: Hình phạt bổ sung tính từ lúc nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị tù 3 năm và bị cấm hành nghề 2 năm, hai mốc này chạy cùng lúc hay nối tiếp nhau?
+
+        Các hình phạt bổ sung về cấm đảm nhiệm chức vụ, cấm hành nghề, cấm cư trú, quản chế, tước quyền công dân đều có thời hạn **từ 1 đến 5 năm**. Điều quan trọng là **bắt đầu tính từ lúc nào**. Nếu hình phạt chính là **tù**, mốc bắt đầu là **sau khi chấp hành xong tù**, vì lúc đang trong trại thì người đó không thể hành nghề hay giữ chức vụ, nên chưa có gì để cấm. Nếu hình phạt chính là cảnh cáo, phạt tiền, cải tạo không giam giữ hoặc người được hưởng án treo, mốc là **ngày bản án có hiệu lực**.
+
+        Ông Bạch bị 3 năm tù và cấm hành nghề 2 năm: sau khi ra tù, ông còn bị cấm 2 năm, tổng thời gian không được hành nghề là 5 năm kể từ lúc bản án có hiệu lực. Đổi một chi tiết: bà Cúc chỉ bị phạt tiền và cấm hành nghề 2 năm: bà bị cấm 2 năm kể từ ngày bản án có hiệu lực.
+    - luat: { van_ban: blhs, dieu: 41, trich: "Thời hạn cấm là từ 01 năm đến 05 năm, kể từ ngày chấp hành xong hình phạt tù hoặc từ ngày bản án có hiệu lực pháp luật nếu hình phạt chính là cảnh cáo, phạt tiền, cải tạo không giam giữ hoặc trong trường hợp người bị kết án được hưởng án treo." }
+
+- id: c2-bien-phap-tu-phap
+  muc: "2.2"
+  tieu_de: Hình phạt và biện pháp tư pháp
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tòa án tịch thu chiếc xe dùng để phạm tội và buộc bồi thường cho nạn nhân, đó có phải là hình phạt?
+
+        Không. **Hình phạt** là biện pháp cưỡng chế nghiêm khắc nhất, nhằm **tước bỏ hoặc hạn chế quyền, lợi ích** của người phạm tội, và nằm trong danh sách ở Điều 32. **Biện pháp tư pháp** là biện pháp đi kèm để **khắc phục hậu quả** và ngăn nguy cơ, không phải sự trừng phạt. Với cá nhân, biện pháp tư pháp gồm: (a) **tịch thu vật, tiền trực tiếp liên quan đến tội phạm**; (b) **trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại, buộc công khai xin lỗi**; (c) **bắt buộc chữa bệnh**.
+
+        Anh Thọ dùng chiếc xe bán tải của mình để chở hàng cấm. Tòa án tuyên 3 năm tù (hình phạt chính), tịch thu xe (biện pháp tư pháp vì xe là phương tiện phạm tội), và buộc anh bồi thường cho người bị thiệt hại (biện pháp tư pháp). Đổi một chi tiết: nếu Tòa án tịch thu một phần tài sản của anh nói chung, không liên quan trực tiếp đến tội, thì đó là **hình phạt bổ sung** tịch thu tài sản (chỉ áp dụng với một số tội nặng), không phải biện pháp tư pháp.
+    - luat: { van_ban: blhs, dieu: 46, khoan: 1, diem: a, trich: "Tịch thu vật, tiền trực tiếp liên quan đến tội phạm" }
+    - luat: { van_ban: blhs, dieu: 46, khoan: 1, diem: b, trich: "Trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi" }
+    - luat: { van_ban: blhs, dieu: 46, khoan: 1, diem: c, trich: "Bắt buộc chữa bệnh" }
+
+- id: c2-tich-thu-vat-hay-tich-thu-tai-san
+  muc: "2.2"
+  tieu_de: Tịch thu vật và tịch thu tài sản
+  loai: bay
+  khoi:
+    - md: |
+        Hai cách tịch thu có tên gần giống nhau nhưng thuộc hai nhóm khác nhau.
+    - bay: Tịch thu vật là biện pháp tư pháp, tịch thu tài sản là hình phạt bổ sung
+      md: >-
+        **Tịch thu vật, tiền trực tiếp liên quan đến tội phạm** (công cụ, phương tiện phạm tội, tiền do phạm tội mà có) là **biện pháp tư pháp**, nhằm lấy đi thứ đã dùng để phạm tội. **Tịch thu tài sản** là tước một phần hoặc toàn bộ tài sản của người bị kết án để nộp ngân sách, là **hình phạt bổ sung**, chỉ áp dụng cho một số tội nghiêm trọng như tham nhũng, ma túy. Hỏi: thứ bị lấy có gắn trực tiếp với tội không? Có thì là biện pháp tư pháp.
+    - luat: { van_ban: blhs, dieu: 45, trich: "Tịch thu tài sản là tước một phần hoặc toàn bộ tài sản thuộc sở hữu của người bị kết án để nộp vào ngân sách nhà nước." }
+
+- id: c2-tinh-tiet-giam-nhe
+  muc: "2.2"
+  tieu_de: Tình tiết giảm nhẹ trách nhiệm hình sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Khi nào Tòa án xử nhẹ hơn cho người phạm tội?
+
+        **Tình tiết giảm nhẹ** là những chi tiết cho thấy người phạm tội đáng được xử nhẹ hơn. Danh sách ở khoản 1 Điều 51 khá dài, ví dụ: ngăn chặn hoặc giảm bớt tác hại của tội phạm; tự nguyện sửa chữa, bồi thường; phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng; **tự thú**; thành khẩn khai báo, ăn năn hối cải; lập công chuộc tội. Ngoài danh sách, Tòa án vẫn có thể coi **đầu thú** hoặc tình tiết khác là giảm nhẹ, nhưng phải ghi rõ lý do trong bản án.
+
+        Anh Vinh gây tội, chưa ai phát hiện thì tự đến công an khai, rồi bồi thường: anh có hai tình tiết thuộc danh sách khoản 1 Điều 51 (tự thú, và tự nguyện bồi thường). Hai con số này quan trọng ở thẻ "Quyết định hình phạt dưới mức thấp nhất".
+        Đổi một chi tiết: anh Phước bị truy nã, tự ra đồn công an khai: đó là **đầu thú**, không có trong danh sách khoản 1, chỉ có thể được coi là giảm nhẹ theo khoản 2.
+    - luat: { van_ban: blhs, dieu: 51, khoan: 1, diem: r, trich: "Người phạm tội tự thú" }
+    - luat: { van_ban: blhs, dieu: 51, khoan: 2, trich: "Khi quyết định hình phạt, Tòa án có thể coi đầu thú hoặc tình tiết khác là tình tiết giảm nhẹ, nhưng phải ghi rõ lý do giảm nhẹ trong bản án." }
+
+- id: c2-tinh-tiet-tang-nang
+  muc: "2.2"
+  tieu_de: Tình tiết tăng nặng trách nhiệm hình sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai người cùng phạm một tội, vì sao một người bị xử nặng hơn?
+
+        **Tình tiết tăng nặng** là chi tiết làm tính chất, mức độ nguy hiểm tăng lên. Luật dùng chữ **"chỉ"**: chỉ các tình tiết trong khoản 1 Điều 52 mới là tăng nặng, Tòa án không được tự thêm. Ví dụ: phạm tội có tổ chức, có tính chất chuyên nghiệp, **lợi dụng chức vụ, quyền hạn**, phạm tội 02 lần trở lên, tái phạm, phạm tội đối với người dưới 16 tuổi, phụ nữ có thai hoặc người đủ 70 tuổi trở lên, dùng thủ đoạn tinh vi, tàn ác.
+
+        Hai anh Giáp và Ất cùng phạm một tội. Giáp phạm tội lần đầu. Ất đã phạm tội 02 lần trong năm và dùng thủ đoạn tàn ác: Ất có **hai tình tiết tăng nặng**, nên bị xử nặng hơn.
+    - luat: { van_ban: blhs, dieu: 52, khoan: 1, trich: "Chỉ các tình tiết sau đây mới là tình tiết tăng nặng trách nhiệm hình sự" }
+
+- id: c2-khong-tinh-hai-lan
+  muc: "2.2"
+  tieu_de: Dấu hiệu định tội không được tính lại
+  loai: bay
+  khoi:
+    - md: |
+        Ông Cương là cán bộ, lợi dụng chức vụ chiếm đoạt tiền mình quản lý và bị xử về tội tham ô tài sản.
+    - bay: Chữ lợi dụng chức vụ đã nằm trong tội, không tính tăng nặng nữa
+      md: >-
+        Khi tham ô, "lợi dụng chức vụ, quyền hạn" là **dấu hiệu định tội** (có tên trong điều luật, vì thiếu nó thì không phải tham ô). Một chi tiết đã dùng để kết tội hoặc xếp khung thì không được tính thêm lần nữa làm tăng nặng. Ngược lại, người lợi dụng chức vụ phạm một tội mà điều luật không đòi hỏi chức vụ thì tình tiết này vẫn được tính tăng nặng. Tương tự với giảm nhẹ: chi tiết đã là dấu hiệu định tội, định khung thì không được tính giảm nhẹ lần nữa.
+    - luat: { van_ban: blhs, dieu: 52, khoan: 2, trich: "Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng." }
+    - luat: { van_ban: blhs, dieu: 51, khoan: 3, trich: "Các tình tiết giảm nhẹ đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung thì không được coi là tình tiết giảm nhẹ trong khi quyết định hình phạt." }
+
+- id: c2-hinh-phat-duoi-muc-thap-nhat
+  muc: "2.2"
+  tieu_de: Quyết định hình phạt dưới mức thấp nhất của khung
+  loai: khai-niem
+  khoi:
+    - md: |
+        Khung hình phạt ghi thấp nhất 2 năm, Tòa án có được tuyên 1 năm không?
+
+        Được, nếu có **ít nhất hai tình tiết giảm nhẹ trong khoản 1 Điều 51**. Nhưng không được tuyên tùy ý: hình phạt mới phải nằm trong **khung liền kề nhẹ hơn** của cùng điều luật. Lý do: luật cho phép giảm nhưng giữ nguyên thứ bậc nghiêm khắc giữa các khung.
+
+        Tội trộm cắp tài sản có khung ở khoản 1 là phạt tù từ 6 tháng đến 3 năm, khung ở khoản 2 là phạt tù từ 2 năm đến 7 năm. Anh Thái phạm tội thuộc **khoản 2**, có hai tình tiết giảm nhẹ ở khoản 1 Điều 51 (tự thú, bồi thường). Khung liền kề nhẹ hơn của khoản 2 là khoản 1 (6 tháng đến 3 năm), nên Tòa án có thể tuyên **1 năm 6 tháng** dù thấp hơn 2 năm.
+        Đổi một chi tiết: anh Thái chỉ có **một** tình tiết giảm nhẹ ở khoản 1 Điều 51 (chỉ tự thú). Chưa đủ hai, Tòa án không được tuyên dưới 2 năm.
+    - luat: { van_ban: blhs, dieu: 54, khoan: 1, trich: "Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này." }
+
+- id: c2-an-treo
+  muc: "2.2"
+  tieu_de: Án treo
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị tuyên tù nhưng không phải vào trại giam, có được không?
+
+        **Án treo** là cách Tòa án cho người bị phạt tù **không phải chấp hành ngay** nếu xét thấy không cần bắt họ ngồi tù. Điều kiện: bị phạt tù **không quá 3 năm**, căn cứ nhân thân và các tình tiết giảm nhẹ. Tòa án ấn định **thời gian thử thách từ 1 đến 5 năm**, trong thời gian đó người được hưởng án treo chịu giám sát và phải thực hiện các nghĩa vụ. Mức 3 năm là ranh giới vì tù dài hơn thì mức độ nguy hiểm đã cao, khó nói là "không cần cách ly".
+
+        Anh Cường bị tuyên 2 năm 6 tháng tù, nhân thân tốt, có tình tiết giảm nhẹ: Tòa án **có thể** cho hưởng án treo. Đổi một chi tiết: anh bị tuyên 3 năm 6 tháng tù thì vượt mức 3 năm nên **không thể** hưởng án treo.
+    - luat: { van_ban: blhs, dieu: 65, khoan: 1, trich: "Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét thấy không cần phải bắt chấp hành hình phạt tù, thì Tòa án cho hưởng án treo và ấn định thời gian thử thách từ 01 năm đến 05 năm" }
+
+- id: c2-an-treo-pham-toi-moi
+  muc: "2.2"
+  tieu_de: Phạm tội mới trong thời gian thử thách án treo
+  loai: bay
+  khoi:
+    - md: |
+        Nhắc lại thẻ "Án treo": người được hưởng án treo có thời gian thử thách.
+    - bay: Án treo bị rút, phải chấp hành cả án cũ
+      md: >-
+        Nếu trong thời gian thử thách, người được hưởng án treo **phạm tội mới**, Tòa án buộc họ chấp hành **hình phạt của bản án trước** và **tổng hợp** với hình phạt của bản án mới theo Điều 56. Ví dụ anh Cường có án treo 2 năm tù, trong thời gian thử thách phạm tội mới và bị 1 năm 6 tháng tù: hình phạt chung là 2 năm cộng 1 năm 6 tháng, tức **3 năm 6 tháng tù**, không còn được treo.
+    - luat: { van_ban: blhs, dieu: 65, khoan: 5, trich: "Trường hợp thực hiện hành vi phạm tội mới thì Tòa án buộc người đó phải chấp hành hình phạt của bản án trước và tổng hợp với hình phạt của bản án mới theo quy định tại Điều 56 của Bộ luật này." }
+
+- id: c2-xoa-an-tich
+  muc: "2.2"
+  tieu_de: Đương nhiên được xóa án tích
+  loai: khai-niem
+  khoi:
+    - md: |
+        Đã ra tù rồi thì bao lâu sau mới được coi như chưa từng bị kết án?
+
+        **Xóa án tích** là việc người bị kết án, sau một khoảng thời gian không phạm tội mới, được coi như **chưa từng bị kết án**. **Đương nhiên được xóa án tích** là tự động, không cần Tòa án xét, sau khi chấp hành xong hình phạt chính (và hình phạt bổ sung, các quyết định khác) mà không phạm tội mới trong thời hạn:
+        - 1 năm: cảnh cáo, phạt tiền, cải tạo không giam giữ, tù nhưng được hưởng án treo.
+        - 2 năm: phạt tù đến 5 năm.
+        - 3 năm: phạt tù từ trên 5 năm đến 15 năm.
+        - 5 năm: phạt tù từ trên 15 năm (kể cả tù chung thân đã được giảm án).
+        Án càng nặng thì thời gian chờ chứng tỏ đã cải tạo càng dài.
+
+        Bà Huệ bị 3 năm tù, đã chấp hành xong: sau 2 năm không phạm tội mới thì đương nhiên được xóa án tích. Đổi một chi tiết: ông Tuyền bị 8 năm tù thì phải đợi 3 năm.
+    - luat: { van_ban: blhs, dieu: 70, khoan: 2, diem: b, trich: "02 năm trong trường hợp bị phạt tù đến 05 năm" }
+    - luat: { van_ban: blhs, dieu: 70, khoan: 2, diem: c, trich: "03 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm" }
