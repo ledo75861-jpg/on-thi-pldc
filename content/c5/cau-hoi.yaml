@@ -1,0 +1,457 @@
+# C5 Sở hữu trí tuệ: câu luyện tập. Chưa đối chiếu slide. Nhân vật khác với thẻ.
+
+- id: c5-q-giong-ngo-moi
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-ba-nhom-quyen-shtt
+  muc: "5.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 4, khoan: 1, trich: "Quyền sở hữu trí tuệ là quyền của tổ chức, cá nhân đối với các đối tượng quyền tác giả và quyền liên quan đến quyền tác giả, quyền sở hữu công nghiệp và quyền đối với giống cây trồng." }
+  de: "Tổ hợp tác Đông Thành lai tạo được một giống ngô mới, đồng nhất và ổn định. Quyền của tổ hợp tác đối với giống ngô này thuộc nhóm nào?"
+  dap_an: "Quyền đối với giống cây trồng"
+  sai:
+    - { chon: "Quyền tác giả", vi_sao: "Quyền tác giả dành cho tác phẩm văn học, nghệ thuật, khoa học. Giống ngô không phải tác phẩm." }
+    - { chon: "Quyền sở hữu công nghiệp", vi_sao: "Quyền sở hữu công nghiệp gồm sáng chế, kiểu dáng, nhãn hiệu... Giống cây trồng là nhóm quyền riêng, tách khỏi nhóm này." }
+    - { chon: "Quyền liên quan đến quyền tác giả", vi_sao: "Quyền liên quan là quyền với cuộc biểu diễn, bản ghi âm, ghi hình, chương trình phát sóng. Không liên quan đến giống ngô." }
+  giai_thich: |
+    Tổ hợp tác tạo ra đối tượng nào? Một giống cây trồng mới do mình chọn tạo. Luật xếp đối tượng đó vào nhóm nào trong ba nhóm (quyền tác giả và quyền liên quan, quyền sở hữu công nghiệp, quyền đối với giống cây trồng)? Nhóm thứ ba, nên đáp án là quyền đối với giống cây trồng (khoản 1 Điều 4).
+
+- id: c5-q-ban-nhac-tay
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c5-bay-dang-ky-tac-gia
+  muc: "5.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 6, khoan: 1, trich: "Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký." }
+  de: "Anh Hùng soạn xong một bản nhạc và viết ra giấy ngày 3/2/2025, chưa đưa cho ai. Ngày 10/8/2025 anh công bố bản nhạc, đến 5/1/2026 anh mới đăng ký quyền tác giả. Quyền tác giả của anh phát sinh vào thời điểm nào?"
+  dap_an: "Ngày 3/2/2025, khi bản nhạc được sáng tạo và thể hiện trên giấy"
+  sai:
+    - { chon: "Ngày 10/8/2025, khi bản nhạc được công bố", vi_sao: "Quyền tác giả phát sinh dù đã công bố hay chưa công bố." }
+    - { chon: "Ngày 5/1/2026, khi anh đăng ký", vi_sao: "Quyền tác giả phát sinh dù đã đăng ký hay chưa đăng ký." }
+    - { chon: "Khi anh nhận được giấy chứng nhận quyền tác giả", vi_sao: "Giấy chứng nhận không phải điều kiện làm phát sinh quyền." }
+  giai_thich: |
+    Bản nhạc đã được sáng tạo và thể hiện dưới hình thức vật chất (viết ra giấy) vào lúc nào? Ngày 3/2/2025. Việc công bố hay đăng ký sau đó có làm thay đổi thời điểm phát sinh không? Không, vì luật nói rõ không phân biệt đã công bố hay chưa, đã đăng ký hay chưa (khoản 1 Điều 6).
+
+- id: c5-q-nhan-hieu-xac-lap
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c5-quyen-cong-nghiep-xac-lap
+  muc: "5.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 6, khoan: 3, diem: a, trich: "Quyền sở hữu công nghiệp đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu được xác lập trên cơ sở quyết định cấp văn bằng bảo hộ của cơ quan nhà nước có thẩm quyền theo thủ tục đăng ký quy định tại Luật này hoặc công nhận đăng ký quốc tế theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên." }
+  de: "Công ty Sơn Hà bắt đầu dùng một nhãn hiệu (không phải nhãn hiệu nổi tiếng) từ 1/2, nộp đơn đăng ký ngày 1/3 và được cấp Giấy chứng nhận đăng ký nhãn hiệu ngày 1/9. Quyền sở hữu công nghiệp đối với nhãn hiệu này được xác lập dựa trên căn cứ nào?"
+  dap_an: "Quyết định cấp văn bằng bảo hộ (Giấy chứng nhận đăng ký nhãn hiệu)"
+  sai:
+    - { chon: "Việc công ty bắt đầu sử dụng nhãn hiệu", vi_sao: "Chỉ tên thương mại, nhãn hiệu nổi tiếng... xác lập theo sử dụng. Nhãn hiệu thường phải có văn bằng." }
+    - { chon: "Việc nộp đơn đăng ký", vi_sao: "Nộp đơn chỉ là bước đầu của thủ tục, chưa xác lập quyền." }
+    - { chon: "Việc công bố đơn trên Công báo", vi_sao: "Công bố đơn cũng chưa xác lập quyền; phải có quyết định cấp văn bằng." }
+  giai_thich: |
+    Nhãn hiệu của Sơn Hà có phải nhãn hiệu nổi tiếng không? Không. Vậy quyền xác lập dựa vào đâu? Dựa trên quyết định cấp văn bằng bảo hộ theo thủ tục đăng ký (điểm a khoản 3 Điều 6). Trước ngày cấp giấy 1/9, công ty mới nộp đơn và sử dụng, chưa có quyền sở hữu công nghiệp đối với nhãn hiệu.
+
+- id: c5-q-ten-thuong-mai-su-dung
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-xac-lap-theo-su-dung
+  muc: "5.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 6, trich: "Quyền sở hữu công nghiệp đối với tên thương mại được xác lập trên cơ sở sử dụng hợp pháp tên thương mại đó;" }
+  de: "Cửa hàng \"Tiệm vàng Kim Long\" mở hợp pháp từ năm 2018, chưa đăng ký nhãn hiệu nào. Quyền đối với tên thương mại \"Kim Long\" của cửa hàng được xác lập trên cơ sở nào?"
+  dap_an: "Việc sử dụng hợp pháp tên thương mại đó"
+  sai:
+    - { chon: "Quyết định cấp văn bằng bảo hộ tên thương mại", vi_sao: "Tên thương mại không xác lập qua cấp văn bằng bảo hộ." }
+    - { chon: "Việc nộp đơn đăng ký tên thương mại", vi_sao: "Quyền không phụ thuộc vào việc đã nộp đơn hay chưa." }
+    - { chon: "Việc được cấp Giấy chứng nhận đăng ký nhãn hiệu", vi_sao: "Tên thương mại và nhãn hiệu là hai đối tượng khác nhau, quyền với tên thương mại không cần nhãn hiệu." }
+  giai_thich: |
+    Cửa hàng dùng tên "Kim Long" như thế nào? Hợp pháp, từ năm 2018. Luật xác lập quyền với tên thương mại dựa trên điều gì? Việc sử dụng hợp pháp tên đó. Vì vậy chưa có giấy chứng nhận nào, cửa hàng vẫn có quyền với tên thương mại.
+
+- id: c5-q-nhan-dien-sang-che
+  dang: khai-niem
+  tinh_huong: false
+  the: c5-sang-che-la-gi
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 4, khoan: 12, trich: "Sáng chế là giải pháp kỹ thuật dưới dạng sản phẩm hoặc quy trình nhằm giải quyết một vấn đề xác định bằng việc ứng dụng các quy luật tự nhiên." }
+    - { van_ban: shtt, dieu: 59, trich: "Giống thực vật, giống động vật;" }
+  de: "Trường hợp nào dưới đây có thể được xem xét bảo hộ là sáng chế?"
+  dap_an: "Máy lọc nước có cấu tạo màng lọc nhiều lớp xác định, giải quyết vấn đề nước đục"
+  sai:
+    - { chon: "Việc phát hiện một loài nấm mọc tự nhiên trong rừng", vi_sao: "Đây là phát hiện có sẵn trong tự nhiên, không phải giải pháp kỹ thuật ứng dụng quy luật tự nhiên." }
+    - { chon: "Giống ngô mới được lai tạo", vi_sao: "Giống thực vật nằm trong danh sách không được bảo hộ với danh nghĩa sáng chế (có chế độ bảo hộ riêng)." }
+    - { chon: "Chương trình phần mềm tính lương", vi_sao: "Chương trình máy tính không được bảo hộ với danh nghĩa sáng chế." }
+  giai_thich: |
+    Giải pháp nào là giải pháp kỹ thuật dạng sản phẩm nhằm giải quyết một vấn đề xác định bằng quy luật tự nhiên? Máy lọc nước có cấu tạo màng lọc xác định. Ba phương án còn lại thuộc nhóm không được bảo hộ với danh nghĩa sáng chế hoặc không phải giải pháp kỹ thuật (Điều 4 khoản 12 và Điều 59).
+
+- id: c5-q-giai-phap-huu-ich-cai-tien
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-giai-phap-huu-ich
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 58, khoan: 2, trich: "Sáng chế được bảo hộ dưới hình thức cấp Bằng độc quyền giải pháp hữu ích nếu không phải là hiểu biết thông thường và đáp ứng các điều kiện sau đây:" }
+  de: "Chị Thảo cải tiến nắp một loại bình giữ nhiệt đã có: giải pháp mới, sản xuất hàng loạt được, không phải hiểu biết thông thường, nhưng người trong nghề dễ dàng nghĩ ra. Chị có thể xin loại văn bằng nào?"
+  dap_an: "Bằng độc quyền giải pháp hữu ích"
+  sai:
+    - { chon: "Bằng độc quyền sáng chế", vi_sao: "Sáng chế đòi hỏi thêm trình độ sáng tạo (bước tiến không dễ dàng với người trong nghề). Giải pháp của chị Thảo thì dễ nghĩ ra." }
+    - { chon: "Bằng độc quyền kiểu dáng công nghiệp", vi_sao: "Kiểu dáng bảo hộ hình dáng bên ngoài, còn đây là giải pháp kỹ thuật." }
+    - { chon: "Không văn bằng nào, vì thiếu trình độ sáng tạo", vi_sao: "Giải pháp hữu ích không đòi hỏi trình độ sáng tạo, chỉ cần mới, áp dụng công nghiệp và không phải hiểu biết thông thường." }
+  giai_thich: |
+    Giải pháp của chị Thảo có tính mới và khả năng áp dụng công nghiệp không? Có. Có trình độ sáng tạo không? Không, vì người trong nghề dễ nghĩ ra. Thiếu điều kiện nào của sáng chế, và điều kiện đó có cần cho giải pháp hữu ích không? Thiếu trình độ sáng tạo, nhưng giải pháp hữu ích không đòi hỏi điều kiện này nên chị xin Bằng độc quyền giải pháp hữu ích (khoản 2 Điều 58).
+
+- id: c5-q-thieu-tinh-moi-bao-nuoc-ngoai
+  dang: tach-qppl
+  tinh_huong: true
+  the: c5-tinh-moi-sang-che
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 60, khoan: 1, diem: a, trich: "Bị bộc lộ công khai dưới hình thức sử dụng, mô tả bằng văn bản hoặc bất kỳ hình thức nào khác ở trong nước hoặc ở nước ngoài trước ngày nộp đơn đăng ký sáng chế hoặc trước ngày ưu tiên trong trường hợp đơn đăng ký sáng chế được hưởng quyền ưu tiên;" }
+  de: "Giải pháp xử lý rác hữu cơ của chị Thảo đã được mô tả đầy đủ trên một tạp chí nước ngoài vào tháng 3. Tháng 9 cùng năm chị nộp đơn đăng ký sáng chế (chị không phải người đăng bài). Đơn bị từ chối vì thiếu điều kiện nào?"
+  dap_an: "Tính mới"
+  sai:
+    - { chon: "Trình độ sáng tạo", vi_sao: "Ở đây vấn đề là giải pháp đã bị công bố, tức là tính mới. Trình độ sáng tạo xét việc người có hiểu biết trung bình có dễ nghĩ ra không." }
+    - { chon: "Khả năng áp dụng công nghiệp", vi_sao: "Khả năng áp dụng công nghiệp xét việc sản xuất hàng loạt, ổn định. Dữ kiện đề bài không nói về điều này." }
+    - { chon: "Không phải là hiểu biết thông thường", vi_sao: "Điều kiện này chỉ dành cho giải pháp hữu ích, còn việc đề bài nêu là giải pháp đã bị bộc lộ công khai." }
+  giai_thich: |
+    Giải pháp đã bị bộc lộ công khai chưa, và bởi ai? Đã bị bộc lộ trên tạp chí nước ngoài, người bộc lộ không phải chị Thảo. Bộc lộ trước hay sau ngày nộp đơn? Trước (tháng 3 so với tháng 9). Vậy giải pháp mất điều kiện nào? Tính mới (điểm a khoản 1 Điều 60).
+
+- id: c5-q-han-bo-loc
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c5-bay-12-thang-sang-che
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 60, khoan: 3, trich: "Sáng chế không bị coi là mất tính mới nếu được người có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người có được thông tin về sáng chế một cách trực tiếp hoặc gián tiếp từ người đó bộc lộ công khai với điều kiện đơn đăng ký sáng chế được nộp tại Việt Nam trong thời hạn mười hai tháng kể từ ngày bộc lộ." }
+    - { van_ban: shtt, dieu: 65, khoan: 4, trich: "Kiểu dáng công nghiệp không bị coi là mất tính mới nếu được người có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người có được thông tin về kiểu dáng công nghiệp một cách trực tiếp hoặc gián tiếp từ người đó bộc lộ công khai với điều kiện đơn đăng ký kiểu dáng công nghiệp được nộp trong thời hạn sáu tháng kể từ ngày bộc lộ." }
+  tinh: tinh/han-bo-loc.py
+  de: "Ông Dũng tự mình công bố {{dt}} tại một buổi triển lãm, rồi mới nộp đơn đăng ký. Thời hạn tối đa, kể từ ngày tự công bố, để đối tượng đó chưa bị coi là mất tính mới là bao nhiêu?"
+  dap_an: "{{dung}}"
+  sai:
+    - { chon: "{{s1}}", vi_sao: "{{s1}} là thời hạn của loại đối tượng khác (sáng chế và giải pháp hữu ích là 12 tháng, kiểu dáng công nghiệp là 6 tháng)." }
+    - { chon: "{{s2}}", vi_sao: "{{s2}} không phải thời hạn ân hạn mà luật quy định." }
+    - { chon: "{{s3}}", vi_sao: "{{s3}} không phải thời hạn ân hạn mà luật quy định." }
+  giai_thich: |
+    Người tự công bố có phải người có quyền đăng ký không? Có, ông Dũng tự công bố. Đối tượng ông công bố là {{dt}}, nên luật cho hạn nộp đơn bao nhiêu? {{dung}} kể từ ngày công bố (khoản 3 Điều 60 với sáng chế và giải pháp hữu ích; khoản 4 Điều 65 với kiểu dáng công nghiệp). Quá hạn đó thì đối tượng mất tính mới.
+  bien_the:
+    - { dt: "một sáng chế", loai: "sc", dung: "12 tháng", s1: "6 tháng", s2: "3 tháng", s3: "24 tháng" }
+    - { dt: "một kiểu dáng công nghiệp", loai: "kd", dung: "6 tháng", s1: "12 tháng", s2: "3 tháng", s3: "9 tháng" }
+    - { dt: "một giải pháp hữu ích", loai: "gphi", dung: "12 tháng", s1: "6 tháng", s2: "3 tháng", s3: "18 tháng" }
+
+- id: c5-q-phan-mem-bi-tu-choi
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-bay-phan-mem-tac-gia
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 59, khoan: 2, trich: "Sơ đồ, kế hoạch, quy tắc và phương pháp để thực hiện các hoạt động trí óc, huấn luyện vật nuôi, thực hiện trò chơi, kinh doanh; chương trình máy tính;" }
+    - { van_ban: shtt, dieu: 14, khoan: 1, diem: m, trich: "Chương trình máy tính, sưu tập dữ liệu." }
+  de: "Công ty Thịnh Phát nộp đơn xin Bằng độc quyền sáng chế cho chương trình quản lý kho do mình lập trình và bị từ chối. Nhận định nào đúng?"
+  dap_an: "Chương trình máy tính không được bảo hộ với danh nghĩa sáng chế, nhưng vẫn được bảo hộ quyền tác giả"
+  sai:
+    - { chon: "Chương trình máy tính không được pháp luật bảo hộ dưới bất kỳ hình thức nào", vi_sao: "Chương trình máy tính là loại hình tác phẩm được bảo hộ quyền tác giả." }
+    - { chon: "Bị từ chối vì chương trình chưa được đăng ký quyền tác giả", vi_sao: "Quyền tác giả phát sinh từ khi sáng tạo, không cần đăng ký, và cũng không phải điều kiện cấp bằng sáng chế." }
+    - { chon: "Công ty chỉ có thể xin Bằng độc quyền giải pháp hữu ích", vi_sao: "Danh sách không được bảo hộ với danh nghĩa sáng chế áp dụng cho cả hai dạng bằng, vì giải pháp hữu ích cũng là sáng chế." }
+  giai_thich: |
+    Chương trình máy tính nằm trong danh sách nào của Điều 59? Danh sách không được bảo hộ với danh nghĩa sáng chế. Vậy công ty có hoàn toàn mất bảo hộ không? Không, vì chương trình máy tính là tác phẩm được bảo hộ quyền tác giả (điểm m khoản 1 Điều 14).
+
+- id: c5-q-trinh-do-sang-tao-thieu
+  dang: tach-qppl
+  tinh_huong: true
+  the: c5-trinh-do-sang-tao
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 61, khoan: 1, trich: "Sáng chế được coi là có trình độ sáng tạo nếu căn cứ vào các giải pháp kỹ thuật đã được bộc lộ công khai dưới hình thức sử dụng, mô tả bằng văn bản hoặc dưới bất kỳ hình thức nào khác ở trong nước hoặc ở nước ngoài trước ngày nộp đơn hoặc trước ngày ưu tiên của đơn đăng ký sáng chế trong trường hợp đơn đăng ký sáng chế được hưởng quyền ưu tiên, sáng chế đó là một bước tiến sáng tạo, không thể được tạo ra một cách dễ dàng đối với người có hiểu biết trung bình về lĩnh vực kỹ thuật tương ứng." }
+  de: "Giải pháp mới, sản xuất hàng loạt được, nhưng chỉ là việc ghép hai bộ phận đã quen dùng mà người thợ có hiểu biết trung bình làm được ngay. Giải pháp thiếu điều kiện nào để được cấp Bằng độc quyền sáng chế?"
+  dap_an: "Trình độ sáng tạo"
+  sai:
+    - { chon: "Tính mới", vi_sao: "Đề bài nói giải pháp mới. Vấn đề là mức độ sáng tạo." }
+    - { chon: "Khả năng áp dụng công nghiệp", vi_sao: "Đề bài nói sản xuất hàng loạt được, tức là đã có khả năng áp dụng công nghiệp." }
+    - { chon: "Tính thẩm mỹ", vi_sao: "Tính thẩm mỹ không phải điều kiện cấp bằng sáng chế, giải pháp chỉ mang đặc tính thẩm mỹ còn không được bảo hộ với danh nghĩa sáng chế." }
+  giai_thich: |
+    Người có hiểu biết trung bình có dễ dàng tạo ra giải pháp này không? Có. Một giải pháp mà người trung bình làm được ngay có phải một bước tiến sáng tạo không? Không. Vậy thiếu điều kiện trình độ sáng tạo (khoản 1 Điều 61), còn tính mới và khả năng áp dụng công nghiệp thì đã đủ theo dữ kiện.
+
+- id: c5-q-ap-dung-cong-nghiep-thieu
+  dang: tach-qppl
+  tinh_huong: true
+  the: c5-ap-dung-cong-nghiep
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 62, trich: "Sáng chế được coi là có khả năng áp dụng công nghiệp nếu có thể thực hiện được việc chế tạo, sản xuất hàng loạt sản phẩm hoặc áp dụng lặp đi lặp lại quy trình là nội dung của sáng chế và thu được kết quả ổn định." }
+  de: "Quy trình ủ phân hữu cơ của anh Phúc mới và không dễ nghĩ ra, nhưng mỗi lần áp dụng lại cho chất lượng phân khác nhau. Giải pháp này thiếu điều kiện nào?"
+  dap_an: "Khả năng áp dụng công nghiệp"
+  sai:
+    - { chon: "Tính mới", vi_sao: "Đề bài nói quy trình mới." }
+    - { chon: "Trình độ sáng tạo", vi_sao: "Đề bài nói không dễ nghĩ ra, tức là có trình độ sáng tạo." }
+    - { chon: "Tính nguyên gốc", vi_sao: "Tính nguyên gốc là điều kiện của thiết kế bố trí mạch tích hợp, không phải của sáng chế." }
+  giai_thich: |
+    Quy trình áp dụng lặp đi lặp lại có cho kết quả ổn định không? Không, mỗi lần một khác. Vậy thiếu điều kiện nào của Điều 62? Khả năng áp dụng công nghiệp. Hai điều kiện còn lại đã đủ theo dữ kiện (mới, không dễ nghĩ ra).
+
+- id: c5-q-phuong-phap-chua-benh
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-sang-che-khong-bao-ho-khac
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 59, trich: "Phương pháp phòng ngừa, chẩn đoán và chữa bệnh cho người và động vật." }
+  de: "Bác sĩ Khoa nghĩ ra một phương pháp chẩn đoán bệnh gan mới cho người và nộp đơn xin Bằng độc quyền sáng chế. Đơn bị từ chối vì lý do nào?"
+  dap_an: "Phương pháp phòng ngừa, chẩn đoán và chữa bệnh cho người và động vật không được bảo hộ với danh nghĩa sáng chế"
+  sai:
+    - { chon: "Giải pháp chưa được áp dụng cho đủ nhiều bệnh nhân", vi_sao: "Số lượng bệnh nhân không phải điều kiện. Vấn đề là loại đối tượng không được bảo hộ." }
+    - { chon: "Phương pháp phải được đăng ký bản quyền trước", vi_sao: "Không có quy định đăng ký bản quyền trước khi xin bằng sáng chế." }
+    - { chon: "Bác sĩ phải có chứng chỉ hành nghề kỹ sư", vi_sao: "Luật không đặt điều kiện nghề nghiệp của người nộp đơn như vậy; vấn đề là đối tượng bị loại." }
+  giai_thich: |
+    Giải pháp của bác sĩ Khoa thuộc loại nào? Phương pháp chẩn đoán bệnh cho người. Loại này có nằm trong danh sách không được bảo hộ với danh nghĩa sáng chế không? Có (Điều 59). Vậy đơn bị từ chối vì lý do thuộc đối tượng bị loại.
+
+- id: c5-q-ly-thuyet-khoa-hoc
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-bay-phat-minh-khong-phai-sang-che
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 59, khoan: 1, trich: "Phát minh, lý thuyết khoa học, phương pháp toán học;" }
+  de: "Giáo sư Nga đề xuất một lý thuyết giải thích vì sao một loại hạt hút ẩm và xin Bằng độc quyền sáng chế cho lý thuyết đó. Kết quả hợp lý nhất là gì?"
+  dap_an: "Không được, vì phát minh, lý thuyết khoa học không được bảo hộ với danh nghĩa sáng chế"
+  sai:
+    - { chon: "Được, vì lý thuyết là giải pháp kỹ thuật dạng quy trình", vi_sao: "Lý thuyết khoa học chỉ giải thích hiện tượng, chưa phải giải pháp kỹ thuật ứng dụng quy luật." }
+    - { chon: "Được cấp Bằng độc quyền giải pháp hữu ích thay thế", vi_sao: "Giải pháp hữu ích cũng là sáng chế nên danh sách đối tượng bị loại vẫn áp dụng." }
+    - { chon: "Chỉ được nếu giáo sư nộp đơn trong 12 tháng", vi_sao: "Mốc 12 tháng chỉ liên quan việc tự bộc lộ làm mất tính mới, không làm lý thuyết trở thành sáng chế." }
+  giai_thich: |
+    Lý thuyết giải thích hiện tượng có phải giải pháp kỹ thuật cụ thể không? Không, nó chỉ giải thích. Luật xếp phát minh, lý thuyết khoa học vào đâu? Vào nhóm không được bảo hộ với danh nghĩa sáng chế (khoản 1 Điều 59). Vậy yêu cầu bị từ chối.
+
+- id: c5-q-sang-che-hay-kieu-dang
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-kieu-dang-la-gi
+  muc: "5.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 4, khoan: 13, trich: "Kiểu dáng công nghiệp là hình dáng bên ngoài của toàn bộ hoặc một phần của sản phẩm dưới dạng vật lý hoặc phi vật lý, được thể hiện bằng hình khối, đường nét, màu sắc hoặc sự kết hợp những yếu tố này và nhìn thấy được trong quá trình khai thác công dụng của sản phẩm." }
+  de: "Hãng Việt Tiến nộp đơn để bảo hộ hình dáng vỏ ngoài chiếc ấm điện (đường cong thân ấm, màu xanh bạc), không đề cập cấu tạo bên trong. Đối tượng được yêu cầu bảo hộ là gì?"
+  dap_an: "Kiểu dáng công nghiệp"
+  sai:
+    - { chon: "Sáng chế", vi_sao: "Sáng chế là giải pháp kỹ thuật, còn đây chỉ là hình dáng bên ngoài." }
+    - { chon: "Giải pháp hữu ích", vi_sao: "Giải pháp hữu ích cũng là giải pháp kỹ thuật, không phải hình dáng." }
+    - { chon: "Nhãn hiệu", vi_sao: "Nhãn hiệu là dấu hiệu phân biệt nguồn gốc hàng hóa, không phải hình dáng của chính sản phẩm." }
+  giai_thich: |
+    Đối tượng nộp đơn là giải pháp kỹ thuật bên trong hay hình dáng bên ngoài? Hình dáng bên ngoài thể hiện bằng đường nét, hình khối, màu sắc. Hãng có nêu cách hoạt động bên trong không? Không. Vậy đó là kiểu dáng công nghiệp (khoản 13 Điều 4).
+
+- id: c5-q-kieu-dang-khong-khac-biet
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-kieu-dang-tinh-moi
+  muc: "5.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 65, khoan: 2, trich: "Hai kiểu dáng công nghiệp không được coi là khác biệt đáng kể với nhau nếu chỉ khác biệt về những đặc điểm tạo dáng không dễ dàng nhận biết, ghi nhớ và không thể dùng để phân biệt tổng thể hai kiểu dáng công nghiệp đó." }
+  de: "Mẫu đèn bàn của xưởng Đại An chỉ khác mẫu đã bán đại trà ở chỗ viền đế dày hơn 0,2 mm, mắt thường khó nhận ra và không dùng để phân biệt tổng thể hai mẫu. Nhận định nào đúng?"
+  dap_an: "Hai kiểu dáng không khác biệt đáng kể, nên mẫu của xưởng Đại An không có tính mới"
+  sai:
+    - { chon: "Mẫu có tính mới vì vẫn có một chi tiết khác biệt", vi_sao: "Luật yêu cầu khác biệt đáng kể, không phải khác một chi tiết bất kỳ." }
+    - { chon: "Mẫu có tính mới vì chưa có người đăng ký", vi_sao: "Tính mới xét việc đã bị bộc lộ công khai trước ngày nộp đơn, mẫu đã bán đại trà là đã bộc lộ." }
+    - { chon: "Mẫu không được bảo hộ vì hình dáng đế không nhìn thấy", vi_sao: "Đế đèn nhìn thấy được khi sử dụng. Vấn đề ở đây là tính mới, không phải khả năng nhìn thấy." }
+  giai_thich: |
+    Điểm khác nhau giữa hai mẫu có dễ nhận biết, ghi nhớ không? Không, 0,2 mm mắt thường khó thấy. Có dùng để phân biệt tổng thể hai mẫu không? Không. Vậy hai kiểu dáng có khác biệt đáng kể không? Không, nên mất tính mới (khoản 2 Điều 65).
+
+- id: c5-q-kieu-dang-nhan-dien-khong-bao-ho
+  dang: khai-niem
+  tinh_huong: false
+  the: c5-kieu-dang-khong-bao-ho
+  muc: "5.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 64, khoan: 1, trich: "Hình dáng bên ngoài của sản phẩm do đặc tính kỹ thuật của sản phẩm bắt buộc phải có;" }
+  de: "Hình dáng nào dưới đây không được bảo hộ với danh nghĩa kiểu dáng công nghiệp?"
+  dap_an: "Hình dáng bên ngoài của một tòa nhà chung cư (công trình xây dựng dân dụng)"
+  sai:
+    - { chon: "Hình dáng chai nước hoa hình giọt sương", vi_sao: "Là hình dáng bên ngoài của sản phẩm, nhìn thấy được khi dùng, có thể được bảo hộ nếu đủ điều kiện." }
+    - { chon: "Hình dáng vỏ một mẫu điện thoại", vi_sao: "Là hình dáng bên ngoài nhìn thấy được, có thể được bảo hộ nếu đủ điều kiện." }
+    - { chon: "Hình dáng một mẫu ghế sofa có đường cong riêng", vi_sao: "Là hình dáng bên ngoài sản phẩm, có thể được bảo hộ nếu đủ điều kiện." }
+  giai_thich: |
+    Ba phương án đầu là hình dáng bên ngoài của sản phẩm, nhìn thấy được khi dùng. Một tòa nhà chung cư thuộc loại nào? Công trình xây dựng dân dụng. Luật có cho bảo hộ hình dáng loại này làm kiểu dáng công nghiệp không? Không (Điều 64).
+
+- id: c5-q-het-han-kieu-dang
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c5-thoi-han-kieu-dang
+  muc: "5.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 93, khoan: 4, trich: "Bằng độc quyền kiểu dáng công nghiệp có hiệu lực từ ngày cấp và kéo dài đến hết năm năm kể từ ngày nộp đơn, có thể gia hạn hai lần liên tiếp, mỗi lần năm năm." }
+  tinh: tinh/het-han-kieu-dang.py
+  de: "Xưởng Đại An nộp đơn đăng ký kiểu dáng công nghiệp năm {{n}}, được cấp bằng và gia hạn đủ hai lần liên tiếp. Bằng độc quyền kiểu dáng này có hiệu lực tối đa đến hết năm nào?"
+  dap_an: "Năm {{dung}}"
+  sai:
+    - { chon: "Năm {{s1}}", vi_sao: "Năm {{s1}} là mốc khi mới gia hạn một lần (5 + 5 = 10 năm)." }
+    - { chon: "Năm {{s2}}", vi_sao: "Năm {{s2}} là mốc 20 năm của sáng chế, không áp dụng cho kiểu dáng." }
+    - { chon: "Năm {{s3}}", vi_sao: "Năm {{s3}} là mốc 5 năm đầu, chưa tính các lần gia hạn." }
+  giai_thich: |
+    Thời hạn ban đầu của bằng kiểu dáng là mấy năm, tính từ ngày nào? 5 năm kể từ ngày nộp đơn. Gia hạn được mấy lần, mỗi lần mấy năm? Hai lần, mỗi lần 5 năm. Tổng cộng 5 + 5 + 5 = 15 năm, nên với đơn nộp năm {{n}} thì đến hết năm {{dung}} (khoản 4 Điều 93).
+  bien_the:
+    - { n: 2024, dung: "2039", s1: "2034", s2: "2044", s3: "2029" }
+    - { n: 2027, dung: "2042", s1: "2037", s2: "2047", s3: "2032" }
+    - { n: 2030, dung: "2045", s1: "2040", s2: "2050", s3: "2035" }
+
+- id: c5-q-gia-han-kieu-dang-so-lan
+  dang: khai-niem
+  tinh_huong: false
+  the: c5-thoi-han-kieu-dang
+  muc: "5.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 93, khoan: 4, trich: "Bằng độc quyền kiểu dáng công nghiệp có hiệu lực từ ngày cấp và kéo dài đến hết năm năm kể từ ngày nộp đơn, có thể gia hạn hai lần liên tiếp, mỗi lần năm năm." }
+  de: "Theo Luật Sở hữu trí tuệ, Bằng độc quyền kiểu dáng công nghiệp có thể gia hạn như thế nào?"
+  dap_an: "Gia hạn hai lần liên tiếp, mỗi lần năm năm"
+  sai:
+    - { chon: "Gia hạn một lần, thêm năm năm", vi_sao: "Luật cho gia hạn hai lần liên tiếp, không phải một lần." }
+    - { chon: "Gia hạn nhiều lần liên tiếp, mỗi lần mười năm", vi_sao: "Đây là quy tắc của Giấy chứng nhận đăng ký nhãn hiệu." }
+    - { chon: "Không được gia hạn, hết 5 năm là hết hiệu lực", vi_sao: "Kiểu dáng được gia hạn hai lần; không gia hạn là quy tắc của sáng chế và giải pháp hữu ích." }
+  giai_thich: |
+    Kiểu dáng công nghiệp: thời hạn đầu là 5 năm, có thể gia hạn hai lần liên tiếp, mỗi lần 5 năm (khoản 4 Điều 93). Phương án "nhiều lần, mỗi lần 10 năm" là của nhãn hiệu, phương án "không gia hạn" là của sáng chế, giải pháp hữu ích.
+
+- id: c5-q-nhan-hieu-hay-ten-thuong-mai
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-nhan-hieu-la-gi
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 4, khoan: 16, trich: "Nhãn hiệu là dấu hiệu dùng để phân biệt hàng hóa, dịch vụ của các tổ chức, cá nhân khác nhau." }
+  de: "Công ty TNHH Nam Phong in chữ \"Biển Xanh\" lên mọi chai nước khoáng do mình đóng gói để người mua phân biệt chai này với chai hãng khác. Chữ \"Biển Xanh\" đóng vai trò gì?"
+  dap_an: "Nhãn hiệu, vì dùng để phân biệt hàng hóa của công ty với hàng hóa của chủ thể khác"
+  sai:
+    - { chon: "Tên thương mại, vì là tên gắn với công ty", vi_sao: "Tên thương mại là tên gọi của chủ thể kinh doanh, ở đây \"Biển Xanh\" được in trên hàng hóa để phân biệt hàng hóa." }
+    - { chon: "Chỉ dẫn địa lý, vì có chữ \"Biển\"", vi_sao: "Chỉ dẫn địa lý chỉ nguồn gốc địa lý của sản phẩm từ một khu vực cụ thể, đề bài không nói vậy." }
+    - { chon: "Bí mật kinh doanh, vì công ty tự đặt tên", vi_sao: "Bí mật kinh doanh là thông tin chưa bộc lộ, còn \"Biển Xanh\" in công khai trên chai." }
+  giai_thich: |
+    "Biển Xanh" được in lên đối tượng nào? Lên chai nước, tức hàng hóa. Mục đích là gì? Để người mua phân biệt hàng của công ty với hàng của hãng khác. Dấu hiệu dùng để phân biệt hàng hóa, dịch vụ là gì? Nhãn hiệu (khoản 16 Điều 4). Còn tên "Công ty TNHH Nam Phong" phân biệt chủ thể kinh doanh, mới là tên thương mại.
+
+- id: c5-q-nhan-hieu-ten-thong-thuong
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-nhan-hieu-khong-phan-biet
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 74, khoan: 2, diem: b, trich: "Dấu hiệu, biểu tượng quy ước, hình vẽ, tên gọi thông thường của hàng hóa, dịch vụ bằng bất kỳ ngôn ngữ nào, hình dạng thông thường của hàng hóa hoặc một phần của hàng hóa, hình dạng thông thường của bao bì hoặc vật chứa hàng hóa đã được sử dụng thường xuyên và thừa nhận rộng rãi trước ngày nộp đơn;" }
+  de: "Cửa hàng sữa của bà Nga đăng ký nhãn hiệu là hai chữ \"Sữa tươi\" cho sản phẩm sữa tươi. Đơn bị từ chối vì lý do nào?"
+  dap_an: "Dấu hiệu là tên gọi thông thường của hàng hóa nên không có khả năng phân biệt"
+  sai:
+    - { chon: "Dấu hiệu trùng với Quốc kỳ", vi_sao: "Hai chữ \"Sữa tươi\" không liên quan đến Quốc kỳ, Quốc huy hay Quốc ca." }
+    - { chon: "Dấu hiệu không nhìn thấy được", vi_sao: "Chữ viết là dấu hiệu nhìn thấy được, điều kiện này đã đủ." }
+    - { chon: "Dấu hiệu do cửa hàng chưa dùng trước ngày nộp đơn", vi_sao: "Việc chưa dùng không phải lý do từ chối; lý do là dấu hiệu quá thông thường." }
+  giai_thich: |
+    "Sữa tươi" là gì đối với sản phẩm sữa tươi? Tên gọi thông thường của chính hàng hóa. Ai bán sữa tươi cũng cần dùng từ này, vậy nó có giúp phân biệt hàng của bà Nga với hàng khác không? Không, nên nhãn hiệu thiếu khả năng phân biệt (điểm b khoản 2 Điều 74).
+
+- id: c5-q-nhan-hieu-quoc-ky-nuoc-ngoai
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-dau-hieu-khong-duoc-lam-nhan-hieu
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 73, khoan: 1, trich: "Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với Quốc kỳ, Quốc huy, Quốc ca nước Cộng hòa xã hội chủ nghĩa Việt Nam và của các nước, quốc tế ca;" }
+  de: "Công ty Việt Tiến muốn đăng ký nhãn hiệu có hình lá cờ của một nước khác (trùng Quốc kỳ nước đó) cho dòng áo thun xuất khẩu. Đơn đăng ký sẽ ra sao?"
+  dap_an: "Bị từ chối, vì dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với Quốc kỳ của các nước"
+  sai:
+    - { chon: "Được chấp nhận, vì chỉ cấm Quốc kỳ của Việt Nam", vi_sao: "Luật cấm cả Quốc kỳ của các nước và quốc tế ca." }
+    - { chon: "Được chấp nhận nếu công ty trả phí cao hơn", vi_sao: "Phí không thay đổi việc dấu hiệu thuộc nhóm không được bảo hộ." }
+    - { chon: "Được chấp nhận nếu chỉ dùng cho hàng xuất khẩu", vi_sao: "Luật không có ngoại lệ theo thị trường tiêu thụ." }
+  giai_thich: |
+    Dấu hiệu công ty muốn đăng ký là gì? Hình lá cờ trùng Quốc kỳ của một nước. Luật cấm Quốc kỳ của nước nào làm nhãn hiệu? Của Việt Nam và của các nước. Có ngoại lệ theo mục đích xuất khẩu không? Không. Vậy đơn bị từ chối (khoản 1 Điều 73).
+
+- id: c5-q-nhan-hieu-lua-doi
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-dau-hieu-khong-duoc-lam-nhan-hieu
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 73, khoan: 5, trich: "Dấu hiệu làm hiểu sai lệch, gây nhầm lẫn hoặc có tính chất lừa dối người tiêu dùng về nguồn gốc xuất xứ, tính năng, công dụng, chất lượng, giá trị hoặc các đặc tính khác của hàng hóa, dịch vụ;" }
+  de: "Công ty Sông Hồng đăng ký nhãn hiệu \"Sữa Bò Thật\" cho một loại đồ uống làm hoàn toàn từ đậu nành, không có sữa bò. Vì sao dấu hiệu này không được bảo hộ làm nhãn hiệu?"
+  dap_an: "Dấu hiệu làm hiểu sai lệch, có tính chất lừa dối người tiêu dùng về thành phần của hàng hóa"
+  sai:
+    - { chon: "Dấu hiệu là tên danh nhân", vi_sao: "Đề bài không nêu tên danh nhân hay lãnh tụ nào." }
+    - { chon: "Dấu hiệu là hình dạng vốn có của hàng hóa", vi_sao: "Dấu hiệu là chữ, không phải hình dạng vốn có của hàng hóa." }
+    - { chon: "Dấu hiệu trùng với nhãn hiệu của chủ thể khác nộp đơn sớm hơn", vi_sao: "Đề bài không nêu có nhãn hiệu của chủ thể khác." }
+  giai_thich: |
+    Người mua đọc "Sữa Bò Thật" sẽ nghĩ sản phẩm có gì? Có sữa bò. Thực tế sản phẩm có sữa bò không? Không. Vậy dấu hiệu có làm người tiêu dùng hiểu sai về thành phần, tính chất của hàng hóa không? Có, thuộc dấu hiệu lừa dối (khoản 5 Điều 73).
+
+- id: c5-q-tap-the-hay-chung-nhan
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-nhan-hieu-tap-the-chung-nhan
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 4, khoan: 17, trich: "Nhãn hiệu tập thể là nhãn hiệu dùng để phân biệt hàng hóa, dịch vụ của các thành viên của tổ chức là chủ sở hữu nhãn hiệu đó với hàng hóa, dịch vụ của tổ chức, cá nhân không phải là thành viên của tổ chức đó." }
+  de: "Hiệp hội Dệt may Miền Trung đăng ký một dấu hiệu để các công ty hội viên của hiệp hội gắn lên sản phẩm do mình làm ra, phân biệt với sản phẩm của công ty ngoài hiệp hội. Dấu hiệu này là loại nhãn hiệu nào?"
+  dap_an: "Nhãn hiệu tập thể"
+  sai:
+    - { chon: "Nhãn hiệu chứng nhận", vi_sao: "Nhãn hiệu chứng nhận cho phép người khác dùng để chứng nhận đặc tính hàng hóa của họ, ở đây dấu hiệu dùng để phân biệt hàng của các thành viên." }
+    - { chon: "Nhãn hiệu nổi tiếng", vi_sao: "Đề bài không nói mức độ biết đến rộng rãi của dấu hiệu." }
+    - { chon: "Chỉ dẫn địa lý", vi_sao: "Chỉ dẫn địa lý chỉ nguồn gốc địa lý của sản phẩm và do Nhà nước làm chủ sở hữu, không phải do hiệp hội đăng ký." }
+  giai_thich: |
+    Ai được dùng dấu hiệu? Các công ty hội viên của hiệp hội. Dấu hiệu dùng để phân biệt hàng của nhóm nào với nhóm nào? Của các thành viên với của người không phải thành viên. Đó là nhãn hiệu tập thể (khoản 17 Điều 4).
+
+- id: c5-q-chung-nhan-khong-duoc
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-bay-chung-nhan-khong-san-xuat
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 87, khoan: 4, trich: "Tổ chức có chức năng kiểm soát, chứng nhận chất lượng, đặc tính, nguồn gốc hoặc tiêu chí khác liên quan đến hàng hóa, dịch vụ có quyền đăng ký nhãn hiệu chứng nhận với điều kiện không tiến hành sản xuất, kinh doanh hàng hóa, dịch vụ đó;" }
+  de: "Công ty giày Phương Nam vừa sản xuất giày vừa muốn đăng ký nhãn hiệu chứng nhận \"Giày bền chuẩn\" cho chính các loại giày. Đơn bị từ chối vì lý do nào?"
+  dap_an: "Người đăng ký nhãn hiệu chứng nhận không được sản xuất, kinh doanh hàng hóa mang nhãn hiệu đó"
+  sai:
+    - { chon: "Nhãn hiệu chứng nhận chỉ dành cho hàng hóa nước ngoài", vi_sao: "Luật không giới hạn nhãn hiệu chứng nhận ở hàng nước ngoài." }
+    - { chon: "Nhãn hiệu chứng nhận phải do hiệp hội thành viên đăng ký", vi_sao: "Đó là đặc điểm của nhãn hiệu tập thể. Nhãn hiệu chứng nhận do tổ chức có chức năng kiểm soát, chứng nhận đăng ký." }
+    - { chon: "Nhãn hiệu chứng nhận chỉ được đăng ký cho dịch vụ", vi_sao: "Nhãn hiệu chứng nhận dùng cho cả hàng hóa và dịch vụ." }
+  giai_thich: |
+    Công ty Phương Nam có chức năng chứng nhận không, và có sản xuất hàng hóa đó không? Có sản xuất giày. Điều kiện để đăng ký nhãn hiệu chứng nhận là gì? Không tiến hành sản xuất, kinh doanh hàng hóa, dịch vụ đó (khoản 4 Điều 87). Công ty không đáp ứng nên đơn bị từ chối.
+
+- id: c5-q-tieu-chi-noi-tieng
+  dang: khai-niem
+  tinh_huong: false
+  the: c5-nhan-hieu-noi-tieng
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 75, trich: "Việc xem xét, đánh giá một nhãn hiệu là nổi tiếng được lựa chọn từ một số hoặc tất cả các tiêu chí sau đây:" }
+  de: "Tiêu chí nào dưới đây KHÔNG nằm trong các tiêu chí đánh giá nhãn hiệu là nổi tiếng theo Luật Sở hữu trí tuệ?"
+  dap_an: "Số lượng nhân viên của doanh nghiệp chủ nhãn hiệu"
+  sai:
+    - { chon: "Doanh số bán hàng hóa, dịch vụ mang nhãn hiệu", vi_sao: "Doanh số là một tiêu chí đánh giá (khoản 3 Điều 75)." }
+    - { chon: "Thời gian sử dụng liên tục nhãn hiệu", vi_sao: "Đây là một tiêu chí đánh giá (khoản 4 Điều 75)." }
+    - { chon: "Số quốc gia công nhận nhãn hiệu là nổi tiếng", vi_sao: "Đây là một tiêu chí đánh giá (khoản 7 Điều 75)." }
+  giai_thich: |
+    Luật liệt kê 8 tiêu chí, như: số người tiêu dùng liên quan biết đến, phạm vi lãnh thổ lưu hành, doanh số, thời gian sử dụng liên tục, uy tín rộng rãi, số quốc gia bảo hộ, số quốc gia công nhận nổi tiếng, giá chuyển nhượng. Số lượng nhân viên của doanh nghiệp không có trong danh sách (Điều 75).
+
+- id: c5-q-noi-tieng-dung-khac-loai
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-bay-noi-tieng-khong-can-dang-ky
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 6, trich: "Quyền sở hữu công nghiệp đối với nhãn hiệu nổi tiếng được xác lập trên cơ sở sử dụng, không phụ thuộc vào thủ tục đăng ký." }
+    - { van_ban: shtt, dieu: 129, khoan: 1, diem: d, trich: "Sử dụng dấu hiệu trùng hoặc tương tự với nhãn hiệu nổi tiếng hoặc dấu hiệu dưới dạng dịch nghĩa, phiên âm từ nhãn hiệu nổi tiếng cho hàng hóa, dịch vụ bất kỳ, kể cả hàng hóa, dịch vụ không trùng, không tương tự và không liên quan tới hàng hóa, dịch vụ thuộc danh mục hàng hóa, dịch vụ mang nhãn hiệu nổi tiếng, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hóa hoặc gây ấn tượng sai lệch về mối quan hệ giữa người sử dụng dấu hiệu đó với chủ sở hữu nhãn hiệu nổi tiếng." }
+  de: "Nhãn hiệu \"Hải Âu\" của hãng bánh kẹo rất nổi tiếng trong cả nước, hãng chưa đăng ký tại cơ quan nhà nước. Công ty X dùng dấu hiệu tương tự \"Hải Âu\" cho dòng xe đạp, có khả năng gây nhầm lẫn về mối quan hệ với hãng bánh kẹo. Nhận định nào đúng?"
+  dap_an: "Có thể là hành vi xâm phạm, vì nhãn hiệu nổi tiếng xác lập theo sử dụng và được bảo hộ cả với hàng hóa không tương tự"
+  sai:
+    - { chon: "Không xâm phạm, vì hãng chưa đăng ký nên chưa có quyền", vi_sao: "Nhãn hiệu nổi tiếng xác lập trên cơ sở sử dụng, không phụ thuộc đăng ký." }
+    - { chon: "Không xâm phạm, vì xe đạp và bánh kẹo là hai loại hàng khác nhau", vi_sao: "Với nhãn hiệu nổi tiếng, bảo hộ cả hàng hóa không trùng, không tương tự, không liên quan." }
+    - { chon: "Xâm phạm ngay, kể cả khi không có khả năng gây nhầm lẫn", vi_sao: "Luật vẫn đòi hỏi việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hoặc gây ấn tượng sai lệch về mối quan hệ." }
+  giai_thich: |
+    Hãng có quyền với nhãn hiệu nổi tiếng khi chưa đăng ký không? Có, xác lập trên cơ sở sử dụng (Điều 6). Công ty X dùng cho hàng khác loại thì có thoát được không? Không tự động, vì nhãn hiệu nổi tiếng được bảo hộ cho hàng hóa bất kỳ. Điều kiện đi kèm là gì? Việc sử dụng có khả năng gây nhầm lẫn hoặc ấn tượng sai lệch về mối quan hệ, đề bài đã cho (điểm d khoản 1 Điều 129).
