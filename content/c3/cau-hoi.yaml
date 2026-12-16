@@ -1,0 +1,976 @@
+# C3: câu luyện tập. Sinh từ gen/ rồi chỉnh tay; định dạng docs/data-format.md.
+
+- id: c3-nlpl-tu-khi-sinh
+  dang: khai-niem
+  the: c3-nlpl-nlhv
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 16, khoan: 3, trich: Năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết.}
+  de: Theo Bộ luật Dân sự, năng lực pháp luật dân sự của cá nhân có từ thời điểm nào?
+  dap_an: Từ khi người đó sinh ra
+  sai:
+  - {chon: Từ khi đủ 6 tuổi, vi_sao: 'Nhầm với năng lực hành vi dân sự: 6 tuổi là mốc bắt đầu được tự làm một số giao dịch. Năng lực pháp luật có ngay từ khi sinh ra.'}
+  - {chon: Từ khi đủ 18 tuổi, vi_sao: 'Đó là mốc thành niên (năng lực hành vi đầy đủ), không phải thời điểm phát sinh năng lực pháp luật.'}
+  - {chon: Từ khi người đó có tài sản riêng, vi_sao: 'Năng lực pháp luật không phụ thuộc có tài sản hay không, mọi cá nhân đều có từ khi sinh ra.'}
+  giai_thich: |
+    Năng lực pháp luật dân sự là khả năng có quyền và nghĩa vụ dân sự. Luật cho cá nhân có khả năng này từ khi sinh ra và chấm dứt khi chết (khoản 3 Điều 16), nên trẻ sơ sinh đã có quyền sở hữu tài sản.
+
+- id: c3-tuoi-12-xe-dap-dien
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-tuoi-giao-dich
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 21, khoan: 3, trich: 'Người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý, trừ giao dịch dân sự phục vụ nhu cầu sinh hoạt hàng ngày phù hợp với lứa tuổi.'}
+  de: Cậu Phong 12 tuổi dùng tiền mừng tuổi 8 triệu đồng tự mua một chiếc xe đạp điện, ba mẹ không biết. Giao dịch này đòi hỏi điều gì về người đại diện?
+  dap_an: Phải được người đại diện theo pháp luật đồng ý
+  sai:
+  - {chon: 'Không cần gì, vì tiền đó là của cậu', vi_sao: 'Nhầm quyền sở hữu tiền với năng lực hành vi: có tiền riêng vẫn phải xét độ tuổi của người giao dịch.'}
+  - {chon: 'Do người đại diện xác lập, thực hiện thay hoàn toàn', vi_sao: Đó là quy định cho người chưa đủ 6 tuổi. Phong đã đủ 6 tuổi nên tự tham gia được nhưng phải có đồng ý.}
+  - {chon: 'Không cần, vì đủ 6 tuổi là tự mua được', vi_sao: Đủ 6 tuổi chỉ tự làm được giao dịch phục vụ sinh hoạt hằng ngày hợp lứa tuổi. Xe đạp điện 8 triệu không thuộc loại này.}
+  giai_thich: |
+    Phong bao nhiêu tuổi? 12 tuổi, thuộc khoảng từ đủ 6 đến chưa đủ 15. Xe đạp điện 8 triệu có phải nhu cầu sinh hoạt hằng ngày hợp lứa tuổi không? Không, giá trị lớn. Vậy giao dịch phải được người đại diện theo pháp luật đồng ý (khoản 3 Điều 21).
+
+- id: c3-tuoi-17-mua-dat
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-tuoi-giao-dich
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 21, khoan: 4, trich: 'Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý.'}
+  de: Em Trâm 17 tuổi dùng tiền làm thêm tự mua một cuốn sách giá 150 nghìn đồng và tự ký hợp đồng mua một mảnh đất giá 800 triệu đồng. Giao dịch nào phải có người đại diện đồng ý?
+  dap_an: Chỉ giao dịch mua mảnh đất
+  sai:
+  - {chon: Cả hai giao dịch, vi_sao: 'Từ đủ 15 đến chưa đủ 18 tuổi tự mình giao dịch được, chỉ trừ một số loại như bất động sản. Mua sách không thuộc ngoại lệ.'}
+  - {chon: Chỉ giao dịch mua cuốn sách, vi_sao: 'Ngược lại: sách là giao dịch nhỏ Trâm tự làm được, còn đất là bất động sản mới cần người đại diện đồng ý.'}
+  - {chon: 'Không giao dịch nào, vì 17 tuổi tự làm mọi giao dịch', vi_sao: 'Quên ngoại lệ: giao dịch liên quan đến bất động sản vẫn phải có người đại diện đồng ý.'}
+  giai_thich: |
+    Trâm bao nhiêu tuổi? 17 tuổi, thuộc khoảng từ đủ 15 đến chưa đủ 18, nên về nguyên tắc tự giao dịch. Mua sách có thuộc ngoại lệ không? Không. Mua đất có phải bất động sản không? Có, nên phải có người đại diện đồng ý (khoản 4 Điều 21).
+
+- id: c3-mat-nlhv-ban-tu-lanh
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-tuyen-bo-nang-luc
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 22, khoan: 2, trich: 'Giao dịch dân sự của người mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện.'}
+  de: Tòa án đã tuyên bố ông Lực là người mất năng lực hành vi dân sự. Ông có chiếc tủ lạnh muốn bán. Ai xác lập, thực hiện giao dịch bán tủ lạnh?
+  dap_an: Người đại diện theo pháp luật của ông Lực
+  sai:
+  - {chon: 'Ông Lực tự xác lập, nhưng cần người đại diện đồng ý', vi_sao: 'Đồng ý của người đại diện là cơ chế cho người bị hạn chế năng lực hành vi, không phải cho người mất năng lực hành vi.'}
+  - {chon: Ông Lực tự xác lập vì tủ lạnh là tài sản của ông, vi_sao: 'Mất năng lực hành vi nghĩa là không nhận thức, làm chủ được hành vi nên không tự xác lập giao dịch được.'}
+  - {chon: Ông Lực và người đại diện cùng ký, vi_sao: 'Luật không có cơ chế cùng ký. Giao dịch do người đại diện xác lập, thực hiện.'}
+  giai_thich: |
+    Ông Lực đã bị Tòa án tuyên bố mất năng lực hành vi chưa? Rồi. Ông có tự nhận thức, làm chủ được hành vi không? Không, nên ông không tự giao dịch được. Vậy giao dịch bán tủ lạnh do người đại diện theo pháp luật xác lập, thực hiện (khoản 2 Điều 22).
+
+- id: c3-han-che-ban-tivi
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-tuyen-bo-nang-luc
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 24, khoan: 2, trich: 'Việc xác lập, thực hiện giao dịch dân sự liên quan đến tài sản của người bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự phải có sự đồng ý của người đại diện theo pháp luật, trừ giao dịch nhằm phục vụ nhu cầu sinh hoạt hàng ngày hoặc luật liên quan có quy định khác.'}
+  de: Anh Thịnh nghiện ma túy, bán dần đồ đạc trong nhà. Theo yêu cầu của vợ, Tòa án tuyên bố anh bị hạn chế năng lực hành vi dân sự. Sau đó anh muốn bán chiếc tivi lấy tiền. Giao dịch này cần điều kiện gì?
+  dap_an: Phải có sự đồng ý của người đại diện theo pháp luật
+  sai:
+  - {chon: 'Do người đại diện xác lập, thực hiện thay hoàn toàn', vi_sao: Đó là mức dành cho người mất năng lực hành vi dân sự. Người bị hạn chế vẫn tự giao dịch nhưng cần người đại diện đồng ý.}
+  - {chon: 'Anh tự bán được, vì chỉ bị hạn chế chứ không bị mất năng lực', vi_sao: Hạn chế năng lực nghĩa là giao dịch liên quan đến tài sản phải có sự đồng ý của người đại diện (trừ nhu cầu sinh hoạt hằng ngày).}
+  - {chon: Phải có quyết định của Viện kiểm sát, vi_sao: Viện kiểm sát không có vai trò này. Người đại diện do Tòa án quyết định và việc đồng ý là của người đại diện.}
+  giai_thich: |
+    Anh Thịnh có bị Tòa tuyên bố hạn chế năng lực hành vi không? Có. Bán tivi có phải giao dịch liên quan đến tài sản không? Có, và không phải nhu cầu sinh hoạt hằng ngày. Vậy cần sự đồng ý của người đại diện (khoản 2 Điều 24).
+
+- id: c3-hoi-dong-huong-thieu-dk
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-phap-nhan
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 74, khoan: 1, diem: c, trich: 'Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình;'}
+  de: Hội đồng hương X được thành lập đúng quy định, có ban điều hành. Toàn bộ tiền của hội do ông hội trưởng đứng tên giữ chung với tiền cá nhân của ông, không tách riêng. Hội còn thiếu điều kiện nào để là pháp nhân?
+  dap_an: Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình
+  sai:
+  - {chon: Được thành lập theo quy định của luật, vi_sao: Đề đã nói hội được thành lập đúng quy định.}
+  - {chon: Có cơ cấu tổ chức theo quy định, vi_sao: 'Hội có ban điều hành, đã đáp ứng điều kiện về cơ cấu tổ chức.'}
+  - {chon: Nhân danh mình tham gia quan hệ pháp luật một cách độc lập, vi_sao: Đề không nêu hội phải nhờ người khác nhân danh. Chỗ thiếu rõ ràng là tài sản bị lẫn với tiền cá nhân.}
+  giai_thich: |
+    Hội có được thành lập đúng luật không? Có. Hội có cơ cấu tổ chức không? Có ban điều hành. Tài sản của hội có độc lập với cá nhân khác không? Không, bị lẫn với tiền của ông hội trưởng. Vậy hội thiếu điều kiện về tài sản độc lập (điểm c khoản 1 Điều 74).
+
+- id: c3-chi-nhanh-thue-kho
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-chi-nhanh
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 84, khoan: 6, trich: 'Pháp nhân có quyền, nghĩa vụ dân sự phát sinh từ giao dịch dân sự do chi nhánh, văn phòng đại diện xác lập, thực hiện.'}
+  de: Chi nhánh Cần Thơ của Công ty Gia Phát (một pháp nhân) ký hợp đồng thuê kho trong phạm vi hoạt động được giao. Ai có quyền, nghĩa vụ dân sự phát sinh từ hợp đồng đó?
+  dap_an: Công ty Gia Phát
+  sai:
+  - {chon: 'Chính chi nhánh Cần Thơ, vì chi nhánh là pháp nhân độc lập', vi_sao: 'Chi nhánh là đơn vị phụ thuộc, không phải pháp nhân nên không tự là chủ thể của quyền, nghĩa vụ.'}
+  - {chon: Người đứng đầu chi nhánh với tư cách cá nhân, vi_sao: 'Người đứng đầu chi nhánh làm theo ủy quyền của pháp nhân nên không nhận quyền, nghĩa vụ cho bản thân.'}
+  - {chon: Chi nhánh và công ty mỗi bên chịu một phần, vi_sao: 'Luật quy định quyền, nghĩa vụ phát sinh cho pháp nhân, không chia cho chi nhánh.'}
+  giai_thich: |
+    Chi nhánh có phải pháp nhân không? Không, chỉ là đơn vị phụ thuộc. Vậy ai là bên có quyền, nghĩa vụ khi chi nhánh ký hợp đồng? Chính pháp nhân là Công ty Gia Phát (khoản 6 Điều 84).
+
+- id: c3-chet-sau-tai-nan
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c3-mat-tich-chet
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 71, khoan: 1, diem: c, trich: 'Bị tai nạn hoặc thảm họa, thiên tai mà sau 02 năm, kể từ ngày tai nạn hoặc thảm hoạ, thiên tai đó chấm dứt vẫn không có tin tức xác thực là còn sống'}
+  de: Một vụ tai nạn đường thủy chấm dứt ngày 12/6/2022. Anh Bảo mất tích trong vụ tai nạn và đến nay vẫn không có tin tức xác thực là còn sống. Người thân có thể yêu cầu Tòa án tuyên bố anh Bảo đã chết sau bao lâu kể từ ngày tai nạn chấm dứt?
+  dap_an: 02 năm
+  sai:
+  - {chon: 03 năm, vi_sao: 'Mốc 3 năm tính từ ngày quyết định tuyên bố mất tích có hiệu lực, không áp dụng cho trường hợp tai nạn.'}
+  - {chon: 05 năm, vi_sao: 'Mốc 5 năm dành cho biệt tích trong chiến tranh hoặc biệt tích 5 năm liền, không phải trường hợp tai nạn.'}
+  - {chon: 01 năm, vi_sao: Luật không có mốc 1 năm cho trường hợp này.}
+  giai_thich: |
+    Anh Bảo mất tích trong tai nạn hay trong chiến tranh? Trong tai nạn. Luật có mốc riêng cho trường hợp này không? Có, 02 năm kể từ ngày tai nạn chấm dứt vẫn không có tin tức xác thực là còn sống (điểm c khoản 1 Điều 71).
+
+- id: c3-biet-tich-5-nam
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-mat-tich-chet
+  muc: '3.1'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 71, khoan: 1, diem: d, trich: Biệt tích 05 năm liền trở lên và không có tin tức xác thực là còn sống}
+  de: Ông Mão đã biệt tích 5 năm liền, không có tin tức xác thực là còn sống, và chưa từng có quyết định tuyên bố ông mất tích. Người thân của ông có thể làm gì?
+  dap_an: Yêu cầu Tòa án tuyên bố ông Mão là đã chết
+  sai:
+  - {chon: Phải xin tuyên bố mất tích trước rồi chờ thêm 03 năm mới được xin tuyên bố chết, vi_sao: Mốc 3 năm áp dụng khi đã có quyết định tuyên bố mất tích. Biệt tích 5 năm liền thì được yêu cầu tuyên bố chết ngay.}
+  - {chon: 'Chỉ được yêu cầu tuyên bố mất tích, không được yêu cầu tuyên bố chết', vi_sao: Biệt tích từ 5 năm liền trở lên đã đủ điều kiện yêu cầu tuyên bố chết.}
+  - {chon: Phải chờ biệt tích 10 năm mới được yêu cầu, vi_sao: Luật không đòi 10 năm.}
+  giai_thich: |
+    Ông Mão biệt tích bao lâu? 5 năm liền, không có tin tức xác thực. Luật cho phép làm gì với trường hợp này? Yêu cầu tuyên bố chết, không bắt buộc phải qua bước tuyên bố mất tích (điểm d khoản 1 Điều 71).
+
+- id: c3-bds-vuon-cao-su
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-dong-san-bds
+  muc: '3.2'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 107, khoan: 1, diem: c, trich: 'Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;'}
+  - {van_ban: blds, dieu: 107, khoan: 2, trich: Động sản là những tài sản không phải là bất động sản.}
+  de: 'Ông Lâm có: một tàu đánh cá đã đăng ký, một xe tải đã đăng ký, một sổ tiết kiệm và hàng cây cao su lâu năm trồng trên đất của ông. Tài sản nào là bất động sản?'
+  dap_an: Hàng cây cao su lâu năm trồng trên đất của ông
+  sai:
+  - {chon: Tàu đánh cá đã đăng ký, vi_sao: Tàu phải đăng ký vẫn là động sản vì không phải đất và không gắn liền với đất.}
+  - {chon: Xe tải đã đăng ký, vi_sao: Xe tải là động sản dù phải đăng ký.}
+  - {chon: Sổ tiết kiệm, vi_sao: 'Sổ tiết kiệm là giấy tờ có giá, thuộc nhóm động sản.'}
+  giai_thich: |
+    Tài sản nào gắn liền với đất? Hàng cây cao su trồng trên đất, nên là bất động sản (điểm c khoản 1 Điều 107). Tàu, xe tải có gắn liền với đất không? Không. Phải đăng ký có làm chúng thành bất động sản không? Không, động sản là mọi tài sản không phải bất động sản (khoản 2 Điều 107).
+
+- id: c3-hoa-loi-de-con
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-hoa-loi-loi-tuc
+  muc: '3.2'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 109, khoan: 1, trich: Hoa lợi là sản vật tự nhiên mà tài sản mang lại.}
+  de: Anh Tài nuôi một đàn dê. Mỗi năm đàn dê sinh thêm nhiều dê con. Dê con là gì đối với anh Tài?
+  dap_an: Hoa lợi
+  sai:
+  - {chon: Lợi tức, vi_sao: 'Lợi tức là khoản lợi thu được từ việc khai thác tài sản (như tiền thuê, tiền lãi). Dê con là sản vật tự nhiên của đàn dê.'}
+  - {chon: Quyền tài sản, vi_sao: Quyền tài sản là quyền trị giá được bằng tiền. Dê con là vật cụ thể do tài sản sinh ra.}
+  - {chon: Giấy tờ có giá, vi_sao: 'Giấy tờ có giá là công cụ trị giá được bằng tiền như sổ tiết kiệm, không phải sản phẩm tự nhiên của vật nuôi.'}
+  giai_thich: |
+    Dê con do ai sinh ra? Do đàn dê, tức là tự nhiên. Có phải khoản tiền thu được nhờ khai thác không? Không. Vậy dê con là sản vật tự nhiên mà tài sản mang lại, tức hoa lợi (khoản 1 Điều 109).
+
+- id: c3-dinh-doat-tang-nhan
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-quyen-so-huu
+  muc: '3.2'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 192, trich: 'Quyền định đoạt là quyền chuyển giao quyền sở hữu tài sản, từ bỏ quyền sở hữu, tiêu dùng hoặc tiêu hủy tài sản.'}
+  de: Bà Ba tặng chiếc nhẫn của mình cho cháu gái. Bà đang thực hiện quyền nào của chủ sở hữu?
+  dap_an: Quyền định đoạt
+  sai:
+  - {chon: Quyền sử dụng, vi_sao: 'Sử dụng là khai thác công dụng, hưởng hoa lợi, lợi tức. Tặng là chuyển quyền sở hữu cho người khác.'}
+  - {chon: Quyền chiếm hữu, vi_sao: 'Chiếm hữu là nắm giữ, chi phối tài sản. Khi tặng, bà chuyển quyền sở hữu chứ không chỉ nắm giữ.'}
+  - {chon: Quyền hưởng dụng, vi_sao: 'Quyền hưởng dụng là quyền khác đối với tài sản của người khác, còn bà đang xử lý tài sản của chính mình.'}
+  giai_thich: |
+    Bà Ba có chuyển quyền sở hữu chiếc nhẫn cho người khác không? Có, bà tặng cháu. Chuyển giao quyền sở hữu thuộc quyền nào? Quyền định đoạt (Điều 192).
+
+- id: c3-mua-laptop-mang
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-chiem-huu-ngay-tinh
+  muc: '3.2'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 180, trich: Chiếm hữu ngay tình là việc chiếm hữu mà người chiếm hữu có căn cứ để tin rằng mình có quyền đối với tài sản đang chiếm hữu.}
+  - {van_ban: blds, dieu: 165, khoan: 2, trich: Việc chiếm hữu tài sản không phù hợp với quy định tại khoản 1 Điều này là chiếm hữu không có căn cứ pháp luật.}
+  de: Chị Thủy mua chiếc máy tính cũ qua mạng, giá thị trường, người bán đưa hóa đơn và phiếu bảo hành trông hợp lệ. Lúc mua chị không có lý do gì để nghi ngờ, về sau chị mới biết máy này từng bị trộm. Tại thời điểm mua và nhận máy, chị Thủy chiếm hữu chiếc máy thế nào?
+  dap_an: Không có căn cứ pháp luật nhưng ngay tình
+  sai:
+  - {chon: Có căn cứ pháp luật và ngay tình, vi_sao: Chị mua từ người không phải chủ sở hữu nên không thuộc các trường hợp chiếm hữu có căn cứ pháp luật.}
+  - {chon: Không có căn cứ pháp luật và không ngay tình, vi_sao: 'Chị có căn cứ để tin mình có quyền (giá thị trường, giấy tờ trông hợp lệ) nên ngay tình.'}
+  - {chon: Có căn cứ pháp luật nhưng không ngay tình, vi_sao: 'Sai cả hai vế: chị không có căn cứ pháp luật, và chị ngay tình.'}
+  giai_thich: |
+    Chị Thủy mua từ chủ sở hữu hay từ người khác? Từ người không phải chủ, nên không có căn cứ pháp luật. Chị có căn cứ để tin mình có quyền không? Có, giá thị trường và giấy tờ trông hợp lệ, nên chiếm hữu ngay tình (Điều 180).
+
+- id: c3-thoi-hieu-236-nam
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c3-xac-lap-thoi-hieu
+  muc: '3.2'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 236, trich: 'Người chiếm hữu, người được lợi về tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai trong thời hạn 10 năm đối với động sản, 30 năm đối với bất động sản thì trở thành chủ sở hữu tài sản đó'}
+  tinh: tinh/thoi-hieu-236.py
+  de: Ông Phụng chiếm hữu ngay tình, liên tục, công khai {{ts}} mà không có căn cứ pháp luật. Ông cần chiếm hữu tối thiểu bao nhiêu năm để trở thành chủ sở hữu tài sản đó?
+  dap_an: '{{dung}} năm'
+  sai:
+  - {chon: '{{s1}} năm', vi_sao: 'Đây là mốc của loại tài sản còn lại: động sản 10 năm, bất động sản 30 năm. Ở đây tài sản thuộc loại khác.'}
+  - {chon: '{{s2}} năm', vi_sao: 'Luật không có mốc {{s2}} năm cho trường hợp này.'}
+  - {chon: '{{s3}} năm', vi_sao: 'Luật không có mốc {{s3}} năm cho trường hợp này.'}
+  giai_thich: |
+    Ông Phụng có chiếm hữu ngay tình, liên tục, công khai không? Có, đề đã nêu đủ ba điều kiện. Tài sản của ông là {{ts}}, thuộc động sản hay bất động sản? Theo Điều 236, ngay tình, liên tục, công khai trong 10 năm đối với động sản, 30 năm đối với bất động sản. Vậy ông cần tối thiểu {{dung}} năm.
+  bien_the:
+  - {ts: một chiếc xe máy, loai: ds, dung: 10, s1: 30, s2: 5, s3: 20}
+  - {ts: một mảnh đất, loai: bds, dung: 30, s1: 10, s2: 15, s3: 20}
+  - {ts: một đàn bò, loai: ds, dung: 10, s1: 30, s2: 5, s3: 20}
+  - {ts: một căn nhà, loai: bds, dung: 30, s1: 10, s2: 15, s3: 20}
+
+- id: c3-muon-may-khoan-12-nam
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-giu-lau-thanh-chu
+  muc: '3.2'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 188, khoan: 3, trich: Người được giao tài sản không thể trở thành chủ sở hữu đối với tài sản được giao theo quy định tại Điều 236 của Bộ luật này.}
+  de: Anh Khánh mượn chiếc máy khoan của anh Long rồi giữ suốt 12 năm, liên tục, công khai, không trả. Anh Khánh có trở thành chủ sở hữu chiếc máy khoan không?
+  dap_an: Không, vì người được giao tài sản qua giao dịch không chuyển quyền sở hữu không thể thành chủ sở hữu theo Điều 236
+  sai:
+  - {chon: 'Có, vì đã giữ trên 10 năm, là mốc của động sản', vi_sao: Mốc 10 năm chỉ áp dụng cho người chiếm hữu không có căn cứ nhưng ngay tình. Người mượn nhận tài sản qua giao dịch hợp pháp nên không thuộc diện này.}
+  - {chon: 'Có, vì anh giữ công khai và liên tục', vi_sao: 'Công khai, liên tục mới là hai trong các điều kiện. Người mượn không thể trở thành chủ theo Điều 236 dù giữ bao lâu.'}
+  - {chon: 'Không, vì phải giữ đủ 30 năm', vi_sao: 'Nhầm với mốc bất động sản. Với người mượn, thời gian dài ngắn đều không làm thành chủ.'}
+  giai_thich: |
+    Anh Khánh nhận máy khoan bằng cách nào? Mượn, tức qua giao dịch không chuyển quyền sở hữu. Người được giao tài sản như vậy có thể thành chủ theo Điều 236 không? Không (khoản 3 Điều 188), dù giữ 12 hay 30 năm.
+
+- id: c3-huong-dung-ba-mai
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-quyen-khac
+  muc: '3.2'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 257, trich: 'Quyền hưởng dụng là quyền của chủ thể được khai thác công dụng và hưởng hoa lợi, lợi tức đối với tài sản thuộc quyền sở hữu của chủ thể khác trong một thời hạn nhất định.'}
+  - {van_ban: blds, dieu: 267, trich: 'Quyền bề mặt là quyền của một chủ thể đối với mặt đất, mặt nước, khoảng không gian trên mặt đất, mặt nước và lòng đất mà quyền sử dụng đất đó thuộc về chủ thể khác.'}
+  de: Ông Tuấn cho bà Mai được khai thác công dụng và hưởng hoa lợi, lợi tức từ ngôi nhà của ông cho đến hết đời bà Mai. Bà Mai có quyền gì đối với ngôi nhà?
+  dap_an: Quyền hưởng dụng
+  sai:
+  - {chon: Quyền sở hữu, vi_sao: 'Bà Mai chỉ khai thác, hưởng lợi trong thời hạn nhất định, không được chuyển quyền sở hữu nhà cho mình.'}
+  - {chon: Quyền bề mặt, vi_sao: 'Quyền bề mặt là quyền đối với mặt đất, mặt nước, khoảng không, lòng đất mà quyền sử dụng đất thuộc người khác, không phải quyền khai thác ngôi nhà.'}
+  - {chon: Quyền đối với bất động sản liền kề, vi_sao: 'Quyền này là thực hiện trên bất động sản này để phục vụ khai thác bất động sản khác, không phải khai thác chính ngôi nhà.'}
+  giai_thich: |
+    Bà Mai có trở thành chủ ngôi nhà không? Không, nhà vẫn của ông Tuấn. Bà được làm gì? Khai thác công dụng và hưởng hoa lợi, lợi tức của tài sản thuộc người khác trong thời hạn nhất định, tức quyền hưởng dụng (Điều 257).
+
+- id: c3-doi-xe-dap-nhat-duoc
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-lai-nguyen-tac
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 166, khoan: 1, trich: 'Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật.'}
+  de: Ông Cảnh nhặt chiếc xe đạp bị bỏ ngoài bãi, biết rõ là của nhà hàng xóm nhưng không trả mà dùng luôn. Chủ chiếc xe có quyền gì?
+  dap_an: Đòi lại xe, vì ông Cảnh chiếm hữu không có căn cứ pháp luật
+  sai:
+  - {chon: 'Chỉ được yêu cầu bồi thường, không đòi lại được xe', vi_sao: Bồi thường là quyền khác (Điều 170). Chủ còn có quyền đòi lại tài sản từ người chiếm hữu không có căn cứ.}
+  - {chon: Không đòi được vì ông Cảnh đã sử dụng xe, vi_sao: Việc sử dụng không làm chủ mất quyền đòi lại.}
+  - {chon: Không đòi được vì xe là động sản không phải đăng ký, vi_sao: Động sản không phải đăng ký vẫn được đòi lại từ người chiếm hữu không ngay tình.}
+  giai_thich: |
+    Ông Cảnh có căn cứ pháp luật để giữ xe không? Không. Ông có ngay tình không? Không, ông biết xe của hàng xóm. Vậy chủ sở hữu đòi lại được theo khoản 1 Điều 166.
+
+- id: c3-doi-nha-huong-dung
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-doi-lai-quyen-khac
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 166, khoan: 2, trich: Chủ sở hữu không có quyền đòi lại tài sản từ sự chiếm hữu của chủ thể đang có quyền khác đối với tài sản đó.}
+  de: Ông Phước đã cho bà Thanh quyền hưởng dụng ngôi nhà trong 5 năm. Sau 2 năm, ông Phước muốn lấy lại nhà. Ông có đòi được nhà từ bà Thanh không?
+  dap_an: Không, vì bà Thanh đang có quyền khác đối với ngôi nhà
+  sai:
+  - {chon: 'Được, vì ông là chủ sở hữu', vi_sao: Chủ sở hữu không có quyền đòi lại tài sản từ chủ thể đang có quyền khác đối với tài sản đó.}
+  - {chon: Được nếu ông hoàn trả tiền cho bà Thanh, vi_sao: Luật không có điều kiện hoàn trả tiền như vậy trong trường hợp này.}
+  - {chon: Được vì bà Thanh không phải chủ sở hữu, vi_sao: 'Không phải chủ nhưng bà có quyền hưởng dụng hợp pháp, nên không phải chiếm hữu không có căn cứ.'}
+  giai_thich: |
+    Bà Thanh giữ nhà có căn cứ không? Có, bà có quyền hưởng dụng ông Phước cho. Chủ sở hữu có đòi được từ chủ thể có quyền khác không? Không (khoản 2 Điều 166), cho đến khi quyền hưởng dụng chấm dứt.
+
+- id: c3-doi-dan-tang-cho
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-lai-dong-san-khong-dk
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 167, trich: Chủ sở hữu có quyền đòi lại động sản không phải đăng ký quyền sở hữu từ người chiếm hữu ngay tình trong trường hợp người chiếm hữu ngay tình có được động sản này thông qua hợp đồng không có đền bù với người không có quyền định đoạt tài sản}
+  de: Anh Cường mượn chiếc đàn organ của chị Tâm rồi tặng cho em họ là Bình. Bình không biết đàn là của chị Tâm. Chị Tâm có đòi lại được đàn từ Bình không?
+  dap_an: Được, vì Bình nhận đàn không có đền bù từ người không có quyền định đoạt
+  sai:
+  - {chon: 'Không, vì Bình ngay tình', vi_sao: 'Ngay tình là điều kiện xét Điều 167, nhưng nếu nhận không đền bù thì chủ vẫn đòi lại được.'}
+  - {chon: 'Không, vì chị Tâm tự nguyện cho Cường mượn', vi_sao: Yếu tố theo ý chí hay ngoài ý chí chỉ xét khi hợp đồng có đền bù.}
+  - {chon: 'Chỉ được yêu cầu Cường bồi thường, không đòi lại đàn', vi_sao: Chủ còn có quyền đòi lại đàn khi người nhận ngay tình nhận không đền bù.}
+  giai_thich: |
+    Cường có quyền định đoạt chiếc đàn không? Không, anh chỉ mượn. Bình nhận đàn có phải trả tiền không? Không, được tặng. Vậy hợp đồng không có đền bù, chủ sở hữu đòi lại được (Điều 167).
+
+- id: c3-doi-may-cat-co
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-theo-y-chi
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 167, trich: 'trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
+  - {van_ban: blds, dieu: 170, trich: 'Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền yêu cầu người có hành vi xâm phạm quyền sở hữu, quyền khác đối với tài sản bồi thường thiệt hại.'}
+  de: Anh Duy gửi chiếc máy cắt cỏ ở nhà bác Hải. Bác Hải đem bán máy cho ông Kiên giá thị trường, ông Kiên tin bác là chủ máy. Anh Duy muốn đòi lại máy từ ông Kiên. Kết quả thế nào?
+  dap_an: Không đòi lại được từ ông Kiên, chỉ được yêu cầu bác Hải bồi thường thiệt hại
+  sai:
+  - {chon: 'Đòi lại được, vì ông Kiên không phải chủ sở hữu', vi_sao: 'Không phải chủ chưa đủ để đòi lại. Ông Kiên ngay tình, có đền bù và máy rời khỏi chủ theo ý chí của chủ.'}
+  - {chon: 'Đòi lại được, vì máy cắt cỏ là động sản', vi_sao: Động sản không phải đăng ký vẫn bị hạn chế đòi lại trong trường hợp này.}
+  - {chon: Không đòi lại được và cũng không được yêu cầu ai bồi thường, vi_sao: Chủ vẫn có quyền yêu cầu người có hành vi xâm phạm bồi thường theo Điều 170.}
+  giai_thich: |
+    Ông Kiên có ngay tình không? Có. Ông có trả tiền không? Có, hợp đồng có đền bù. Máy rời khỏi anh Duy theo ý chí hay ngoài ý chí? Theo ý chí, anh tự gửi bác Hải. Vậy anh không đòi lại được từ ông Kiên, nhưng có quyền yêu cầu bác Hải bồi thường (Điều 167 và Điều 170).
+
+- id: c3-doi-bom-nuoc-bi-trom
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-lai-dong-san-khong-dk
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 167, trich: 'chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
+  de: Kẻ trộm lấy chiếc bơm nước của xưởng chị Oanh rồi bán cho ông Sĩ. Ông Sĩ mua giá thị trường, không biết là đồ trộm. Chị Oanh có đòi lại được bơm không?
+  dap_an: Được, vì bơm bị lấy cắp nên rời khỏi chủ ngoài ý chí
+  sai:
+  - {chon: 'Không, vì ông Sĩ ngay tình và đã trả tiền', vi_sao: 'Với hợp đồng có đền bù, chủ vẫn đòi lại được nếu tài sản bị lấy cắp, bị mất hoặc rời khỏi chủ ngoài ý chí.'}
+  - {chon: 'Không, vì bơm nước là động sản không phải đăng ký', vi_sao: 'Chính vì là động sản không phải đăng ký nên áp dụng Điều 167, và ở đây chủ được đòi lại.'}
+  - {chon: Chỉ được đòi nếu chị Oanh hoàn trả tiền cho ông Sĩ, vi_sao: Luật không buộc chủ hoàn trả tiền. Người mua ngay tình đòi lại tiền từ kẻ bán.}
+  giai_thich: |
+    Ông Sĩ có ngay tình không? Có. Ông có trả tiền không? Có. Bơm rời khỏi chị Oanh theo ý chí hay ngoài ý chí? Bị lấy cắp, tức ngoài ý chí. Vậy chị Oanh đòi lại được (Điều 167).
+
+- id: c3-doi-nha-o-nho
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-lai-bds
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 168, trich: 'Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này.'}
+  de: Anh Trí cho anh Quân ở nhờ căn nhà của mình, nhà vẫn đứng tên anh Trí trên sổ. Anh Quân bán nhà cho ông Hùng, ông Hùng ngay tình và đã trả tiền đủ. Anh Trí đòi lại nhà từ ông Hùng được không?
+  dap_an: Được, vì nhà là bất động sản và ngoại lệ ở khoản 2 Điều 133 không áp dụng
+  sai:
+  - {chon: 'Không, vì ông Hùng ngay tình và có trả tiền', vi_sao: Quy tắc ngay tình có đền bù chỉ áp dụng cho động sản không phải đăng ký. Bất động sản được bảo vệ chủ sở hữu mạnh hơn.}
+  - {chon: 'Không, vì anh Trí tự nguyện cho anh Quân ở nhờ', vi_sao: 'Yếu tố theo ý chí chỉ dùng cho động sản không phải đăng ký. Với bất động sản, chủ vẫn đòi lại.'}
+  - {chon: Được nhưng phải hoàn trả tiền mua cho ông Hùng trước, vi_sao: Luật không đặt điều kiện hoàn trả tiền để đòi lại bất động sản.}
+  giai_thich: |
+    Nhà là động sản hay bất động sản? Bất động sản. Ông Hùng có dựa vào việc đăng ký quyền của người bán để mua không? Không, nhà vẫn đứng tên anh Trí. Vậy ngoại lệ khoản 2 Điều 133 không áp dụng, và anh Trí đòi lại được theo Điều 168.
+
+- id: c3-doi-dat-cua-chua-thanh-nien
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-ngoai-le-133
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 133, khoan: 2, trich: 'Trường hợp giao dịch dân sự vô hiệu nhưng tài sản đã được đăng ký tại cơ quan nhà nước có thẩm quyền, sau đó được chuyển giao bằng một giao dịch dân sự khác cho người thứ ba ngay tình và người này căn cứ vào việc đăng ký đó mà xác lập, thực hiện giao dịch thì giao dịch đó không bị vô hiệu.'}
+  de: Cô Thảo 16 tuổi tự bán mảnh đất của mình cho anh Hậu mà cha mẹ không đồng ý, hợp đồng vô hiệu nhưng đất đã sang tên anh Hậu. Anh Hậu bán đất cho chị Ngân. Chị Ngân tin vào sổ đã đăng ký tên anh Hậu và ngay tình. Cô Thảo có đòi lại đất từ chị Ngân không?
+  dap_an: Không, vì giao dịch giữa anh Hậu và chị Ngân không bị vô hiệu
+  sai:
+  - {chon: 'Có, vì đất là bất động sản', vi_sao: 'Điều 168 vẫn có ngoại lệ ở khoản 2 Điều 133: người thứ ba ngay tình dựa vào đăng ký thì giao dịch không bị vô hiệu.'}
+  - {chon: 'Có, vì cô Thảo chưa thành niên', vi_sao: 'Việc cô chưa thành niên làm hợp đồng đầu vô hiệu, nhưng không kéo theo giao dịch của chị Ngân.'}
+  - {chon: 'Có, vì hợp đồng đầu vô hiệu nên các giao dịch sau cũng vô hiệu theo', vi_sao: Luật không có quy tắc vô hiệu dây chuyền với người thứ ba ngay tình dựa vào đăng ký.}
+  giai_thich: |
+    Chị Ngân có ngay tình và dựa vào việc đăng ký tên anh Hậu để mua không? Có. Đất đã được đăng ký tại cơ quan có thẩm quyền chưa? Rồi. Vậy giao dịch của chị Ngân không bị vô hiệu (khoản 2 Điều 133) và cô Thảo không đòi lại đất từ chị, chỉ yêu cầu người có lỗi hoàn trả chi phí hợp lý, bồi thường (khoản 3).
+
+- id: c3-doi-xe-may-gui-tiem
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-lai-bds
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 168, trich: 'Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này.'}
+  de: Chị Hoài gửi chiếc xe máy đã đăng ký ở tiệm sửa xe. Chủ tiệm tự ý bán xe cho anh Đông giá thị trường, anh Đông ngay tình. Xe vẫn đứng tên chị Hoài. Chị Hoài đòi lại xe từ anh Đông được không?
+  dap_an: Được, vì xe máy là động sản phải đăng ký
+  sai:
+  - {chon: 'Không, vì anh Đông ngay tình và có trả tiền, còn chị Hoài tự nguyện gửi xe', vi_sao: Đó là quy tắc cho động sản không phải đăng ký. Xe máy phải đăng ký nên chủ vẫn đòi lại được.}
+  - {chon: 'Không, vì xe là động sản', vi_sao: Động sản phải đăng ký được bảo vệ như bất động sản về quyền đòi lại.}
+  - {chon: Chỉ được yêu cầu chủ tiệm bồi thường, vi_sao: 'Ngoài quyền bồi thường, chị còn có quyền đòi lại xe từ người chiếm hữu ngay tình.'}
+  giai_thich: |
+    Xe máy thuộc nhóm phải đăng ký hay không? Phải đăng ký. Vậy chủ sở hữu được đòi lại từ người chiếm hữu ngay tình không? Được, trừ ngoại lệ khoản 2 Điều 133. Anh Đông có dựa vào đăng ký của người bán không? Không, xe vẫn đứng tên chị Hoài. Vậy chị đòi lại được (Điều 168).
+
+- id: c3-khi-nao-doi-co-den-bu
+  dang: khai-niem
+  the: c3-bay-theo-y-chi
+  muc: '3.3'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 167, trich: 'trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
+  de: Người chiếm hữu ngay tình có được động sản không phải đăng ký qua hợp đồng có đền bù với người không có quyền định đoạt. Chủ sở hữu có quyền đòi lại động sản đó trong trường hợp nào?
+  dap_an: Khi động sản bị lấy cắp, bị mất hoặc bị chiếm hữu ngoài ý chí của chủ sở hữu
+  sai:
+  - {chon: Luôn luôn đòi lại được, vi_sao: 'Với hợp đồng có đền bù, chủ chỉ đòi lại được khi tài sản rời khỏi chủ ngoài ý chí. Luôn đòi lại được là quy tắc cho hợp đồng không đền bù.'}
+  - {chon: Không bao giờ đòi lại được, vi_sao: 'Chủ vẫn đòi lại được nếu tài sản bị lấy cắp, bị mất hoặc bị chiếm hữu ngoài ý chí.'}
+  - {chon: Khi chủ sở hữu hoàn trả tiền cho người chiếm hữu, vi_sao: Luật không đặt điều kiện hoàn trả tiền này.}
+  giai_thich: |
+    Hợp đồng có đền bù và người nhận ngay tình thì luật bảo vệ người nhận, trừ khi chủ không hề tự nguyện để tài sản rời đi. Vì vậy chủ chỉ đòi lại được khi tài sản bị lấy cắp, bị mất hoặc bị chiếm hữu ngoài ý chí (Điều 167).
+
+- id: c3-thue-quan-ma-tuy
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-giao-dich-hieu-luc
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 117, khoan: 1, diem: c, trich: 'Mục đích và nội dung của giao dịch dân sự không vi phạm điều cấm của luật, không trái đạo đức xã hội.'}
+  - {van_ban: blds, dieu: 123, trich: 'Giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật, trái đạo đức xã hội thì vô hiệu.'}
+  de: Chị Ánh 30 tuổi, tỉnh táo, tự nguyện ký hợp đồng thuê mặt bằng để mở quán bán chất ma túy. Giao dịch này thiếu điều kiện có hiệu lực nào?
+  dap_an: Mục đích, nội dung không vi phạm điều cấm của luật
+  sai:
+  - {chon: Chủ thể có năng lực hành vi dân sự phù hợp, vi_sao: 'Chị Ánh 30 tuổi, tỉnh táo, nên có năng lực hành vi phù hợp.'}
+  - {chon: Chủ thể hoàn toàn tự nguyện, vi_sao: Đề nói chị tự nguyện.}
+  - {chon: Hình thức phải là văn bản có công chứng, vi_sao: Hình thức chỉ là điều kiện khi luật quy định. Chỗ sai ở đề là mục đích vi phạm điều cấm.}
+  giai_thich: |
+    Chị Ánh có đủ năng lực không? Có, 30 tuổi và tỉnh táo. Chị có tự nguyện không? Có. Mục đích mở quán bán ma túy có vi phạm điều cấm của luật không? Có. Vậy giao dịch thiếu điều kiện về mục đích, nội dung (điểm c khoản 1 Điều 117) và vô hiệu theo Điều 123.
+
+- id: c3-hieu-17-tuoi-ban-nha
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-vo-hieu-chu-the
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 125, khoan: 1, trich: 'theo yêu cầu của người đại diện của người đó, Tòa án tuyên bố giao dịch đó vô hiệu nếu theo quy định của pháp luật giao dịch này phải do người đại diện của họ xác lập, thực hiện hoặc đồng ý'}
+  de: Cậu Hiếu 17 tuổi tự ký bán căn nhà ông nội để lại cho cậu, không ai trong gia đình đồng ý. Ai có quyền yêu cầu Tòa án tuyên bố giao dịch này vô hiệu?
+  dap_an: Người đại diện theo pháp luật của cậu Hiếu
+  sai:
+  - {chon: Bên mua nhà, vi_sao: 'Điều 125 trao quyền cho người đại diện của người chưa thành niên, không trao cho bên giao dịch với họ.'}
+  - {chon: Chính cậu Hiếu vào bất cứ lúc nào, vi_sao: Luật quy định theo yêu cầu của người đại diện. Cậu có thể thừa nhận hiệu lực sau khi thành niên.}
+  - {chon: Ủy ban nhân dân cấp xã nơi cậu cư trú, vi_sao: Ủy ban nhân dân không phải chủ thể yêu cầu theo Điều 125. Chỉ Tòa án tuyên bố vô hiệu.}
+  giai_thich: |
+    Hiếu bao nhiêu tuổi? 17 tuổi. Bán nhà (bất động sản) có phải giao dịch cần người đại diện đồng ý không? Có (khoản 4 Điều 21). Vậy ai được yêu cầu Tòa tuyên vô hiệu? Người đại diện của cậu (khoản 1 Điều 125).
+
+- id: c3-lua-vong-vang-10k
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-vo-hieu-lua-doi-de-doa
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 127, trich: 'Lừa dối trong giao dịch dân sự là hành vi cố ý của một bên hoặc của người thứ ba nhằm làm cho bên kia hiểu sai lệch về chủ thể, tính chất của đối tượng hoặc nội dung của giao dịch dân sự nên đã xác lập giao dịch đó.'}
+  de: Anh Sơn biết chiếc vòng chỉ là vàng 10K nhưng nói với chị Hà đó là vàng 18K để bán giá cao. Chị Hà tin và mua, về sau phát hiện sự thật. Giao dịch này có thể bị tuyên vô hiệu theo căn cứ nào?
+  dap_an: Bị lừa dối
+  sai:
+  - {chon: Bị nhầm lẫn, vi_sao: 'Nhầm lẫn là tự hiểu sai, không ai cố ý. Anh Sơn cố ý nói sai.'}
+  - {chon: 'Bị đe dọa, cưỡng ép', vi_sao: Anh Sơn không làm chị Hà buộc phải mua để tránh thiệt hại.}
+  - {chon: Giả tạo, vi_sao: 'Giả tạo là các bên cùng xác lập giao dịch không thật để che giấu giao dịch khác, không phải trường hợp này.'}
+  giai_thich: |
+    Anh Sơn có cố ý nói sai về tính chất của chiếc vòng không? Có. Chị Hà có hiểu sai lệch và vì thế mua không? Có. Cố ý làm bên kia hiểu sai về đối tượng là lừa dối, chị Hà có quyền yêu cầu Tòa tuyên bố vô hiệu (Điều 127).
+
+- id: c3-nham-can-ho-tang-5
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-vo-hieu-nham-lan
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 126, khoan: 1, trich: Trường hợp giao dịch dân sự được xác lập có sự nhầm lẫn làm cho một bên hoặc các bên không đạt được mục đích của việc xác lập giao dịch thì bên bị nhầm lẫn có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu}
+  de: Chị Giang muốn mua căn hộ tầng 5 để ở gần mẹ nhưng nhầm sang căn hộ tầng 6 khi ký hợp đồng. Bên bán không biết chị nhầm và không ai cố ý nói sai. Căn hộ tầng 6 không đạt mục đích của chị. Giao dịch này có thể bị tuyên vô hiệu vì lý do nào?
+  dap_an: Nhầm lẫn làm chị Giang không đạt được mục đích của giao dịch
+  sai:
+  - {chon: Bị lừa dối, vi_sao: Lừa dối cần hành vi cố ý làm bên kia hiểu sai. Đề nói không ai cố ý.}
+  - {chon: 'Bị đe dọa, cưỡng ép', vi_sao: 'Đề không có hành vi đe dọa, cưỡng ép nào.'}
+  - {chon: Người xác lập không nhận thức và làm chủ được hành vi, vi_sao: 'Chị Giang vẫn nhận thức, làm chủ được hành vi, chỉ là nhầm căn hộ.'}
+  giai_thich: |
+    Có ai cố ý làm chị Giang hiểu sai không? Không. Chị có nhầm khiến mục đích mua căn hộ gần mẹ không đạt không? Có. Vậy bên bị nhầm lẫn có quyền yêu cầu Tòa tuyên vô hiệu (khoản 1 Điều 126).
+
+- id: c3-hinh-thuc-2-3
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-vo-hieu-hinh-thuc
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 129, khoan: 2, trich: 'Giao dịch dân sự đã được xác lập bằng văn bản nhưng vi phạm quy định bắt buộc về công chứng, chứng thực mà một bên hoặc các bên đã thực hiện ít nhất hai phần ba nghĩa vụ trong giao dịch thì theo yêu cầu của một bên hoặc các bên, Tòa án ra quyết định công nhận hiệu lực của giao dịch đó.'}
+  tinh: tinh/hinh-thuc-hai-phan-ba.py
+  de: Hợp đồng chuyển nhượng nhà được lập thành văn bản nhưng vi phạm quy định bắt buộc về công chứng. Bên mua đã trả {{x}} trên tổng {{y}} triệu đồng. Một bên yêu cầu Tòa án giải quyết. Kết luận nào đúng?
+  dap_an: '{{dung}}'
+  sai:
+  - {chon: '{{s1}}', vi_sao: '{{v1}}'}
+  - {chon: '{{s2}}', vi_sao: '{{v2}}'}
+  - {chon: '{{s3}}', vi_sao: '{{v3}}'}
+  giai_thich: |
+    Bên mua đã thực hiện {{x}} trên {{y}} nghĩa vụ, đã đạt hai phần ba chưa? Tỷ lệ này {{dung}}. Giao dịch vi phạm hình thức có thể được cứu không? Có, nếu đạt mức nghĩa vụ luật đòi. Điều 129 cho Tòa công nhận hiệu lực khi đã thực hiện ít nhất hai phần ba nghĩa vụ, và khi đó các bên không phải công chứng lại. Còn chưa đạt thì giao dịch vi phạm hình thức bị vô hiệu.
+  bien_the:
+  - {x: 420, y: 600, dung: 'Tòa án có thể công nhận hiệu lực, các bên không phải công chứng lại', s1: Giao dịch vô hiệu vì chưa thực hiện đủ hai phần ba nghĩa vụ, s2: 'Giao dịch vô hiệu vì không công chứng, dù đã thực hiện bao nhiêu nghĩa vụ', s3: Tòa án công nhận hiệu lực nhưng các bên vẫn phải đi công chứng bổ sung, v1: 'Đã thực hiện 420 trên 600, tức không dưới hai phần ba, nên không phải vô hiệu.', v2: Luật chỉ coi vô hiệu khi chưa đạt hai phần ba; ở đây đã đạt nên có ngoại lệ., v3: Khi được công nhận hiệu lực thì các bên không phải công chứng lại.}
+  - {x: 300, y: 600, dung: Giao dịch vô hiệu vì chưa thực hiện đủ hai phần ba nghĩa vụ, s1: 'Tòa án có thể công nhận hiệu lực, các bên không phải công chứng lại', s2: 'Giao dịch vô hiệu vì không công chứng, dù đã thực hiện bao nhiêu nghĩa vụ', s3: Tòa án công nhận hiệu lực nhưng các bên vẫn phải đi công chứng bổ sung, v1: 'Mới thực hiện 300 trên 600, chưa đạt hai phần ba nên chưa thuộc ngoại lệ để được công nhận.', v2: 'Có ngoại lệ: đạt hai phần ba nghĩa vụ thì Tòa có thể công nhận, nhưng ở đây chưa đạt nên kết luận vô hiệu là do chưa đủ mức này.', v3: Nếu công nhận được thì các bên không phải công chứng bổ sung; ở đây chưa đạt mức để được công nhận.}
+  - {x: 400, y: 600, dung: 'Tòa án có thể công nhận hiệu lực, các bên không phải công chứng lại', s1: Giao dịch vô hiệu vì chưa thực hiện đủ hai phần ba nghĩa vụ, s2: 'Giao dịch vô hiệu vì không công chứng, dù đã thực hiện bao nhiêu nghĩa vụ', s3: Tòa án công nhận hiệu lực nhưng các bên vẫn phải đi công chứng bổ sung, v1: 'Đã thực hiện 400 trên 600, tức không dưới hai phần ba, nên không phải vô hiệu.', v2: Luật chỉ coi vô hiệu khi chưa đạt hai phần ba; ở đây đã đạt nên có ngoại lệ., v3: Khi được công nhận hiệu lực thì các bên không phải công chứng lại.}
+  - {x: 800, y: 1500, dung: Giao dịch vô hiệu vì chưa thực hiện đủ hai phần ba nghĩa vụ, s1: 'Tòa án có thể công nhận hiệu lực, các bên không phải công chứng lại', s2: 'Giao dịch vô hiệu vì không công chứng, dù đã thực hiện bao nhiêu nghĩa vụ', s3: Tòa án công nhận hiệu lực nhưng các bên vẫn phải đi công chứng bổ sung, v1: 'Mới thực hiện 800 trên 1500, chưa đạt hai phần ba nên chưa thuộc ngoại lệ để được công nhận.', v2: 'Có ngoại lệ: đạt hai phần ba nghĩa vụ thì Tòa có thể công nhận, nhưng ở đây chưa đạt nên kết luận vô hiệu là do chưa đủ mức này.', v3: Nếu công nhận được thì các bên không phải công chứng bổ sung; ở đây chưa đạt mức để được công nhận.}
+
+- id: c3-han-yeu-cau-vo-hieu
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c3-thoi-hieu-vo-hieu
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 132, khoan: 1, diem: b, trich: 'Người bị nhầm lẫn, bị lừa dối biết hoặc phải biết giao dịch được xác lập do bị nhầm lẫn, do bị lừa dối;'}
+  - {van_ban: blds, dieu: 132, khoan: 1, trich: 'Thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu quy định tại các Điều 125, 126, 127, 128 và 129 của Bộ luật này là 02 năm'}
+  tinh: tinh/han-vo-hieu.py
+  de: Chị Phương phát hiện mình bị lừa khi ký hợp đồng mua đồ cổ vào ngày {{ngay}}. Hạn chót để chị yêu cầu Tòa án tuyên bố giao dịch vô hiệu vì bị lừa dối là ngày nào?
+  dap_an: '{{dung}}'
+  sai:
+  - {chon: '{{s1}}', vi_sao: Chỉ 01 năm kể từ ngày biết bị lừa. Luật cho 02 năm.}
+  - {chon: '{{s2}}', vi_sao: 03 năm là quá dài. Thời hiệu yêu cầu tuyên vô hiệu vì lừa dối là 02 năm.}
+  - {chon: '{{s3}}', vi_sao: 05 năm không phải thời hiệu của trường hợp này. Thời hiệu là 02 năm.}
+  giai_thich: |
+    Chị Phương bị lừa dối thì thời hiệu yêu cầu là bao lâu? 02 năm. Tính từ ngày nào? Từ ngày chị biết hoặc phải biết mình bị lừa, tức {{ngay}}. Vậy hạn chót là {{dung}} (điểm b khoản 1 Điều 132).
+  bien_the:
+  - {ngay: 15/03/2025, dung: 15/03/2027, s1: 15/03/2026, s2: 15/03/2028, s3: 15/03/2030}
+  - {ngay: 20/09/2024, dung: 20/09/2026, s1: 20/09/2025, s2: 20/09/2027, s3: 20/09/2029}
+  - {ngay: 05/11/2025, dung: 05/11/2027, s1: 05/11/2026, s2: 05/11/2028, s3: 05/11/2030}
+  - {ngay: 28/02/2024, dung: 28/02/2026, s1: 28/02/2025, s2: 28/02/2027, s3: 28/02/2029}
+
+- id: c3-gia-tao-2015
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-vo-hieu-khong-han-che
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 132, khoan: 3, trich: Đối với giao dịch dân sự quy định tại Điều 123 và Điều 124 của Bộ luật này thì thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu không bị hạn chế.}
+  de: Năm 2015 ông Nhân và con trai ký hợp đồng mua bán nhà giả tạo để che giấu việc ông trốn tránh nghĩa vụ trả nợ cho người thứ ba. Năm 2026 chủ nợ yêu cầu Tòa án tuyên bố hợp đồng đó vô hiệu. Thời hiệu yêu cầu thế nào?
+  dap_an: Không bị hạn chế, vì đây là giao dịch giả tạo
+  sai:
+  - {chon: 'Đã hết, vì quá 02 năm', vi_sao: Mốc 02 năm không áp dụng cho giao dịch giả tạo (Điều 124).}
+  - {chon: 'Đã hết, vì quá 10 năm', vi_sao: Luật không đặt mốc 10 năm cho trường hợp này.}
+  - {chon: 'Còn, nhưng chỉ trong 03 năm kể từ khi chủ nợ biết', vi_sao: 'Luật không giới hạn thời hiệu cho giao dịch giả tạo, nên không có mốc 03 năm này.'}
+  giai_thich: |
+    Hợp đồng ông Nhân ký thuộc loại nào? Giả tạo nhằm trốn tránh nghĩa vụ với người thứ ba, vô hiệu theo khoản 2 Điều 124. Với loại này có mốc thời hiệu 2 năm không? Không, thời hiệu không bị hạn chế (khoản 3 Điều 132).
+
+- id: c3-ban-nha-gia-tao-tang-cho
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-vo-hieu-gia-tao
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 124, khoan: 1, trich: 'Khi các bên xác lập giao dịch dân sự một cách giả tạo nhằm che giấu một giao dịch dân sự khác thì giao dịch dân sự giả tạo vô hiệu, còn giao dịch dân sự bị che giấu vẫn có hiệu lực, trừ trường hợp giao dịch đó cũng vô hiệu theo quy định của Bộ luật này hoặc luật khác có liên quan.'}
+  de: Ông Dân và con trai ký hợp đồng mua bán nhà giả, thực chất ông tặng nhà cho con để giảm thuế. Việc tặng cho tự nó không vi phạm điều cấm nào. Hiệu lực của hai giao dịch ra sao?
+  dap_an: Hợp đồng mua bán giả vô hiệu, giao dịch tặng cho bị che giấu vẫn có hiệu lực
+  sai:
+  - {chon: Cả hai giao dịch đều vô hiệu, vi_sao: Chỉ giao dịch giả tạo vô hiệu. Giao dịch bị che giấu vẫn có hiệu lực nếu không vô hiệu vì lý do khác.}
+  - {chon: 'Hợp đồng mua bán có hiệu lực, giao dịch tặng cho vô hiệu', vi_sao: 'Ngược lại: mua bán giả tạo vô hiệu, tặng cho vẫn có hiệu lực.'}
+  - {chon: Cả hai giao dịch đều có hiệu lực, vi_sao: Giao dịch giả tạo để che giấu giao dịch khác thì vô hiệu.}
+  giai_thich: |
+    Hợp đồng mua bán có thật không? Không, hai bên ký giả để che việc khác, nên vô hiệu. Giao dịch bị che giấu là tặng cho: nó có vi phạm điều cấm hay vô hiệu vì lý do khác không? Không. Vậy nó vẫn có hiệu lực (khoản 1 Điều 124).
+
+- id: c3-dai-dien-ban-ban
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-dai-dien
+  muc: '3.4'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 134, khoan: 1, trich: 'Đại diện là việc cá nhân, pháp nhân (sau đây gọi chung là người đại diện) nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác (sau đây gọi chung là người được đại diện) xác lập, thực hiện giao dịch dân sự.'}
+  de: Bà Lài ủy quyền cho cháu là Quang ký hợp đồng bán chiếc bàn của bà, Quang ký nhân danh bà Lài. Quyền, nghĩa vụ từ hợp đồng này thuộc về ai?
+  dap_an: Bà Lài, người được đại diện
+  sai:
+  - {chon: 'Cháu Quang, người đại diện', vi_sao: 'Quang chỉ nhân danh và vì lợi ích của bà Lài, nên hậu quả pháp lý thuộc người được đại diện.'}
+  - {chon: Bà Lài và Quang mỗi người một nửa, vi_sao: 'Luật không chia theo cách này; quyền, nghĩa vụ thuộc người được đại diện.'}
+  - {chon: Người mua chiếc bàn, vi_sao: 'Người mua là bên đối tác, không phải người nhận quyền, nghĩa vụ của bên bán thay bà Lài.'}
+  giai_thich: |
+    Quang ký nhân danh ai? Nhân danh bà Lài. Quang vì lợi ích của ai? Của bà Lài. Vậy hậu quả pháp lý của giao dịch thuộc về bà Lài là người được đại diện (khoản 1 Điều 134).
+
+- id: c3-mo-thua-ke-tuyen-chet
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c3-mo-thua-ke-di-san
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 611, khoan: 1, trich: Trường hợp Tòa án tuyên bố một người là đã chết thì thời điểm mở thừa kế là ngày được xác định tại khoản 2 Điều 71 của Bộ luật này.}
+  de: Tòa án tuyên bố ông Hùng là đã chết. Quyết định xác định ngày chết là 10/5/2020 và có hiệu lực pháp luật ngày 20/8/2021. Thời điểm mở thừa kế di sản của ông Hùng là ngày nào?
+  dap_an: 10/5/2020
+  sai:
+  - {chon: 20/8/2021, vi_sao: 'Đây là ngày quyết định có hiệu lực, không phải ngày chết do Tòa xác định.'}
+  - {chon: Ngày người thân nộp đơn yêu cầu tuyên bố chết, vi_sao: Ngày nộp đơn không liên quan đến thời điểm mở thừa kế.}
+  - {chon: Ngày ông Hùng bắt đầu biệt tích, vi_sao: 'Thời điểm mở thừa kế là ngày chết do Tòa án xác định, không phải ngày bắt đầu biệt tích.'}
+  giai_thich: |
+    Ông Hùng đã bị tuyên bố chết, vậy thời điểm mở thừa kế lấy theo mốc nào? Ngày được xác định trong quyết định của Tòa án. Ngày đó là gì? 10/5/2020. Vậy thời điểm mở thừa kế là 10/5/2020 (khoản 1 Điều 611 và khoản 2 Điều 71).
+
+- id: c3-thai-sau-khi-ong-chet
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-nguoi-thua-ke
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 613, trich: Người thừa kế là cá nhân phải là người còn sống vào thời điểm mở thừa kế hoặc sinh ra và còn sống sau thời điểm mở thừa kế nhưng đã thành thai trước khi người để lại di sản chết.}
+  de: Ông Vinh chết ngày 01/7. Chị Kim con dâu ông thành thai vào tháng 9 cùng năm và sinh bé Kỳ còn sống. Bé Kỳ có được thừa kế di sản của ông Vinh không?
+  dap_an: Không, vì bé thành thai sau thời điểm ông Vinh chết
+  sai:
+  - {chon: 'Có, vì bé sinh ra còn sống', vi_sao: Còn sống sau khi sinh chưa đủ. Bé phải thành thai trước khi người để lại di sản chết.}
+  - {chon: 'Có, vì bé là cháu ruột của ông', vi_sao: Quan hệ huyết thống không thay thế điều kiện về thời điểm thành thai.}
+  - {chon: 'Có, nếu các người thừa kế khác đồng ý', vi_sao: 'Điều kiện này do luật quy định, không phụ thuộc đồng ý của người khác.'}
+  giai_thich: |
+    Bé Kỳ thành thai khi nào? Tháng 9, sau ngày ông Vinh chết 01/7. Luật yêu cầu người thừa kế còn sống lúc mở thừa kế hoặc đã thành thai trước khi người để lại di sản chết. Bé có đáp ứng không? Không (Điều 613).
+
+- id: c3-tu-choi-tron-no
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-tu-choi-di-san
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 620, khoan: 1, trich: 'Người thừa kế có quyền từ chối nhận di sản, trừ trường hợp việc từ chối nhằm trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối với người khác.'}
+  de: Chị Phượng được thừa kế 300 triệu đồng. Chị đang nợ ông Ân 500 triệu đồng và không có tài sản nào khác, nên làm văn bản từ chối nhận di sản để ông Ân không đòi được khoản tiền này. Việc từ chối có hiệu lực không?
+  dap_an: Không, vì việc từ chối nhằm trốn tránh nghĩa vụ tài sản của chị đối với người khác
+  sai:
+  - {chon: 'Có, vì đã lập thành văn bản', vi_sao: Văn bản là điều kiện hình thức nhưng không đủ khi mục đích là trốn tránh nghĩa vụ.}
+  - {chon: 'Có, vì từ chối trước khi chia di sản', vi_sao: 'Từ chối trước khi chia là điều kiện về thời điểm, nhưng không cứu được việc từ chối nhằm trốn nợ.'}
+  - {chon: 'Có, nếu các người thừa kế khác đồng ý', vi_sao: Luật không cho phép người khác đồng ý thay điều kiện này.}
+  giai_thich: |
+    Chị Phượng từ chối nhằm mục đích gì? Để ông Ân không đòi được nợ. Luật có cho từ chối nhằm trốn tránh nghĩa vụ tài sản không? Không (khoản 1 Điều 620). Vậy việc từ chối không có hiệu lực.
+
+- id: c3-con-gay-thuong-tich-cha
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-khong-duoc-huong-di-san
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 621, khoan: 1, diem: a, trich: 'Người bị kết án về hành vi cố ý xâm phạm tính mạng, sức khỏe hoặc về hành vi ngược đãi nghiêm trọng, hành hạ người để lại di sản, xâm phạm nghiêm trọng danh dự, nhân phẩm của người đó;'}
+  de: Anh Việt bị Tòa án kết án về hành vi cố ý gây thương tích nặng cho cha mình. Về sau cha anh chết, không để lại di chúc. Anh Việt có được hưởng di sản của cha không?
+  dap_an: Không, vì anh bị kết án về hành vi cố ý xâm phạm sức khỏe của người để lại di sản
+  sai:
+  - {chon: 'Có, vì anh là con ruột thuộc hàng thừa kế thứ nhất', vi_sao: Quan hệ hàng thừa kế không giúp người thuộc Điều 621 được hưởng.}
+  - {chon: 'Có, vì chưa có quyết định riêng tước quyền hưởng di sản', vi_sao: 'Luật tự quy định người bị kết án về hành vi đó không được quyền hưởng di sản, không cần quyết định riêng.'}
+  - {chon: 'Có, nếu anh chị em của anh đồng ý', vi_sao: Luật không cho phép người khác đồng ý để khôi phục quyền này.}
+  giai_thich: |
+    Anh Việt có bị kết án về hành vi cố ý xâm phạm sức khỏe cha không? Có. Cha anh có biết và vẫn cho anh hưởng theo di chúc không? Không, không có di chúc. Vậy anh không được quyền hưởng di sản (điểm a khoản 1 Điều 621).
+
+- id: c3-van-duoc-huong-theo-di-chuc
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-van-duoc-huong
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 621, khoan: 2, trich: 'Những người quy định tại khoản 1 Điều này vẫn được hưởng di sản, nếu người để lại di sản đã biết hành vi của những người đó, nhưng vẫn cho họ hưởng di sản theo di chúc.'}
+  de: Chị Mỹ từng bị kết án vì hành vi cố ý xâm phạm sức khỏe mẹ mình. Bà mẹ biết rõ chuyện đó nhưng vẫn lập di chúc cho chị Mỹ hưởng căn nhà. Sau khi bà mất, chị Mỹ có được hưởng căn nhà theo di chúc không?
+  dap_an: Có, vì người để lại di sản đã biết hành vi nhưng vẫn cho chị hưởng theo di chúc
+  sai:
+  - {chon: 'Không, vì chị bị kết án về hành vi xâm phạm sức khỏe người để lại di sản', vi_sao: 'Điều 621 có ngoại lệ: nếu người để lại di sản biết mà vẫn cho hưởng theo di chúc thì người đó vẫn được hưởng.'}
+  - {chon: 'Không, vì chị Mỹ là người bị kết án', vi_sao: Việc bị kết án không đương nhiên mất quyền nếu có ngoại lệ ở khoản 2.}
+  - {chon: 'Có, nhưng chỉ được hưởng một nửa', vi_sao: Luật không chia nửa trong trường hợp này.}
+  giai_thich: |
+    Chị Mỹ có thuộc nhóm không được hưởng không? Có, bị kết án về hành vi xâm phạm sức khỏe. Bà mẹ có biết hành vi đó và vẫn cho chị hưởng theo di chúc không? Có. Vậy chị vẫn được hưởng (khoản 2 Điều 621).
+
+- id: c3-di-chuc-16-tuoi-me-khong-biet
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-di-chuc-hop-phap
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 625, khoan: 2, trich: 'Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi được lập di chúc, nếu được cha, mẹ hoặc người giám hộ đồng ý về việc lập di chúc.'}
+  de: Cô Thu 16 tuổi lập di chúc bằng văn bản để lại số tiền tiết kiệm của mình cho em gái, minh mẫn, không bị ép buộc, nhưng cha mẹ cô không biết. Di chúc này có hợp pháp không?
+  dap_an: Không, vì người từ đủ 15 đến chưa đủ 18 tuổi lập di chúc phải được cha, mẹ hoặc người giám hộ đồng ý
+  sai:
+  - {chon: 'Có, vì cô đã đủ 15 tuổi và lập bằng văn bản', vi_sao: 'Đủ 15 tuổi và có văn bản vẫn chưa đủ, còn phải có sự đồng ý của cha, mẹ hoặc người giám hộ.'}
+  - {chon: 'Có, vì tiền tiết kiệm là tài sản riêng của cô', vi_sao: Tài sản riêng không bỏ qua điều kiện về sự đồng ý đối với người chưa thành niên.}
+  - {chon: 'Không, vì chưa đủ 18 tuổi nên không được lập di chúc dù có đồng ý', vi_sao: 'Người từ đủ 15 đến chưa đủ 18 tuổi vẫn được lập di chúc nếu cha, mẹ hoặc người giám hộ đồng ý.'}
+  giai_thich: |
+    Cô Thu bao nhiêu tuổi? 16 tuổi, thuộc khoảng từ đủ 15 đến chưa đủ 18. Cô có được cha mẹ đồng ý không? Không. Vậy di chúc không hợp pháp (khoản 2 Điều 625 và khoản 2 Điều 630).
+
+- id: c3-di-chuc-mieng-qua-khoi
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c3-di-chuc-mieng
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 629, khoan: 2, trich: 'Sau 03 tháng, kể từ thời điểm di chúc miệng mà người lập di chúc còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ.'}
+  de: Ông Đức bị tai nạn nặng, lập di chúc miệng trước hai người làm chứng. Sau đó ông qua khỏi nguy hiểm và vẫn minh mẫn, sáng suốt. Di chúc miệng mặc nhiên bị hủy bỏ sau bao lâu kể từ thời điểm lập?
+  dap_an: 03 tháng
+  sai:
+  - {chon: 05 ngày làm việc, vi_sao: 'Đây là thời hạn công chứng, chứng thực xác nhận chữ ký của người làm chứng, không phải thời hạn tự hủy.'}
+  - {chon: 06 tháng, vi_sao: Luật không có mốc 6 tháng.}
+  - {chon: 01 năm, vi_sao: Luật không có mốc 1 năm.}
+  giai_thich: |
+    Ông Đức còn sống và minh mẫn, sáng suốt sau khi lập di chúc miệng không? Có. Luật cho di chúc miệng tự hủy sau bao lâu trong trường hợp này? 03 tháng kể từ thời điểm lập (khoản 2 Điều 629).
+
+- id: c3-con-chet-truoc-di-chuc
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-hieu-luc-di-chuc
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 643, khoan: 2, diem: a, trich: Người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc;}
+  - {van_ban: blds, dieu: 650, khoan: 2, diem: b, trich: Phần di sản có liên quan đến phần của di chúc không có hiệu lực pháp luật;}
+  de: 'Bà Tơ lập di chúc: căn nhà cho con trai Ân, mảnh vườn cho con gái Bảo. Ân chết trước bà. Phần căn nhà được xử lý thế nào?'
+  dap_an: Được chia theo pháp luật, vì phần di chúc về căn nhà không có hiệu lực
+  sai:
+  - {chon: Thuộc về Bảo, vi_sao: Di chúc không cho Bảo căn nhà. Phần không có hiệu lực được chia theo pháp luật chứ không tự thuộc về một người.}
+  - {chon: Thuộc về Nhà nước, vi_sao: Chỉ khi không có ai thừa kế mới thuộc Nhà nước. Ở đây còn người thừa kế theo pháp luật.}
+  - {chon: 'Vẫn chia theo di chúc cho Ân, rồi chuyển cho người thừa kế của Ân', vi_sao: 'Di chúc không có hiệu lực với người chết trước người lập di chúc, nên phần đó chia theo pháp luật.'}
+  giai_thich: |
+    Ân còn sống lúc bà Tơ chết không? Không, chết trước. Phần di chúc dành cho Ân còn hiệu lực không? Không (điểm a khoản 2 Điều 643). Phần di sản đó được chia thế nào? Theo pháp luật (điểm b khoản 2 Điều 650). Phần vườn cho Bảo vẫn có hiệu lực.
+
+- id: c3-chia-hang-nhat-me-vo-con
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-hang-thua-ke
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 651, khoan: 1, diem: a, trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'}
+  - {van_ban: blds, dieu: 651, khoan: 2, trich: Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau.}
+  tinh: tinh/chia-hang-nhat.py
+  de: Ông Sang chết không để lại di chúc, di sản {{D}} triệu đồng. Hàng thừa kế thứ nhất của ông gồm vợ, mẹ đẻ và {{n}} người con, tất cả còn sống, đều có quyền hưởng. Mỗi người con nhận bao nhiêu triệu đồng?
+  dap_an: '{{dung}} triệu đồng'
+  sai:
+  - {chon: '{{s1}} triệu đồng', vi_sao: 'Chia chỉ cho {{n}} người con, bỏ qua vợ và mẹ đẻ cũng thuộc hàng thừa kế thứ nhất.'}
+  - {chon: '{{s2}} triệu đồng', vi_sao: 'Chia cho {{k3}} người, tính thêm người không thuộc hàng thừa kế thứ nhất (như anh chị em ruột).'}
+  - {chon: '{{s3}} triệu đồng', vi_sao: 'Chia đôi di sản, cho rằng vợ hưởng một nửa. Luật cho người cùng hàng hưởng phần bằng nhau.'}
+  giai_thich: |
+    Ai thuộc hàng thừa kế thứ nhất của ông Sang? Vợ, mẹ đẻ và {{n}} con, tức {{k}} người. Những người cùng hàng hưởng phần bằng nhau, vậy mỗi người nhận bao nhiêu? {{D}} : {{k}} = {{dung}} triệu đồng (điểm a khoản 1 và khoản 2 Điều 651).
+  bien_the:
+  - {D: 1500, n: 3, dung: 300, s1: 500, s2: 250, s3: 750, k: 5, k3: 6}
+  - {D: 2100, n: 4, dung: 350, s1: 525, s2: 300, s3: 1050, k: 6, k3: 7}
+  - {D: 1400, n: 5, dung: 200, s1: 280, s2: 175, s3: 700, k: 7, k3: 8}
+  - {D: 1800, n: 1, dung: 600, s1: 1800, s2: 450, s3: 900, k: 3, k3: 4}
+
+- id: c3-hang-hai-hang-ba
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-hang-sau
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 651, khoan: 3, trich: 'Những người ở hàng thừa kế sau chỉ được hưởng thừa kế, nếu không còn ai ở hàng thừa kế trước do đã chết, không có quyền hưởng di sản, bị truất quyền hưởng di sản hoặc từ chối nhận di sản.'}
+  de: 'Ông Giáp chết, không di chúc, không vợ con, cha mẹ đã mất. Còn sống: ông nội, anh ruột và chú ruột của ông. Ai được hưởng di sản?'
+  dap_an: Ông nội và anh ruột, vì cùng thuộc hàng thừa kế thứ hai
+  sai:
+  - {chon: Chỉ ông nội, vi_sao: Anh ruột cũng thuộc hàng thừa kế thứ hai và hưởng phần bằng ông nội.}
+  - {chon: 'Ông nội, anh ruột và chú ruột', vi_sao: 'Chú ruột thuộc hàng thứ ba, chỉ được hưởng khi hàng thứ hai không còn ai.'}
+  - {chon: Chú ruột, vi_sao: Chú ruột thuộc hàng thứ ba. Hàng thứ hai còn người nên hàng thứ ba không được hưởng.}
+  giai_thich: |
+    Hàng thứ nhất của ông Giáp còn ai không? Không. Hàng thứ hai (ông nội, anh ruột) còn người không? Còn. Vậy chú ruột ở hàng thứ ba có được hưởng không? Không, vì hàng sau chỉ hưởng khi không còn ai ở hàng trước (khoản 3 Điều 651).
+
+- id: c3-the-vi-chia-chau
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-the-vi
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 652, trich: Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống}
+  tinh: tinh/the-vi-chia.py
+  de: 'Bà Điệp chết không có di chúc, góa chồng, cha mẹ đã mất, di sản {{D}} triệu đồng. Bà có hai con: Khải (chết trước bà, có {{m}} con) và Lộc (còn sống). Mỗi cháu nội của bà (con của Khải) nhận bao nhiêu triệu đồng?'
+  dap_an: '{{dung}} triệu đồng'
+  sai:
+  - {chon: '{{s1}} triệu đồng', vi_sao: 'Đây là phần của cả Khải, chưa chia cho các cháu cùng thế vị.'}
+  - {chon: '{{s2}} triệu đồng', vi_sao: 'Chia cho {{m1}} người, coi cả Lộc và các cháu như cùng hàng ngang nhau. Cháu thế vị chỉ chia nhau phần của cha mình.'}
+  - {chon: '{{s3}} triệu đồng', vi_sao: 'Chia {{D}} cho {{m}} cháu, bỏ qua việc Lộc còn sống và hưởng một suất.'}
+  giai_thich: |
+    Hàng thứ nhất của bà Điệp còn ai? Lộc, còn Khải đã chết trước, nên các con của Khải thế vị. Phần của mỗi con là bao nhiêu? {{D}} : 2 = {{nua}} triệu đồng. Phần của Khải do {{m}} cháu chia đều: {{nua}} : {{m}} = {{dung}} triệu đồng (Điều 652).
+  bien_the:
+  - {D: 1200, m: 3, dung: 200, s1: 600, s2: 300, s3: 400, nua: 600, m1: 4}
+  - {D: 1800, m: 3, dung: 300, s1: 900, s2: 450, s3: 600, nua: 900, m1: 4}
+  - {D: 1600, m: 4, dung: 200, s1: 800, s2: 320, s3: 400, nua: 800, m1: 5}
+  - {D: 2400, m: 4, dung: 300, s1: 1200, s2: 480, s3: 600, nua: 1200, m1: 5}
+
+- id: c3-hai-phan-ba-vo
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-khong-phu-thuoc-di-chuc
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 644, khoan: 1, trich: 'Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật, trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít hơn hai phần ba suất đó:'}
+  tinh: tinh/hai-phan-ba.py
+  de: Ông Thái chết để lại di sản {{D}} triệu đồng. Di chúc cho toàn bộ di sản cho người bạn thân. Hàng thừa kế thứ nhất của ông gồm vợ, hai con chưa thành niên và một con thành niên có khả năng lao động. Theo Bộ luật Dân sự, bà vợ được nhận bao nhiêu triệu đồng?
+  dap_an: '{{dung}} triệu đồng'
+  sai:
+  - {chon: '{{s1}} triệu đồng', vi_sao: 'Đây là một suất đầy đủ theo pháp luật, chưa nhân với hai phần ba.'}
+  - {chon: '{{s2}} triệu đồng', vi_sao: 'Bỏ người con thành niên khỏe khỏi phép chia. Con thành niên có khả năng lao động vẫn được tính trong số người thừa kế theo pháp luật khi xác định một suất, chỉ không thuộc diện được bảo vệ.'}
+  - {chon: '{{s3}} triệu đồng', vi_sao: Lấy hai phần ba của cả di sản. Hai phần ba chỉ áp dụng cho một suất của một người thừa kế theo pháp luật.}
+  giai_thich: |
+    Nếu chia theo pháp luật, hàng thứ nhất có mấy người? 4 người, mỗi suất là {{D}} : 4 = {{suat}} triệu đồng. Bà vợ có thuộc diện không phụ thuộc nội dung di chúc không? Có (vợ). Bà nhận bao nhiêu? Hai phần ba của suất: 2/3 x {{suat}} = {{dung}} triệu đồng (khoản 1 Điều 644).
+  bien_the:
+  - {D: 1800, dung: 300, s1: 450, s2: 400, s3: 1200, suat: 450}
+  - {D: 2700, dung: 450, s1: 675, s2: 600, s3: 1800, suat: 675}
+  - {D: 3600, dung: 600, s1: 900, s2: 800, s3: 2400, suat: 900}
+  - {D: 1080, dung: 180, s1: 270, s2: 240, s3: 720, suat: 270}
+
+- id: c3-han-chia-di-san
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c3-thoi-hieu-thua-ke
+  muc: '3.5'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: blds, dieu: 623, khoan: 1, trich: 'Thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản, 10 năm đối với động sản, kể từ thời điểm mở thừa kế.'}
+  tinh: tinh/thoi-hieu-chia.py
+  de: Ông Trạch chết năm {{nam}}, di sản là {{ts}}. Năm nào là năm cuối cùng người thừa kế còn có thể yêu cầu chia di sản này (tính theo năm, từ thời điểm mở thừa kế)?
+  dap_an: Năm {{dung}}
+  sai:
+  - {chon: 'Năm {{s1}}', vi_sao: 'Dùng mốc của loại di sản còn lại. Động sản 10 năm, bất động sản 30 năm.'}
+  - {chon: 'Năm {{s2}}', vi_sao: '03 năm là thời hiệu yêu cầu thực hiện nghĩa vụ tài sản của người chết, không phải thời hiệu chia di sản.'}
+  - {chon: 'Năm {{s3}}', vi_sao: Luật không có mốc 20 năm.}
+  giai_thich: |
+    Mốc tính thời hiệu của ông Trạch là khi nào? Từ thời điểm mở thừa kế, tức năm {{nam}}. Di sản là {{ts}}, thuộc động sản hay bất động sản? Thời hiệu yêu cầu chia di sản là 30 năm với bất động sản, 10 năm với động sản kể từ thời điểm mở thừa kế (khoản 1 Điều 623). Vậy mốc cuối là năm {{dung}}.
+  bien_the:
+  - {nam: 1999, ts: một căn nhà, loai: bds, dung: 2029, s1: 2009, s2: 2002, s3: 2019}
+  - {nam: 2012, ts: một chiếc xe tải, loai: ds, dung: 2022, s1: 2042, s2: 2015, s3: 2032}
+  - {nam: 2005, ts: một mảnh vườn, loai: bds, dung: 2035, s1: 2015, s2: 2008, s3: 2025}
+  - {nam: 2010, ts: đàn trâu, loai: ds, dung: 2020, s1: 2040, s2: 2013, s3: 2030}
+
+- id: c3-viec-dan-su-tuyen-chet
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-vu-an-viec-dan-su
+  muc: '3.6'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: bltds, dieu: 27, khoan: 4, trich: Yêu cầu tuyên bố hoặc hủy bỏ quyết định tuyên bố một người là đã chết.}
+  - {van_ban: bltds, dieu: 26, khoan: 5, trich: Tranh chấp về thừa kế tài sản.}
+  de: Trong các yêu cầu sau gửi đến Tòa án, yêu cầu nào là việc dân sự (không phải vụ án dân sự)?
+  dap_an: Chị Mơ yêu cầu Tòa án tuyên bố chồng chị là đã chết
+  sai:
+  - {chon: Anh Bắc kiện anh Nam đòi chia di sản thừa kế, vi_sao: 'Có hai bên tranh chấp về thừa kế tài sản, đó là vụ án dân sự.'}
+  - {chon: Công ty A kiện công ty B đòi tiền hàng, vi_sao: Tranh chấp hợp đồng giữa hai bên là vụ án dân sự.}
+  - {chon: Bà Lài kiện người hàng xóm đòi bồi thường thiệt hại ngoài hợp đồng, vi_sao: 'Có nguyên đơn và bị đơn tranh chấp bồi thường, đó là vụ án dân sự.'}
+  giai_thich: |
+    Chị Mơ có đối đầu với bên nào trong tranh chấp không? Không, chị chỉ yêu cầu Tòa công nhận một sự kiện pháp lý (chồng chết). Đó là việc dân sự hay vụ án? Việc dân sự (khoản 4 Điều 27). Ba tình huống còn lại có nguyên đơn kiện bị đơn về tranh chấp nên là vụ án.
+
+- id: c3-so-tham-tien-hang
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-tham-quyen-cap
+  muc: '3.6'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: bltds, dieu: 35, trich: 'Tòa án nhân dân khu vực có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp quy định tại các điều 26, 28, 30 và 32 của Bộ luật này'}
+  - {van_ban: bltds, dieu: 26, khoan: 3, trich: 'Tranh chấp về giao dịch dân sự, hợp đồng dân sự.'}
+  de: Chị Hà kiện anh Ân đòi 80 triệu đồng tiền theo hợp đồng mua bán. Theo luật hiện hành, Tòa án nào giải quyết vụ án theo thủ tục sơ thẩm (xét ở cấp thẩm quyền, chưa tính nơi nộp đơn)?
+  dap_an: Tòa án nhân dân khu vực
+  sai:
+  - {chon: Tòa án nhân dân cấp tỉnh, vi_sao: 'Tòa án nhân dân cấp tỉnh xét phúc thẩm bản án sơ thẩm của Tòa án nhân dân khu vực bị kháng cáo, kháng nghị.'}
+  - {chon: Tòa án nhân dân cấp huyện, vi_sao: 'Theo luật hiện hành, thẩm quyền sơ thẩm thuộc Tòa án nhân dân khu vực, tên gọi cấp huyện không còn dùng.'}
+  - {chon: Tòa án nhân dân tối cao, vi_sao: Tòa án nhân dân tối cao không xét sơ thẩm tranh chấp hợp đồng thông thường.}
+  giai_thich: |
+    Tranh chấp hợp đồng thuộc Điều nào? Điều 26 (tranh chấp về dân sự, hợp đồng dân sự). Tòa nào xét sơ thẩm loại tranh chấp thuộc Điều 26? Tòa án nhân dân khu vực (Điều 35). Cấp tỉnh chỉ xét phúc thẩm (khoản 1 Điều 37).
+
+- id: c3-noi-nop-don-bi-don
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-tham-quyen-lanh-tho
+  muc: '3.6'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: bltds, dieu: 39, khoan: 1, diem: a, trich: 'Tòa án nơi bị đơn cư trú, làm việc, nếu bị đơn là cá nhân hoặc nơi bị đơn có trụ sở, nếu bị đơn là cơ quan, tổ chức có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động quy định tại các điều 26, 28, 30 và 32 của Bộ luật này;'}
+  de: Anh Lâm ở Hải Phòng kiện chị Thơm ở Đà Nẵng đòi 120 triệu đồng tiền công theo hợp đồng. Hai bên không có thỏa thuận chọn Tòa án. Anh Lâm nộp đơn ở Tòa án nơi nào?
+  dap_an: Tòa án nơi chị Thơm cư trú, làm việc
+  sai:
+  - {chon: Tòa án nơi anh Lâm cư trú, vi_sao: Chỉ khi hai bên thỏa thuận bằng văn bản chọn Tòa án nơi nguyên đơn cư trú mới nộp ở đó. Ở đây không có thỏa thuận.}
+  - {chon: Tòa án nơi hợp đồng được ký kết bất kỳ, vi_sao: 'Nguyên tắc chung xác định theo nơi cư trú, làm việc của bị đơn, không theo nơi ký hợp đồng.'}
+  - {chon: Tòa án nhân dân tối cao, vi_sao: Tòa án nhân dân tối cao không phải nơi nộp đơn khởi kiện sơ thẩm tranh chấp này.}
+  giai_thich: |
+    Ai là bị đơn? Chị Thơm. Hai bên có thỏa thuận bằng văn bản chọn Tòa án khác không? Không. Vậy Tòa án có thẩm quyền theo lãnh thổ là nơi bị đơn cư trú, làm việc, tức nơi chị Thơm ở (điểm a khoản 1 Điều 39).
+
+- id: c3-tranh-chap-dat-thoa-thuan
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-tham-quyen-bds
+  muc: '3.6'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: bltds, dieu: 39, khoan: 1, diem: c, trich: Đối tượng tranh chấp là bất động sản thì chỉ Tòa án nơi có bất động sản có thẩm quyền giải quyết.}
+  de: Ông Mạnh ở Biên Hòa và bà Quế ở Cần Thơ tranh chấp ranh giới một thửa đất ở Bình Thuận. Hai bên ký văn bản thỏa thuận cùng chọn Tòa án nơi ông Mạnh cư trú. Tòa án nào có thẩm quyền giải quyết?
+  dap_an: Chỉ Tòa án nơi có thửa đất ở Bình Thuận
+  sai:
+  - {chon: 'Tòa án nơi ông Mạnh cư trú, vì hai bên đã thỏa thuận', vi_sao: 'Tranh chấp bất động sản chỉ Tòa án nơi có bất động sản có thẩm quyền, thỏa thuận không thay đổi được.'}
+  - {chon: 'Tòa án nơi bà Quế cư trú, vì bà là bị đơn', vi_sao: Quy tắc nơi bị đơn cư trú không áp dụng khi đối tượng tranh chấp là bất động sản.}
+  - {chon: Tòa án nào hai bên chọn trong bất kỳ trường hợp nào, vi_sao: 'Với bất động sản, hai bên không được tự chọn Tòa án khác.'}
+  giai_thich: |
+    Đối tượng tranh chấp là gì? Thửa đất, tức bất động sản. Hai bên có chọn Tòa án khác được không? Không, vì luật quy định chỉ Tòa án nơi có bất động sản có thẩm quyền (điểm c khoản 1 Điều 39).
+
+- id: c3-nop-an-phi-thu-ly
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c3-khoi-kien-thu-ly
+  muc: '3.6'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: bltds, dieu: 195, khoan: 3, trich: Thẩm phán thụ lý vụ án khi người khởi kiện nộp cho Tòa án biên lai thu tiền tạm ứng án phí.}
+  - {van_ban: bltds, dieu: 195, khoan: 2, trich: 'Trong thời hạn 07 ngày, kể từ ngày nhận được giấy báo của Tòa án về việc nộp tiền tạm ứng án phí, người khởi kiện phải nộp tiền tạm ứng án phí và nộp cho Tòa án biên lai thu tiền tạm ứng án phí.'}
+  tinh: tinh/thu-ly.py
+  de: Chị Vân nộp đơn khởi kiện ngày {{d1}}. Tòa án gửi giấy báo nộp tạm ứng án phí ngày {{d2}}. Chị nộp biên lai tạm ứng án phí cho Tòa ngày {{d3}} (trong thời hạn luật định). Ngày nào Thẩm phán thụ lý vụ án (chị phải nộp tạm ứng án phí)?
+  dap_an: Ngày {{d3}}
+  sai:
+  - {chon: 'Ngày {{d1}}', vi_sao: Nộp đơn chưa phải thụ lý. Thụ lý khi người khởi kiện nộp biên lai tạm ứng án phí.}
+  - {chon: 'Ngày {{d2}}', vi_sao: 'Ngày gửi giấy báo chỉ là bước thông báo, chưa phải thụ lý.'}
+  - {chon: 'Ngày {{d4}}', vi_sao: 'Ngày này là hạn cuối 07 ngày để nộp biên lai, không phải ngày thụ lý nếu chị đã nộp sớm hơn.'}
+  giai_thich: |
+    Chị Vân nộp đơn ngày {{d1}} thì vụ án được thụ lý chưa? Chưa. Tòa gửi giấy báo ngày {{d2}} thì đã thụ lý chưa? Chưa. Khi nào thụ lý? Khi người khởi kiện nộp biên lai thu tiền tạm ứng án phí, tức ngày {{d3}} (khoản 3 Điều 195). Hạn cuối nộp là {{d4}} (07 ngày kể từ ngày nhận giấy báo).
+  bien_the:
+  - {d1: 03/04, d2: 08/04, d3: 12/04, d4: 15/04}
+  - {d1: 10/06, d2: 15/06, d3: 18/06, d4: 22/06}
+  - {d1: 02/09, d2: 04/09, d3: 09/09, d4: 11/09}
+  - {d1: 21/11, d2: 25/11, d3: 28/11, d4: 02/12}
+
+- id: c3-chung-minh-giay-nhan-no
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-nghia-vu-chung-minh
+  muc: '3.6'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: bltds, dieu: 91, khoan: 2, trich: 'Đương sự phản đối yêu cầu của người khác đối với mình phải thể hiện bằng văn bản và phải thu thập, cung cấp, giao nộp cho Tòa án tài liệu, chứng cứ để chứng minh cho sự phản đối đó.'}
+  de: Chị Vy kiện anh Trung đòi 30 triệu đồng theo giấy nhận nợ. Anh Trung phủ nhận, nói đã trả hết. Về nghĩa vụ chứng minh, điều nào đúng?
+  dap_an: Chị Vy phải chứng minh yêu cầu của mình, anh Trung phải chứng minh việc đã trả nợ
+  sai:
+  - {chon: 'Chỉ chị Vy phải chứng minh, anh Trung chỉ cần phủ nhận', vi_sao: Đương sự phản đối yêu cầu của người khác cũng phải đưa chứng cứ chứng minh sự phản đối.}
+  - {chon: Chỉ anh Trung phải chứng minh vì là bị đơn, vi_sao: Người có yêu cầu Tòa án bảo vệ quyền của mình phải chứng minh yêu cầu đó có căn cứ.}
+  - {chon: Tòa án tự thu thập chứng cứ thay cho cả hai bên, vi_sao: 'Nghĩa vụ chứng minh thuộc về đương sự, không phải tự động thuộc Tòa án.'}
+  giai_thich: |
+    Chị Vy có yêu cầu Tòa bảo vệ quyền không? Có, nên chị phải đưa chứng cứ như giấy nhận nợ. Anh Trung phản đối yêu cầu bằng cách nói đã trả nợ, vậy anh có phải đưa chứng cứ không? Có, chứng minh việc trả nợ (khoản 1 và khoản 2 Điều 91).
+
+- id: c3-phan-to-tru-no
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-phan-to
+  muc: '3.6'
+  nguon: {loai: luat}
+  can_cu:
+  - {van_ban: bltds, dieu: 200, khoan: 2, diem: a, trich: 'Yêu cầu phản tố để bù trừ nghĩa vụ với yêu cầu của nguyên đơn, người có quyền lợi, nghĩa vụ liên quan có yêu cầu độc lập;'}
+  de: Công ty Mai Linh kiện anh Quý đòi 200 triệu đồng tiền thuê máy. Anh Quý cho rằng công ty còn nợ anh 60 triệu đồng tiền công sửa máy và yêu cầu Tòa trừ vào khoản anh phải trả. Yêu cầu của anh Quý là gì và vì sao được chấp nhận?
+  dap_an: Yêu cầu phản tố, vì nhằm bù trừ nghĩa vụ với yêu cầu của nguyên đơn
+  sai:
+  - {chon: 'Yêu cầu độc lập, vì anh Quý là người có quyền lợi, nghĩa vụ liên quan', vi_sao: 'Anh Quý là bị đơn, không phải người có quyền lợi, nghĩa vụ liên quan. Yêu cầu của bị đơn đối với nguyên đơn là phản tố.'}
+  - {chon: 'Yêu cầu phản tố, vì thuộc cùng một Tòa án', vi_sao: 'Cùng Tòa án không phải căn cứ chấp nhận. Căn cứ là một trong ba trường hợp ở khoản 2 Điều 200, ở đây là bù trừ nghĩa vụ.'}
+  - {chon: 'Đây là việc dân sự, không phải vụ án', vi_sao: 'Hai bên có tranh chấp tiền nên đây là vụ án, và yêu cầu của anh là phản tố trong vụ án đó.'}
+  giai_thich: |
+    Anh Quý có là bị đơn không? Có, bị công ty kiện. Anh yêu cầu ngược lại nguyên đơn trong cùng vụ án, nhằm trừ nghĩa vụ, đó là gì? Phản tố, được chấp nhận khi để bù trừ nghĩa vụ với yêu cầu của nguyên đơn (điểm a khoản 2 Điều 200).
