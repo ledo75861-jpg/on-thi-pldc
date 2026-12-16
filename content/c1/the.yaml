@@ -1,0 +1,687 @@
+# C1 Nhà nước và pháp luật. Chuyện chung của các thẻ: làng Đồng Xanh và các bạn Mai, Hòa, Nam.
+# Hiến pháp dùng bản hợp nhất 52/VBHN-VPQH (đã gồm Nghị quyết 203/2025/QH15: chính quyền địa phương hai cấp).
+# Slide: "Slide C1-1" là "253_LMS_Chương 1_Nhà nước và pháp luật"; "Slide C1-2" là "251_chương 1_p2 PL_LMS".
+
+- id: c1-hoc-thuyet-phi-mac-xit
+  muc: "1.1"
+  tieu_de: Bốn học thuyết phi Mác-xít về nguồn gốc nhà nước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Làng Đồng Xanh có một hội đồng cai quản chung. Vì sao có hội đồng đó: do trời sai xuống, do hợp đồng, do đánh nhau, hay do gia đình lớn lên?
+
+        Những người giải thích khác nhau, và các cách giải thích **không dựa trên quan điểm Mác-Lênin** gọi chung là **học thuyết phi Mác-xít**. Có bốn thuyết:
+        - **Thần quyền**: Thượng đế sáng tạo ra nhà nước để giữ trật tự chung.
+        - **Gia trưởng**: nhà nước là sự lớn lên của quan hệ gia đình.
+        - **Khế ước xã hội** (Rút-Xô): nhà nước ra đời từ một bản hợp đồng giữa các thành viên xã hội.
+        - **Bạo lực**: nhà nước là kết quả chiến tranh giữa các thị tộc, bộ lạc; vũ lực là cơ sở thống trị.
+
+        Mai nói "ông trưởng họ cai quản cả làng như cai quản một nhà": đó là thuyết **gia trưởng**. Đổi một chi tiết: Hòa nói "cả làng ký giấy cử người đứng đầu": đó là **khế ước xã hội**. Đổi tiếp: Nam nói "làng bên thắng trận nên được quyền cai quản": đó là **bạo lực**.
+
+        Vì sao gọi chung là "phi Mác-xít" và bị đánh giá là chưa triệt để? Theo slide, hầu hết dựa vào chủ nghĩa duy tâm, tách rời điều kiện vật chất của xã hội, và che giấu **bản chất giai cấp** của nhà nước.
+
+        Nguồn: Slide C1-1, tr. 4 và tr. 5.
+
+- id: c1-bay-khe-uoc-than-quyen
+  muc: "1.1"
+  tieu_de: Khế ước xã hội khác thần quyền ở đâu
+  loai: bay
+  khoi:
+    - md: |
+        Nếu cả làng cùng ký giấy giao quyền cai quản cho một người, thì nhà nước đó do "ý trời" hay do "ý người"?
+    - bay: Đừng lẫn thần quyền với khế ước xã hội
+      md: "Cả hai đều là học thuyết phi Mác-xít, nhưng nguồn quyền lực khác nhau. **Thần quyền**: quyền lực đến từ Thượng đế. **Khế ước xã hội**: quyền lực đến từ thỏa thuận giữa những người trong xã hội (gắn với Rút-Xô). Đề nói \"bản hợp đồng giữa các thành viên\" thì chọn khế ước; đề nói \"Thượng đế\" thì chọn thần quyền. Nguồn: Slide C1-1, tr. 4."
+
+- id: c1-nguon-goc-mac-lenin
+  muc: "1.1"
+  tieu_de: Nhà nước xuất hiện khi nào theo Mác-Lênin
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhà nước có từ ngày đầu của loài người không, hay chỉ xuất hiện khi xã hội đã thay đổi gì đó?
+
+        Theo Mác-Lênin, **nhà nước là một phạm trù lịch sử**: xuất hiện một cách khách quan khi xã hội phát triển đến một trình độ nhất định, và **không phải hiện tượng vĩnh cửu, bất biến**. Nó cần hai tiền đề:
+        - **Tiền đề kinh tế**: xuất hiện **tư hữu** (của cải thuộc riêng từng người).
+        - **Tiền đề xã hội**: xã hội phân chia thành **giai cấp**, mâu thuẫn lợi ích không điều hòa được, nên có **đấu tranh giai cấp**.
+
+        Ở làng Đồng Xanh thời xưa, cả làng cùng làm, cùng chia, chưa ai có ruộng riêng, chưa có nhà giàu hay người làm thuê: chưa đủ tiền đề, nên chưa cần nhà nước. Đổi một chi tiết: nhà ông Tư giữ ruộng riêng, thuê người làm, hai bên mâu thuẫn thường xuyên: đủ cả hai tiền đề, nhà nước có điều kiện xuất hiện.
+
+        Vì sao tiền đề kinh tế là tư hữu? Vì có của cải riêng thì mới có người giàu, người nghèo, và mới có lợi ích đối lập cần một lực lượng đứng trên để giữ trật tự.
+
+        Nguồn: Slide C1-1, tr. 9 và tr. 10.
+
+- id: c1-ba-lan-phan-cong-lao-dong
+  muc: "1.1"
+  tieu_de: Ba lần phân công lao động xã hội
+  loai: tom-tat
+  khoi:
+    - md: |
+        Trước khi có nhà nước, xã hội đã chia việc với nhau qua ba lần lớn. Thứ tự là gì?
+
+        **Lần 1**: chăn nuôi tách khỏi trồng trọt. **Lần 2**: thủ công nghiệp tách khỏi nông nghiệp. **Lần 3**: thương nghiệp ra đời. Mỗi lần chia việc làm năng suất tăng, của cải dư ra, tư hữu và phân hóa giàu nghèo ngày càng rõ, mâu thuẫn giai cấp (như chủ nô và nô lệ) ngày càng gay gắt.
+
+        Cách nhớ theo làng Đồng Xanh: nhà Mai chỉ nuôi gà, nhà Hòa chỉ trồng lúa (lần 1); nhà Nam chuyên đan rổ, không làm ruộng (lần 2); bác Tư chỉ mang hàng đi bán chợ (lần 3).
+
+        Nguồn: Slide C1-1, tr. 8.
+
+- id: c1-khai-niem-nha-nuoc
+  muc: "1.2"
+  tieu_de: Nhà nước là gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hội làng cũng có người đứng đầu và có quy ước, vậy hội làng có phải là nhà nước không?
+
+        **Nhà nước** là một tổ chức có **quyền lực chính trị đặc biệt**, có **quyền quyết định cao nhất trong phạm vi lãnh thổ**, thực hiện **quản lý xã hội bằng pháp luật** và **bộ máy được duy trì bằng nguồn thuế** do xã hội đóng góp.
+
+        Hội khuyến học của làng Đồng Xanh có quy ước riêng, thu quỹ tự nguyện, nhưng không có quyền quyết định cao nhất trên cả vùng và không bắt buộc ai nộp: không phải nhà nước. Đổi một chi tiết: Nhà nước ban hành luật áp dụng cho mọi người trên lãnh thổ, và bắt buộc nộp thuế để nuôi bộ máy: đúng các dấu hiệu của nhà nước.
+
+        Gạch chân bốn ý: quyền lực chính trị đặc biệt, quyết định cao nhất trên lãnh thổ, quản lý bằng pháp luật, nuôi bộ máy bằng thuế.
+
+        Nguồn: Slide C1-1, tr. 12.
+
+- id: c1-ban-chat-nha-nuoc
+  muc: "1.2"
+  tieu_de: Bản chất nhà nước gồm hai mặt
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhà nước bảo vệ lợi ích của một nhóm người hay phục vụ cả xã hội?
+
+        **Bản chất của nhà nước** có hai mặt: **tính giai cấp** (nhà nước thể hiện và bảo vệ ý chí, lợi ích của giai cấp cầm quyền) và **tính xã hội** (nhà nước còn giải quyết các công việc chung của xã hội, như xây đường, phòng dịch, giữ trật tự).
+
+        Làng Đồng Xanh có con đường chung bị sạt. Người đứng đầu cử người sửa: đó là **tính xã hội**, vì ai đi cũng được lợi. Đổi một chi tiết: người đứng đầu ban lệnh chỉ nhà giàu được giữ ruộng ven đường: đó là **tính giai cấp**, vì bảo vệ lợi ích của một nhóm.
+
+        Nguồn: Slide C1-1, tr. 13.
+
+- id: c1-dac-trung-phan-chia-lanh-tho
+  muc: "1.2"
+  tieu_de: Ba đặc trưng đầu của nhà nước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Dựa vào đâu để nói "người này thuộc về nhà nước này"?
+
+        Slide nêu **năm đặc trưng** của nhà nước. Ba đặc trưng đầu:
+        1. **Phân chia dân cư theo đơn vị hành chính lãnh thổ** và quản lý dân cư theo đó (không theo huyết thống).
+        2. **Quyền lực công cộng đặc biệt**, tách rời khỏi xã hội và áp đặt lên toàn xã hội.
+        3. **Chủ quyền quốc gia**: quyền quyết định cao nhất trong nước, độc lập ở ngoài.
+
+        Mai chuyển nhà từ xã A sang xã B thì giờ thuộc sự quản lý của xã B: đó là đặc trưng 1 (theo lãnh thổ nơi ở, không theo họ tộc). Đổi một chi tiết: một nước khác không được ra lệnh cho nhà nước Việt Nam trong việc nội bộ: đặc trưng 3.
+
+        Hai đặc trưng còn lại ở thẻ kế tiếp.
+
+        Nguồn: Slide C1-1, tr. 14.
+
+- id: c1-dac-trung-thue-phap-luat
+  muc: "1.2"
+  tieu_de: Hai đặc trưng sau của nhà nước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Vì sao nhà nước thu thuế được mà hội làng thì không thể bắt buộc?
+
+        Đặc trưng **4**: nhà nước **quy định và thu thuế một cách bắt buộc**, để nuôi bộ máy. Đặc trưng **5**: nhà nước **ban hành pháp luật và xác lập trật tự pháp luật đối với toàn xã hội**. (Ba đặc trưng đầu: phân chia lãnh thổ, quyền lực công cộng đặc biệt, chủ quyền quốc gia, xem thẻ trước.)
+
+        Hòa kinh doanh quán nước, đến kỳ phải nộp thuế theo luật dù không muốn: đặc trưng 4. Đổi một chi tiết: Hòa bị phạt vì vi phạm quy định an toàn thực phẩm do nhà nước ban hành: đặc trưng 5, vì pháp luật áp dụng cho toàn xã hội.
+
+        Vì sao thuế phải bắt buộc? Vì bộ máy nhà nước không tự làm ra của cải; nếu chỉ chờ đóng tự nguyện thì không duy trì nổi.
+
+        Nguồn: Slide C1-1, tr. 15.
+
+- id: c1-quyen-luc-nha-nuoc
+  muc: "1.2"
+  tieu_de: Quyền lực nhà nước là gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tại sao một tờ quyết định của nhà nước có người phải làm theo, còn lời khuyên của hàng xóm thì không?
+
+        **Quyền lực nhà nước** là **khả năng và sức mạnh của nhà nước bắt các tổ chức và cá nhân phục tùng ý chí của nó**. Hai yếu tố hình thức của quyền lực là **chỉ huy** và **phục tùng**. Muốn bắt phục tùng thì phải có **bộ máy cưỡng chế**.
+
+        Mai bị công an lập biên bản vì không đội mũ bảo hiểm: Mai phải chấp hành vì nhà nước có sức mạnh cưỡng chế. Đổi một chi tiết: hàng xóm nhắc Mai đội mũ nhưng Mai không nghe thì hàng xóm không thể bắt buộc Mai: đó chưa phải quyền lực nhà nước.
+
+        Nguồn: Slide C1-1, tr. 16 và tr. 17.
+
+- id: c1-bay-lanh-tho-khong-huyet-thong
+  muc: "1.2"
+  tieu_de: Phân chia dân cư theo lãnh thổ khác theo huyết thống
+  loai: bay
+  khoi:
+    - md: |
+        Nếu một nhà nước quản lý dân theo dòng họ, thì có đúng đặc trưng "phân chia dân cư theo đơn vị hành chính lãnh thổ" không?
+    - bay: Tổ chức thị tộc, bộ lạc chia người theo huyết thống
+      md: "Trước khi có nhà nước, thị tộc và bộ lạc tập hợp người theo quan hệ huyết thống. Đặc trưng của nhà nước là **tập hợp theo lãnh thổ**: ai sống ở địa bàn nào thì thuộc đơn vị hành chính đó, bất kể họ nào. Đề cho \"cùng dòng họ thì cùng đơn vị quản lý\" là dấu hiệu của tổ chức thị tộc, không phải nhà nước. Nguồn: Slide C1-1, tr. 14."
+
+- id: c1-bo-may-nha-nuoc-khai-niem
+  muc: "1.3"
+  tieu_de: Bộ máy nhà nước và cơ quan nhà nước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tòa án xã, Ủy ban xã, Quốc hội: mỗi nơi một việc khác nhau, vậy gộp chung thì gọi là gì?
+
+        **Bộ máy nhà nước** là **hệ thống các cơ quan nhà nước từ trung ương xuống địa phương**, được tổ chức theo **những nguyên tắc chung thống nhất**, tạo thành **cơ chế đồng bộ** để thực hiện nhiệm vụ và chức năng của nhà nước. **Cơ quan nhà nước** là bộ phận cấu thành của bộ máy: một tổ chức có tính chất, chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và hình thức khác nhau, và phân biệt được với tổ chức khác.
+
+        Hội làng Đồng Xanh có người đứng đầu, có quy ước, nhưng không nằm trong hệ thống cơ quan từ trung ương xuống địa phương theo nguyên tắc chung: không phải cơ quan nhà nước. Đổi một chi tiết: Ủy ban nhân dân xã của làng nằm trong hệ thống đó: là cơ quan nhà nước, một mắt xích của bộ máy.
+
+        Nguồn: Slide C1-1, tr. 19 và tr. 20.
+    - luat: { van_ban: hien-phap, dieu: 2, khoan: 1, trich: "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân." }
+
+- id: c1-nguyen-tac-quyen-luc-thuoc-ve-nhan-dan
+  muc: "1.3"
+  tieu_de: Nguyên tắc tất cả quyền lực nhà nước thuộc về Nhân dân
+  loai: khai-niem
+  khoi:
+    - md: |
+        Dân có tự mình ra mọi quyết định không, hay giao cho người đại diện?
+
+        Nguyên tắc này có hai ý theo slide: **tất cả quyền lực nhà nước thuộc về Nhân dân**, và quyền lực nhà nước **do Nhân dân, vì Nhân dân**. Cách Nhân dân thực hiện quyền lực: **dân chủ trực tiếp** và **dân chủ đại diện** (thông qua Quốc hội, Hội đồng nhân dân và các cơ quan khác của Nhà nước).
+
+        Cử tri xã Đồng Xanh đi bỏ phiếu chọn đại biểu Hội đồng nhân dân: đó là dân chủ đại diện. Đổi một chi tiết: cử tri tham gia ý kiến trực tiếp vào việc sửa đổi Hiến pháp: là dân chủ trực tiếp.
+
+        Đại biểu không phải làm mãi: nếu không còn xứng đáng, cử tri hoặc cơ quan dân cử có thể bãi nhiệm.
+    - luat: { van_ban: hien-phap, dieu: 2, khoan: 2, trich: "Nước Cộng hòa xã hội chủ nghĩa Việt Nam do Nhân dân làm chủ; tất cả quyền lực nhà nước thuộc về Nhân dân mà nền tảng là liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức." }
+    - luat: { van_ban: hien-phap, dieu: 6, trich: "Nhân dân thực hiện quyền lực nhà nước bằng dân chủ trực tiếp, bằng dân chủ đại diện thông qua Quốc hội, Hội đồng nhân dân và thông qua các cơ quan khác của Nhà nước." }
+    - luat: { van_ban: hien-phap, dieu: 7, khoan: 2, trich: "Đại biểu Quốc hội, đại biểu Hội đồng nhân dân bị cử tri hoặc Quốc hội, Hội đồng nhân dân bãi nhiệm khi không còn xứng đáng với sự tín nhiệm của Nhân dân." }
+
+- id: c1-nguyen-tac-bau-cu
+  muc: "1.3"
+  tieu_de: Bốn nguyên tắc bầu cử
+  loai: khai-niem
+  khoi:
+    - md: |
+        Mai 18 tuổi đi bầu, phiếu của Mai có giá trị bằng phiếu của ông chủ xưởng không, và có ai biết Mai bầu cho ai không?
+
+        Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân theo bốn nguyên tắc: **phổ thông** (mọi công dân đủ điều kiện đều được bầu), **bình đẳng** (mỗi lá phiếu giá trị như nhau), **trực tiếp** (cử tri tự bầu, không qua trung gian) và **bỏ phiếu kín** (không ai biết cử tri bầu ai).
+
+        Ở Đồng Xanh, Mai và ông chủ xưởng mỗi người một phiếu, cùng giá trị: **bình đẳng**. Đổi một chi tiết: nếu ông chủ ép Mai ghi tên người ông chọn rồi xem lại phiếu thì trái nguyên tắc **bỏ phiếu kín**.
+    - luat: { van_ban: hien-phap, dieu: 7, khoan: 1, trich: "Việc bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân được tiến hành theo nguyên tắc phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín." }
+
+- id: c1-nguyen-tac-phan-cong-phoi-hop
+  muc: "1.3"
+  tieu_de: Quyền lực nhà nước thống nhất, có phân công, phối hợp, kiểm soát
+  loai: khai-niem
+  khoi:
+    - md: |
+        Quốc hội làm luật, Chính phủ thi hành, Tòa án xét xử: ba nơi riêng biệt, vậy quyền lực có bị chia ba không?
+
+        Nguyên tắc: quyền lực nhà nước là **thống nhất**, đồng thời **có sự phân công, phối hợp, kiểm soát** giữa các cơ quan nhà nước trong việc thực hiện ba quyền: **lập pháp** (làm luật), **hành pháp** (tổ chức thi hành), **tư pháp** (xét xử). Theo slide, nguyên tắc gồm bốn ý: quyền lực thống nhất, không chia cắt; phân công cho các cơ quan; các cơ quan phối hợp; có cơ chế kiểm soát quyền lực.
+
+        Ví dụ ở cấp tỉnh: Hội đồng nhân dân ban hành nghị quyết (làm "luật" của địa phương), Ủy ban nhân dân tổ chức thực hiện, Tòa án giải quyết tranh chấp. Mỗi nơi một phần việc, nhưng cùng thuộc quyền lực nhà nước thống nhất của Nhân dân.
+    - luat: { van_ban: hien-phap, dieu: 2, khoan: 3, trich: "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp." }
+
+- id: c1-bay-thong-nhat-khong-phan-lap
+  muc: "1.3"
+  tieu_de: Quyền lực thống nhất không phải ba quyền độc lập
+  loai: bay
+  khoi:
+    - md: |
+        Có ba quyền lập pháp, hành pháp, tư pháp, vậy ba quyền ấy có độc lập hoàn toàn với nhau không?
+    - luat: { van_ban: hien-phap, dieu: 2, khoan: 3, trich: "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp." }
+    - bay: Có phân công nhưng không chia cắt
+      md: "Đề hay đưa phương án \"quyền lực nhà nước được chia làm ba quyền độc lập, không phụ thuộc nhau\". Sai: Hiến pháp nói quyền lực **thống nhất**, chỉ **phân công, phối hợp, kiểm soát**. Chữ then chốt là \"thống nhất\" và \"phối hợp\". Nguồn: Slide C1-1, tr. 29 đến 31."
+
+- id: c1-nguyen-tac-dang-lanh-dao
+  muc: "1.3"
+  tieu_de: Nguyên tắc Đảng lãnh đạo
+  loai: khai-niem
+  khoi:
+    - md: |
+        Đảng có trực tiếp làm thay công việc của Chính phủ không, hay lãnh đạo bằng cách khác?
+
+        Theo slide, **Đảng lãnh đạo Nhà nước** theo bốn nội dung: vạch ra **cương lĩnh, đường lối, chủ trương, chính sách lớn**; **giới thiệu, đào tạo, bồi dưỡng nhân sự** có phẩm chất và năng lực; lãnh đạo bằng **công tác kiểm tra, giám sát**; lãnh đạo bằng **phương pháp dân chủ, giáo dục, thuyết phục**.
+
+        Tổ chức Đảng ở Đồng Xanh giới thiệu một đảng viên có năng lực ra ứng cử đại biểu Hội đồng nhân dân: đó là lãnh đạo bằng **giới thiệu nhân sự**. Đổi một chi tiết: tổ chức Đảng đến kiểm tra việc thực hiện chủ trương ở xã: lãnh đạo bằng **kiểm tra, giám sát**.
+
+        Hiến pháp cũng nói rõ các tổ chức của Đảng và đảng viên hoạt động trong khuôn khổ Hiến pháp và pháp luật.
+    - luat: { van_ban: hien-phap, dieu: 4, khoan: 3, trich: "Các tổ chức của Đảng và đảng viên Đảng Cộng sản Việt Nam hoạt động trong khuôn khổ Hiến pháp và pháp luật." }
+    - md: "Nguồn: Slide C1-1, tr. 32 đến 35."
+
+- id: c1-nguyen-tac-hien-phap-phap-luat
+  muc: "1.3"
+  tieu_de: Nhà nước tổ chức, hoạt động bằng Hiến pháp và pháp luật
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một cán bộ xã có được tự đặt ra điều kiện cấp giấy tờ ngoài quy định không?
+
+        Nguyên tắc này có hai ý theo slide: pháp luật là **chuẩn mực cao nhất** trong tổ chức, hoạt động của bộ máy nhà nước; và các nhà chức trách phải **dùng pháp luật** để quản lý xã hội.
+
+        Cán bộ tiếp nhận hồ sơ của Nam đòi thêm một loại giấy mà pháp luật không quy định: trái nguyên tắc, vì cơ quan nhà nước hoạt động theo pháp luật. Đổi một chi tiết: cán bộ yêu cầu đúng loại giấy tờ luật quy định: đúng nguyên tắc.
+
+        Điều 8 còn nhắc nguyên tắc **tập trung dân chủ** (thẻ sau) và nghĩa vụ phục vụ Nhân dân.
+    - luat: { van_ban: hien-phap, dieu: 8, khoan: 1, trich: "Nhà nước được tổ chức và hoạt động theo Hiến pháp và pháp luật, quản lý xã hội bằng Hiến pháp và pháp luật, thực hiện nguyên tắc tập trung dân chủ." }
+    - md: "Nguồn: Slide C1-1, tr. 36 đến 38."
+
+- id: c1-nguyen-tac-tap-trung-dan-chu
+  muc: "1.3"
+  tieu_de: Nguyên tắc tập trung dân chủ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Cấp trên ra quyết định, cấp dưới có quyền không làm theo không?
+
+        Theo slide, nguyên tắc **tập trung dân chủ** có ba nội dung: (1) các cơ quan đại diện quyền lực nhà nước đều do Nhân dân trực tiếp bầu ra; (2) quyết định của cơ quan trung ương **bắt buộc** với cơ quan địa phương, quyết định của cấp trên bắt buộc với cấp dưới; (3) cơ quan làm việc theo chế độ **tập thể** thì **thiểu số phục tùng đa số**, theo chế độ **thủ trưởng** thì nhân viên phục tùng thủ trưởng.
+
+        Nam là thành viên một cơ quan làm việc tập thể, ý kiến của Nam ít người ủng hộ, kết quả biểu quyết theo đa số: Nam phục tùng đa số. Đổi một chi tiết: Nam là nhân viên của cơ quan theo chế độ thủ trưởng: Nam phục tùng thủ trưởng.
+
+        Nguồn: Slide C1-1, tr. 39. Căn cứ hiến định: khoản 1 Điều 8 Hiến pháp (nêu ở thẻ trước).
+
+- id: c1-quoc-hoi
+  muc: "1.3"
+  tieu_de: Quốc hội
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai làm ra luật và ai giám sát cao nhất việc thi hành luật?
+
+        **Quốc hội** có hai tính chất: **cơ quan đại biểu cao nhất của Nhân dân** và **cơ quan quyền lực nhà nước cao nhất**. Ba chức năng: thực hiện **quyền lập hiến, lập pháp**; **quyết định các vấn đề quan trọng của đất nước**; **giám sát tối cao** hoạt động của Nhà nước.
+
+        Mai thắc mắc ai có quyền sửa Hiến pháp: Quốc hội, vì có quyền lập hiến. Đổi một chi tiết: Nam hỏi ai quyết định dự toán ngân sách nhà nước: cũng Quốc hội (quyết định vấn đề quan trọng).
+
+        Nhiệm kỳ mỗi khóa Quốc hội là **năm năm**, vì đủ dài để làm việc ổn định nhưng không quá dài để cử tri còn chọn lại người đại diện.
+    - luat: { van_ban: hien-phap, dieu: 69, trich: "Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam." }
+    - luat: { van_ban: hien-phap, dieu: 71, khoan: 1, trich: "Nhiệm kỳ của mỗi khóa Quốc hội là năm năm." }
+    - md: "Nguồn: Slide C1-1, tr. 46 và tr. 47."
+
+- id: c1-chu-tich-nuoc
+  muc: "1.3"
+  tieu_de: Chủ tịch nước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Khi nước ta ký điều ước với nước ngoài hay tiếp khách quốc tế, ai đại diện cho nước?
+
+        **Chủ tịch nước** là **người đứng đầu Nhà nước**, **thay mặt** nước Cộng hòa xã hội chủ nghĩa Việt Nam **về đối nội và đối ngoại**. Chủ tịch nước **công bố** Hiến pháp, luật, pháp lệnh (Điều 88).
+
+        Quốc hội vừa thông qua một đạo luật: người công bố luật ra công chúng là Chủ tịch nước. Đổi một chi tiết: người đứng đầu cơ quan hành chính cao nhất (Chính phủ) không phải Chủ tịch nước mà là Thủ tướng Chính phủ.
+    - luat: { van_ban: hien-phap, dieu: 86, trich: "Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại." }
+    - md: "Nguồn: Slide C1-1, tr. 53."
+
+- id: c1-chinh-phu
+  muc: "1.3"
+  tieu_de: Chính phủ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Cơ quan nào đứng đầu hệ thống hành chính, lo thi hành luật hằng ngày?
+
+        **Chính phủ** là **cơ quan hành chính nhà nước cao nhất**, **thực hiện quyền hành pháp**, và là **cơ quan chấp hành của Quốc hội**. Chức năng theo slide: tổ chức thi hành Hiến pháp và pháp luật; hoạch định chính sách quốc gia, trình dự án luật, pháp lệnh.
+
+        Quốc hội thông qua luật về thuế: Chính phủ tổ chức thi hành, đồng thời có thể trình dự án luật mới ra Quốc hội. Đổi một chi tiết: việc xét xử vụ án thuộc Tòa án, không thuộc Chính phủ.
+    - luat: { van_ban: hien-phap, dieu: 94, trich: "Chính phủ là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội." }
+    - md: "Nguồn: Slide C1-1, tr. 55 và tr. 56."
+
+- id: c1-toa-an-nhan-dan
+  muc: "1.3"
+  tieu_de: Tòa án nhân dân
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai có quyền phán quyết ai đúng ai sai trong một vụ kiện?
+
+        **Tòa án nhân dân** là **cơ quan xét xử** của nước Cộng hòa xã hội chủ nghĩa Việt Nam, **thực hiện quyền tư pháp**. Tòa án nhân dân gồm Tòa án nhân dân tối cao và các Tòa án khác do luật định.
+
+        Hòa và Nam tranh chấp ranh đất, kiện ra tòa: Tòa án xét xử và ra phán quyết. Đổi một chi tiết: Viện kiểm sát không xét xử vụ đó, mà làm nhiệm vụ riêng (thẻ sau).
+    - luat: { van_ban: hien-phap, dieu: 102, khoan: 1, trich: "Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp." }
+    - md: "Nguồn: Slide C1-1, tr. 60."
+
+- id: c1-vien-kiem-sat
+  muc: "1.3"
+  tieu_de: Viện kiểm sát nhân dân
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai thay mặt nhà nước buộc tội một người trước tòa, và ai theo dõi việc các cơ quan tư pháp làm đúng luật?
+
+        **Viện kiểm sát nhân dân** **thực hành quyền công tố** (thay mặt nhà nước buộc tội) và **kiểm sát hoạt động tư pháp**. Viện kiểm sát nhân dân gồm Viện kiểm sát nhân dân tối cao và các Viện kiểm sát khác do luật định.
+
+        Nam bị nghi lấy trộm xe, hồ sơ chuyển sang để truy tố trước tòa: người đại diện nhà nước đứng buộc tội là Viện kiểm sát. Khác Tòa án: Tòa án **xét xử**, còn Viện kiểm sát **công tố và kiểm sát**.
+    - luat: { van_ban: hien-phap, dieu: 107, khoan: 1, trich: "Viện kiểm sát nhân dân thực hành quyền công tố, kiểm sát hoạt động tư pháp." }
+    - md: "Nguồn: Slide C1-1, tr. 61."
+
+- id: c1-bay-toa-an-vien-kiem-sat
+  muc: "1.3"
+  tieu_de: Xét xử khác với công tố
+  loai: bay
+  khoi:
+    - md: |
+        Nếu đề hỏi "cơ quan nào thực hành quyền công tố", có chọn Tòa án vì Tòa án nghe vụ án không?
+    - bay: Công tố thuộc Viện kiểm sát, xét xử thuộc Tòa án
+      md: "Hai cơ quan cùng ở khâu tư pháp nên dễ nhầm. **Tòa án**: cơ quan **xét xử**, thực hiện quyền **tư pháp** (khoản 1 Điều 102). **Viện kiểm sát**: **công tố và kiểm sát hoạt động tư pháp** (khoản 1 Điều 107). Chữ \"công tố\" luôn là Viện kiểm sát. Nguồn: Slide C1-1, tr. 60 và tr. 61."
+
+- id: c1-don-vi-hanh-chinh-hai-cap
+  muc: "1.3"
+  tieu_de: Đơn vị hành chính theo Hiến pháp hiện hành
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hiện nay đất nước chia thành mấy cấp hành chính, và có còn cấp huyện không?
+
+        Theo Hiến pháp (bản hợp nhất sau sửa đổi năm 2025), các đơn vị hành chính được tổ chức thành **hai cấp**: **tỉnh, thành phố trực thuộc Trung ương** và **các đơn vị hành chính dưới tỉnh, thành phố trực thuộc Trung ương** do luật định. Hiến pháp không còn nhắc cấp huyện trong khoản này.
+
+        Mai hỏi nơi mình ở thuộc cấp nào: đơn vị dưới tỉnh (xã, phường, đặc khu), tức cấp thứ hai. Vì sao thẻ ghi rõ "bản hợp nhất": slide cũ vẽ sơ đồ ba cấp, nên với đề hỏi "hiện nay" dùng số mới là hai cấp.
+    - luat: { van_ban: hien-phap, dieu: 110, khoan: 1, trich: "Các đơn vị hành chính của nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức thành hai cấp, gồm tỉnh, thành phố trực thuộc Trung ương và các đơn vị hành chính dưới tỉnh, thành phố trực thuộc Trung ương do luật định." }
+    - md: "Lưu ý: giáo trình, slide ghi mô hình ba cấp (tỉnh, huyện, xã), nay là hai cấp."
+  so_cu: "Slide ghi ba cấp (tỉnh, huyện, xã), nay là hai cấp"
+
+- id: c1-hoi-dong-nhan-dan
+  muc: "1.3"
+  tieu_de: Hội đồng nhân dân
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ở xã, ai do dân bầu ra để quyết định các việc của địa phương?
+
+        **Hội đồng nhân dân** là **cơ quan quyền lực nhà nước ở địa phương**, **đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân**, do Nhân dân địa phương bầu ra, chịu trách nhiệm trước Nhân dân địa phương và cơ quan nhà nước cấp trên. Hội đồng nhân dân **quyết định các vấn đề của địa phương** do luật định và **giám sát** việc tuân theo Hiến pháp, pháp luật ở địa phương.
+
+        Cử tri Đồng Xanh trực tiếp bầu đại biểu Hội đồng nhân dân xã: Hội đồng nhân dân là cơ quan dân cử. Đổi một chi tiết: người đứng đầu Ủy ban nhân dân xã do Hội đồng nhân dân bầu, không do dân bầu trực tiếp.
+    - luat: { van_ban: hien-phap, dieu: 113, khoan: 1, trich: "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân, do Nhân dân địa phương bầu ra, chịu trách nhiệm trước Nhân dân địa phương và cơ quan nhà nước cấp trên." }
+    - md: "Nguồn: Slide C1-1, tr. 49 đến 52."
+
+- id: c1-uy-ban-nhan-dan
+  muc: "1.3"
+  tieu_de: Ủy ban nhân dân
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai ở địa phương thi hành nghị quyết của Hội đồng nhân dân và lo hành chính hằng ngày?
+
+        **Ủy ban nhân dân** ở cấp chính quyền địa phương do **Hội đồng nhân dân cùng cấp bầu**, là **cơ quan chấp hành** của Hội đồng nhân dân, **cơ quan hành chính nhà nước ở địa phương**, chịu trách nhiệm trước Hội đồng nhân dân và cơ quan hành chính nhà nước cấp trên.
+
+        Hội đồng nhân dân xã Đồng Xanh ra nghị quyết xây trường: Ủy ban nhân dân xã tổ chức thực hiện. Đổi một chi tiết: nếu việc đó là bầu người đứng đầu Ủy ban nhân dân thì lại do Hội đồng nhân dân làm.
+    - luat: { van_ban: hien-phap, dieu: 114, khoan: 1, trich: "Ủy ban nhân dân ở cấp chính quyền địa phương do Hội đồng nhân dân cùng cấp bầu là cơ quan chấp hành của Hội đồng nhân dân, cơ quan hành chính nhà nước ở địa phương, chịu trách nhiệm trước Hội đồng nhân dân và cơ quan hành chính nhà nước cấp trên." }
+    - md: "Nguồn: Slide C1-1, tr. 57 đến 59."
+
+- id: c1-bay-hdnd-ubnd
+  muc: "1.3"
+  tieu_de: Quyền lực khác với hành chính ở địa phương
+  loai: bay
+  khoi:
+    - md: |
+        Hội đồng nhân dân và Ủy ban nhân dân cùng ở địa phương, vậy hai nơi này có cùng tính chất không?
+    - bay: Hội đồng nhân dân là quyền lực, Ủy ban nhân dân là hành chính
+      md: "**Hội đồng nhân dân**: cơ quan **quyền lực** nhà nước ở địa phương, do dân bầu (khoản 1 Điều 113). **Ủy ban nhân dân**: cơ quan **hành chính** nhà nước ở địa phương và **chấp hành** nghị quyết của Hội đồng nhân dân (khoản 1 Điều 114). Chữ \"chấp hành\" và \"hành chính\" là của Ủy ban; chữ \"quyền lực\" và \"dân bầu\" là của Hội đồng. Nguồn: Slide C1-1, tr. 49 và tr. 57."
+
+- id: c1-hoi-dong-bau-cu-kiem-toan
+  muc: "1.3"
+  tieu_de: Hai cơ quan hiến định độc lập
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ngoài Quốc hội, Chính phủ, Tòa án, còn cơ quan nào do Hiến pháp quy định riêng, chuyên tổ chức bầu cử hay kiểm toán?
+
+        Slide gọi hai cơ quan là **cơ quan hiến định độc lập**: **Hội đồng bầu cử quốc gia** (do Quốc hội thành lập, **tổ chức bầu cử đại biểu Quốc hội**, chỉ đạo, hướng dẫn bầu cử đại biểu Hội đồng nhân dân) và **Kiểm toán nhà nước** (do Quốc hội thành lập, **kiểm toán việc quản lý, sử dụng tài chính, tài sản công**, hoạt động độc lập và chỉ tuân theo pháp luật).
+
+        Mai hỏi ai tổ chức cuộc bầu đại biểu Quốc hội: Hội đồng bầu cử quốc gia. Đổi một chi tiết: Nam hỏi ai kiểm toán việc dùng ngân sách: Kiểm toán nhà nước.
+    - luat: { van_ban: hien-phap, dieu: 117, khoan: 1, trich: "Hội đồng bầu cử quốc gia là cơ quan do Quốc hội thành lập, có nhiệm vụ tổ chức bầu cử đại biểu Quốc hội; chỉ đạo và hướng dẫn công tác bầu cử đại biểu Hội đồng nhân dân các cấp." }
+    - luat: { van_ban: hien-phap, dieu: 118, khoan: 1, trich: "Kiểm toán nhà nước là cơ quan do Quốc hội thành lập, hoạt động độc lập và chỉ tuân theo pháp luật, thực hiện kiểm toán việc quản lý, sử dụng tài chính, tài sản công." }
+    - md: "Nguồn: Slide C1-1, tr. 62."
+
+- id: c1-he-thong-chinh-tri-mat-tran
+  muc: "1.3"
+  tieu_de: Hệ thống chính trị và Mặt trận Tổ quốc
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhà nước, Đảng, Công đoàn, Đoàn Thanh niên: cùng nằm trong một hệ thống nào?
+
+        **Hệ thống chính trị** là cơ cấu gồm **Nhà nước, các đảng phái, các đoàn thể, các tổ chức chính trị - xã hội** tồn tại và hoạt động trong khuôn khổ pháp luật hiện hành, tác động vào các quá trình kinh tế - xã hội để duy trì và phát triển chế độ. **Mặt trận Tổ quốc Việt Nam** là **tổ chức liên minh chính trị, liên hiệp tự nguyện** của tổ chức chính trị, các tổ chức chính trị - xã hội, tổ chức xã hội và cá nhân tiêu biểu.
+
+        Đoàn Thanh niên Cộng sản Hồ Chí Minh mà Mai tham gia là tổ chức chính trị - xã hội trực thuộc Mặt trận Tổ quốc Việt Nam. Đổi một chi tiết: Hội khuyến học tự nguyện của làng không thuộc Nhà nước, nhưng có thể là tổ chức xã hội tham gia Mặt trận.
+    - luat: { van_ban: hien-phap, dieu: 9, khoan: 1, trich: "Mặt trận Tổ quốc Việt Nam là tổ chức liên minh chính trị, liên hiệp tự nguyện của tổ chức chính trị, các tổ chức chính trị - xã hội, tổ chức xã hội và các cá nhân tiêu biểu trong các giai cấp, tầng lớp xã hội, dân tộc, tôn giáo, người Việt Nam định cư ở nước ngoài." }
+    - md: "Nguồn: Slide C1-1, tr. 43 và tr. 44."
+
+- id: c1-khai-niem-phap-luat
+  muc: "1.4"
+  tieu_de: Pháp luật là gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Quy ước của hội làng và luật do Quốc hội ban hành khác nhau ở chỗ nào?
+
+        **Pháp luật** là **hệ thống các quy tắc xử sự chung** do **Nhà nước ban hành (hoặc thừa nhận)** để **điều chỉnh các quan hệ xã hội** phù hợp với ý chí của giai cấp thống trị và **được Nhà nước bảo đảm thực hiện**.
+
+        Quy ước của hội làng Đồng Xanh chỉ ràng buộc hội viên, do hội đặt ra, không có nhà nước bảo đảm: chưa phải pháp luật. Đổi một chi tiết: quy định đội mũ bảo hiểm khi đi xe máy do nhà nước ban hành, ai vi phạm đều có thể bị xử phạt: là pháp luật.
+
+        Pháp luật xuất hiện từ hai mặt: khách quan (tiền đề kinh tế, xã hội) và chủ quan (nhà nước **ban hành hoặc thừa nhận**).
+
+        Nguồn: Slide C1-2, tr. 5 và tr. 6.
+
+- id: c1-thuoc-tinh-quy-pham-pho-bien
+  muc: "1.4"
+  tieu_de: Tính quy phạm phổ biến
+  loai: khai-niem
+  khoi:
+    - md: |
+        Quy định đội mũ bảo hiểm có áp dụng cho riêng một người hay cho mọi người đi xe máy?
+
+        **Tính quy phạm phổ biến** gồm hai ý: **tính quy phạm** (đặt ra khuôn mẫu, chuẩn mực, giới hạn trong xử sự của con người) và **tính phổ biến** (có hiệu lực đối với **tất cả cá nhân, tổ chức** thuộc phạm vi điều chỉnh).
+
+        Quy định phải đội mũ bảo hiểm khi điều khiển xe gắn máy là khuôn mẫu xử sự (tính quy phạm), và áp dụng với mọi người điều khiển xe (tính phổ biến). Đổi một chi tiết: lệnh phạt riêng một người cụ thể, một lần, không phải là quy tắc xử sự chung nên không thể hiện tính phổ biến.
+
+        Nguồn: Slide C1-2, tr. 7.
+
+- id: c1-thuoc-tinh-xac-dinh-hinh-thuc
+  muc: "1.4"
+  tieu_de: Tính xác định chặt chẽ về hình thức
+  loai: khai-niem
+  khoi:
+    - md: |
+        Vì sao điều luật phải viết cụ thể, rõ ràng một nghĩa?
+
+        **Tính xác định chặt chẽ về hình thức**: nội dung pháp luật được thể hiện bằng **những hình thức xác định**, dùng **ngôn ngữ pháp lý**; nội dung quy phạm phải **cụ thể, chính xác, rõ ràng, một nghĩa** và có khả năng áp dụng trực tiếp.
+
+        Một điều luật ghi "phạt tù từ 03 năm đến 07 năm" thì ai đọc cũng hiểu như nhau. Đổi một chi tiết: nếu điều luật chỉ ghi "phạt nặng" thì không xác định, mỗi người hiểu một kiểu, khó áp dụng trực tiếp.
+
+        Lý do đòi một nghĩa: để người dân biết trước mình được làm gì, không được làm gì, và cơ quan nhà nước không tùy ý giải thích.
+
+        Nguồn: Slide C1-2, tr. 8.
+
+- id: c1-thuoc-tinh-nha-nuoc-bao-dam
+  muc: "1.4"
+  tieu_de: Tính được Nhà nước bảo đảm thực hiện
+  loai: khai-niem
+  khoi:
+    - md: |
+        Điều gì làm pháp luật khác đạo đức, phong tục, quy ước của hội?
+
+        **Tính được Nhà nước bảo đảm thực hiện** là thuộc tính **đặc biệt quan trọng để phân biệt pháp luật với các quy phạm xã hội khác**: chỉ có quy phạm pháp luật mới được Nhà nước bảo đảm thực hiện bằng **nhiều hình thức và biện pháp** khác nhau.
+
+        Hòa không giữ lời hứa trả tiền với bạn thân, bị bạn chê trách: chỉ là áp lực đạo đức. Đổi một chi tiết: Hòa không trả khoản vay theo hợp đồng thì bị tòa án buộc trả, nhà nước bảo đảm thi hành: đó là pháp luật.
+
+        Nguồn: Slide C1-2, tr. 9.
+
+- id: c1-bay-dao-duc-khong-nha-nuoc-bao-dam
+  muc: "1.4"
+  tieu_de: Đạo đức không có nhà nước bảo đảm thực hiện
+  loai: bay
+  khoi:
+    - md: |
+        Quy tắc "phải kính trọng người lớn tuổi" có phải là pháp luật không, dù ai cũng thấy hợp lý?
+    - bay: Hợp lý và phổ biến chưa đủ để thành pháp luật
+      md: "Đạo đức, phong tục, quy ước hội đều có thể là quy tắc xử sự chung và có sức ép dư luận, nhưng **không** được Nhà nước bảo đảm thực hiện bằng cưỡng chế. Chỉ pháp luật mới có thuộc tính này, nên đây là chỗ để phân biệt pháp luật với quy phạm xã hội khác. Nguồn: Slide C1-2, tr. 9."
+
+- id: c1-hinh-thuc-phap-luat
+  muc: "1.4"
+  tieu_de: Hình thức bên trong và hình thức bên ngoài của pháp luật
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nói "hình thức của pháp luật" là nói cấu trúc bên trong hay nói pháp luật tồn tại dưới dạng nào?
+
+        **Hình thức bên trong** là **cơ cấu bên trong** của pháp luật, mối liên kết giữa các yếu tố cấu thành, gồm **ngành luật, chế định pháp luật và quy phạm pháp luật**. **Hình thức bên ngoài** là **phương thức tồn tại** của pháp luật, cách Nhà nước chuyển ý chí của mình thành pháp luật. Trên thế giới có ba hình thức bên ngoài: **luật tập quán** (tập quán pháp), **tiền lệ pháp**, **văn bản quy phạm pháp luật**.
+
+        Bộ luật Hình sự là một ngành luật: thuộc cấu trúc bên trong. Đổi một chi tiết: Bộ luật Hình sự được ban hành dưới dạng văn bản: nói về hình thức bên ngoài (văn bản quy phạm pháp luật).
+
+        Nguồn: Slide C1-2, tr. 10 đến 12.
+
+- id: c1-tap-quan-phap
+  muc: "1.4"
+  tieu_de: Tập quán pháp
+  loai: khai-niem
+  khoi:
+    - md: |
+        Làng Đồng Xanh có tục "ai đặt chà trước thì được đánh bắt ở đó", vậy tục ấy có là pháp luật không?
+
+        **Tập quán** là thói quen, hành vi lặp đi lặp lại nhiều lần trong cộng đồng trong thời gian dài, **không mang tính cưỡng chế**. **Tập quán pháp** là hình thức Nhà nước **thừa nhận** một số tập quán phù hợp lợi ích của giai cấp thống trị, nâng thành quy tắc xử sự chung và **bảo đảm thực hiện**.
+
+        Tục đặt chà của làng chỉ là tập quán, đến khi tòa án công nhận và áp dụng để giải quyết vụ việc thì tập quán đó được Nhà nước thừa nhận. Đổi một chi tiết: tục ấy không được nhà nước thừa nhận thì không có hiệu lực pháp luật.
+
+        Nguồn: Slide C1-2, tr. 13 đến 15.
+
+- id: c1-bay-tap-quan-va-tap-quan-phap
+  muc: "1.4"
+  tieu_de: Tập quán khác tập quán pháp
+  loai: bay
+  khoi:
+    - md: |
+        Thói quen lâu đời của cả cộng đồng có tự động trở thành pháp luật không?
+    - bay: Phải được Nhà nước thừa nhận
+      md: "**Tập quán** chỉ là thói quen lặp lại, không cưỡng chế. **Tập quán pháp** là tập quán được Nhà nước **thừa nhận** và bảo đảm thực hiện. Đề hỏi \"hình thức pháp luật\" thì chọn tập quán pháp; đề hỏi \"thói quen lặp đi lặp lại\" thì là tập quán. Nguồn: Slide C1-2, tr. 13 và tr. 14."
+
+- id: c1-tien-le-phap
+  muc: "1.4"
+  tieu_de: Tiền lệ pháp
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tòa án xử một vụ, rồi lần sau gặp vụ tương tự thì có xử giống vậy không?
+
+        **Tiền lệ pháp** là việc **làm luật của Tòa án** trong việc công nhận và áp dụng nguyên tắc mới khi xét xử; vụ việc đã giải quyết là **cơ sở để ra phán quyết** cho các trường hợp có tình tiết hoặc vấn đề tương tự sau này. Ở Việt Nam hiện nay dùng thuật ngữ **án lệ**.
+
+        Tòa xử vụ tranh chấp đất của Hòa theo một lập luận mới, và về sau các vụ tương tự dựa vào lập luận đó: là tiền lệ pháp. Đổi một chi tiết: nếu Quốc hội ban hành luật mới thì là văn bản quy phạm pháp luật, không phải tiền lệ pháp.
+
+        Nguồn: Slide C1-2, tr. 16 và tr. 17. Slide dẫn Nghị quyết 04/2019/NQ-HĐTP: ngoài phạm vi văn bản dùng (xem docs/can-hoi-thay-co.md).
+
+- id: c1-quy-pham-phap-luat
+  muc: "1.5"
+  tieu_de: Quy phạm pháp luật là gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một điều luật cụ thể, như "người nào làm nhục người khác thì bị phạt", thuộc loại nào trong hệ thống pháp luật?
+
+        **Quy phạm pháp luật** là **quy tắc xử sự chung**, có **hiệu lực bắt buộc chung**, áp dụng đối với cơ quan, tổ chức, cá nhân trong phạm vi cả nước hoặc trong đơn vị hành chính nhất định, do cơ quan nhà nước, người có thẩm quyền ban hành và được **Nhà nước bảo đảm thực hiện**.
+
+        Điều 154 Bộ luật Hình sự (phạt tù người mua bán mô hoặc bộ phận cơ thể người) là một quy phạm: quy tắc chung, ai vi phạm cũng bị áp dụng. Đổi một chi tiết: bản án tuyên phạt một người cụ thể là văn bản áp dụng pháp luật, không phải quy phạm (không phải quy tắc chung).
+    - luat: { van_ban: blhs, dieu: 154, khoan: 1, trich: "Người nào mua bán, chiếm đoạt mô hoặc bộ phận cơ thể người khác, thì bị phạt tù từ 03 năm đến 07 năm." }
+    - md: "Nguồn: Slide C1-2, tr. 24 (slide dẫn định nghĩa từ Luật Ban hành văn bản quy phạm pháp luật; định nghĩa này chưa đối chiếu với văn bản luật vì nằm ngoài phạm vi văn bản dùng)."
+
+- id: c1-qppl-co-cau-ba-bo-phan
+  muc: "1.5"
+  tieu_de: Ba bộ phận của quy phạm pháp luật
+  loai: tom-tat
+  khoi:
+    - md: |
+        Một điều luật hoàn chỉnh trả lời ba câu hỏi nào?
+
+        Cơ cấu quy phạm pháp luật gồm: **giả định** (chủ thể nào, trong hoàn cảnh nào), **quy định** (xử sự thế nào: được hay phải làm gì), **chế tài** (hậu quả bất lợi nếu không làm đúng). Ba thẻ kế tiếp giải thích từng bộ phận, dùng chung một vụ việc: Nam đang đi đường thì thấy một người gặp nguy hiểm đến tính mạng.
+
+        Nguồn: Slide C1-2, tr. 25.
+
+- id: c1-qppl-gia-dinh
+  muc: "1.5"
+  tieu_de: Giả định
+  loai: khai-niem
+  khoi:
+    - md: |
+        Điều luật này áp dụng cho ai, vào lúc nào?
+
+        **Giả định** nêu **hoàn cảnh, điều kiện có thể xảy ra** trong đời sống mà cá nhân hay tổ chức sẽ gặp; trả lời: **chủ thể nào, trong tình huống nào** thì quy phạm được áp dụng.
+
+        Trong vụ việc của Nam: "người nào thấy người khác đang ở trong tình trạng nguy hiểm đến tính mạng, tuy có điều kiện mà không cứu giúp" là phần **giả định** (chủ thể là người thấy, tình huống là người khác nguy hiểm, và có điều kiện cứu). Đổi một chi tiết: nếu Nam không có điều kiện cứu (ví dụ không biết bơi, nạn nhân ở giữa dòng xiết) thì tình huống đã đổi, giả định chưa đủ.
+    - luat: { van_ban: blhs, dieu: 132, khoan: 1, trich: "Người nào thấy người khác đang ở trong tình trạng nguy hiểm đến tính mạng, tuy có điều kiện mà không cứu giúp dẫn đến hậu quả người đó chết, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm." }
+    - md: "Nguồn: Slide C1-2, tr. 26 đến 30."
+
+- id: c1-qppl-quy-dinh
+  muc: "1.5"
+  tieu_de: Quy định
+  loai: khai-niem
+  khoi:
+    - md: |
+        Gặp hoàn cảnh ấy, nhà nước muốn người ta làm gì hoặc không được làm gì?
+
+        **Quy định** nêu **cách thức xử sự** mà cá nhân, tổ chức ở trong hoàn cảnh đã nêu **được phép hoặc buộc phải** thực hiện. Câu hỏi nhận biết: "gặp tình huống đó, nhà nước yêu cầu chủ thể làm gì?"
+
+        Ví dụ ở Hiến pháp: "Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm" nêu cách xử sự được phép (quyền). Ở Bộ luật Dân sự: "Cá nhân có quyền sống, quyền bất khả xâm phạm về tính mạng..." cũng là phần **quy định** (quyền được bảo vệ). Đổi một chi tiết: "phải cứu giúp" là xử sự **buộc phải** làm.
+    - luat: { van_ban: hien-phap, dieu: 33, trich: "Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm." }
+    - luat: { van_ban: blds, dieu: 33, khoan: 1, trich: "Cá nhân có quyền sống, quyền bất khả xâm phạm về tính mạng, thân thể, quyền được pháp luật bảo hộ về sức khỏe." }
+    - md: "Nguồn: Slide C1-2, tr. 31 đến 33."
+
+- id: c1-qppl-che-tai
+  muc: "1.5"
+  tieu_de: Chế tài
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nếu Nam thấy người gặp nạn mà bỏ đi, hậu quả bất lợi cho Nam được ghi ở đâu trong điều luật?
+
+        **Chế tài** nêu **biện pháp tác động bất lợi** mà Nhà nước dự kiến áp dụng với cá nhân, tổ chức không thực hiện đúng mệnh lệnh ở phần quy định hoặc giả định; trả lời: "hậu quả bất lợi đối với người không thực hiện đúng yêu cầu?"
+
+        Trong Điều 132 Bộ luật Hình sự, phần "bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm" là **chế tài**. Slide chia chế tài thành bốn loại: **hình sự** (các hình phạt), **dân sự** (bồi thường thiệt hại, phạt vi phạm), **hành chính** (xử phạt vi phạm hành chính), **kỷ luật** (như sa thải, khiển trách, cách chức).
+    - luat: { van_ban: blhs, dieu: 168, khoan: 1, trich: "Người nào dùng vũ lực, đe dọa dùng vũ lực ngay tức khắc hoặc có hành vi khác làm cho người bị tấn công lâm vào tình trạng không thể chống cự được nhằm chiếm đoạt tài sản, thì bị phạt tù từ 03 năm đến 10 năm." }
+    - md: "Nguồn: Slide C1-2, tr. 33 đến 37."
+
+- id: c1-bay-che-tai-khong-phai-khen-thuong
+  muc: "1.5"
+  tieu_de: Khen thưởng không phải chế tài
+  loai: bay
+  khoi:
+    - md: |
+        Nhà nước tặng bằng khen cho người cứu người gặp nạn: đó có phải chế tài không?
+    - bay: Chế tài là biện pháp bất lợi
+      md: "**Chế tài** là hậu quả **bất lợi** với người không làm đúng. **Khen thưởng, khuyến khích vật chất, tinh thần** là biện pháp tác động khác để bảo đảm pháp luật được thực hiện, **không** phải chế tài vì không mang tính trừng phạt. Đề hỏi \"biện pháp bất lợi\" hoặc \"hậu quả pháp lý với người vi phạm\" thì là chế tài. Nguồn: Slide C1-2, tr. 34."
+
+- id: c1-bay-dieu-luat-khong-du-ba-bo-phan
+  muc: "1.5"
+  tieu_de: Điều luật không nhất thiết đủ ba bộ phận
+  loai: bay
+  khoi:
+    - md: |
+        Nếu một điều luật chỉ ghi "cấm vượt đèn đỏ", thiếu phần chế tài thì có còn là quy phạm không?
+    - bay: Điều luật khác với quy phạm
+      md: "Slide lưu ý: **một điều luật không nhất thiết có đủ cả ba bộ phận** của quy phạm pháp luật (ví dụ \"cấm vượt đèn đỏ\"). Một quy phạm có thể được diễn đạt rải rác trong nhiều điều luật; chế tài có thể nằm ở văn bản khác. Đề cho điều luật nào đó rồi hỏi \"điều luật này có đủ ba bộ phận\" thì phải đọc kỹ chứ không mặc định là có. Nguồn: Slide C1-2, tr. 38."
+
+- id: c1-vi-pham-phap-luat-toi-pham
+  muc: "1.6"
+  tieu_de: Tội phạm là loại vi phạm pháp luật nặng nhất
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hành vi trái luật nào bị xử lý hình sự, hành vi nào chỉ bị xử lý bằng biện pháp nhẹ hơn?
+
+        **Vi phạm pháp luật** là hành vi trái pháp luật. **Tội phạm** là loại vi phạm được Bộ luật Hình sự quy định, **nguy hiểm cho xã hội**, do người có năng lực trách nhiệm hình sự (hoặc pháp nhân thương mại) thực hiện **một cách cố ý hoặc vô ý**, mà theo Bộ luật này **phải bị xử lý hình sự**.
+
+        Hòa lấy trộm xe máy đáng giá nhiều tiền, hành vi nguy hiểm đáng kể, thuộc Bộ luật Hình sự: có thể là tội phạm. Đổi một chi tiết: Nam lấy một món đồ rất nhỏ, tính chất nguy hiểm cho xã hội **không đáng kể** thì không phải tội phạm và xử lý bằng biện pháp khác.
+
+        Vì sao Bộ luật Hình sự phải loại hành vi "không đáng kể"? Vì xử hình sự là biện pháp nặng nhất của nhà nước, chỉ dành cho hành vi nguy hiểm thật sự.
+    - luat: { van_ban: blhs, dieu: 8, khoan: 1, trich: "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự, do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý" }
+    - luat: { van_ban: blhs, dieu: 8, khoan: 2, trich: "Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác." }
+    - md: "Slide C1-2 không có phần vi phạm pháp luật; thẻ này dựa vào văn bản luật (chưa đối chiếu slide)."
+
+- id: c1-trach-nhiem-phap-ly-cac-loai
+  muc: "1.6"
+  tieu_de: Trách nhiệm pháp lý và các loại chế tài
+  loai: khai-niem
+  khoi:
+    - md: |
+        Cùng một hành vi gây hại, có người bị phạt tù, có người phải bồi thường, có người bị sa thải: vì sao mỗi người một khác?
+
+        **Trách nhiệm pháp lý** là hậu quả bất lợi mà người vi phạm phải gánh theo quy định của pháp luật. Loại trách nhiệm tùy ngành luật điều chỉnh hành vi: **hình sự** (hình phạt của Bộ luật Hình sự), **dân sự** (bồi thường thiệt hại), **lao động** (xử lý kỷ luật lao động), **hành chính** (xử phạt vi phạm hành chính). Ba loại đầu có thể đối chiếu trong văn bản đã lưu:
+
+        Hòa là công nhân xưởng, lấy trộm hàng của xưởng: có thể bị **sa thải** (kỷ luật lao động). Đổi một chi tiết: Hòa làm hỏng máy của bạn, phải **bồi thường toàn bộ thiệt hại**: trách nhiệm dân sự. Đổi tiếp: hành vi của Hòa thỏa dấu hiệu tội phạm, Hòa bị tòa tuyên hình phạt: trách nhiệm hình sự.
+    - luat: { van_ban: blld, dieu: 124, trich: "Khiển trách." }
+    - luat: { van_ban: blds, dieu: 13, trich: "Cá nhân, pháp nhân có quyền dân sự bị xâm phạm được bồi thường toàn bộ thiệt hại, trừ trường hợp các bên có thỏa thuận khác hoặc luật có quy định khác." }
+    - md: "Slide C1-2, tr. 36 đến 37 liệt kê bốn loại chế tài. Phần định nghĩa trách nhiệm pháp lý chưa đối chiếu slide."
+
+- id: c1-bay-boi-thuong-khong-phai-hinh-phat
+  muc: "1.6"
+  tieu_de: Bồi thường không phải hình phạt
+  loai: bay
+  khoi:
+    - md: |
+        Hòa làm hỏng xe của Nam và phải bồi thường: có phải Hòa chịu hình phạt không?
+    - bay: Bồi thường thuộc trách nhiệm dân sự
+      md: "**Bồi thường thiệt hại** là chế tài **dân sự**: bù đắp thiệt hại cho người bị hại. **Hình phạt** là chế tài **hình sự** do Tòa án tuyên với người phạm tội. Một hành vi có thể kéo theo cả hai, nhưng hai thứ khác nhau. Đề hỏi \"hậu quả dân sự\" thì chọn bồi thường; \"hậu quả hình sự\" thì chọn hình phạt. Nguồn: Slide C1-2, tr. 36."
