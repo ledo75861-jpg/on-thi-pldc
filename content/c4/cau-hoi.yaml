@@ -487,3 +487,436 @@
     - { chon: "Không vô hiệu vì chị Nga đã tự nguyện ký", vi_sao: "Nội dung vi phạm pháp luật thì vô hiệu phần đó dù đã ký tự nguyện." }
   giai_thich: |
     Điều khoản đặt cọc có vi phạm pháp luật không? Có, vì khoản 2 Điều 17 cấm. Nó có làm hỏng các điều khoản còn lại không? Không. Vậy hợp đồng vô hiệu từng phần. Ai có quyền tuyên bố? Tòa án nhân dân (Điều 50).
+
+- id: c4-q-nld-bao-truoc-loai-hd
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-nld-bao-truoc
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 35, khoan: 1, diem: a, trich: "Ít nhất 45 ngày nếu làm việc theo hợp đồng lao động không xác định thời hạn;" }
+    - { van_ban: blld, dieu: 35, khoan: 1, diem: b, trich: "Ít nhất 30 ngày nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng;" }
+    - { van_ban: blld, dieu: 35, khoan: 1, diem: c, trich: "Ít nhất 03 ngày làm việc nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng;" }
+  tinh: tinh/nld-bao-truoc.py
+  de: Anh Phúc đang làm việc theo {{hd}} và muốn đơn phương chấm dứt hợp đồng vì lý do cá nhân (không thuộc trường hợp được nghỉ ngay không cần báo trước). Anh phải báo trước cho công ty ít nhất bao lâu?
+  dap_an: "{{dung}}"
+  sai:
+    - { chon: "{{s1}}", vi_sao: "{{s1}} là thời hạn báo trước {{m1}}, không phải của hợp đồng anh Phúc." }
+    - { chon: "{{s2}}", vi_sao: "{{s2}} là thời hạn báo trước {{m2}}, không phải của hợp đồng anh Phúc." }
+    - { chon: "{{s3}}", vi_sao: "{{s3}} là thời hạn báo trước {{m3}}, không phải của hợp đồng anh Phúc." }
+  giai_thich: |
+    Anh Phúc nghỉ vì lý do cá nhân, vậy anh có phải báo trước không? Có, vì không thuộc trường hợp nghỉ ngay. Hợp đồng của anh là loại nào? {{hd}}. Khoản 1 Điều 35 cho loại đó thời hạn báo trước ít nhất {{dung}}.
+  bien_the:
+    - { hd: "hợp đồng không xác định thời hạn", loai: kxd, s1: "30 ngày", s2: "03 ngày làm việc", s3: "60 ngày", dung: "45 ngày", m1: "của hợp đồng xác định thời hạn từ 12 đến 36 tháng", m2: "của hợp đồng xác định thời hạn dưới 12 tháng", m3: "không phải mốc nào trong khoản 1 Điều 35" }
+    - { hd: "hợp đồng xác định thời hạn 24 tháng", loai: xd_dai, s1: "45 ngày", s2: "03 ngày làm việc", s3: "60 ngày", dung: "30 ngày", m1: "của hợp đồng không xác định thời hạn", m2: "của hợp đồng xác định thời hạn dưới 12 tháng", m3: "không phải mốc nào trong khoản 1 Điều 35" }
+    - { hd: "hợp đồng xác định thời hạn 9 tháng", loai: xd_ngan, s1: "45 ngày", s2: "30 ngày", s3: "60 ngày", dung: "03 ngày làm việc", m1: "của hợp đồng không xác định thời hạn", m2: "của hợp đồng xác định thời hạn từ 12 đến 36 tháng", m3: "không phải mốc nào trong khoản 1 Điều 35" }
+    - { hd: "hợp đồng xác định thời hạn 36 tháng", loai: xd_dai, s1: "45 ngày", s2: "03 ngày làm việc", s3: "60 ngày", dung: "30 ngày", m1: "của hợp đồng không xác định thời hạn", m2: "của hợp đồng xác định thời hạn dưới 12 tháng", m3: "không phải mốc nào trong khoản 1 Điều 35" }
+
+- id: c4-q-nld-nghi-ngay-dia-diem
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-nld-khong-bao-truoc
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 35, khoan: 2, diem: a, trich: "Không được bố trí theo đúng công việc, địa điểm làm việc hoặc không được bảo đảm điều kiện làm việc theo thỏa thuận, trừ trường hợp quy định tại Điều 29 của Bộ luật này;" }
+  de: Hợp đồng ghi anh Sơn làm kỹ thuật viên tại Đà Nẵng. Công ty Minh Tâm điều anh sang làm ở Hà Nội, không thuộc trường hợp tạm chuyển theo Điều 29, anh không đồng ý. Anh Sơn muốn nghỉ ngay. Nhận định nào đúng?
+  dap_an: Anh Sơn có quyền đơn phương chấm dứt hợp đồng không cần báo trước
+  sai:
+    - { chon: "Anh phải báo trước 45 ngày vì hợp đồng không xác định thời hạn", vi_sao: "Điểm a khoản 2 Điều 35 cho nghỉ không cần báo trước khi không được bố trí đúng công việc, địa điểm theo thỏa thuận." }
+    - { chon: "Anh phải báo trước ít nhất 03 ngày làm việc", vi_sao: "Mốc 03 ngày làm việc là của hợp đồng dưới 12 tháng. Trường hợp này không cần báo trước." }
+    - { chon: "Anh nghỉ trái luật và phải bồi thường nửa tháng lương", vi_sao: "Anh nghỉ đúng luật nên không có nghĩa vụ bồi thường của Điều 40." }
+  giai_thich: |
+    Công ty có bố trí anh Sơn đúng địa điểm làm việc theo hợp đồng không? Không, hợp đồng ghi Đà Nẵng nhưng công ty điều ra Hà Nội. Có phải trường hợp tạm chuyển theo Điều 29 không? Không. Vậy anh được nghỉ không cần báo trước (điểm a khoản 2 Điều 35).
+
+- id: c4-q-nsdld-bo-viec-lien-tuc
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-nsdld-ly-do-vi-pham
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 36, trich: "Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên;" }
+    - { van_ban: blld, dieu: 36, khoan: 3, trich: "Khi đơn phương chấm dứt hợp đồng lao động quy định tại điểm d và điểm e khoản 1 Điều này thì người sử dụng lao động không phải báo trước cho người lao động." }
+  de: Anh Phúc (hợp đồng không xác định thời hạn) tự ý bỏ việc 6 ngày làm việc liên tục, không có lý do chính đáng. Công ty An Phát thông báo chấm dứt hợp đồng ngay hôm sau. Việc này thế nào?
+  dap_an: Đúng luật, công ty được đơn phương chấm dứt hợp đồng và không phải báo trước
+  sai:
+    - { chon: "Sai, công ty phải báo trước 45 ngày", vi_sao: "Với bỏ việc từ 05 ngày làm việc liên tục (điểm e), công ty không phải báo trước." }
+    - { chon: "Sai, công ty phải báo trước ít nhất 03 ngày làm việc", vi_sao: "Mốc 03 ngày làm việc chỉ áp dụng ở điểm c khoản 2 cho hợp đồng dưới 12 tháng và trường hợp ốm đau, không phải bỏ việc." }
+    - { chon: "Sai, công ty phải sa thải mới được chấm dứt", vi_sao: "Công ty có quyền chọn đơn phương chấm dứt theo Điều 36. Sa thải là hình thức kỷ luật riêng ở Điều 125." }
+  giai_thich: |
+    Anh Phúc bỏ việc bao nhiêu ngày làm việc liên tục? 6 ngày, từ 05 ngày trở lên, không có lý do chính đáng. Vậy công ty có quyền gì? Đơn phương chấm dứt theo điểm e khoản 1 Điều 36. Công ty có phải báo trước không? Không (khoản 3 Điều 36).
+
+- id: c4-q-nsdld-om-dau-13-thang
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-bay-om-dau-bao-truoc-3-ngay
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 36, khoan: 2, diem: c, trich: "Ít nhất 03 ngày làm việc đối với hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng và đối với trường hợp quy định tại điểm b khoản 1 Điều này;" }
+  de: Anh Dũng làm theo hợp đồng không xác định thời hạn, bị tai nạn và điều trị 13 tháng liên tục mà khả năng lao động chưa hồi phục. Công ty An Phát chấm dứt hợp đồng theo điểm b khoản 1 Điều 36. Công ty phải báo trước ít nhất bao lâu?
+  dap_an: 03 ngày làm việc
+  sai:
+    - { chon: "45 ngày", vi_sao: "45 ngày là mốc chung của hợp đồng không xác định thời hạn, nhưng riêng trường hợp ốm đau, tai nạn ở điểm b có mốc báo trước riêng." }
+    - { chon: "30 ngày", vi_sao: "30 ngày là mốc của hợp đồng xác định thời hạn từ 12 đến 36 tháng." }
+    - { chon: "Không phải báo trước", vi_sao: "Chỉ điểm d và điểm e khoản 1 mới không phải báo trước. Điểm b vẫn phải báo trước." }
+  giai_thich: |
+    Công ty dùng căn cứ nào? Điểm b khoản 1 Điều 36 (ốm đau, tai nạn điều trị dài ngày). Điểm b có thuộc nhóm không phải báo trước không? Không, chỉ điểm d và e. Mốc báo trước của điểm b là gì? 03 ngày làm việc, theo điểm c khoản 2.
+
+- id: c4-q-nsdld-khong-duoc-nuoi-con
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-nsdld-khong-duoc
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 37, khoan: 3, trich: "Người lao động nữ mang thai; người lao động đang nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi." }
+  de: Chị Yến đang nuôi con 8 tháng tuổi. Công ty Minh Tâm muốn đơn phương chấm dứt hợp đồng của chị vì chị thường xuyên không hoàn thành công việc theo quy chế đánh giá. Việc này thế nào?
+  dap_an: Không được, vì người lao động nuôi con dưới 12 tháng tuổi nằm trong nhóm công ty không được đơn phương chấm dứt hợp đồng
+  sai:
+    - { chon: "Được, nếu công ty báo trước đủ 45 ngày", vi_sao: "Báo trước không vượt được điều cấm của Điều 37." }
+    - { chon: "Được, vì chỉ được bảo vệ khi con dưới 06 tháng tuổi", vi_sao: "Mốc bảo vệ là con dưới 12 tháng tuổi." }
+    - { chon: "Được, nếu công ty đã tham khảo ý kiến tổ chức đại diện người lao động", vi_sao: "Tham khảo ý kiến không thay thế điều cấm của Điều 37." }
+  giai_thich: |
+    Chị Yến đang trong tình trạng nào? Nuôi con 8 tháng tuổi, tức dưới 12 tháng. Khoản 3 Điều 37 có cấm công ty đơn phương chấm dứt hợp đồng không? Có. Vậy lý do không hoàn thành công việc cũng không giúp công ty chấm dứt được.
+
+- id: c4-q-nghi-trai-luat-boi-thuong
+  dang: khac
+  tinh_huong: true
+  the: c4-trai-luat-nld
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 40, khoan: 2, trich: "Phải bồi thường cho người sử dụng lao động nửa tháng tiền lương theo hợp đồng lao động và một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước." }
+  tinh: tinh/trai-luat-nld.py
+  de: Anh Quân (lương theo hợp đồng {{luong}} triệu đồng/tháng, hợp đồng không xác định thời hạn) nghỉ việc trái luật, thiếu {{n}} ngày báo trước, mỗi ngày không báo trước tương ứng {{d}} nghìn đồng. Không tính chi phí đào tạo. Anh phải bồi thường cho công ty tổng cộng bao nhiêu?
+  dap_an: "{{dung}} triệu đồng"
+  sai:
+    - { chon: "{{s1}} triệu đồng", vi_sao: "Mới tính tiền các ngày không báo trước, còn thiếu nửa tháng lương." }
+    - { chon: "{{s2}} triệu đồng", vi_sao: "Mới tính nửa tháng lương, còn thiếu khoản tương ứng các ngày không báo trước." }
+    - { chon: "{{s3}} triệu đồng", vi_sao: "Đã cộng cả một tháng lương, trong khi luật chỉ là nửa tháng lương." }
+  giai_thich: |
+    Anh Quân nghỉ trái luật thì phải bồi thường mấy khoản? Hai khoản: nửa tháng lương và tiền tương ứng các ngày không báo trước. Nửa tháng lương là bao nhiêu? {{nua}} triệu đồng. Các ngày không báo trước là {{n}} ngày × {{d}} nghìn đồng = {{ngay_tien}} triệu đồng. Tổng: {{dung}} triệu đồng.
+  bien_the:
+    - { luong: 16, n: 30, d: 600, nua: "8", ngay_tien: "18", dung: "26", s1: "18", s2: "8", s3: "34" }
+    - { luong: 10, n: 15, d: 400, nua: "5", ngay_tien: "6", dung: "11", s1: "6", s2: "5", s3: "16" }
+    - { luong: 18, n: 20, d: 700, nua: "9", ngay_tien: "14", dung: "23", s1: "14", s2: "9", s3: "32" }
+    - { luong: 9, n: 40, d: 350, nua: "4,5", ngay_tien: "14", dung: "18,5", s1: "14", s2: "4,5", s3: "23" }
+
+- id: c4-q-nsdld-trai-luat-tra-them
+  dang: khac
+  tinh_huong: true
+  the: c4-trai-luat-nsdld
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 41, khoan: 1, trich: "Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động." }
+  tinh: tinh/trai-luat-nsdld.py
+  de: Công ty đơn phương chấm dứt hợp đồng với chị Hạnh (lương theo hợp đồng {{luong}} triệu đồng/tháng) trái pháp luật, và chị muốn quay lại làm việc. Ngoài tiền lương và bảo hiểm những ngày chị không được làm việc, công ty phải trả thêm ít nhất bao nhiêu?
+  dap_an: "{{dung}} triệu đồng"
+  sai:
+    - { chon: "{{s1}} triệu đồng", vi_sao: "Đó là 01 tháng lương. Luật quy định ít nhất 02 tháng." }
+    - { chon: "{{s2}} triệu đồng", vi_sao: "Đó là 03 tháng lương, nhiều hơn mức tối thiểu 02 tháng." }
+    - { chon: "{{s3}} triệu đồng", vi_sao: "Đó là nửa tháng lương, thấp hơn nhiều so với mức tối thiểu 02 tháng." }
+  giai_thich: |
+    Công ty chấm dứt trái luật, chị Hạnh muốn quay lại, vậy công ty phải trả thêm gì ngoài lương những ngày nghỉ? Mức tối thiểu là bao nhiêu? Ít nhất 02 tháng tiền lương theo hợp đồng (khoản 1 Điều 41). Vậy tối thiểu 2 × {{luong}} = {{dung}} triệu đồng.
+  bien_the:
+    - { luong: 8, dung: "16", s1: "8", s2: "24", s3: "4" }
+    - { luong: 11, dung: "22", s1: "11", s2: "33", s3: "5,5" }
+    - { luong: 15, dung: "30", s1: "15", s2: "45", s3: "7,5" }
+    - { luong: 7, dung: "14", s1: "7", s2: "21", s3: "3,5" }
+
+- id: c4-q-tro-cap-thoi-viec-tinh
+  dang: khac
+  tinh_huong: true
+  the: c4-tro-cap-thoi-viec
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 46, khoan: 1, trich: "mỗi năm làm việc được trợ cấp một nửa tháng tiền lương" }
+    - { van_ban: blld, dieu: 46, khoan: 2, trich: "Thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm." }
+  tinh: tinh/tro-cap-thoi-viec.py
+  de: Chị Thảo làm việc thường xuyên cho công ty {{nam}} năm, trong đó {{bhtn}} năm đã tham gia bảo hiểm thất nghiệp (không có thời gian đã được trả trợ cấp trước đó). Hợp đồng chấm dứt do hết hạn, tiền lương bình quân 06 tháng liền kề là {{luong}} triệu đồng. Trợ cấp thôi việc của chị là bao nhiêu?
+  dap_an: "{{dung}} triệu đồng"
+  sai:
+    - { chon: "{{s1}} triệu đồng", vi_sao: "Quên trừ {{bhtn}} năm đã tham gia bảo hiểm thất nghiệp, tính cả {{nam}} năm." }
+    - { chon: "{{s2}} triệu đồng", vi_sao: "Tính một tháng lương mỗi năm. Trợ cấp thôi việc chỉ nửa tháng lương mỗi năm." }
+    - { chon: "{{s3}} triệu đồng", vi_sao: "Chỉ tính {{bhtn}} năm có bảo hiểm thất nghiệp, trong khi đây là thời gian phải trừ đi." }
+  giai_thich: |
+    Thời gian làm việc để tính trợ cấp của chị Thảo là bao nhiêu? {{nam}} năm trừ {{bhtn}} năm đã tham gia bảo hiểm thất nghiệp, còn {{nam_tinh}} năm. Mỗi năm được bao nhiêu? Nửa tháng lương. Vậy trợ cấp = {{nam_tinh}} × 0,5 × {{luong}} = {{dung}} triệu đồng.
+  bien_the:
+    - { nam: 8, bhtn: 3, luong: 10, nam_tinh: 5, dung: "25", s1: "40", s2: "50", s3: "15" }
+    - { nam: 12, bhtn: 5, luong: 14, nam_tinh: 7, dung: "49", s1: "84", s2: "98", s3: "35" }
+    - { nam: 6, bhtn: 1, luong: 9, nam_tinh: 5, dung: "22,5", s1: "27", s2: "45", s3: "4,5" }
+    - { nam: 15, bhtn: 7, luong: 11, nam_tinh: 8, dung: "44", s1: "82,5", s2: "88", s3: "38,5" }
+
+- id: c4-q-mat-viec-5-nam
+  dang: khac
+  tinh_huong: true
+  the: c4-bay-thoi-viec-mat-viec
+  muc: "4.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 47, khoan: 1, trich: "cứ mỗi năm làm việc trả 01 tháng tiền lương nhưng ít nhất bằng 02 tháng tiền lương" }
+  de: Công ty Minh Tâm thay đổi công nghệ nên chị Hạnh bị mất việc làm theo khoản 11 Điều 34. Chị làm việc thường xuyên 5 năm, chưa tham gia bảo hiểm thất nghiệp, lương bình quân 06 tháng liền kề là 9 triệu đồng. Trợ cấp mất việc làm của chị là bao nhiêu?
+  dap_an: 45 triệu đồng
+  sai:
+    - { chon: "22,5 triệu đồng", vi_sao: "Đó là cách tính nửa tháng lương mỗi năm của trợ cấp thôi việc. Mất việc làm tính 01 tháng lương mỗi năm." }
+    - { chon: "18 triệu đồng", vi_sao: "Đó là mức tối thiểu 02 tháng lương. Chị làm 5 năm nên 5 tháng lương cao hơn mức tối thiểu." }
+    - { chon: "9 triệu đồng", vi_sao: "Đó mới là 01 tháng lương, tính cho một năm làm việc." }
+  giai_thich: |
+    Chị Hạnh mất việc vì lý do nào, trợ cấp nào áp dụng? Mất việc do thay đổi công nghệ, nên là trợ cấp mất việc làm (Điều 47). Mỗi năm được bao nhiêu? 01 tháng lương. Chị làm 5 năm thì được bao nhiêu, có đạt mức tối thiểu 02 tháng không? 5 × 9 = 45 triệu đồng, lớn hơn 2 × 9 = 18 triệu đồng.
+
+- id: c4-q-noi-quy-12-lao-dong
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-noi-quy-lao-dong
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 118, khoan: 1, trich: "Người sử dụng lao động phải ban hành nội quy lao động, nếu sử dụng từ 10 người lao động trở lên thì nội quy lao động phải bằng văn bản." }
+  de: Cơ sở in An Phát có 12 lao động. Chủ cơ sở nói chỉ cần dặn miệng các quy định, không cần nội quy lao động bằng văn bản. Nhận định nào đúng?
+  dap_an: Sai, vì sử dụng từ 10 người lao động trở lên thì nội quy lao động phải bằng văn bản
+  sai:
+    - { chon: "Đúng, vì nội quy bằng văn bản chỉ bắt buộc từ 50 lao động trở lên", vi_sao: "Mốc bắt buộc văn bản là từ 10 người lao động trở lên, không phải 50." }
+    - { chon: "Đúng, vì nội quy chỉ cần niêm yết, không cần văn bản", vi_sao: "Niêm yết là việc làm sau khi có nội quy. Nội quy của đơn vị từ 10 lao động phải bằng văn bản." }
+    - { chon: "Sai, nhưng chỉ cần văn bản khi có tổ chức đại diện người lao động tại cơ sở", vi_sao: "Điều kiện bắt buộc văn bản là số lao động từ 10 trở lên, không phụ thuộc có tổ chức đại diện hay không." }
+  giai_thich: |
+    Cơ sở An Phát sử dụng bao nhiêu lao động? 12 người, từ 10 trở lên. Khoản 1 Điều 118 đòi nội quy lao động thế nào với đơn vị này? Phải bằng văn bản. Vậy lời dặn miệng không đáp ứng.
+
+- id: c4-q-noi-quy-hieu-luc-tu-khi-nao
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-noi-quy-dang-ky
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 121, trich: "Nội quy lao động có hiệu lực sau 15 ngày kể từ ngày cơ quan nhà nước có thẩm quyền quy định tại Điều 119 của Bộ luật này nhận được đầy đủ hồ sơ đăng ký nội quy lao động." }
+  de: Công ty Minh Tâm (30 lao động) ban hành nội quy lao động, rồi nộp đủ hồ sơ đăng ký cho cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh. Nội quy có hiệu lực vào thời điểm nào?
+  dap_an: Sau 15 ngày kể từ ngày cơ quan có thẩm quyền nhận được đầy đủ hồ sơ đăng ký
+  sai:
+    - { chon: "Ngay từ ngày công ty ban hành", vi_sao: "Đơn vị từ 10 lao động phải đăng ký, và hiệu lực tính từ khi cơ quan nhận đủ hồ sơ, không phải ngày ban hành." }
+    - { chon: "Sau 10 ngày kể từ ngày ban hành", vi_sao: "10 ngày là hạn để công ty nộp hồ sơ đăng ký, không phải thời điểm có hiệu lực." }
+    - { chon: "Sau 07 ngày làm việc kể từ ngày nhận hồ sơ", vi_sao: "07 ngày làm việc là hạn để cơ quan thông báo nếu nội quy trái luật, không phải thời điểm có hiệu lực." }
+  giai_thich: |
+    Công ty có 30 lao động, có phải đăng ký không? Có. Hiệu lực tính từ mốc nào? Từ ngày cơ quan nhận đủ hồ sơ, rồi sau 15 ngày (Điều 121). Hai mốc 10 ngày (nộp hồ sơ) và 07 ngày làm việc (cơ quan phản hồi) là các thời hạn khác.
+
+- id: c4-q-xu-ly-thieu-dai-dien
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-xu-ly-nguyen-tac
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 122, khoan: 1, diem: b, trich: "Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở mà người lao động đang bị xử lý kỷ luật là thành viên;" }
+    - { van_ban: blld, dieu: 122, khoan: 1, diem: d, trich: "Việc xử lý kỷ luật lao động phải được ghi thành biên bản." }
+  de: Công ty An Phát họp xử lý kỷ luật anh Dũng, có mặt anh Dũng và có biên bản, nhưng công ty không mời công đoàn cơ sở (anh Dũng là thành viên) tham gia. Cuộc họp này thế nào?
+  dap_an: Chưa đúng trình tự, vì thiếu sự tham gia của tổ chức đại diện người lao động tại cơ sở
+  sai:
+    - { chon: "Đúng trình tự, vì anh Dũng có mặt và có biên bản", vi_sao: "Có mặt và biên bản chỉ là hai điều kiện. Còn phải có sự tham gia của tổ chức đại diện người lao động mà người bị xử lý là thành viên." }
+    - { chon: "Đúng trình tự, nếu công ty chứng minh được lỗi", vi_sao: "Chứng minh được lỗi là một điều kiện, nhưng không thay thế điều kiện về sự tham gia của tổ chức đại diện." }
+    - { chon: "Chưa đúng, vì thiếu luật sư bào chữa cho anh Dũng", vi_sao: "Người lao động có quyền nhờ luật sư, nhưng việc có luật sư không phải điều kiện bắt buộc của cuộc họp." }
+  giai_thich: |
+    Anh Dũng có mặt và có biên bản không? Có cả hai. Anh là thành viên công đoàn cơ sở, công đoàn có tham gia không? Không. Điểm b khoản 1 Điều 122 đòi sự tham gia này, nên thiếu một điều kiện là chưa đúng trình tự.
+
+- id: c4-q-hai-hanh-vi-mot-hinh-thuc
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-xu-ly-mot-hanh-vi
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 122, khoan: 3, trich: "Khi một người lao động đồng thời có nhiều hành vi vi phạm kỷ luật lao động thì chỉ áp dụng hình thức kỷ luật cao nhất tương ứng với hành vi vi phạm nặng nhất." }
+  de: Anh Phúc cùng lúc có hai vi phạm đã được xác định đúng quy trình, theo nội quy hành vi thứ nhất bị khiển trách, hành vi thứ hai (cố ý gây thương tích tại nơi làm việc) bị sa thải. Công ty xử lý thế nào?
+  dap_an: Chỉ áp dụng một hình thức, là sa thải, tương ứng với hành vi nặng nhất
+  sai:
+    - { chon: "Áp dụng cả khiển trách và sa thải, mỗi hành vi một hình thức", vi_sao: "Khi đồng thời có nhiều hành vi thì chỉ áp dụng một hình thức, là hình thức cao nhất." }
+    - { chon: "Chỉ khiển trách vì đó là hành vi xảy ra trước", vi_sao: "Không xét thứ tự xảy ra. Luật chọn hình thức cao nhất ứng với hành vi nặng nhất." }
+    - { chon: "Cộng hai hình thức thành cách chức", vi_sao: "Luật không cho cộng các hình thức để ra hình thức khác." }
+  giai_thich: |
+    Anh Phúc có mấy hành vi vi phạm? Hai, xảy ra đồng thời. Hành vi nặng nhất là gì? Cố ý gây thương tích, bị sa thải. Khoản 3 Điều 122 cho áp dụng mấy hình thức? Chỉ hình thức cao nhất ứng với hành vi nặng nhất, tức sa thải.
+
+- id: c4-q-khong-ky-luat-dang-om
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-khong-xu-ly-ky-luat
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 122, khoan: 4, diem: a, trich: "Nghỉ ốm đau, điều dưỡng; nghỉ việc được sự đồng ý của người sử dụng lao động;" }
+  de: Chị Thảo vi phạm nội quy hôm thứ Hai. Thứ Ba chị nghỉ ốm đau theo chỉ định bác sĩ. Công ty An Phát muốn họp xử lý kỷ luật chị ngay trong thời gian chị nghỉ ốm. Việc này thế nào?
+  dap_an: Không được xử lý kỷ luật trong thời gian chị Thảo nghỉ ốm đau
+  sai:
+    - { chon: "Được, vì hành vi vi phạm xảy ra trước khi chị nghỉ ốm", vi_sao: "Điều cấm xét thời gian xử lý (đang nghỉ ốm đau), không xét hành vi xảy ra trước hay sau." }
+    - { chon: "Được, nếu chị Thảo đồng ý bằng văn bản", vi_sao: "Luật không có ngoại lệ do người lao động đồng ý xử lý khi đang nghỉ ốm đau." }
+    - { chon: "Không bao giờ được xử lý vụ việc này nữa", vi_sao: "Chỉ không được xử lý trong thời gian nghỉ ốm. Sau đó công ty vẫn xử lý được trong thời hiệu (có thể được kéo dài)." }
+  giai_thich: |
+    Chị Thảo đang trong tình trạng nào lúc công ty muốn xử lý? Nghỉ ốm đau. Điểm a khoản 4 Điều 122 có cấm xử lý không? Có. Vậy công ty có mất quyền xử lý hẳn không? Không, chỉ chờ hết thời gian nghỉ, thời hiệu có thể được kéo dài.
+
+- id: c4-q-thoi-hieu-han-chot
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-thoi-hieu-ky-luat
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 123, khoan: 1, trich: "Thời hiệu xử lý kỷ luật lao động là 06 tháng kể từ ngày xảy ra hành vi vi phạm; trường hợp hành vi vi phạm liên quan trực tiếp đến tài chính, tài sản, tiết lộ bí mật công nghệ, bí mật kinh doanh của người sử dụng lao động thì thời hiệu xử lý kỷ luật lao động là 12 tháng." }
+  tinh: tinh/thoi-hieu.py
+  de: Ngày {{ngay}}, công ty An Phát xác định anh Quân có hành vi {{hv}}. Không tính khả năng kéo dài thời hiệu, mốc cuối cùng của thời hiệu xử lý kỷ luật lao động là ngày nào (tính tròn tháng kể từ ngày xảy ra hành vi)?
+  dap_an: "{{dung}}"
+  sai:
+    - { chon: "{{s1}}", vi_sao: "Đó là mốc {{thang_kia}} tháng, trong khi hành vi này có thời hiệu {{thang_dung}} tháng." }
+    - { chon: "{{s2}}", vi_sao: "Đã cộng thêm 60 ngày. Việc kéo dài chỉ áp dụng khi có thời gian không được xử lý kỷ luật." }
+    - { chon: "{{s3}}", vi_sao: "Đó là mốc 03 tháng, nhầm với thời gian xóa kỷ luật khiển trách. Thời hiệu xử lý là {{thang_dung}} tháng." }
+  giai_thich: |
+    Hành vi {{hv}} có liên quan trực tiếp đến tài chính, tài sản, bí mật công nghệ, bí mật kinh doanh của công ty không? Điều đó quyết định thời hiệu là {{thang_dung}} tháng. Vậy thời hiệu tính từ {{ngay}} thì kết thúc vào ngày nào? {{dung}}.
+  bien_the:
+    - { ngay: "12/03/2026", hv: "tự ý rời vị trí làm dừng dây chuyền (không liên quan tài chính, tài sản)", loai: thuong, dung: "12/09/2026", s1: "12/03/2027", s2: "11/11/2026", s3: "12/06/2026", thang_dung: 6, thang_kia: 12 }
+    - { ngay: "20/04/2026", hv: "tham ô tiền quỹ của công ty", loai: tai_chinh, dung: "20/04/2027", s1: "20/10/2026", s2: "19/06/2027", s3: "20/07/2026", thang_dung: 12, thang_kia: 6 }
+    - { ngay: "05/05/2026", hv: "tiết lộ bí mật công nghệ cho đối thủ", loai: tai_chinh, dung: "05/05/2027", s1: "05/11/2026", s2: "04/07/2027", s3: "05/08/2026", thang_dung: 12, thang_kia: 6 }
+    - { ngay: "18/08/2026", hv: "đi làm trễ nhiều lần (không liên quan tài chính, tài sản)", loai: thuong, dung: "18/02/2027", s1: "18/08/2027", s2: "19/04/2027", s3: "18/11/2026", thang_dung: 6, thang_kia: 12 }
+
+- id: c4-q-keo-dai-thoi-hieu-thai-san
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-bay-keo-dai-thoi-hieu
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 123, khoan: 2, trich: "Khi hết thời gian quy định tại khoản 4 Điều 122 của Bộ luật này, nếu hết thời hiệu hoặc còn thời hiệu nhưng không đủ 60 ngày thì được kéo dài thời hiệu để xử lý kỷ luật lao động nhưng không quá 60 ngày kể từ ngày hết thời gian nêu trên." }
+  de: Chị Vy vi phạm nội quy, sau đó nghỉ thai sản. Khi chị hết thời gian nghỉ thai sản, thời hiệu xử lý kỷ luật vụ việc đã hết. Công ty Minh Tâm xử lý thế nào?
+  dap_an: Thời hiệu được kéo dài không quá 60 ngày kể từ ngày hết thời gian nghỉ thai sản
+  sai:
+    - { chon: "Không còn xử lý được vì đã hết thời hiệu", vi_sao: "Luật cho kéo dài thời hiệu khi đã hết hoặc còn không đủ 60 ngày sau thời gian không được xử lý." }
+    - { chon: "Thời hiệu được tính lại 06 tháng kể từ ngày chị đi làm lại", vi_sao: "Luật chỉ cho kéo dài không quá 60 ngày, không tính lại cả thời hiệu." }
+    - { chon: "Thời hiệu được kéo dài không quá 90 ngày", vi_sao: "Mốc kéo dài là 60 ngày. 90 ngày là mốc tối đa của tạm đình chỉ công việc trong trường hợp đặc biệt." }
+  giai_thich: |
+    Chị Vy nghỉ thai sản có thuộc thời gian không được xử lý kỷ luật không? Có (khoản 4 Điều 122). Khi chị hết nghỉ mà thời hiệu đã hết thì sao? Được kéo dài không quá 60 ngày kể từ ngày hết thời gian nghỉ (khoản 2 Điều 123).
+
+- id: c4-q-khien-trach-roi-tai-pham
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-bay-khien-trach-tai-pham
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 125, khoan: 3, trich: "Người lao động bị xử lý kỷ luật kéo dài thời hạn nâng lương hoặc cách chức mà tái phạm trong thời gian chưa xóa kỷ luật." }
+  de: Anh Khoa bị khiển trách vì tự ý rời vị trí làm việc. Chưa được xóa kỷ luật, anh lại tự ý rời vị trí làm việc đúng như lần trước. Công ty An Phát có thể sa thải anh theo quy định về tái phạm (khoản 3 Điều 125) không?
+  dap_an: Không, vì khoản 3 chỉ áp dụng với người đã bị kéo dài thời hạn nâng lương hoặc cách chức
+  sai:
+    - { chon: "Có, vì anh lặp lại hành vi đã bị xử lý khi chưa xóa kỷ luật", vi_sao: "Đúng là tái phạm, nhưng khoản 3 chỉ tính khi hình thức trước đó là kéo dài nâng lương hoặc cách chức, không phải khiển trách." }
+    - { chon: "Có, vì chỉ cần hành vi lặp lại hai lần", vi_sao: "Luật còn đòi hình thức kỷ luật trước đó là kéo dài thời hạn nâng lương hoặc cách chức." }
+    - { chon: "Không, vì phải bị xử lý kỷ luật sa thải lần trước mới tái phạm", vi_sao: "Người đã bị sa thải thì hợp đồng đã chấm dứt. Khoản 3 nói về người bị kéo dài nâng lương hoặc cách chức." }
+  giai_thich: |
+    Hình thức kỷ luật lần trước của anh Khoa là gì? Khiển trách. Khoản 3 Điều 125 áp dụng cho người đã bị hình thức nào? Kéo dài thời hạn nâng lương hoặc cách chức. Vậy khiển trách rồi tái phạm chưa đủ điều kiện sa thải theo khoản này.
+
+- id: c4-q-bo-viec-cong-don-1-2-2
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-bay-bo-viec-hai-dieu
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 125, khoan: 4, trich: "Người lao động tự ý bỏ việc 05 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng." }
+    - { van_ban: blld, dieu: 36, trich: "Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên;" }
+  de: Trong 25 ngày kể từ ngày đầu tiên, anh Hải tự ý bỏ việc không có lý do chính đáng ở ba lần cách quãng, lần lượt 1 ngày, 2 ngày và 2 ngày. Công ty Minh Tâm được làm gì?
+  dap_an: Có thể xử lý kỷ luật sa thải theo khoản 4 Điều 125, nhưng chưa thuộc trường hợp bỏ việc 05 ngày làm việc liên tục
+  sai:
+    - { chon: "Chỉ được đơn phương chấm dứt hợp đồng theo Điều 36 vì anh bỏ việc tổng cộng 5 ngày", vi_sao: "Điều 36 đòi 05 ngày làm việc liên tục. Anh bỏ cách quãng nên không thuộc trường hợp này." }
+    - { chon: "Không được xử lý gì vì chưa có lần nào bỏ liên tục 05 ngày", vi_sao: "Điều 125 tính cộng dồn: 05 ngày trong 30 ngày là đủ để sa thải." }
+    - { chon: "Không được sa thải vì phải bỏ việc 20 ngày cộng dồn mới đủ điều kiện", vi_sao: "20 ngày cộng dồn là mốc của thời hạn 365 ngày. Còn trong thời hạn 30 ngày thì chỉ cần 05 ngày cộng dồn, anh Hải đã đủ." }
+  giai_thich: |
+    Tổng số ngày anh Hải bỏ việc là bao nhiêu và trong bao lâu? 1 + 2 + 2 = 5 ngày cộng dồn trong 25 ngày, trong thời hạn 30 ngày. Có đủ điều kiện sa thải không? Có (khoản 4 Điều 125). Anh có bỏ 05 ngày làm việc liên tục không? Không, nên chưa thuộc điểm e khoản 1 Điều 36.
+
+- id: c4-q-xoa-ky-luat-cach-chuc
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-xoa-ky-luat
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 126, khoan: 1, trich: "Người lao động bị khiển trách sau 03 tháng hoặc bị xử lý kỷ luật kéo dài thời hạn nâng lương sau 06 tháng hoặc bị xử lý kỷ luật cách chức sau 03 năm kể từ ngày bị xử lý, nếu không tiếp tục vi phạm kỷ luật lao động thì đương nhiên được xóa kỷ luật." }
+  de: Anh Phúc bị xử lý kỷ luật cách chức. Sau 2 năm 10 tháng kể từ ngày bị xử lý, anh không vi phạm thêm lần nào. Kỷ luật của anh lúc này thế nào?
+  dap_an: Chưa đương nhiên được xóa, vì phải đủ 03 năm đối với kỷ luật cách chức
+  sai:
+    - { chon: "Đã đương nhiên được xóa vì quá 06 tháng không vi phạm", vi_sao: "Mốc 06 tháng là của kéo dài thời hạn nâng lương, không phải cách chức." }
+    - { chon: "Đã đương nhiên được xóa vì quá 03 tháng không vi phạm", vi_sao: "Mốc 03 tháng là của khiển trách, không phải cách chức." }
+    - { chon: "Chỉ được xóa khi công ty ra quyết định xóa", vi_sao: "Khi đủ thời gian và không vi phạm tiếp thì đương nhiên được xóa kỷ luật, không cần quyết định riêng." }
+  giai_thich: |
+    Anh Phúc bị hình thức nào? Cách chức. Thời gian chờ để đương nhiên được xóa là bao lâu? 03 năm kể từ ngày bị xử lý. Anh đã chờ đủ chưa? Mới 2 năm 10 tháng, chưa đủ 03 năm (khoản 1 Điều 126).
+
+- id: c4-q-tru-luong-thay-ky-luat
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-hanh-vi-cam-ky-luat
+  muc: "4.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 127, khoan: 2, trich: "Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động." }
+  de: Nội quy công ty An Phát ghi đi trễ thì bị trừ 300 nghìn đồng vào lương thay vì xử lý kỷ luật. Tháng này công ty trừ lương anh Sơn 300 nghìn đồng vì anh đi trễ. Việc này thế nào?
+  dap_an: Trái luật, vì phạt tiền, cắt lương thay việc xử lý kỷ luật là hành vi bị nghiêm cấm
+  sai:
+    - { chon: "Đúng luật, vì đã ghi trong nội quy", vi_sao: "Dù có ghi trong nội quy, phạt tiền, cắt lương thay xử lý kỷ luật vẫn bị nghiêm cấm." }
+    - { chon: "Đúng luật, nếu số tiền không quá 03 tháng lương", vi_sao: "Mốc 03 tháng lương là của bồi thường thiệt hại do sơ suất, không phải của việc phạt tiền." }
+    - { chon: "Trái luật nhưng chỉ khi anh Sơn khiếu nại", vi_sao: "Hành vi trái luật ngay khi thực hiện, không phụ thuộc có khiếu nại hay không." }
+  giai_thich: |
+    Công ty trừ lương anh Sơn để làm gì? Để phạt việc đi trễ, thay cho xử lý kỷ luật. Khoản 2 Điều 127 có cấm không? Có, cấm phạt tiền, cắt lương thay xử lý kỷ luật, kể cả khi nội quy ghi như vậy.
+
+- id: c4-q-boi-thuong-so-suat-tran
+  dang: khac
+  tinh_huong: true
+  the: c4-boi-thuong-hu-hong
+  muc: "4.6"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 129, trich: "Trường hợp người lao động gây thiệt hại không nghiêm trọng do sơ suất với giá trị không quá 10 tháng lương tối thiểu vùng do Chính phủ công bố được áp dụng tại nơi người lao động làm việc thì người lao động phải bồi thường nhiều nhất là 03 tháng tiền lương" }
+  tinh: tinh/boi-thuong-so-suat.py
+  de: Chị Hạnh do sơ suất làm hỏng một máy của công ty, thiệt hại không nghiêm trọng, giá trị thiệt hại {{gia}} triệu đồng. Lương tối thiểu vùng nơi chị làm việc là {{vung}} triệu đồng/tháng, lương của chị là {{luong}} triệu đồng/tháng. Theo quy định này, chị phải bồi thường nhiều nhất bao nhiêu?
+  dap_an: "{{dung}} triệu đồng"
+  sai:
+    - { chon: "{{s1}} triệu đồng", vi_sao: "Đó là toàn bộ giá trị thiệt hại. Trường hợp sơ suất, thiệt hại không nghiêm trọng thì chỉ bồi thường nhiều nhất 03 tháng lương." }
+    - { chon: "{{s2}} triệu đồng", vi_sao: "Đó là 10 tháng lương tối thiểu vùng, là ngưỡng giá trị để áp dụng quy định, không phải mức bồi thường." }
+    - { chon: "{{s3}} triệu đồng", vi_sao: "Đó mới là 01 tháng lương. Mức nhiều nhất là 03 tháng lương." }
+  giai_thich: |
+    Thiệt hại {{gia}} triệu đồng có không quá 10 tháng lương tối thiểu vùng (10 × {{vung}} = {{tran}} triệu đồng) không? Có. Chị Hạnh gây thiệt hại do sơ suất, không nghiêm trọng, vậy mức bồi thường nhiều nhất là bao nhiêu? 03 tháng lương, tức 3 × {{luong}} = {{dung}} triệu đồng.
+  bien_the:
+    - { vung: 5, luong: 8, gia: 40, tran: 50, dung: 24, s1: 40, s2: 50, s3: 8 }
+    - { vung: 6, luong: 9, gia: 45, tran: 60, dung: 27, s1: 45, s2: 60, s3: 9 }
+    - { vung: 4, luong: 12, gia: 38, tran: 40, dung: 36, s1: 38, s2: 40, s3: 12 }
+    - { vung: 7, luong: 10, gia: 60, tran: 70, dung: 30, s1: 60, s2: 70, s3: 10 }
+
+- id: c4-q-mat-hang-do-lu-lut
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-boi-thuong-mat-tai-san
+  muc: "4.6"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 129, trich: "trường hợp do thiên tai, hỏa hoạn, địch họa, dịch bệnh nguy hiểm, thảm họa, sự kiện xảy ra khách quan không thể lường trước được và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép thì không phải bồi thường." }
+  de: Anh Phúc quản lý kho hàng công ty giao. Một trận lũ lớn không thể lường trước làm nước tràn vào kho, cuốn trôi toàn bộ hàng dù anh đã áp dụng mọi biện pháp cần thiết và khả năng cho phép. Trách nhiệm vật chất của anh Phúc thế nào?
+  dap_an: Anh không phải bồi thường
+  sai:
+    - { chon: "Phải bồi thường toàn bộ theo thời giá thị trường", vi_sao: "Mất do thiên tai, sự kiện khách quan không thể lường trước và khắc phục dù đã áp dụng mọi biện pháp thì không phải bồi thường." }
+    - { chon: "Phải bồi thường nhiều nhất 03 tháng tiền lương", vi_sao: "Mức 03 tháng lương là của trường hợp sơ suất gây thiệt hại không nghiêm trọng. Ở đây anh không có lỗi nên không bồi thường." }
+    - { chon: "Phải bồi thường một nửa giá trị", vi_sao: "Luật không có mức bồi thường một nửa trong trường hợp này. Miễn hoàn toàn khi đủ điều kiện." }
+  giai_thich: |
+    Hàng mất do nguyên nhân gì? Do lũ lớn không thể lường trước, một sự kiện khách quan. Anh Phúc đã áp dụng mọi biện pháp cần thiết chưa? Rồi. Vậy theo khoản 2 Điều 129, anh không phải bồi thường.
+
+- id: c4-q-boi-thuong-dung-gia-tai-san
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-xu-ly-boi-thuong
+  muc: "4.6"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 130, khoan: 1, trich: "Việc xem xét, quyết định mức bồi thường thiệt hại phải căn cứ vào lỗi, mức độ thiệt hại thực tế và hoàn cảnh thực tế gia đình, nhân thân và tài sản của người lao động." }
+  de: Chị Hạnh làm hỏng máy do sơ suất. Công ty Minh Tâm buộc chị bồi thường đúng bằng giá máy, không xét lỗi của chị lẫn hoàn cảnh gia đình, nhân thân, tài sản của chị. Cách quyết định mức bồi thường này thế nào?
+  dap_an: Chưa đúng, vì mức bồi thường phải căn cứ vào lỗi, mức độ thiệt hại thực tế và hoàn cảnh thực tế của người lao động
+  sai:
+    - { chon: "Đúng, vì mức bồi thường luôn bằng giá trị thiệt hại", vi_sao: "Luật đòi căn cứ lỗi, thiệt hại thực tế và hoàn cảnh của người lao động, không mặc định bằng 100% giá trị." }
+    - { chon: "Đúng, nếu nội quy lao động ghi như vậy", vi_sao: "Nội quy không được trái luật. Việc quyết định mức bồi thường vẫn phải căn cứ những yếu tố trên." }
+    - { chon: "Sai, vì công ty không có quyền yêu cầu người lao động bồi thường", vi_sao: "Người lao động làm hư hỏng tài sản của công ty thì phải bồi thường theo quy định. Vấn đề ở đây là cách xác định mức." }
+  giai_thich: |
+    Công ty đã xét lỗi của chị Hạnh chưa? Chưa. Công ty đã xét hoàn cảnh gia đình, nhân thân, tài sản của chị chưa? Cũng chưa. Khoản 1 Điều 130 đòi các căn cứ đó, nên cách làm này chưa đúng.
