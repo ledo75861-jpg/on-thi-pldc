@@ -987,3 +987,338 @@
     - { chon: "Cảnh cáo bằng văn bản và ghi vào lý lịch", vi_sao: "Cảnh cáo ghi lý lịch không có trong danh sách biện pháp dân sự của Điều 202." }
   giai_thich: |
     Điều 202 liệt kê các biện pháp dân sự nào? Buộc chấm dứt hành vi xâm phạm, xin lỗi cải chính công khai, bồi thường, tiêu hủy hàng giả, gỡ bỏ nội dung trên mạng... Phạt tù thuộc nhóm nào? Hình sự, không phải dân sự. Vậy đáp án đúng là buộc chấm dứt và buộc bồi thường (khoản 1 và khoản 4 Điều 202).
+
+# Câu để riêng cho đề thi thử (nhom: thi-thu)
+
+- id: c5-t-tac-gia-van-ban
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-quyen-tac-gia-phat-sinh
+  muc: "5.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 6, khoan: 1, trich: "Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký." }
+  de: "Em Linh viết một bài thơ vào vở ngày 8/3, chưa đưa cho ai xem, chưa đăng ký ở đâu. Em Linh có quyền tác giả đối với bài thơ không?"
+  dap_an: "Có, quyền tác giả phát sinh từ khi bài thơ được sáng tạo và thể hiện dưới hình thức vật chất"
+  sai:
+    - { chon: "Chưa, phải công bố bài thơ mới có quyền", vi_sao: "Quyền tác giả phát sinh dù chưa công bố." }
+    - { chon: "Chưa, phải đăng ký mới có quyền", vi_sao: "Quyền tác giả phát sinh dù chưa đăng ký." }
+    - { chon: "Chưa, phải có sự cho phép của cơ quan nhà nước", vi_sao: "Không cần cơ quan nhà nước cho phép hay cấp văn bằng." }
+  giai_thich: |
+    Bài thơ đã được sáng tạo và viết vào vở chưa? Rồi, ngày 8/3. Đã thể hiện dưới hình thức vật chất chưa? Rồi (viết trong vở). Công bố hay đăng ký có phải điều kiện không? Không. Vậy em Linh có quyền tác giả ngay (khoản 1 Điều 6).
+
+- id: c5-t-nhom-quyen-khong-thuoc
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c5-ba-nhom-quyen-shtt
+  muc: "5.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 4, khoan: 4, trich: "Quyền sở hữu công nghiệp là quyền của tổ chức, cá nhân đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí mạch tích hợp bán dẫn, nhãn hiệu, tên thương mại, chỉ dẫn địa lý, bí mật kinh doanh do mình sáng tạo ra hoặc sở hữu và quyền chống cạnh tranh không lành mạnh." }
+  de: "Nhóm quyền nào dưới đây KHÔNG thuộc quyền sở hữu công nghiệp?"
+  dap_an: "Quyền đối với giống cây trồng"
+  sai:
+    - { chon: "Quyền đối với sáng chế", vi_sao: "Sáng chế thuộc quyền sở hữu công nghiệp." }
+    - { chon: "Quyền đối với nhãn hiệu", vi_sao: "Nhãn hiệu thuộc quyền sở hữu công nghiệp." }
+    - { chon: "Quyền đối với bí mật kinh doanh", vi_sao: "Bí mật kinh doanh thuộc quyền sở hữu công nghiệp." }
+  giai_thich: |
+    Điều 4 khoản 4 liệt kê sáng chế, kiểu dáng, thiết kế bố trí, nhãn hiệu, tên thương mại, chỉ dẫn địa lý, bí mật kinh doanh và quyền chống cạnh tranh không lành mạnh là quyền sở hữu công nghiệp. Quyền đối với giống cây trồng là nhóm riêng.
+
+- id: c5-t-sang-che-thieu-dk
+  nhom: thi-thu
+  dang: tach-qppl
+  tinh_huong: true
+  the: c5-ba-dieu-kien-sang-che
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 58, khoan: 1, trich: "Sáng chế được bảo hộ dưới hình thức cấp Bằng độc quyền sáng chế nếu đáp ứng các điều kiện sau đây:" }
+    - { van_ban: shtt, dieu: 58, khoan: 2, trich: "Sáng chế được bảo hộ dưới hình thức cấp Bằng độc quyền giải pháp hữu ích nếu không phải là hiểu biết thông thường và đáp ứng các điều kiện sau đây:" }
+  de: "Một giải pháp có tính mới và khả năng áp dụng công nghiệp, người trong nghề dễ dàng nghĩ ra. Phát biểu nào đúng?"
+  dap_an: "Không được cấp Bằng độc quyền sáng chế, nhưng có thể được cấp Bằng độc quyền giải pháp hữu ích nếu không phải hiểu biết thông thường"
+  sai:
+    - { chon: "Được cấp Bằng độc quyền sáng chế vì đã mới và áp dụng được công nghiệp", vi_sao: "Sáng chế còn đòi hỏi trình độ sáng tạo." }
+    - { chon: "Không được cấp bất kỳ loại bằng nào", vi_sao: "Giải pháp hữu ích không đòi hỏi trình độ sáng tạo." }
+    - { chon: "Được cấp Bằng độc quyền kiểu dáng công nghiệp", vi_sao: "Kiểu dáng bảo hộ hình dáng bên ngoài, không phải giải pháp kỹ thuật." }
+  giai_thich: |
+    Giải pháp có đủ ba điều kiện của sáng chế không? Thiếu trình độ sáng tạo vì người trong nghề dễ nghĩ ra. Giải pháp hữu ích có cần điều kiện đó không? Không, chỉ cần mới, áp dụng công nghiệp và không phải hiểu biết thông thường (khoản 1, khoản 2 Điều 58).
+
+- id: c5-t-mat-tinh-moi-trien-lam
+  nhom: thi-thu
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c5-bay-12-thang-sang-che
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 60, khoan: 3, trich: "Sáng chế không bị coi là mất tính mới nếu được người có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người có được thông tin về sáng chế một cách trực tiếp hoặc gián tiếp từ người đó bộc lộ công khai với điều kiện đơn đăng ký sáng chế được nộp tại Việt Nam trong thời hạn mười hai tháng kể từ ngày bộc lộ." }
+  de: "Kỹ sư Bách tự trình diễn công khai sáng chế của mình ngày 10/1/2025. Hạn chót để nộp đơn tại Việt Nam mà sáng chế không bị coi là mất tính mới là ngày nào?"
+  dap_an: "Ngày 10/1/2026 (mười hai tháng kể từ ngày bộc lộ)"
+  sai:
+    - { chon: "Ngày 10/7/2025 (sáu tháng kể từ ngày bộc lộ)", vi_sao: "Sáu tháng là hạn của kiểu dáng công nghiệp." }
+    - { chon: "Ngày 10/1/2027 (hai mươi bốn tháng)", vi_sao: "Luật không có hạn hai mươi bốn tháng." }
+    - { chon: "Không có hạn nào, vì đã bộc lộ là mất tính mới", vi_sao: "Người có quyền đăng ký tự bộc lộ vẫn được hạn mười hai tháng." }
+  giai_thich: |
+    Người bộc lộ là ai? Chính kỹ sư Bách, người có quyền đăng ký. Đối tượng là sáng chế hay kiểu dáng? Sáng chế. Hạn luật cho là bao lâu? Mười hai tháng kể từ ngày bộc lộ, nên đến 10/1/2026 (khoản 3 Điều 60).
+
+- id: c5-t-bao-mat-nghia-vu
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-bay-bi-mat-co-nghia-vu
+  muc: "5.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 60, khoan: 2, trich: "Sáng chế được coi là chưa bị bộc lộ công khai nếu chỉ có một số người có hạn được biết và có nghĩa vụ giữ bí mật về sáng chế đó." }
+  de: "Trước khi nộp đơn, nhà sáng chế trình bày giải pháp cho ba người có hạn trong phòng họp kín, cả ba đều đã ký cam kết giữ bí mật. Giải pháp có bị coi là đã bộc lộ công khai không?"
+  dap_an: "Chưa, vì chỉ một số người có hạn biết và họ có nghĩa vụ giữ bí mật"
+  sai:
+    - { chon: "Rồi, vì đã có người khác biết", vi_sao: "Có người biết nhưng họ có hạn và có nghĩa vụ giữ bí mật." }
+    - { chon: "Rồi, vì phòng họp là nơi tập thể", vi_sao: "Nơi họp kín không làm thay đổi điều kiện bảo mật." }
+    - { chon: "Chưa, vì chưa nộp đơn", vi_sao: "Điều kiện là số người có hạn và nghĩa vụ giữ bí mật, không phải việc chưa nộp đơn." }
+  giai_thich: |
+    Số người biết có hạn không? Có, ba người. Họ có nghĩa vụ giữ bí mật không? Có, đã ký cam kết. Vậy giải pháp được coi là chưa bị bộc lộ công khai (khoản 2 Điều 60).
+
+- id: c5-t-kd-khong-nhin-thay
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-kieu-dang-khong-bao-ho
+  muc: "5.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 64, khoan: 3, trich: "Hình dáng của sản phẩm không nhìn thấy được trong quá trình sử dụng sản phẩm." }
+  de: "Hình dáng của lõi lọc nằm hoàn toàn bên trong máy lọc nước, người dùng không bao giờ nhìn thấy khi sử dụng. Hình dáng này có được bảo hộ làm kiểu dáng công nghiệp không?"
+  dap_an: "Không, vì hình dáng của sản phẩm không nhìn thấy được trong quá trình sử dụng"
+  sai:
+    - { chon: "Có, vì là hình dáng của một bộ phận sản phẩm", vi_sao: "Hình dáng của một phần sản phẩm được bảo hộ nếu nhìn thấy được trong quá trình sử dụng." }
+    - { chon: "Có, nếu lõi lọc có hình dáng độc đáo", vi_sao: "Độc đáo không thay thế điều kiện nhìn thấy được." }
+    - { chon: "Không, vì kiểu dáng chỉ bảo hộ màu sắc", vi_sao: "Kiểu dáng gồm hình khối, đường nét, màu sắc hoặc kết hợp." }
+  giai_thich: |
+    Người dùng có nhìn thấy lõi lọc trong quá trình sử dụng không? Không. Luật có bảo hộ làm kiểu dáng loại hình dáng này không? Không (khoản 3 Điều 64).
+
+- id: c5-t-tap-the-thanh-vien
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-nhan-hieu-tap-the-chung-nhan
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 4, khoan: 18, trich: "Nhãn hiệu chứng nhận là nhãn hiệu mà chủ sở hữu nhãn hiệu cho phép tổ chức, cá nhân khác sử dụng trên hàng hóa, dịch vụ của tổ chức, cá nhân đó để chứng nhận các đặc tính về xuất xứ, nguyên liệu, vật liệu, cách thức sản xuất hàng hóa, cách thức cung cấp dịch vụ, chất lượng, độ chính xác, độ an toàn hoặc các đặc tính khác của hàng hóa, dịch vụ mang nhãn hiệu." }
+  de: "Trung tâm kiểm định Q (không sản xuất hàng hóa) đăng ký một dấu hiệu rồi cho nhiều hãng gạo gắn lên bao bì sau khi gạo của họ đạt tiêu chuẩn chất lượng mà trung tâm đặt ra. Dấu hiệu này là loại nhãn hiệu nào?"
+  dap_an: "Nhãn hiệu chứng nhận"
+  sai:
+    - { chon: "Nhãn hiệu tập thể", vi_sao: "Không có tổ chức thành viên; trung tâm chứng nhận cho bất kỳ hãng nào đạt chuẩn." }
+    - { chon: "Nhãn hiệu nổi tiếng", vi_sao: "Đề bài không nói về mức độ biết đến." }
+    - { chon: "Chỉ dẫn địa lý", vi_sao: "Dấu hiệu chứng nhận chất lượng, không chỉ nguồn gốc địa lý." }
+  giai_thich: |
+    Trung tâm có sản xuất gạo không? Không. Họ cho người khác dùng dấu hiệu để chứng nhận đặc tính gì? Chất lượng. Vậy đó là nhãn hiệu chứng nhận (khoản 18 Điều 4).
+
+- id: c5-t-trung-sau-nop
+  nhom: thi-thu
+  dang: tach-qppl
+  tinh_huong: true
+  the: c5-trung-tuong-tu-nhan-hieu
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 74, khoan: 2, diem: e, trich: "Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với nhãn hiệu của tổ chức, cá nhân khác được bảo hộ cho hàng hóa, dịch vụ trùng hoặc tương tự trên cơ sở đơn đăng ký có ngày nộp đơn hoặc ngày ưu tiên sớm hơn trong trường hợp đơn đăng ký được hưởng quyền ưu tiên, kể cả đơn đăng ký nhãn hiệu được nộp theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên," }
+  de: "Hãng M đăng ký nhãn hiệu \"Vạn Phúc\" cho gạo từ năm 2020. Năm nay hãng N nộp đơn đăng ký nhãn hiệu \"Vạn Phúc\" cũng cho gạo. Đơn của N bị từ chối vì lý do nào?"
+  dap_an: "Dấu hiệu trùng với nhãn hiệu của người khác đã nộp đơn sớm hơn cho hàng hóa trùng, nên không có khả năng phân biệt"
+  sai:
+    - { chon: "Dấu hiệu là tên gọi thông thường của hàng hóa", vi_sao: "\"Vạn Phúc\" không phải tên gọi thông thường của gạo." }
+    - { chon: "Dấu hiệu trùng với Quốc kỳ", vi_sao: "Không liên quan Quốc kỳ." }
+    - { chon: "Dấu hiệu mô tả hình thức pháp lý của chủ thể", vi_sao: "Đề bài không nêu dấu hiệu mô tả hình thức pháp lý." }
+  giai_thich: |
+    Nhãn hiệu của M đã được bảo hộ từ khi nào? Từ 2020, sớm hơn đơn của N. Hàng hóa có trùng không? Có, đều là gạo. Dấu hiệu có trùng không? Có. Vậy dấu hiệu của N không có khả năng phân biệt (điểm e khoản 2 Điều 74).
+
+- id: c5-t-mo-ta-thong-tin
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-nhan-hieu-khong-phan-biet
+  muc: "5.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 74, khoan: 2, diem: c, trich: "Dấu hiệu chỉ thời gian, địa điểm, phương pháp sản xuất, chủng loại, số lượng, chất lượng, tính chất, thành phần, công dụng, giá trị hoặc các đặc tính khác mang tính mô tả hàng hóa, dịch vụ hoặc dấu hiệu làm gia tăng giá trị đáng kể cho hàng hóa, trừ trường hợp dấu hiệu đó đã đạt được khả năng phân biệt thông qua quá trình sử dụng trước ngày nộp đơn;" }
+  de: "Công ty đăng ký nhãn hiệu \"Siêu Rẻ Hôm Nay\" mô tả giá và thời điểm bán cho siêu thị của mình, mới dùng một tuần, người mua chưa nhận ra đó là nhãn hiệu riêng. Khả năng đơn được chấp nhận là gì?"
+  dap_an: "Không được, vì dấu hiệu mô tả đặc tính hàng hóa, chưa đạt khả năng phân biệt qua sử dụng"
+  sai:
+    - { chon: "Được, vì mọi dấu hiệu chữ đều được bảo hộ", vi_sao: "Dấu hiệu mô tả không có khả năng phân biệt." }
+    - { chon: "Được, vì công ty đã dùng nhãn hiệu một tuần", vi_sao: "Một tuần chưa đủ để đạt khả năng phân biệt qua sử dụng." }
+    - { chon: "Không được, vì nhãn hiệu không được chứa chữ số", vi_sao: "Đề bài không có chữ số; lý do là tính mô tả." }
+  giai_thich: |
+    Dấu hiệu "Siêu Rẻ Hôm Nay" mô tả gì? Giá và thời điểm, đặc tính mô tả. Người mua đã nhận ra nó là nhãn hiệu qua sử dụng chưa? Chưa. Vậy không có khả năng phân biệt (điểm c khoản 2 Điều 74).
+
+- id: c5-t-bi-mat-ky-nang
+  nhom: thi-thu
+  dang: tach-qppl
+  tinh_huong: true
+  the: c5-bi-mat-kinh-doanh
+  muc: "5.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 84, trich: "Bí mật kinh doanh được bảo hộ nếu đáp ứng các điều kiện sau đây:" }
+  de: "Công thức nước chấm của quán Hương Quê chưa từng bị bộc lộ, giúp quán bán chạy hơn quán khác, và chủ quán chỉ cho hai bếp trưởng biết, có ký cam kết. Công thức này có được bảo hộ là bí mật kinh doanh không?"
+  dap_an: "Có, vì đủ các điều kiện: không phải hiểu biết thông thường, tạo lợi thế, được bảo mật"
+  sai:
+    - { chon: "Không, vì chưa đăng ký tại cơ quan nhà nước", vi_sao: "Bí mật kinh doanh không cần đăng ký." }
+    - { chon: "Không, vì chỉ sáng chế mới được bảo hộ công thức", vi_sao: "Công thức có thể là bí mật kinh doanh." }
+    - { chon: "Không, vì có hai người biết", vi_sao: "Số người biết có hạn và có nghĩa vụ bảo mật không làm mất bảo hộ." }
+  giai_thich: |
+    Công thức có tạo lợi thế kinh doanh không? Có. Có bị bộc lộ không? Chưa. Có biện pháp bảo mật không? Có, chỉ hai bếp trưởng biết và có cam kết. Vậy công thức đủ điều kiện (Điều 84).
+
+- id: c5-t-chuyen-nhuong-cdl
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-han-che-chuyen-nhuong
+  muc: "5.7"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 139, khoan: 2, trich: "Quyền đối với chỉ dẫn địa lý không được chuyển nhượng." }
+  de: "Hợp tác xã trà Suối Bạc muốn bán toàn bộ quyền đối với chỉ dẫn địa lý \"Trà Suối Bạc\" cho một công ty. Việc này có được không?"
+  dap_an: "Không, vì quyền đối với chỉ dẫn địa lý không được chuyển nhượng"
+  sai:
+    - { chon: "Được nếu hợp đồng chuyển nhượng được đăng ký", vi_sao: "Đăng ký không làm chỉ dẫn địa lý chuyển nhượng được." }
+    - { chon: "Được nếu công ty cũng sản xuất trà trong vùng", vi_sao: "Điều kiện sản xuất trong vùng không thay đổi quy định cấm chuyển nhượng." }
+    - { chon: "Được vì hợp tác xã là chủ sở hữu", vi_sao: "Chủ sở hữu chỉ dẫn địa lý của Việt Nam là Nhà nước." }
+  giai_thich: |
+    Hợp tác xã là chủ sở hữu hay chỉ được trao quyền sử dụng? Chỉ được trao quyền, chủ sở hữu là Nhà nước. Luật có cho chuyển nhượng quyền đối với chỉ dẫn địa lý không? Không (khoản 2 Điều 139).
+
+- id: c5-t-het-han-nhan-hieu-n
+  nhom: thi-thu
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c5-thoi-han-nhan-hieu
+  muc: "5.6"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 93, khoan: 6, trich: "Giấy chứng nhận đăng ký nhãn hiệu có hiệu lực từ ngày cấp đến hết mười năm kể từ ngày nộp đơn, có thể gia hạn nhiều lần liên tiếp, mỗi lần mười năm." }
+  tinh: tinh/nhan-hieu-gia-han.py
+  de: "Công ty Hòa Bình nộp đơn đăng ký nhãn hiệu năm {{n}}, được cấp giấy chứng nhận và gia hạn đủ {{k}} lần liên tiếp. Giấy chứng nhận có hiệu lực tối đa đến hết năm nào?"
+  dap_an: "Năm {{dung}}"
+  sai:
+    - { chon: "Năm {{s1}}", vi_sao: "Năm {{s1}} thiếu mười năm của thời hạn đầu." }
+    - { chon: "Năm {{s2}}", vi_sao: "Năm {{s2}} thừa mười năm so với số lần gia hạn." }
+    - { chon: "Năm {{s3}}", vi_sao: "Năm {{s3}} thiếu năm năm, nhầm với mốc năm năm của kiểu dáng công nghiệp." }
+  giai_thich: |
+    Thời hạn đầu của nhãn hiệu là mấy năm kể từ ngày nộp đơn? Mười năm. Mỗi lần gia hạn thêm mấy năm? Mười năm. Với {{k}} lần gia hạn, tổng thời hạn là 10 + {{k}} × 10 năm, nên đến hết năm {{dung}} (khoản 6 Điều 93).
+  bien_the:
+    - { n: 2024, k: 1, dung: "2044", s1: "2034", s2: "2054", s3: "2039" }
+    - { n: 2024, k: 2, dung: "2054", s1: "2044", s2: "2064", s3: "2049" }
+    - { n: 2030, k: 3, dung: "2070", s1: "2060", s2: "2080", s3: "2065" }
+
+- id: c5-t-sang-che-bat-buoc-4-3
+  nhom: thi-thu
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c5-bat-buoc-chuyen-giao
+  muc: "5.7"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 145, khoan: 1, diem: b, trich: "Người nắm độc quyền sử dụng sáng chế không thực hiện nghĩa vụ sử dụng sáng chế quy định tại khoản 1 Điều 136 và khoản 5 Điều 142 của Luật này sau khi kết thúc bốn năm kể từ ngày nộp đơn đăng ký sáng chế và kết thúc ba năm kể từ ngày cấp Bằng độc quyền sáng chế;" }
+  de: "Sáng chế của công ty Á Châu nộp đơn ngày 1/3/2020 và được cấp bằng ngày 1/3/2023. Công ty không sử dụng sáng chế để đáp ứng nhu cầu xã hội. Sớm nhất đến ngày nào thì có căn cứ bắt buộc chuyển giao quyền sử dụng vì lý do không sử dụng (cả hai mốc đều phải kết thúc)?"
+  dap_an: "Ngày 1/3/2026, khi kết thúc ba năm kể từ ngày cấp (mốc bốn năm từ ngày nộp đơn đã qua từ 1/3/2024)"
+  sai:
+    - { chon: "Ngày 1/3/2024, khi kết thúc bốn năm kể từ ngày nộp đơn", vi_sao: "Mốc ba năm từ ngày cấp chưa kết thúc." }
+    - { chon: "Ngày 1/3/2025, khi kết thúc hai năm kể từ ngày cấp", vi_sao: "Luật yêu cầu ba năm kể từ ngày cấp." }
+    - { chon: "Ngày 1/3/2027, khi kết thúc bốn năm kể từ ngày cấp", vi_sao: "Mốc bốn năm tính từ ngày nộp đơn, không phải từ ngày cấp." }
+  giai_thich: |
+    Mốc bốn năm kể từ ngày nộp đơn (1/3/2020) kết thúc khi nào? 1/3/2024. Mốc ba năm kể từ ngày cấp (1/3/2023) kết thúc khi nào? 1/3/2026. Cả hai mốc đều phải kết thúc, nên sớm nhất là 1/3/2026 (điểm b khoản 1 Điều 145).
+
+- id: c5-t-hop-dong-su-dung-nhan-hieu
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-bay-hop-dong-su-dung-hieu-luc
+  muc: "5.7"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 148, khoan: 3, trich: "Hợp đồng sử dụng đối tượng sở hữu công nghiệp tại khoản 2 Điều này, trừ hợp đồng sử dụng nhãn hiệu, phải đăng ký tại cơ quan nhà nước có thẩm quyền mới có giá trị pháp lý đối với bên thứ ba." }
+  de: "Hợp đồng sử dụng nhãn hiệu giữa chủ nhãn hiệu và bên được chuyển quyền chưa đăng ký tại cơ quan nhà nước. Phát biểu nào đúng về giá trị pháp lý của hợp đồng đối với bên thứ ba?"
+  dap_an: "Hợp đồng sử dụng nhãn hiệu là trường hợp ngoại lệ: không bắt buộc đăng ký để có giá trị đối với bên thứ ba"
+  sai:
+    - { chon: "Hợp đồng chỉ có giá trị đối với bên thứ ba khi đã đăng ký, giống mọi hợp đồng sử dụng khác", vi_sao: "Hợp đồng sử dụng nhãn hiệu được loại trừ khỏi yêu cầu đăng ký." }
+    - { chon: "Hợp đồng không có giá trị gì vì chưa đăng ký", vi_sao: "Hợp đồng sử dụng có hiệu lực theo thỏa thuận." }
+    - { chon: "Hợp đồng chỉ có hiệu lực nếu được Tòa án công nhận", vi_sao: "Luật không yêu cầu Tòa án công nhận." }
+  giai_thich: |
+    Hợp đồng sử dụng đối tượng sở hữu công nghiệp nói chung phải đăng ký để có giá trị với bên thứ ba không? Có. Hợp đồng sử dụng nhãn hiệu có bị loại trừ không? Có, đó là ngoại lệ (khoản 3 Điều 148).
+
+- id: c5-t-xam-pham-tuong-tu
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-xam-pham-nhan-hieu
+  muc: "5.8"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 129, khoan: 1, diem: c, trich: "Sử dụng dấu hiệu tương tự với nhãn hiệu được bảo hộ cho hàng hóa, dịch vụ trùng, tương tự hoặc liên quan tới hàng hóa, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hóa, dịch vụ;" }
+  de: "Hãng nước giải khát X có nhãn hiệu \"Mát Lành\" được bảo hộ. Hãng Y bán nước ép gắn nhãn \"Mat Lanh\" dễ gây nhầm lẫn về nguồn gốc hàng hóa. Điều kiện nào đủ để coi hành vi của Y là xâm phạm?"
+  dap_an: "Dấu hiệu tương tự nhãn hiệu được bảo hộ, dùng cho hàng hóa tương tự, và việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc"
+  sai:
+    - { chon: "Chỉ cần dấu hiệu tương tự, không cần xét hàng hóa hay nhầm lẫn", vi_sao: "Với dấu hiệu tương tự, luật đòi hỏi khả năng gây nhầm lẫn." }
+    - { chon: "Phải chứng minh Y có dụng ý xấu", vi_sao: "Luật không đòi hỏi dụng ý xấu để xác định xâm phạm nhãn hiệu." }
+    - { chon: "Phải chứng minh nhãn hiệu của X là nhãn hiệu nổi tiếng", vi_sao: "Nhãn hiệu thường vẫn được bảo hộ theo điểm c khoản 1 Điều 129." }
+  giai_thich: |
+    Dấu hiệu của Y trùng hay tương tự? Tương tự. Hàng hóa có tương tự hoặc liên quan không? Có, đều là đồ uống. Luật còn đòi điều kiện gì khi dấu hiệu chỉ tương tự? Khả năng gây nhầm lẫn về nguồn gốc (điểm c khoản 1 Điều 129).
+
+- id: c5-t-boi-thuong-van-dung
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-boi-thuong-thiet-hai
+  muc: "5.8"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 205, khoan: 1, diem: d, trich: "Trong trường hợp không thể xác định được mức bồi thường thiệt hại về vật chất theo các căn cứ quy định tại các điểm a, b và c khoản này thì mức bồi thường thiệt hại về vật chất do Tòa án quyết định, tùy thuộc vào mức độ thiệt hại, nhưng không quá một tỷ đồng." }
+    - { van_ban: shtt, dieu: 205, khoan: 2, trich: "Trong trường hợp nguyên đơn chứng minh được hành vi xâm phạm quyền sở hữu trí tuệ đã gây thiệt hại về tinh thần cho mình thì có quyền yêu cầu Tòa án quyết định mức bồi thường trong giới hạn từ mười lần đến một trăm lần mức lương cơ sở do Nhà nước quy định, tùy thuộc vào mức độ thiệt hại." }
+  de: "Tòa án xử vụ xâm phạm quyền sở hữu trí tuệ. Nguyên đơn không chứng minh được số thiệt hại vật chất theo các căn cứ a, b, c và còn có thiệt hại về tinh thần. Phát biểu nào đúng?"
+  dap_an: "Thiệt hại vật chất do Tòa án quyết định, không quá một tỷ đồng; thiệt hại tinh thần từ mười đến một trăm lần mức lương cơ sở"
+  sai:
+    - { chon: "Thiệt hại vật chất không quá một trăm lần lương cơ sở; thiệt hại tinh thần không quá một tỷ đồng", vi_sao: "Hai mốc bị đảo chỗ." }
+    - { chon: "Cả hai loại thiệt hại đều không được bồi thường vì không chứng minh được", vi_sao: "Khi không xác định được, Tòa vẫn quyết định theo trần một tỷ đồng." }
+    - { chon: "Chỉ được bồi thường thiệt hại tinh thần, tối đa một tỷ đồng", vi_sao: "Thiệt hại vật chất vẫn được xem xét và trần một tỷ đồng áp dụng cho thiệt hại vật chất." }
+  giai_thich: |
+    Thiệt hại vật chất không xác định được theo a, b, c thì ai quyết định, tối đa bao nhiêu? Tòa án, không quá một tỷ đồng (điểm d khoản 1). Thiệt hại tinh thần thì trong giới hạn nào? Từ mười đến một trăm lần mức lương cơ sở (khoản 2 Điều 205).
+
+- id: c5-t-chuyen-nhuong-va-su-dung
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-chuyen-nhuong-va-chuyen-quyen-su-dung
+  muc: "5.7"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 138, khoan: 1, trich: "Chuyển nhượng quyền sở hữu công nghiệp là việc chủ sở hữu quyền sở hữu công nghiệp chuyển giao quyền sở hữu của mình cho tổ chức, cá nhân khác." }
+    - { van_ban: shtt, dieu: 141, khoan: 1, trich: "Chuyển quyền sử dụng đối tượng sở hữu công nghiệp là việc chủ sở hữu đối tượng sở hữu công nghiệp cho phép tổ chức, cá nhân khác sử dụng đối tượng sở hữu công nghiệp thuộc phạm vi quyền sử dụng của mình." }
+  de: "Doanh nghiệp P ký hợp đồng cho doanh nghiệp R dùng sáng chế của P trong ba năm, hết ba năm R phải ngừng dùng. P vẫn đứng tên chủ bằng. Hợp đồng này là gì?"
+  dap_an: "Hợp đồng chuyển quyền sử dụng, vì P vẫn là chủ sở hữu và chỉ cho phép R sử dụng"
+  sai:
+    - { chon: "Hợp đồng chuyển nhượng quyền sở hữu", vi_sao: "Chuyển nhượng làm bên nhận trở thành chủ sở hữu, còn P vẫn là chủ bằng." }
+    - { chon: "Hợp đồng đào tạo nghề", vi_sao: "Không liên quan đào tạo nghề." }
+    - { chon: "Hợp đồng bắt buộc chuyển giao theo quyết định cơ quan nhà nước", vi_sao: "Hợp đồng là sự thỏa thuận giữa hai bên, không phải quyết định bắt buộc." }
+  giai_thich: |
+    P có chuyển quyền sở hữu cho R không? Không, P vẫn đứng tên chủ bằng. P cho phép R làm gì? Sử dụng trong ba năm. Đó là chuyển quyền sử dụng (khoản 1 Điều 141), không phải chuyển nhượng (khoản 1 Điều 138).
+
+- id: c5-t-tac-gia-khac-chu
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c5-tac-gia-khac-chu-so-huu
+  muc: "5.7"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: shtt, dieu: 122, khoan: 1, trich: "Tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là người trực tiếp sáng tạo ra đối tượng sở hữu công nghiệp; trong trường hợp có hai người trở lên cùng nhau trực tiếp sáng tạo ra đối tượng sở hữu công nghiệp thì họ là đồng tác giả." }
+    - { van_ban: shtt, dieu: 121, khoan: 1, trich: "Chủ sở hữu sáng chế, thiết kế bố trí là tổ chức, cá nhân được cơ quan có thẩm quyền cấp văn bằng bảo hộ các đối tượng sở hữu công nghiệp tương ứng." }
+  de: "Kỹ sư Tâm và kỹ sư Vy cùng trực tiếp sáng tạo ra một sáng chế trong giờ làm việc theo công việc được công ty giao. Công ty được cấp Bằng độc quyền sáng chế. Ai là tác giả, ai là chủ sở hữu?"
+  dap_an: "Tâm và Vy là đồng tác giả, công ty là chủ sở hữu"
+  sai:
+    - { chon: "Công ty là tác giả và chủ sở hữu", vi_sao: "Tác giả là người trực tiếp sáng tạo ra đối tượng, công ty không trực tiếp sáng tạo." }
+    - { chon: "Tâm và Vy là chủ sở hữu, công ty là tác giả", vi_sao: "Hai vai trò bị đảo ngược." }
+    - { chon: "Chỉ Tâm là tác giả vì nộp đơn trước", vi_sao: "Hai người cùng trực tiếp sáng tạo thì đều là đồng tác giả." }
+  giai_thich: |
+    Ai trực tiếp sáng tạo ra sáng chế? Tâm và Vy, hai người cùng sáng tạo nên là đồng tác giả (khoản 1 Điều 122). Ai được cấp văn bằng bảo hộ? Công ty, nên công ty là chủ sở hữu (khoản 1 Điều 121).
