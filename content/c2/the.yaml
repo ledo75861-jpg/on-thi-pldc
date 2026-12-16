@@ -472,7 +472,7 @@
         **Tù có thời hạn** là buộc người bị kết án chấp hành hình phạt tại cơ sở giam giữ trong một thời hạn nhất định. Với **một tội**, mức tối thiểu là **3 tháng**, tối đa **20 năm**. Khi xử **nhiều tội cùng lúc** và cộng lại thì hình phạt chung không quá **30 năm**. Hai con số khác nhau vì một tội chỉ phản ánh một hành vi, còn nhiều tội thì được cộng thêm nhưng vẫn phải có trần để không thành án vô tận.
 
         Thời gian tạm giữ, tạm giam được trừ vào án tù, 1 ngày tạm giam bằng 1 ngày tù. Anh Kiên bị tạm giam 4 tháng trước khi xét xử, rồi bị tuyên 2 năm tù: số án còn phải chấp hành là 2 năm trừ 4 tháng, tức **1 năm 8 tháng**.
-    - luat: { van_ban: blhs, dieu: 38, khoan: 1, trich: "Tù có thời hạn đối với người phạm một tội có mức tối thiểu là 03 tháng và mức tối đa là 20 năm." }
+    - luat: { van_ban: blhs, dieu: 38, trich: "Tù có thời hạn đối với người phạm một tội có mức tối thiểu là 03 tháng và mức tối đa là 20 năm." }
 
 - id: c2-khong-phat-tu-lan-dau-vo-y
   muc: "2.2"
@@ -624,3 +624,219 @@
         Bà Huệ bị 3 năm tù, đã chấp hành xong: sau 2 năm không phạm tội mới thì đương nhiên được xóa án tích. Đổi một chi tiết: ông Tuyền bị 8 năm tù thì phải đợi 3 năm.
     - luat: { van_ban: blhs, dieu: 70, khoan: 2, diem: b, trich: "02 năm trong trường hợp bị phạt tù đến 05 năm" }
     - luat: { van_ban: blhs, dieu: 70, khoan: 2, diem: c, trich: "03 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm" }
+
+# --- 2.3 Phòng, chống tham nhũng ---
+- id: c2-pctn-nguoi-co-chuc-vu-quyen-han
+  muc: "2.3"
+  tieu_de: Người có chức vụ, quyền hạn
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai bị coi là "người có chức vụ, quyền hạn" để có thể phạm tội tham nhũng?
+
+        **Người có chức vụ, quyền hạn** là người được giao nhiệm vụ, công vụ nhất định và có quyền hạn nhất định khi thực hiện, **dù được bổ nhiệm, bầu cử, tuyển dụng hay ký hợp đồng, dù hưởng lương hay không**. Gồm cán bộ, công chức, viên chức; sĩ quan, quân nhân chuyên nghiệp trong Quân đội, Công an; người đại diện phần vốn nhà nước tại doanh nghiệp; người giữ chức danh quản lý trong doanh nghiệp, tổ chức; và người khác được giao công vụ và có quyền hạn. Điểm cốt lõi là **được giao công vụ và có quyền hạn**, không phải loại hợp đồng hay lương.
+
+        Anh Lâm là kế toán trưởng của một công ty nhà nước (giữ chức danh quản lý): là người có chức vụ, quyền hạn. Đổi một chi tiết: chị Mơ chỉ bán nước ở căng-tin của cùng công ty, không được giao công vụ và không có quyền hạn gì: **không** thuộc nhóm này.
+    - luat: { van_ban: pctn, dieu: 3, khoan: 2, trich: "Người có chức vụ, quyền hạn là người do bổ nhiệm, do bầu cử, do tuyển dụng, do hợp đồng hoặc do một hình thức khác, có hưởng lương hoặc không hưởng lương, được giao thực hiện nhiệm vụ, công vụ nhất định và có quyền hạn nhất định trong khi thực hiện nhiệm vụ, công vụ đó" }
+
+- id: c2-pctn-qua-tang
+  muc: "2.3"
+  tieu_de: Tặng quà và nhận quà tặng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Cán bộ nhận quà Tết từ doanh nghiệp có vi phạm không?
+
+        Luật cấm người có chức vụ, quyền hạn nhận quà tặng **trực tiếp hoặc gián tiếp, dưới mọi hình thức**, của cơ quan, tổ chức, cá nhân **có liên quan đến công việc do mình giải quyết hoặc thuộc phạm vi mình quản lý**. Lý do: quà từ người đang cần mình giải quyết việc dễ biến thành lợi ích đổi lại. Luật cũng cấm dùng tài chính công, tài sản công làm quà tặng, trừ từ thiện, đối ngoại và trường hợp cần thiết khác.
+
+        Ông Lộc phụ trách cấp phép xây dựng. Doanh nghiệp A đang chờ ông cấp phép và biếu hộp trà 3 triệu đồng: ông **không được nhận**, vì liên quan đến công việc ông giải quyết.
+        - Đổi một chi tiết: bạn học cũ của ông Lộc, không có việc gì nằm trong phạm vi ông quản lý, tặng quà nhân dịp sinh nhật. Quà này **không thuộc phạm vi cấm** của Điều 22 vì không liên quan đến công việc của ông.
+    - luat: { van_ban: pctn, dieu: 22, khoan: 2, trich: "Cơ quan, tổ chức, đơn vị, người có chức vụ, quyền hạn không được trực tiếp hoặc gián tiếp nhận quà tặng dưới mọi hình thức của cơ quan, tổ chức, đơn vị, cá nhân có liên quan đến công việc do mình giải quyết hoặc thuộc phạm vi quản lý của mình." }
+
+- id: c2-pctn-xung-dot-loi-ich
+  muc: "2.3"
+  tieu_de: Xung đột lợi ích
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bà chủ tịch hội đồng chấm thầu mà công ty dự thầu là của em ruột bà, có được tham gia chấm không?
+
+        **Xung đột lợi ích** là tình huống lợi ích của người có chức vụ, quyền hạn **hoặc người thân thích** của họ tác động hoặc sẽ tác động **không đúng** đến việc thực hiện nhiệm vụ, công vụ. Người được giao nhiệm vụ mà **biết hoặc buộc phải biết** có xung đột lợi ích thì phải **báo cáo người có thẩm quyền** để xem xét, xử lý. Người quản lý trực tiếp có thể giám sát, đình chỉ hoặc tạm chuyển người đó sang vị trí khác.
+
+        Chị Ngân là chủ tịch hội đồng chấm thầu. Công ty dự thầu thuộc về em ruột chị: lợi ích của người thân có thể tác động đến việc chấm, là xung đột lợi ích, chị phải báo cáo. Đổi một chi tiết: công ty dự thầu thuộc người chị hoàn toàn không quen biết, không có lợi ích gì với chị: không có xung đột lợi ích.
+    - luat: { van_ban: pctn, dieu: 3, khoan: 8, trich: "Xung đột lợi ích là tình huống mà trong đó lợi ích của người có chức vụ, quyền hạn hoặc người thân thích của họ tác động hoặc sẽ tác động không đúng đến việc thực hiện nhiệm vụ, công vụ." }
+    - luat: { van_ban: pctn, dieu: 23, khoan: 1, trich: "Người được giao thực hiện nhiệm vụ, công vụ nếu biết hoặc buộc phải biết nhiệm vụ, công vụ được giao có xung đột lợi ích thì phải báo cáo người có thẩm quyền để xem xét, xử lý." }
+
+- id: c2-pctn-chuyen-doi-vi-tri
+  muc: "2.3"
+  tieu_de: Định kỳ chuyển đổi vị trí công tác
+  loai: khai-niem
+  khoi:
+    - md: |
+        Thủ quỹ của một cơ quan có thể giữ vị trí đó mãi được không?
+
+        Người có chức vụ, quyền hạn ở vị trí dễ phát sinh tham nhũng phải **định kỳ chuyển đổi vị trí công tác**. Đó là các vị trí liên quan tổ chức cán bộ, quản lý tài chính công, tài sản công, đầu tư công, hoặc trực tiếp tiếp xúc và giải quyết công việc của người khác. Thời hạn định kỳ là **từ đủ 2 năm đến 5 năm**, tùy đặc thù từng ngành. Chuyển đổi để một người không ngồi quá lâu một chỗ, tránh hình thành quan hệ lợi ích riêng; chặn dưới 2 năm để người đó đủ thời gian làm quen công việc.
+
+        Anh Đạt quản lý tài chính công của một cơ quan, giữ vị trí đó 6 năm không chuyển: vi phạm mức tối đa 5 năm. Đổi một chi tiết: chị Giang là chuyên viên nghiên cứu chính sách, không thuộc các vị trí kể trên, nên không thuộc diện bắt buộc định kỳ chuyển đổi.
+    - luat: { van_ban: pctn, dieu: 25, khoan: 2, trich: "Thời hạn định kỳ chuyển đổi vị trí công tác là từ đủ 02 năm đến 05 năm theo đặc thù của từng ngành, lĩnh vực." }
+    - luat: { van_ban: pctn, dieu: 25, khoan: 1, trich: "Người có chức vụ, quyền hạn làm việc tại một số vị trí liên quan đến công tác tổ chức cán bộ, quản lý tài chính công, tài sản công, đầu tư công, trực tiếp tiếp xúc và giải quyết công việc của cơ quan, tổ chức, đơn vị, cá nhân khác phải được chuyển đổi vị trí công tác." }
+
+- id: c2-pctn-ai-phai-ke-khai
+  muc: "2.3"
+  tieu_de: Ai phải kê khai tài sản, thu nhập
+  loai: khai-niem
+  khoi:
+    - md: |
+        Viên chức bệnh viện công có phải kê khai tài sản, thu nhập không?
+
+        **Kê khai tài sản, thu nhập** là nghĩa vụ khai trung thực tài sản và thu nhập để dễ phát hiện tài sản không rõ nguồn gốc. Luật liệt kê người phải kê khai, gồm: cán bộ, công chức; sĩ quan Công an nhân dân, sĩ quan Quân đội nhân dân, quân nhân chuyên nghiệp; **người giữ chức vụ từ Phó Trưởng phòng và tương đương trở lên** ở đơn vị sự nghiệp công lập, người giữ chức vụ trong doanh nghiệp nhà nước, người đại diện phần vốn nhà nước; và người ứng cử đại biểu Quốc hội, Hội đồng nhân dân.
+
+        Chị Phương là **Phó Trưởng phòng** ở bệnh viện công: thuộc diện kê khai. Đổi một chi tiết: anh Quý là nhân viên kỹ thuật cùng bệnh viện, không giữ chức vụ quản lý: không thuộc diện kê khai (viên chức thường không phải kê khai).
+    - luat: { van_ban: pctn, dieu: 34, khoan: 3, trich: "Người giữ chức vụ từ Phó Trưởng phòng và tương đương trở lên công tác tại đơn vị sự nghiệp công lập, người giữ chức vụ trong doanh nghiệp nhà nước, người được cử làm đại diện phần vốn nhà nước tại doanh nghiệp theo quy định của Chính phủ." }
+    - luat: { van_ban: pctn, dieu: 34, khoan: 1, trich: "Cán bộ, công chức." }
+
+- id: c2-pctn-ke-khai-vo-con
+  muc: "2.3"
+  tieu_de: Kê khai gồm cả vợ hoặc chồng và con chưa thành niên
+  loai: bay
+  khoi:
+    - md: |
+        Chị Phương phải kê khai tài sản. Chỉ tài sản đứng tên chị thôi sao?
+    - bay: Phải kê khai cả của vợ hoặc chồng, con chưa thành niên
+      md: >-
+        Người kê khai phải khai tài sản, thu nhập và biến động của **mình, vợ hoặc chồng, con chưa thành niên**. Con **đã thành niên** thì không nằm trong bản kê khai của cha mẹ. Lý do: tài sản có thể được đứng tên người thân gần gũi, nên luật tính cả họ, nhưng con đã thành niên có tài sản riêng độc lập.
+    - luat: { van_ban: pctn, dieu: 33, khoan: 1, trich: "Người có nghĩa vụ kê khai phải kê khai tài sản, thu nhập và biến động về tài sản, thu nhập của mình, của vợ hoặc chồng, con chưa thành niên theo quy định của Luật này." }
+
+- id: c2-pctn-thoi-diem-ke-khai
+  muc: "2.3"
+  tieu_de: Kê khai lần đầu và kê khai bổ sung
+  loai: khai-niem
+  khoi:
+    - md: |
+        Mới nhận chức thì bao lâu phải kê khai, và có tài sản tăng thì khai lúc nào?
+
+        Hai thời điểm cần nhớ:
+        - **Kê khai lần đầu** với người lần đầu giữ vị trí phải kê khai: hoàn thành **chậm nhất 10 ngày** kể từ ngày được tiếp nhận, tuyển dụng, bố trí. Mốc ngắn vì phải ghi nhận tình trạng tài sản ngay từ đầu, làm gốc so sánh về sau.
+        - **Kê khai bổ sung** khi trong năm có **biến động tài sản, thu nhập giá trị từ 1.000.000.000 đồng trở lên**: hoàn thành trước ngày 31 tháng 12 của năm đó. Dưới mức này thì không phải bổ sung (biến động nhỏ sẽ do kê khai hằng năm, nếu thuộc diện đó, bao quát).
+
+        Anh Bình nhận việc ngày 5/3: hạn kê khai lần đầu là ngày 15/3. Chị Dung có biến động 1,2 tỷ đồng trong năm: phải kê khai bổ sung trước 31/12. Đổi một chi tiết: nếu biến động chỉ 800 triệu đồng thì không thuộc trường hợp kê khai bổ sung.
+    - luat: { van_ban: pctn, dieu: 36, khoan: 1, diem: b, trich: "Người lần đầu giữ vị trí công tác quy định tại các khoản 1, 2 và 3 Điều 34 của Luật này. Việc kê khai phải hoàn thành chậm nhất là 10 ngày kể từ ngày được tiếp nhận, tuyển dụng, bố trí vào vị trí công tác." }
+    - luat: { van_ban: pctn, dieu: 36, khoan: 2, trich: "Kê khai bổ sung được thực hiện khi người có nghĩa vụ kê khai có biến động về tài sản, thu nhập trong năm có giá trị từ 1.000.000.000 đồng trở lên." }
+
+# --- 2.4 Tố tụng hình sự (mức cơ bản) ---
+- id: c2-tthh-cac-giai-doan
+  muc: "2.4"
+  tieu_de: Các giai đoạn của vụ án hình sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Từ lúc có người tố giác đến lúc bản án có hiệu lực, vụ án hình sự đi qua những bước nào và ai làm bước nào?
+
+        **Tố tụng hình sự** là hoạt động giải quyết vụ án hình sự theo thủ tục luật quy định, qua các bước **khởi tố, điều tra, truy tố, xét xử, thi hành án**. **Cơ quan điều tra** khởi tố và điều tra (tìm chứng cứ, xác định người phạm tội). **Viện kiểm sát** thực hành quyền công tố: quyết định truy tố đưa người ra Tòa, và kiểm sát việc tuân theo pháp luật. **Tòa án** xét xử, quyết định có tội hay không và hình phạt. Ba cơ quan này là **cơ quan tiến hành tố tụng**.
+
+        Công an nhận tố giác anh Hiếu lừa đảo, ra quyết định khởi tố vụ án rồi khởi tố bị can đối với anh, điều tra xong thì kết luận điều tra chuyển Viện kiểm sát. Viện kiểm sát quyết định truy tố. Tòa án quyết định đưa vụ án ra xét xử, tuyên án; bản án có hiệu lực thì được thi hành.
+
+        Hình 2.3 vẽ cùng câu chuyện nhưng nhìn theo **tên gọi của anh Hiếu** ở từng giai đoạn: bị can từ khi bị khởi tố bị can, bị cáo từ khi Tòa án quyết định đưa ra xét xử.
+    - hinh: hinh/bi-can-bi-cao.svg
+      chu_thich: Hình 2.3. Ba cơ quan và tên gọi của người bị buộc tội trong câu chuyện anh Hiếu.
+    - luat: { van_ban: bltths, dieu: 34, khoan: 1, trich: "Cơ quan tiến hành tố tụng gồm:" }
+    - luat: { van_ban: bltths, dieu: 20, trich: "Viện kiểm sát thực hành quyền công tố và kiểm sát việc tuân theo pháp luật trong tố tụng hình sự, quyết định việc buộc tội" }
+
+- id: c2-tthh-bi-can-bi-cao
+  muc: "2.4"
+  tieu_de: Người bị buộc tội, bị can và bị cáo
+  loai: khai-niem
+  khoi:
+    - md: |
+        Cùng một người, lúc nào gọi là bị can, lúc nào là bị cáo?
+
+        **Người bị buộc tội** gồm người bị bắt, người bị tạm giữ, **bị can** và **bị cáo**. Tên gọi đổi theo giai đoạn: **bị can** là người hoặc pháp nhân **bị khởi tố về hình sự**; **bị cáo** là người hoặc pháp nhân **đã bị Tòa án quyết định đưa ra xét xử**. Quan trọng là mốc đổi tên: không phải lúc Viện kiểm sát truy tố, mà là lúc **Tòa án** ra quyết định đưa ra xét xử.
+
+        Chị Oanh bị Cơ quan điều tra khởi tố bị can, rồi Viện kiểm sát truy tố: chị vẫn là **bị can**. Khi Tòa án quyết định đưa vụ án ra xét xử, chị trở thành **bị cáo**. Nhớ Hình 2.3 ở thẻ trước.
+    - luat: { van_ban: bltths, dieu: 60, khoan: 1, trich: "Bị can là người hoặc pháp nhân bị khởi tố về hình sự." }
+    - luat: { van_ban: bltths, dieu: 61, khoan: 1, trich: "Bị cáo là người hoặc pháp nhân đã bị Tòa án quyết định đưa ra xét xử." }
+    - luat: { van_ban: bltths, dieu: 4, khoan: 1, diem: đ, trich: "Người bị buộc tội gồm người bị bắt, người bị tạm giữ, bị can, bị cáo." }
+
+- id: c2-tthh-nguoi-tien-hanh-tham-gia
+  muc: "2.4"
+  tieu_de: Người tiến hành tố tụng và người tham gia tố tụng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Người làm chứng và Thẩm phán, ai là người "tiến hành tố tụng"?
+
+        **Người tiến hành tố tụng** là người thuộc các cơ quan điều tra, Viện kiểm sát, Tòa án trực tiếp thực hiện công việc tố tụng: Thủ trưởng, Phó Thủ trưởng Cơ quan điều tra, Điều tra viên; Viện trưởng, Phó Viện trưởng, Kiểm sát viên; Chánh án, Phó Chánh án, Thẩm phán, Hội thẩm, Thư ký Tòa án. **Người tham gia tố tụng** là cá nhân, cơ quan, tổ chức tham gia hoạt động tố tụng theo luật, ví dụ bị can, bị cáo, bị hại, người làm chứng, người bào chữa.
+
+        Trong vụ án của anh Hiếu: Điều tra viên, Kiểm sát viên và Thẩm phán là người tiến hành tố tụng. Chị Hạnh bị anh Hiếu lừa tiền (bị hại) và anh Sỹ chứng kiến cuộc giao tiền (người làm chứng) là người tham gia tố tụng: họ tham gia để giúp làm rõ vụ án, không có quyền quyết định.
+    - luat: { van_ban: bltths, dieu: 4, khoan: 1, diem: c, trich: "Người tham gia tố tụng là cá nhân, cơ quan, tổ chức tham gia hoạt động tố tụng theo quy định của Bộ luật này." }
+    - luat: { van_ban: bltths, dieu: 34, khoan: 2, diem: c, trich: "Chánh án, Phó Chánh án Tòa án, Thẩm phán, Hội thẩm, Thư ký Tòa án, Thẩm tra viên." }
+
+- id: c2-tthh-suy-doan-vo-toi
+  muc: "2.4"
+  tieu_de: Suy đoán vô tội
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một người bị truy tố ra Tòa nhưng chứng cứ chưa đủ, Tòa phải làm gì?
+
+        **Suy đoán vô tội** là nguyên tắc: người bị buộc tội được coi là **không có tội** cho đến khi được chứng minh theo đúng thủ tục và có **bản án kết tội đã có hiệu lực pháp luật**. Nếu **không đủ và không thể làm sáng tỏ** căn cứ để buộc tội, kết tội thì phải kết luận người đó **không có tội**. Lý do: nghi ngờ chưa phải là chứng minh, và kết án nhầm người vô tội là điều nặng nề nhất.
+
+        Anh Phi bị truy tố vì có nghi ngờ nhưng sau khi xét xử, chứng cứ vẫn không đủ chứng minh: Tòa án phải kết luận anh **không có tội**. Đổi một chi tiết: nếu bản án kết tội đã có hiệu lực pháp luật thì lúc đó anh không còn được coi là không có tội.
+    - luat: { van_ban: bltths, dieu: 13, trich: "Người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự, thủ tục do Bộ luật này quy định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật." }
+    - luat: { van_ban: bltths, dieu: 13, trich: "Khi không đủ và không thể làm sáng tỏ căn cứ để buộc tội, kết tội theo trình tự, thủ tục do Bộ luật này quy định thì cơ quan, người có thẩm quyền tiến hành tố tụng phải kết luận người bị buộc tội không có tội." }
+
+- id: c2-tthh-tu-thu-dau-thu
+  muc: "2.4"
+  tieu_de: Tự thú và đầu thú
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tự đến công an khai tội thì là "tự thú" hay "đầu thú"?
+
+        Hai khái niệm khác nhau ở chỗ **tội phạm hoặc người phạm tội đã bị phát hiện hay chưa**. **Tự thú** là người phạm tội tự nguyện khai báo **trước khi** tội phạm hoặc người phạm tội bị phát hiện. **Đầu thú** là người phạm tội **sau khi đã bị phát hiện** mới tự nguyện ra trình diện và khai báo. Khác biệt này dẫn đến hậu quả: tự thú là tình tiết giảm nhẹ **có trong danh sách** khoản 1 Điều 51; đầu thú chỉ là tình tiết Tòa án **có thể** coi là giảm nhẹ theo khoản 2.
+
+        Ông Hải gây một vụ trộm, chưa ai phát hiện, hôm sau tự đến công an kể lại: **tự thú**. Đổi một chi tiết: ông Hải bị công an xác định là nghi phạm và có lệnh truy nã, ông tự ra đồn trình diện, khai báo: **đầu thú**.
+    - luat: { van_ban: bltths, dieu: 4, khoan: 1, diem: h, trich: "Tự thú là việc người phạm tội tự nguyện khai báo với cơ quan, tổ chức về hành vi phạm tội của mình trước khi tội phạm hoặc người phạm tội bị phát hiện." }
+    - luat: { van_ban: bltths, dieu: 4, khoan: 1, diem: i, trich: "Đầu thú là việc người phạm tội sau khi bị phát hiện đã tự nguyện ra trình diện và khai báo với cơ quan có thẩm quyền về hành vi phạm tội của mình." }
+
+- id: c2-tthh-bat-nguoi
+  muc: "2.4"
+  tieu_de: Các trường hợp bắt người
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai cũng có quyền bắt người, hay chỉ công an mới được bắt?
+
+        **Bắt người** gồm năm trường hợp: bắt người bị giữ trong trường hợp khẩn cấp; bắt người phạm tội **quả tang**; bắt người đang bị truy nã; bắt bị can, bị cáo để tạm giam; bắt người bị yêu cầu dẫn độ. Trong đó, **người phạm tội quả tang** (đang thực hiện tội phạm, hoặc ngay sau đó mà bị phát hiện hoặc bị đuổi bắt) thì **bất kỳ người nào cũng có quyền bắt** và phải giải ngay đến cơ quan Công an, Viện kiểm sát hoặc Ủy ban nhân dân nơi gần nhất. Các trường hợp còn lại thì cơ quan, người có thẩm quyền mới được bắt.
+
+        Anh Bảo là bảo vệ chợ, thấy một người đang móc ví khách, hô lên đuổi và bắt rồi giải đến công an phường: **đúng luật** (quả tang). Đổi một chi tiết: anh Bảo nghi ông X từng trộm đồ chợ nên tự đến nhà bắt: **không có quyền**, vì không phải quả tang và anh không phải người có thẩm quyền.
+    - luat: { van_ban: bltths, dieu: 109, khoan: 2, trich: "Các trường hợp bắt người gồm bắt người bị giữ trong trường hợp khẩn cấp, bắt người phạm tội quả tang, bắt người đang bị truy nã, bắt bị can, bị cáo để tạm giam, bắt người bị yêu cầu dẫn độ." }
+    - luat: { van_ban: bltths, dieu: 111, khoan: 1, trich: "Đối với người đang thực hiện tội phạm hoặc ngay sau khi thực hiện tội phạm mà bị phát hiện hoặc bị đuổi bắt thì bất kỳ người nào cũng có quyền bắt" }
+
+- id: c2-tthh-tam-giu
+  muc: "2.4"
+  tieu_de: Tạm giữ và thời hạn tạm giữ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị công an giữ lại, tối đa bao nhiêu ngày thì phải có quyết định khác?
+
+        **Tạm giữ** áp dụng với người bị giữ trong trường hợp khẩn cấp, người bị bắt quả tang, người phạm tội tự thú hoặc đầu thú, hoặc người bị bắt theo quyết định truy nã. Thời hạn tạm giữ **không quá 3 ngày**; cần thiết thì gia hạn **không quá 3 ngày**, đặc biệt thì gia hạn lần thứ hai **không quá 3 ngày**. Tổng tối đa **9 ngày**, và **mọi lần gia hạn** phải được Viện kiểm sát phê chuẩn. Ngắn như vậy vì lúc này chưa có quyết định khởi tố bị can, chưa đủ căn cứ để giữ người lâu. Thời gian tạm giữ được trừ vào thời hạn tạm giam, 1 ngày tạm giữ bằng 1 ngày tạm giam.
+
+        Ông Khôi bị tạm giữ từ 8 giờ ngày 1/6. Hết 3 ngày, cơ quan điều tra gia hạn 3 ngày, rồi gia hạn lần hai 3 ngày: đến lúc đó đã đủ 9 ngày. Đổi một chi tiết: nếu trong lúc tạm giữ, không đủ căn cứ khởi tố bị can, Cơ quan điều tra phải trả tự do ngay, không chờ hết hạn.
+    - luat: { van_ban: bltths, dieu: 118, khoan: 1, trich: "Thời hạn tạm giữ không quá 03 ngày kể từ khi Cơ quan điều tra, cơ quan được giao nhiệm vụ tiến hành một số hoạt động điều tra nhận người bị giữ, người bị bắt hoặc áp giải người bị giữ, người bị bắt về trụ sở của mình hoặc kể từ khi Cơ quan điều tra ra quyết định tạm giữ người phạm tội tự thú, đầu thú." }
+    - luat: { van_ban: bltths, dieu: 118, khoan: 2, trich: "Trường hợp cần thiết, người ra quyết định tạm giữ có thể gia hạn tạm giữ nhưng không quá 03 ngày. Trường hợp đặc biệt, người ra quyết định tạm giữ có thể gia hạn tạm giữ lần thứ hai nhưng không quá 03 ngày." }
+
+- id: c2-tthh-tam-giam
+  muc: "2.4"
+  tieu_de: Tạm giam
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tạm giữ và tạm giam khác nhau thế nào, và ai bị tạm giam?
+
+        **Tạm giam** áp dụng với **bị can, bị cáo** (không phải người mới bị tạm giữ), sau khi đã bị khởi tố. Tạm giam được áp dụng rộng rãi nhất với bị can, bị cáo về **tội rất nghiêm trọng và tội đặc biệt nghiêm trọng**. Với tội nghiêm trọng, tội ít nghiêm trọng mà hình phạt tù trên 2 năm, chỉ tạm giam khi có căn cứ, ví dụ đã bị áp dụng biện pháp ngăn chặn khác nhưng vi phạm, không có nơi cư trú rõ ràng, bỏ trốn, tiếp tục phạm tội. Với tội ít nghiêm trọng mà hình phạt tù đến 2 năm, chỉ khi **tiếp tục phạm tội hoặc bỏ trốn và bị truy nã**.
+
+        Ông Quang bị khởi tố bị can về một tội rất nghiêm trọng: có thể bị tạm giam. Đổi một chi tiết: bà Nguyệt là bị can về một tội ít nghiêm trọng, điều luật quy định phạt tù đến 2 năm, có nơi cư trú rõ ràng, chưa bỏ trốn: **không** thuộc trường hợp tạm giam.
+    - luat: { van_ban: bltths, dieu: 119, khoan: 1, trich: "Tạm giam có thể áp dụng đối với bị can, bị cáo về tội đặc biệt nghiêm trọng, tội rất nghiêm trọng." }
+    - luat: { van_ban: bltths, dieu: 119, khoan: 3, trich: "Tạm giam có thể áp dụng đối với bị can, bị cáo về tội ít nghiêm trọng mà Bộ luật Hình sự quy định hình phạt tù đến 02 năm nếu họ tiếp tục phạm tội hoặc bỏ trốn và bị bắt theo quyết định truy nã." }
