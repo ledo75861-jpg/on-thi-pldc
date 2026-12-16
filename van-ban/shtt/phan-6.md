@@ -1,0 +1,39 @@
+---
+van_ban: shtt
+phan: "Phần thứ sáu - ĐIỀU KHOẢN THI HÀNH"
+ten: "ĐIỀU KHOẢN THI HÀNH"
+so_dieu: 3
+dieu: [220, 221, 222]
+---
+
+# Phần thứ sáu. ĐIỀU KHOẢN THI HÀNH
+
+### Điều 220. Điều khoản chuyển tiếp
+
+1. Quyền tác giả, quyền liên quan được bảo hộ theo quy định của các văn bản pháp luật có hiệu lực trước ngày Luật này có hiệu lực, nếu còn thời hạn bảo hộ vào ngày Luật này có hiệu lực thì được tiếp tục bảo hộ theo quy định của Luật này.
+
+2. Đơn đăng ký quyền tác giả, quyền liên quan, sáng chế, giải pháp hữu ích, kiểu dáng công nghiệp, nhãn hiệu hàng hóa, tên gọi xuất xứ hàng hóa, thiết kế bố trí, giống cây trồng đã được nộp cho cơ quan có thẩm quyền trước ngày Luật này có hiệu lực được tiếp tục xử lý theo quy định của các văn bản pháp luật có hiệu lực tại thời điểm nộp đơn.
+
+3. Mọi quyền và nghĩa vụ theo văn bằng bảo hộ được cấp theo quy định của pháp luật có hiệu lực trước ngày Luật này có hiệu lực và các thủ tục duy trì, gia hạn, sửa đổi, chấm dứt, hủy bỏ hiệu lực, chuyển giao quyền sử dụng, chuyển nhượng quyền sở hữu, giải quyết tranh chấp liên quan đến văn bằng bảo hộ đó được áp dụng theo quy định của Luật này, trừ căn cứ huỷ bỏ hiệu lực văn bằng bảo hộ thì áp dụng quy định pháp luật có hiệu lực đối với việc xét cấp văn bằng bảo hộ đó. Quy định này cũng được áp dụng đối với Quyết định đăng bạ tên gọi xuất xứ hàng hóa ban hành theo quy định pháp luật có hiệu lực trước ngày Luật này có hiệu lực; cơ quan quản lý nhà nước về quyền sở hữu công nghiệp thực hiện thủ tục cấp Giấy chứng nhận đăng ký chỉ dẫn địa lý đối với các tên gọi xuất xứ hàng hóa.
+
+4. Bí mật kinh doanh và tên thương mại đã tồn tại và được bảo hộ theo Nghị định số 54/2000/NĐ-CP ngày 03 tháng 10 năm 2000 của Chính phủ về bảo hộ quyền sở hữu công nghiệp đối với bí mật kinh doanh, chỉ dẫn địa lý, tên thương mại và bảo hộ quyền chống cạnh tranh không lành mạnh liên quan tới sở hữu công nghiệp tiếp tục được bảo hộ theo quy định của Luật này.
+
+5. Kể từ ngày Luật này có hiệu lực, chỉ dẫn địa lý, kể cả chỉ dẫn địa lý được bảo hộ theo Nghị định quy định tại khoản 4 Điều này chỉ được bảo hộ sau khi đã được đăng ký theo quy định của Luật này.
+
+### Điều 221. Hiệu lực thi hành
+
+Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2006.
+
+### Điều 222. Hướng dẫn thi hành
+
+Chính phủ, Tòa án nhân dân tối cao quy định chi tiết và hướng dẫn thi hành Luật này.
+
+VĂN PHÒNG QUỐC HỘI
+
+XÁC THỰC VĂN BẢN HỢP NHẤT
+
+Hà Nội, ngày 29 tháng 9 năm 2026
+
+CHỦ NHIỆM
+
+Lê Quang Mạnh

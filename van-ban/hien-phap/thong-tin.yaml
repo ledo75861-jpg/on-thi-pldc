@@ -1,0 +1,96 @@
+ma: hien-phap
+ten: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam
+so_hieu: 52/VBHN-VPQH
+trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-52-vbhn-vpqh-45714.htm
+tai_ngay: '2026-12-16'
+tep_goc:
+- tep: 2025_1045 + 1046_52-VBHN-VPQH.doc
+  sha256: e50c0233221ab49b80f4388b4887596383fd494522181120fdd6e6aa40b79947
+ngay_thi: '2026-12-23'
+van_ban_sua_doi: []
+tong_so_dieu_trong_van_ban: 120
+chuong_bai_bo: []
+so_dieu_da_tach: 120
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: null
+  ten: CHẾ ĐỘ CHÍNH TRỊ
+  so_dieu: 13
+  tu_dieu: '1'
+  den_dieu: '13'
+- file: chuong-02.md
+  chuong: II
+  phan: null
+  ten: QUYỀN CON NGƯỜI, QUYỀN VÀ NGHĨA VỤ CƠ BẢN CỦA CÔNG DÂN
+  so_dieu: 36
+  tu_dieu: '14'
+  den_dieu: '49'
+- file: chuong-03.md
+  chuong: III
+  phan: null
+  ten: KINH TẾ, XÃ HỘI, VĂN HÓA, GIÁO DỤC, KHOA HỌC, CÔNG NGHỆ VÀ MÔI TRƯỜNG
+  so_dieu: 14
+  tu_dieu: '50'
+  den_dieu: '63'
+- file: chuong-04.md
+  chuong: IV
+  phan: null
+  ten: BẢO VỆ TỔ QUỐC
+  so_dieu: 5
+  tu_dieu: '64'
+  den_dieu: '68'
+- file: chuong-05.md
+  chuong: V
+  phan: null
+  ten: QUỐC HỘI
+  so_dieu: 17
+  tu_dieu: '69'
+  den_dieu: '85'
+- file: chuong-06.md
+  chuong: VI
+  phan: null
+  ten: CHỦ TỊCH NƯỚC
+  so_dieu: 8
+  tu_dieu: '86'
+  den_dieu: '93'
+- file: chuong-07.md
+  chuong: VII
+  phan: null
+  ten: CHÍNH PHỦ
+  so_dieu: 8
+  tu_dieu: '94'
+  den_dieu: '101'
+- file: chuong-08.md
+  chuong: VIII
+  phan: null
+  ten: TÒA ÁN NHÂN DÂN, VIỆN KIỂM SÁT NHÂN DÂN
+  so_dieu: 8
+  tu_dieu: '102'
+  den_dieu: '109'
+- file: chuong-09.md
+  chuong: IX
+  phan: null
+  ten: CHÍNH QUYỀN ĐỊA PHƯƠNG
+  so_dieu: 7
+  tu_dieu: '110'
+  den_dieu: '116'
+- file: chuong-10.md
+  chuong: X
+  phan: null
+  ten: HỘI ĐỒNG BẦU CỬ QUỐC GIA, KIỂM TOÁN NHÀ NƯỚC
+  so_dieu: 2
+  tu_dieu: '117'
+  den_dieu: '118'
+- file: chuong-11.md
+  chuong: XI
+  phan: null
+  ten: HIỆU LỰC CỦA HIẾN PHÁP VÀ VIỆC SỬA ĐỔI HIẾN PHÁP
+  so_dieu: 2
+  tu_dieu: '119'
+  den_dieu: '120'
+doan_chua_co_hieu_luc_vao_ngay_thi: 0
+doi_chieu_pdf:
+  so_dieu_pdf: 120
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []

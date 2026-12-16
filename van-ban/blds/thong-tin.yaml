@@ -1,0 +1,147 @@
+ma: blds
+ten: Bộ luật Dân sự
+so_hieu: 91/2015/QH13
+trang: https://congbao.chinhphu.vn/van-ban/luat-so-91-2015-qh13-18397.htm
+tai_ngay: '2026-12-16'
+tep_goc:
+- tep: 91_2015_QH13(13017).pdf
+  sha256: e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e
+- tep: 91_2015_QH13(13019).pdf
+  sha256: 05e02a81f61ac6b110e5835a37acf6bc8ba5fd9d8e984cf9b6b023a9e960da5b
+ngay_thi: '2026-12-23'
+van_ban_sua_doi: []
+tong_so_dieu_trong_van_ban: 689
+chuong_bai_bo: []
+so_dieu_da_tach: 327
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: Phần thứ nhất
+  ten: NHỮNG QUY ĐỊNH CHUNG
+  so_dieu: 7
+  tu_dieu: '1'
+  den_dieu: '7'
+- file: chuong-02.md
+  chuong: II
+  phan: Phần thứ nhất
+  ten: XÁC LẬP, THỰC HIỆN VÀ BẢO VỆ QUYỀN DÂN SỰ
+  so_dieu: 8
+  tu_dieu: '8'
+  den_dieu: '15'
+- file: chuong-03.md
+  chuong: III
+  phan: Phần thứ nhất
+  ten: CÁ NHÂN
+  so_dieu: 58
+  tu_dieu: '16'
+  den_dieu: '73'
+- file: chuong-04.md
+  chuong: IV
+  phan: Phần thứ nhất
+  ten: PHÁP NHÂN
+  so_dieu: 23
+  tu_dieu: '74'
+  den_dieu: '96'
+- file: chuong-05.md
+  chuong: V
+  phan: Phần thứ nhất
+  ten: NHÀ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM, CƠ QUAN NHÀ NƯỚC Ở TRUNG ƯƠNG, Ở ĐỊA PHƯƠNG TRONG QUAN HỆ DÂN SỰ
+  so_dieu: 4
+  tu_dieu: '97'
+  den_dieu: '100'
+- file: chuong-06.md
+  chuong: VI
+  phan: Phần thứ nhất
+  ten: HỘ GIA ĐÌNH, TỔ HỢP TÁC VÀ TỔ CHỨC KHÁC KHÔNG CÓ TƯ CÁCH PHÁP NHÂN TRONG QUAN HỆ DÂN SỰ
+  so_dieu: 4
+  tu_dieu: '101'
+  den_dieu: '104'
+- file: chuong-07.md
+  chuong: VII
+  phan: Phần thứ nhất
+  ten: TÀI SẢN
+  so_dieu: 11
+  tu_dieu: '105'
+  den_dieu: '115'
+- file: chuong-08.md
+  chuong: VIII
+  phan: Phần thứ nhất
+  ten: GIAO DỊCH DÂN SỰ
+  so_dieu: 18
+  tu_dieu: '116'
+  den_dieu: '133'
+- file: chuong-09.md
+  chuong: IX
+  phan: Phần thứ nhất
+  ten: ĐẠI DIỆN
+  so_dieu: 10
+  tu_dieu: '134'
+  den_dieu: '143'
+- file: chuong-10.md
+  chuong: X
+  phan: Phần thứ nhất
+  ten: THỜI HẠN VÀ THỜI HIỆU
+  so_dieu: 14
+  tu_dieu: '144'
+  den_dieu: '157'
+- file: chuong-11.md
+  chuong: XI
+  phan: Phần thứ hai
+  ten: QUY ĐỊNH CHUNG
+  so_dieu: 21
+  tu_dieu: '158'
+  den_dieu: '178'
+- file: chuong-12.md
+  chuong: XII
+  phan: Phần thứ hai
+  ten: CHIẾM HỮU
+  so_dieu: 7
+  tu_dieu: '179'
+  den_dieu: '185'
+- file: chuong-13.md
+  chuong: XIII
+  phan: Phần thứ hai
+  ten: QUYỀN SỞ HỮU
+  so_dieu: 59
+  tu_dieu: '186'
+  den_dieu: '244'
+- file: chuong-14.md
+  chuong: XIV
+  phan: Phần thứ hai
+  ten: QUYỀN KHÁC ĐỐI VỚI TÀI SẢN
+  so_dieu: 29
+  tu_dieu: '245'
+  den_dieu: '273'
+- file: chuong-21.md
+  chuong: XXI
+  phan: Phần thứ tư
+  ten: QUY ĐỊNH CHUNG
+  so_dieu: 15
+  tu_dieu: '609'
+  den_dieu: '623'
+- file: chuong-22.md
+  chuong: XXII
+  phan: Phần thứ tư
+  ten: THỪA KẾ THEO DI CHÚC
+  so_dieu: 25
+  tu_dieu: '624'
+  den_dieu: '648'
+- file: chuong-23.md
+  chuong: XXIII
+  phan: Phần thứ tư
+  ten: THỪA KẾ THEO PHÁP LUẬT
+  so_dieu: 7
+  tu_dieu: '649'
+  den_dieu: '655'
+- file: chuong-24.md
+  chuong: XXIV
+  phan: Phần thứ tư
+  ten: THANH TOÁN VÀ PHÂN CHIA DI SẢN
+  so_dieu: 7
+  tu_dieu: '656'
+  den_dieu: '662'
+doan_chua_co_hieu_luc_vao_ngay_thi: 0
+doi_chieu_pdf:
+  so_dieu_pdf: 689
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []

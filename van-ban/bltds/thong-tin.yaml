@@ -1,0 +1,110 @@
+ma: bltds
+ten: Bộ luật Tố tụng dân sự
+so_hieu: 21/VBHN-VPQH
+trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-468974.htm
+tai_ngay: '2026-12-16'
+tep_goc:
+- tep: 2026_134_21/VBHN-VPQH.docx
+  sha256: b5dd1b8a521254baac645494a59443c20fc68f4ec0893ba8977123ccdfcb53cc
+ngay_thi: '2026-12-23'
+van_ban_sua_doi:
+- 2. Luật Doanh nghiệp số 59/2020/QH14 ngày 17 tháng 6 năm 2020 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2021;
+- 3. Luật Phòng, chống bạo lực gia đình số 13/2022/QH15 ngày 14 tháng 11 năm 2022 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2023;
+- 4. Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15 ngày 20 tháng 6 năm 2023 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2024;
+- 5. Luật Tổ chức Tòa án nhân dân số 34/2024/QH15 ngày 24 tháng 6 năm 2024 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2025;
+- 6. Luật Công chứng số 46/2024/QH15 ngày 26 tháng 11 năm 2024 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2025;
+- 7. Luật số 85/2025/QH15 ngày 25 tháng 6 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Bộ luật Tố tụng dân sự, Luật Tố tụng hành chính, Luật Tư pháp người chưa thành niên, Luật Phá sản và Luật Hòa giải, đối thoại tại Tòa án, có hiệu lực kể từ ngày 01 tháng 7 năm 2025;
+- 8. Luật Phục hồi, phá sản số 142/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 3 năm 2026.
+tong_so_dieu_trong_van_ban: 517
+chuong_bai_bo: []
+so_dieu_da_tach: 202
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: Phần thứ nhất
+  ten: NHIỆM VỤ VÀ HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG DÂN SỰ
+  so_dieu: 2
+  tu_dieu: '1'
+  den_dieu: '2'
+- file: chuong-02.md
+  chuong: II
+  phan: Phần thứ nhất
+  ten: NHỮNG NGUYÊN TẮC CƠ BẢN
+  so_dieu: 23
+  tu_dieu: '3'
+  den_dieu: '25'
+- file: chuong-03.md
+  chuong: III
+  phan: Phần thứ nhất
+  ten: THẨM QUYỀN CỦA TÒA ÁN
+  so_dieu: 20
+  tu_dieu: '26'
+  den_dieu: '45'
+- file: chuong-04.md
+  chuong: IV
+  phan: Phần thứ nhất
+  ten: CƠ QUAN TIẾN HÀNH TỐ TỤNG, NGƯỜI TIẾN HÀNH TỐ TỤNG VÀ VIỆC THAY ĐỔI NGƯỜI TIẾN HÀNH TỐ TỤNG
+  so_dieu: 17
+  tu_dieu: '46'
+  den_dieu: '62'
+- file: chuong-05.md
+  chuong: V
+  phan: Phần thứ nhất
+  ten: THÀNH PHẦN GIẢI QUYẾT VỤ VIỆC DÂN SỰ
+  so_dieu: 5
+  tu_dieu: '63'
+  den_dieu: '67'
+- file: chuong-06.md
+  chuong: VI
+  phan: Phần thứ nhất
+  ten: NGƯỜI THAM GIA TỐ TỤNG
+  so_dieu: 23
+  tu_dieu: '68'
+  den_dieu: '90'
+- file: chuong-07.md
+  chuong: VII
+  phan: Phần thứ nhất
+  ten: CHỨNG MINH VÀ CHỨNG CỨ
+  so_dieu: 20
+  tu_dieu: '91'
+  den_dieu: '110'
+- file: chuong-08.md
+  chuong: VIII
+  phan: Phần thứ nhất
+  ten: CÁC BIỆN PHÁP KHẨN CẤP TẠM THỜI
+  so_dieu: 32
+  tu_dieu: '111'
+  den_dieu: '142'
+- file: chuong-09.md
+  chuong: IX
+  phan: Phần thứ nhất
+  ten: ÁN PHÍ, LỆ PHÍ VÀ CHI PHÍ TỐ TỤNG KHÁC
+  so_dieu: 27
+  tu_dieu: '143'
+  den_dieu: '169'
+- file: chuong-10.md
+  chuong: X
+  phan: Phần thứ nhất
+  ten: CẤP, TỐNG ĐẠT, THÔNG BÁO VĂN BẢN TỐ TỤNG
+  so_dieu: 12
+  tu_dieu: '170'
+  den_dieu: '181'
+- file: chuong-11.md
+  chuong: XI
+  phan: Phần thứ nhất
+  ten: THỜI HẠN TỐ TỤNG
+  so_dieu: 4
+  tu_dieu: '182'
+  den_dieu: '185'
+- file: chuong-12.md
+  chuong: XII
+  phan: Phần thứ hai
+  ten: KHỞI KIỆN VÀ THỤ LÝ VỤ ÁN
+  so_dieu: 17
+  tu_dieu: '186'
+  den_dieu: '202'
+doan_chua_co_hieu_luc_vao_ngay_thi: 0
+doi_chieu_pdf:
+  so_dieu_pdf: 517
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []

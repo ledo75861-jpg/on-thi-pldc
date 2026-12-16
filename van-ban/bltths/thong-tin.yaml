@@ -1,0 +1,85 @@
+ma: bltths
+ten: Bộ luật Tố tụng hình sự
+so_hieu: 172/2026/VBHN-LQ-VPQH
+trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-172-2026-vbhn-lq-vpqh-470669.htm
+tai_ngay: '2026-12-16'
+tep_goc:
+- tep: 2026_544-VBHN_172/2026/VBHN-LQ-VPQH.docx
+  sha256: e834c1b014d56ae02fc6b247e13c0811f9b82ba3150c9d2d48af148c42915bb8
+ngay_thi: '2026-12-23'
+van_ban_sua_doi:
+- 1. Luật số 02/2021/QH15 ngày 12 tháng 11 năm 2021 của Quốc hội sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự, có hiệu lực kể từ ngày 01 tháng 12 năm 2021;
+- 2. Luật Tổ chức Tòa án nhân dân số 34/2024/QH15 ngày 24 tháng 6 năm 2024 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2025;
+- 3. Luật Tư pháp người chưa thành niên số 59/2024/QH15 ngày 30 tháng 11 năm 2024 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2026;
+- 4. Luật số 99/2025/QH15 ngày 27 tháng 6 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự, có hiệu lực kể từ ngày 01 tháng 7 năm 2025;
+- 5. Luật Tương trợ tư pháp về hình sự số 103/2025/QH15 ngày 26 tháng 11 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2026;
+- 6. Luật Giám định tư pháp số 105/2025/QH15 ngày 05 tháng 12 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 5 năm 2026;
+- 7. Luật Thi hành án dân sự số 106/2025/QH15 ngày 05 tháng 12 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2026;
+- 8. Luật Thi hành tạm giữ, tạm giam và cấm đi khỏi nơi cư trú số 128/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2026;
+- 9. Luật số 11/2026/QH16 ngày 23 tháng 8 năm 2026 của Quốc hội sửa đổi, bổ sung một số điều của Luật Hải quan, có hiệu lực kể từ ngày 01 tháng 3 năm 2027.
+tong_so_dieu_trong_van_ban: 493
+chuong_bai_bo:
+- XXVIII
+so_dieu_da_tach: 142
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: Phần thứ nhất
+  ten: PHẠM VI ĐIỀU CHỈNH, NHIỆM VỤ, HIỆU LỰC CỦA BỘ LUẬT TỐ TỤNG HÌNH SỰ
+  so_dieu: 6
+  tu_dieu: '1'
+  den_dieu: '6'
+- file: chuong-02.md
+  chuong: II
+  phan: Phần thứ nhất
+  ten: NHỮNG NGUYÊN TẮC CƠ BẢN
+  so_dieu: 27
+  tu_dieu: '7'
+  den_dieu: '33'
+- file: chuong-03.md
+  chuong: III
+  phan: Phần thứ nhất
+  ten: CƠ QUAN CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG, NGƯỜI CÓ THẨM QUYỀN TIẾN HÀNH TỐ TỤNG
+  so_dieu: 21
+  tu_dieu: '34'
+  den_dieu: '54'
+- file: chuong-04.md
+  chuong: IV
+  phan: Phần thứ nhất
+  ten: NGƯỜI THAM GIA TỐ TỤNG
+  so_dieu: 17
+  tu_dieu: '55'
+  den_dieu: '71'
+- file: chuong-05.md
+  chuong: V
+  phan: Phần thứ nhất
+  ten: BÀO CHỮA, BẢO VỆ QUYỀN VÀ LỢI ÍCH HỢP PHÁP CỦA BỊ HẠI, ĐƯƠNG SỰ
+  so_dieu: 13
+  tu_dieu: '72'
+  den_dieu: '84'
+- file: chuong-06.md
+  chuong: VI
+  phan: Phần thứ nhất
+  ten: CHỨNG MINH VÀ CHỨNG CỨ
+  so_dieu: 24
+  tu_dieu: '85'
+  den_dieu: '108'
+- file: chuong-07.md
+  chuong: VII
+  phan: Phần thứ nhất
+  ten: BIỆN PHÁP NGĂN CHẶN, BIỆN PHÁP CƯỠNG CHẾ
+  so_dieu: 22
+  tu_dieu: '109'
+  den_dieu: '130'
+- file: chuong-08.md
+  chuong: VIII
+  phan: Phần thứ nhất
+  ten: HỒ SƠ VỤ ÁN, VĂN BẢN TỐ TỤNG, THỜI HẠN VÀ CHI PHÍ TỐ TỤNG
+  so_dieu: 12
+  tu_dieu: '131'
+  den_dieu: '142'
+doan_chua_co_hieu_luc_vao_ngay_thi: 1
+doi_chieu_pdf:
+  so_dieu_pdf: 493
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []
