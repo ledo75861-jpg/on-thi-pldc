@@ -201,7 +201,7 @@
   sai:
     - { chon: "Lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản", vi_sao: "Hành vi này chỉ có trong danh sách của khu vực nhà nước. Khu vực ngoài nhà nước chỉ có 3 hành vi." }
     - { chon: "Lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì vụ lợi", vi_sao: "Quỹ công ty tư nhân không phải tài sản công, và hành vi này chỉ thuộc khu vực nhà nước." }
-    - { chon: Nhận hối lộ, vi_sao: "Ông Bình không nhận lợi ích từ ai để làm hay không làm việc gì cho họ. Ông tự lấy tiền quỹ." }
+    - { chon: "Nhận hối lộ", vi_sao: "Ông Bình không nhận lợi ích từ ai để làm hay không làm việc gì cho họ. Ông tự lấy tiền quỹ." }
   giai_thich: |
     Ông Bình làm việc ở khu vực nào? Ngoài nhà nước, vì công ty cổ phần tư nhân. Vậy hành vi tham nhũng chỉ có thể là một trong 3 hành vi của khoản 2 Điều 2. Ông có lấy tiền quỹ mình đang quản lý làm của riêng không? Có, 200 triệu đồng. Đó là tham ô tài sản, điểm a khoản 2 Điều 2.
 
@@ -216,8 +216,8 @@
   de: Hành vi nào sau đây chỉ được coi là hành vi tham nhũng khi do người có chức vụ, quyền hạn trong khu vực nhà nước thực hiện?
   dap_an: Nhũng nhiễu vì vụ lợi
   sai:
-    - { chon: Tham ô tài sản, vi_sao: "Có trong danh sách của cả khu vực nhà nước (điểm a khoản 1) và ngoài nhà nước (điểm a khoản 2)." }
-    - { chon: Nhận hối lộ, vi_sao: "Có trong danh sách của cả hai khu vực (điểm b khoản 1 và điểm b khoản 2)." }
+    - { chon: "Tham ô tài sản", vi_sao: "Có trong danh sách của cả khu vực nhà nước (điểm a khoản 1) và ngoài nhà nước (điểm a khoản 2)." }
+    - { chon: "Nhận hối lộ", vi_sao: "Có trong danh sách của cả hai khu vực (điểm b khoản 1 và điểm b khoản 2)." }
     - { chon: "Đưa hối lộ, môi giới hối lộ vì vụ lợi", vi_sao: "Có trong danh sách của cả hai khu vực (điểm h khoản 1, điểm c khoản 2), chỉ khác công việc được nhắc tới." }
   giai_thich: |
     Khu vực ngoài nhà nước có những hành vi nào? Chỉ 3: tham ô tài sản, nhận hối lộ, đưa hối lộ hoặc môi giới hối lộ. Ba phương án sai đều nằm trong số đó, nên không phải hành vi "chỉ" của khu vực nhà nước. Còn lại nhũng nhiễu vì vụ lợi, chỉ có trong khoản 1 Điều 2.
@@ -236,6 +236,734 @@
   sai:
     - { chon: "Vì ông M không phải là người có chức vụ, quyền hạn", vi_sao: "Cán bộ xã thuộc nhóm người có chức vụ, quyền hạn (Điều 3 khoản 2 điểm a)." }
     - { chon: "Vì chiếc xe máy là tài sản riêng của hàng xóm, không phải tài sản công", vi_sao: "Luật không đòi hỏi tài sản phải là tài sản công. Điều kiện nằm ở việc có lợi dụng chức vụ, quyền hạn hay không." }
-    - { chon: Vì ông M không nhằm mục đích vụ lợi, vi_sao: "Ông bán xe lấy tiền tiêu, tức là có vụ lợi. Yếu tố thiếu là lợi dụng chức vụ, quyền hạn." }
+    - { chon: "Vì ông M không nhằm mục đích vụ lợi", vi_sao: "Ông bán xe lấy tiền tiêu, tức là có vụ lợi. Yếu tố thiếu là lợi dụng chức vụ, quyền hạn." }
   giai_thich: |
     Ông M có phải người có chức vụ, quyền hạn không? Có, ông là cán bộ xã. Ông có vụ lợi không? Có, ông bán xe lấy tiền tiêu. Ông có dùng chức vụ, quyền hạn để lấy được xe không? Không, ông chỉ tình cờ thấy xe ngoài ngõ vào ngày nghỉ, ai cũng làm được như vậy. Tham nhũng cần cả ba yếu tố, thiếu yếu tố lợi dụng chức vụ, quyền hạn nên không phải tham nhũng (Điều 3 khoản 1).
+
+# ===== Phần còn lại của C2: câu luyện tập =====
+# --- 2.1 ---
+- id: c2-khong-dang-ke
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-dau-hieu-toi-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 8, khoan: 2, trich: "Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác." }
+  de: Bin, 17 tuổi, lấy cây bút giá 5.000 đồng của bạn cùng lớp rồi trả lại sau một tiết học. Vì sao hành vi này không bị coi là tội phạm?
+  dap_an: Vì tính chất nguy hiểm cho xã hội của hành vi không đáng kể
+  sai:
+    - { chon: "Vì Bin chưa đủ 18 tuổi", vi_sao: "Từ đủ 16 tuổi đã chịu trách nhiệm hình sự về mọi tội. Tuổi của Bin không phải lý do." }
+    - { chon: "Vì Bin đã trả lại cây bút", vi_sao: "Việc trả lại chỉ có thể là tình tiết khi xem xét sau. Lý do chính là mức nguy hiểm khi làm hành vi." }
+    - { chon: "Vì tài sản của bạn cùng lớp không được luật hình sự bảo vệ", vi_sao: "Tài sản của mọi người đều được bảo vệ, không phân biệt là của bạn học hay người lạ." }
+  giai_thich: |
+    Hành vi của Bin có thiệt hại lớn không? Không, cây bút chỉ 5.000 đồng. Hành vi có nguy hiểm đáng kể cho xã hội không? Không, thiệt hại rất nhỏ và Bin đã trả lại ngay. Khoản 2 Điều 8 nói hành vi có dấu hiệu tội phạm nhưng nguy hiểm không đáng kể thì không phải tội phạm, xử lý bằng biện pháp khác.
+
+- id: c2-hau-qua-thuoc-yeu-to-nao
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-cau-thanh-toi-pham
+  muc: "2.1"
+  nguon: { loai: slide, chi_tiet: "Slide chương 2, tr. 28-30" }
+  de: Chị Hoa, 30 tuổi, tỉnh táo, cố ý đẩy ngã bà Sáu làm bà gãy tay. Việc bà Sáu bị gãy tay thuộc yếu tố nào của cấu thành tội phạm?
+  dap_an: Mặt khách quan
+  sai:
+    - { chon: "Khách thể", vi_sao: "Khách thể là quan hệ xã hội bị xâm hại (sức khỏe của bà Sáu được luật bảo vệ), không phải thiệt hại cụ thể xảy ra." }
+    - { chon: "Chủ thể", vi_sao: "Chủ thể là người thực hiện hành vi (chị Hoa), không phải hậu quả." }
+    - { chon: "Mặt chủ quan", vi_sao: "Mặt chủ quan là lỗi và mục đích trong đầu chị Hoa, không phải thiệt hại bên ngoài." }
+  giai_thich: |
+    Việc bà Sáu gãy tay là điều xảy ra bên ngoài hay trong đầu chị Hoa? Bên ngoài, đó là hậu quả. Hậu quả thuộc yếu tố nào? Mặt khách quan. Hậu quả cùng với hành vi và quan hệ nhân quả hợp thành mặt khách quan. Khách thể là quan hệ xã hội bị xâm hại, chủ thể là chị Hoa, mặt chủ quan là lỗi của chị.
+
+- id: c2-tuoi-134-khoan-1
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tuoi-chiu-trach-nhiem
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 12, khoan: 2, trich: "Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một trong các điều 123, 134, 141, 142, 143, 144, 150, 151, 168, 169, 170, 171, 173, 178, 248, 249, 250, 251, 252, 265, 266, 286, 287, 289, 290, 299, 303 và 304 của Bộ luật này." }
+  de: Thiện, 15 tuổi, cố ý gây thương tích cho bạn, tỷ lệ tổn thương cơ thể 20%, thuộc khoản 1 Điều 134 (phạt tù từ 06 tháng đến 03 năm). Thiện có chịu trách nhiệm hình sự không?
+  dap_an: Không, vì người từ đủ 14 đến dưới 16 tuổi chỉ chịu về tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng, còn khoản 1 này là tội ít nghiêm trọng
+  sai:
+    - { chon: "Có, vì Điều 134 nằm trong danh sách của khoản 2 Điều 12", vi_sao: "Phải thuộc danh sách và đồng thời là tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng. Khoản 1 có mức cao nhất 3 năm nên chỉ là ít nghiêm trọng." }
+    - { chon: "Có, vì đã đủ 14 tuổi là chịu trách nhiệm về mọi tội", vi_sao: "Mọi tội chỉ áp dụng từ đủ 16 tuổi. Từ 14 đến dưới 16 tuổi bị giới hạn." }
+    - { chon: "Không, vì dưới 16 tuổi thì không bao giờ chịu trách nhiệm hình sự", vi_sao: "Từ đủ 14 đến dưới 16 tuổi vẫn chịu trách nhiệm về một số tội rất nghiêm trọng và đặc biệt nghiêm trọng." }
+  giai_thich: |
+    Thiện đã đủ 16 tuổi chưa? Chưa, mới 15 nên chỉ chịu trách nhiệm hình sự ở phạm vi hẹp. Tội của Thiện thuộc loại nào? Khoản 1 có mức cao nhất 3 năm tù, là tội ít nghiêm trọng. Danh sách khoản 2 Điều 12 chỉ áp dụng cho tội rất nghiêm trọng, đặc biệt nghiêm trọng. Vậy Thiện không chịu trách nhiệm hình sự.
+
+- id: c2-tuoi-chua-du-16-ngay-lam
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c2-tuoi-tinh-theo-ngay-sinh
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 12, khoan: 1, trich: "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm" }
+  de: Lam sinh ngày 25/10/2008. Ngày 20/10/2024, Lam trộm cắp tài sản trị giá 8 triệu đồng (khoản 1 Điều 173, phạt tù từ 06 tháng đến 03 năm). Đến lúc xét xử, Lam đã đủ 16 tuổi. Lam có chịu trách nhiệm hình sự không?
+  dap_an: Không, vì tuổi tính tại ngày làm hành vi, khi đó Lam mới 15 tuổi và tội này chỉ là ít nghiêm trọng
+  sai:
+    - { chon: "Có, vì chỉ thiếu 5 ngày nên coi như đủ 16 tuổi", vi_sao: "Luật đòi từ đủ 16 tuổi, không làm tròn. Thiếu 5 ngày vẫn là chưa đủ." }
+    - { chon: "Có, vì khi xét xử Lam đã đủ 16 tuổi", vi_sao: "Tuổi tính tại ngày làm hành vi, không phải ngày xét xử." }
+    - { chon: "Không, vì người dưới 16 tuổi không bao giờ chịu trách nhiệm hình sự", vi_sao: "Từ đủ 14 đến dưới 16 tuổi vẫn chịu về tội rất nghiêm trọng và đặc biệt nghiêm trọng, nhưng tội của Lam không thuộc nhóm đó." }
+  giai_thich: |
+    Ngày làm hành vi Lam bao nhiêu tuổi? 20/10/2024, chưa tới sinh nhật 25/10, nên 15 tuổi. Có tính tuổi lúc xét xử không? Không, chỉ tính lúc làm hành vi. Tội của Lam thuộc loại nào? Khoản 1 Điều 173 có mức cao nhất 3 năm, là tội ít nghiêm trọng, ngoài phạm vi 14 đến 16 tuổi phải chịu. Vậy Lam không chịu trách nhiệm hình sự.
+
+- id: c2-tam-than-dot-kho
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-nang-luc-trach-nhiem-hinh-su
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 21, trich: "Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần, một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình, thì không phải chịu trách nhiệm hình sự." }
+  de: Ông Bảy mắc bệnh tâm thần. Trong một cơn bệnh, ông không nhận thức được việc mình làm và đốt kho hàng của hàng xóm. Giám định kết luận lúc đó ông mất khả năng nhận thức. Ông Bảy có phải chịu trách nhiệm hình sự không?
+  dap_an: Không, vì khi làm hành vi ông mất khả năng nhận thức
+  sai:
+    - { chon: "Có, vì đã gây thiệt hại lớn cho hàng xóm", vi_sao: "Có thiệt hại chưa đủ. Phải có năng lực trách nhiệm hình sự lúc làm hành vi." }
+    - { chon: "Có, nhưng được giảm nhẹ vì mắc bệnh", vi_sao: "Mất hẳn khả năng nhận thức thì không có trách nhiệm hình sự, không phải chỉ được giảm nhẹ." }
+    - { chon: "Chỉ không chịu nếu gia đình bồi thường đầy đủ", vi_sao: "Việc bồi thường không quyết định. Điều kiện nằm ở tình trạng nhận thức lúc làm hành vi." }
+  giai_thich: |
+    Lúc đốt kho ông Bảy có nhận thức và điều khiển được hành vi không? Không, giám định kết luận ông mất khả năng nhận thức. Ông có năng lực trách nhiệm hình sự lúc đó không? Không. Điều 21 nói người mắc bệnh làm mất khả năng nhận thức hoặc điều khiển hành vi thì không chịu trách nhiệm hình sự. Ông có thể bị đưa đi bắt buộc chữa bệnh.
+
+- id: c2-say-bia-pha-hoai
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-say-ruou-van-chiu-trach-nhiem
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 13, trich: "Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình do dùng rượu, bia hoặc chất kích thích mạnh khác, thì vẫn phải chịu trách nhiệm hình sự." }
+  de: Anh Kỳ uống nhiều bia đến mức không điều khiển được hành vi rồi phạm tội. Anh Kỳ lập luận mình mất khả năng điều khiển hành vi nên không phải chịu trách nhiệm hình sự. Lập luận này đúng hay sai theo luật?
+  dap_an: Sai, vì mất khả năng do tự dùng bia thì vẫn phải chịu trách nhiệm hình sự
+  sai:
+    - { chon: "Đúng, vì Điều 21 miễn cho mọi người mất khả năng điều khiển hành vi", vi_sao: "Điều 21 chỉ nói mất khả năng do bệnh. Say do tự dùng bia thuộc Điều 13." }
+    - { chon: "Đúng, nhưng chỉ khi anh Kỳ say lần đầu", vi_sao: "Luật không phân biệt say lần đầu hay nhiều lần." }
+    - { chon: "Sai, vì anh Kỳ chỉ được giảm nhẹ chứ vẫn bị tuyên tù", vi_sao: "Kết luận đúng là vẫn chịu trách nhiệm, nhưng lý do là Điều 13, không phải chuyện giảm nhẹ hay hình phạt cụ thể." }
+  giai_thich: |
+    Anh Kỳ mất khả năng điều khiển hành vi vì bệnh hay vì tự dùng bia? Vì tự dùng bia. Có thể áp dụng Điều 21 cho anh không? Không, Điều 21 chỉ nói về bệnh. Điều 13 nói người phạm tội trong tình trạng mất khả năng do rượu, bia thì vẫn phải chịu trách nhiệm hình sự. Vậy lập luận của anh Kỳ sai.
+
+- id: c2-bat-ngo-nguoi-ngu-giua-duong
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-su-kien-bat-ngo
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
+  de: Anh Đông lái xe tải đúng tốc độ, đúng làn, trên đoạn đường cong vắng, ban đêm không có đèn. Một người say rượu nằm ngủ giữa đường, anh không thể nhìn thấy nên cán qua, người đó chết. Lỗi của anh Đông là gì?
+  dap_an: Không có lỗi, đây là sự kiện bất ngờ
+  sai:
+    - { chon: "Vô ý do cẩu thả", vi_sao: "Cẩu thả cần phải thấy trước và có thể thấy trước. Ở đây anh không thể thấy." }
+    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin cần đã thấy trước hậu quả. Anh không hề thấy người nằm giữa đường." }
+    - { chon: "Cố ý gián tiếp", vi_sao: "Cố ý gián tiếp cần thấy trước hậu quả và để mặc. Anh không thấy trước." }
+  giai_thich: |
+    Anh Đông có thấy trước hậu quả không? Không, trời tối, đường cong, không đèn. Một người cẩn thận ở hoàn cảnh đó có buộc phải thấy trước không? Không. Không thể thấy trước hoặc không buộc phải thấy trước thì là sự kiện bất ngờ, không chịu trách nhiệm hình sự (Điều 20).
+
+- id: c2-cau-tha-bien-truong-hoc
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-bat-ngo-hay-cau-tha
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 11, khoan: 2, trich: "không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
+  de: Chị Liên lái xe qua cổng trường, có biển "khu vực trường học" và học sinh đang tan học, vẫn chạy nhanh, không hề nghĩ tới chuyện có em bị đâm. Chị đâm phải một học sinh. Lỗi của chị Liên là gì?
+  dap_an: Vô ý do cẩu thả
+  sai:
+    - { chon: "Sự kiện bất ngờ", vi_sao: "Có biển báo và học sinh ngay trước mặt, chị buộc phải thấy trước. Bất ngờ chỉ khi không buộc phải thấy trước." }
+    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin là đã nghĩ tới nguy cơ nhưng tin sẽ không xảy ra. Chị không hề nghĩ tới." }
+    - { chon: "Cố ý gián tiếp", vi_sao: "Cố ý gián tiếp cần thấy trước nguy cơ và để mặc. Chị không thấy trước." }
+  giai_thich: |
+    Chị Liên có thấy trước hậu quả không? Không, chị không nghĩ tới. Chị có buộc phải thấy trước không? Có, biển báo trường học và học sinh tan học là dấu hiệu rõ ràng. Không thấy trước dù phải thấy trước và có thể thấy trước là vô ý do cẩu thả (khoản 2 Điều 11).
+
+- id: c2-chuan-bi-trom-cap-khong-bi-xu
+  dang: giai-doan
+  tinh_huong: true
+  the: c2-chuan-bi-khong-phai-luc-nao-cung-bi-xu
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 14, khoan: 2, trich: "Người chuẩn bị phạm tội quy định tại một trong các điều 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 123, 134, 168, 169, 207, 299, 300, 301, 302, 303 và 324 của Bộ luật này thì phải chịu trách nhiệm hình sự." }
+  de: Chị Nga mua chìa khóa giả và theo dõi nhà ông Giỏi để trộm tài sản (Điều 173). Chị chưa vào nhà thì bị công an phát hiện. Chị Nga có phải chịu trách nhiệm hình sự về hành vi chuẩn bị này không?
+  dap_an: Không, vì Điều 173 không nằm trong danh sách tội mà người chuẩn bị phải chịu trách nhiệm hình sự
+  sai:
+    - { chon: "Có, vì chuẩn bị công cụ phạm tội luôn là hành vi phạm tội", vi_sao: "Chỉ chuẩn bị ở một số tội nặng trong danh sách mới bị xử." }
+    - { chon: "Có, vì chị đã theo dõi nhà ông Giỏi", vi_sao: "Theo dõi cũng là chuẩn bị. Vấn đề là tội trộm cắp không thuộc danh sách khoản 2 Điều 14." }
+    - { chon: "Không, vì chuẩn bị phạm tội không bao giờ bị xử", vi_sao: "Với tội trong danh sách (giết người, cướp tài sản...) người chuẩn bị vẫn phải chịu trách nhiệm." }
+  giai_thich: |
+    Chị Nga mới ở giai đoạn nào? Chuẩn bị phạm tội. Tội định trộm là Điều 173, có nằm trong danh sách khoản 2 Điều 14 không? Không. Chỉ chuẩn bị tội trong danh sách mới chịu trách nhiệm hình sự, nên chị Nga chưa bị xử về hành vi chuẩn bị.
+
+- id: c2-chua-dat-mo-vi
+  dang: giai-doan
+  tinh_huong: true
+  the: c2-pham-toi-chua-dat
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 15, trich: "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội." }
+  de: Anh Dương thò tay vào túi áo khách để lấy ví nhưng bị khách tóm tay kịp, anh chưa lấy được gì. Anh Dương đang ở giai đoạn nào?
+  dap_an: Phạm tội chưa đạt
+  sai:
+    - { chon: "Chuẩn bị phạm tội", vi_sao: "Anh đã bắt đầu thực hiện hành vi lấy ví, không còn là sửa soạn." }
+    - { chon: "Tự ý nửa chừng chấm dứt việc phạm tội", vi_sao: "Anh dừng vì bị khách tóm tay, đó là ngăn cản từ bên ngoài, không phải tự dừng." }
+    - { chon: "Tội phạm hoàn thành", vi_sao: "Anh chưa lấy được ví nên chưa thỏa mãn dấu hiệu của tội." }
+  giai_thich: |
+    Anh Dương đã bắt đầu thực hiện hành vi chưa? Có, tay anh đã thò vào túi. Anh có làm đến cùng không? Không. Anh dừng vì ý muốn của mình hay vì bị cản? Vì bị khách tóm tay, đó là nguyên nhân ngoài ý muốn. Đó là phạm tội chưa đạt (Điều 15).
+
+- id: c2-tu-y-nua-chung-cat-dao
+  dang: giai-doan
+  tinh_huong: true
+  the: c2-tu-y-nua-chung-cham-dut
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 16, trich: "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản." }
+  de: Anh Vũ rút dao đe dọa chị Thủy để cướp xe. Thấy chị run sợ, anh thương, tự cất dao rồi bỏ đi. Chị Thủy không kêu cứu, xung quanh không có ai. Anh Vũ ở giai đoạn nào?
+  dap_an: Tự ý nửa chừng chấm dứt việc phạm tội
+  sai:
+    - { chon: "Phạm tội chưa đạt", vi_sao: "Chưa đạt là bị ngăn cản bởi chuyện ngoài ý muốn. Ở đây không có gì ngăn cản." }
+    - { chon: "Chuẩn bị phạm tội", vi_sao: "Anh đã rút dao đe dọa, đã bắt đầu thực hiện." }
+    - { chon: "Tội phạm hoàn thành", vi_sao: "Anh chưa lấy xe, chưa thỏa mãn dấu hiệu của tội." }
+  giai_thich: |
+    Anh Vũ có bị ai ngăn cản không? Không, chị Thủy không kêu cứu, xung quanh không ai. Anh dừng vì lý do gì? Do tự mình thương chị. Tự dừng khi không có gì ngăn cản là tự ý nửa chừng chấm dứt (Điều 16), anh được miễn trách nhiệm hình sự về tội định phạm, trừ khi hành vi đã làm đủ cấu thành tội khác.
+
+- id: c2-dong-pham-xui-giuc
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-dong-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 17, trich: "Người xúi giục là người kích động, dụ dỗ, thúc đẩy người khác thực hiện tội phạm." }
+  de: Bà Vân kích động, dụ dỗ anh Khánh đi hành hung ông Phúc, bà không trực tiếp ra tay và không chỉ huy ai. Anh Khánh đã hành hung ông Phúc. Bà Vân là loại người đồng phạm nào?
+  dap_an: Người xúi giục
+  sai:
+    - { chon: "Người thực hành", vi_sao: "Thực hành là người trực tiếp thực hiện. Bà Vân không ra tay." }
+    - { chon: "Người tổ chức", vi_sao: "Tổ chức là chủ mưu, cầm đầu, chỉ huy. Bà chỉ kích động, không chỉ huy." }
+    - { chon: "Người giúp sức", vi_sao: "Giúp sức là tạo điều kiện vật chất hoặc tinh thần. Bà thúc đẩy ý định, không cung cấp điều kiện." }
+  giai_thich: |
+    Bà Vân có trực tiếp hành hung không? Không, nên không phải người thực hành. Bà có chỉ huy hay cầm đầu không? Không, nên không phải người tổ chức. Bà làm gì? Kích động, dụ dỗ anh Khánh phạm tội, đó là người xúi giục (khoản 3 Điều 17).
+
+- id: c2-dong-pham-vuot-qua-danh-nguoi
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-dong-pham-hanh-vi-vuot-qua
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 17, khoan: 4, trich: "Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành." }
+  de: Ba người bàn nhau cùng đột nhập trộm cửa hàng. Khi đang lấy hàng, người thực hành Đạt đánh nhân viên trực để thoát, việc này không bàn trước. Hai người còn lại có phải chịu trách nhiệm hình sự về việc đánh nhân viên không?
+  dap_an: Không, vì đó là hành vi vượt quá của người thực hành
+  sai:
+    - { chon: "Có, vì cùng nhóm thì chịu chung mọi hành vi", vi_sao: "Đồng phạm là cùng cố ý với một tội cụ thể, không phải chịu mọi hành vi của nhau." }
+    - { chon: "Có, vì họ có mặt ở hiện trường", vi_sao: "Có mặt chưa đủ. Phải cùng cố ý với hành vi đó." }
+    - { chon: "Có, nhưng bị xử nhẹ hơn Đạt", vi_sao: "Họ không chịu trách nhiệm về hành vi đánh người, không phải chịu nhẹ hơn." }
+  giai_thich: |
+    Cả nhóm có bàn trước việc đánh người không? Không, chỉ bàn trộm. Hai người còn lại có cố ý cùng với việc đánh nhân viên không? Không. Khoản 4 Điều 17 nói người đồng phạm không chịu trách nhiệm về hành vi vượt quá của người thực hành. Chỉ Đạt chịu.
+
+- id: c2-thoi-hieu-tinh-nam
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c2-thoi-hieu-truy-cuu
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 27, khoan: 2, diem: a, trich: "05 năm đối với tội phạm ít nghiêm trọng" }
+    - { van_ban: blhs, dieu: 27, khoan: 2, diem: b, trich: "10 năm đối với tội phạm nghiêm trọng" }
+    - { van_ban: blhs, dieu: 27, khoan: 2, diem: c, trich: "15 năm đối với tội phạm rất nghiêm trọng" }
+    - { van_ban: blhs, dieu: 27, khoan: 2, diem: d, trich: "20 năm đối với tội phạm đặc biệt nghiêm trọng" }
+  tinh: tinh/thoi-hieu.py
+  de: Anh T phạm một tội mà mức cao nhất của khung hình phạt là {{max}} năm tù, vào ngày 15/6/{{nam}}. Sau đó anh không phạm tội mới và không trốn tránh. Thời hiệu truy cứu trách nhiệm hình sự hết vào ngày nào?
+  dap_an: "Ngày 15/6/{{het}}"
+  sai:
+    - { chon: "Ngày 15/6/{{s1}}", vi_sao: "Dùng thời hiệu của loại tội khác. Phải xếp loại theo mức cao nhất {{max}} năm tù rồi mới lấy thời hiệu." }
+    - { chon: "Ngày 15/6/{{s2}}", vi_sao: "Dùng thời hiệu của loại tội khác. Xếp loại theo mức cao nhất {{max}} năm tù." }
+    - { chon: "Ngày 15/6/{{s3}}", vi_sao: "Dùng thời hiệu của loại tội khác. Xếp loại theo mức cao nhất {{max}} năm tù." }
+  giai_thich: |
+    Mức cao nhất của khung là {{max}} năm tù, thuộc loại tội nào? Theo Điều 9, loại đó có thời hiệu bao nhiêu năm theo khoản 2 Điều 27? Thời hiệu tính từ ngày thực hiện tội phạm, 15/6/{{nam}}, nên hết vào ngày 15/6/{{het}}.
+  bien_the:
+    - { max: 3, nam: 2018, het: 2023, s1: 2028, s2: 2033, s3: 2038 }
+    - { max: 7, nam: 2019, het: 2029, s1: 2024, s2: 2034, s3: 2039 }
+    - { max: 12, nam: 2020, het: 2035, s1: 2025, s2: 2030, s3: 2040 }
+    - { max: 18, nam: 2021, het: 2041, s1: 2026, s2: 2031, s3: 2036 }
+
+# --- 2.2 ---
+- id: c2-tong-hop-phat-tien-bo-sung
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-hinh-phat-bo-sung
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 2, diem: a, trich: "riêng đối với hình phạt tiền thì các khoản tiền phạt được cộng lại thành hình phạt chung" }
+  tinh: tinh/tong-hop-bo-sung-tien.py
+  de: Anh Sơn bị Tòa án xét xử cùng một lần về hai tội. Tội thứ nhất bị {{a}} năm tù và phạt tiền {{x}} triệu đồng (hình phạt bổ sung). Tội thứ hai bị {{b}} năm tù và phạt tiền {{y}} triệu đồng (hình phạt bổ sung). Hình phạt chung về phần phạt tiền là bao nhiêu?
+  dap_an: "{{chung}} triệu đồng"
+  sai:
+    - { chon: "{{toi_nang}} triệu đồng", vi_sao: "Chỉ lấy tiền phạt của tội có tù dài hơn. Phạt tiền của mọi tội được cộng lại." }
+    - { chon: "{{cao}} triệu đồng", vi_sao: "Chỉ lấy khoản tiền phạt cao nhất. Luật cho cộng các khoản tiền phạt." }
+    - { chon: "{{tb}} triệu đồng", vi_sao: "Lấy trung bình. Luật quy định cộng lại, không lấy trung bình." }
+  giai_thich: |
+    Hai khoản tiền phạt của anh Sơn có cùng loại không? Có, cùng là phạt tiền bổ sung. Điểm a khoản 2 Điều 55 cho hình phạt tiền xử lý thế nào? Cộng lại thành hình phạt chung. Vậy {{x}} + {{y}} = {{chung}} triệu đồng. Phần tù là hình phạt chính, tính riêng.
+  bien_the:
+    - { a: 7, b: 5, x: 30, y: 50, chung: 80, toi_nang: 30, cao: 50, tb: 40 }
+    - { a: 8, b: 4, x: 20, y: 60, chung: 80, toi_nang: 20, cao: 60, tb: 40 }
+    - { a: 9, b: 6, x: 40, y: 100, chung: 140, toi_nang: 40, cao: 100, tb: 70 }
+    - { a: 6, b: 3, x: 10, y: 30, chung: 40, toi_nang: 10, cao: 30, tb: 20 }
+
+- id: c2-tong-hop-phat-tien-cam-hanh-nghe
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tong-hop-hinh-phat-bo-sung
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 2, diem: b, trich: "Nếu các hình phạt đã tuyên là khác loại thì người bị kết án phải chấp hành tất cả các hình phạt đã tuyên." }
+  de: Tín bị Tòa án xét xử cùng một lần về hai tội. Tội thứ nhất bị 6 năm tù và phạt tiền 40 triệu đồng. Tội thứ hai bị 5 năm tù và cấm hành nghề 3 năm. Hai hình phạt bổ sung này được xử lý thế nào?
+  dap_an: Tín chấp hành cả hai, mỗi hình phạt riêng, vì phạt tiền và cấm hành nghề khác loại
+  sai:
+    - { chon: "Chỉ chấp hành hình phạt bổ sung của tội có tù dài hơn", vi_sao: "Hình phạt bổ sung khác loại không bị loại bớt mà phải chấp hành tất cả." }
+    - { chon: "Đổi 3 năm cấm hành nghề thành tiền rồi cộng với 40 triệu đồng", vi_sao: "Luật không có quy đổi giữa cấm hành nghề và phạt tiền. Khác loại thì chấp hành riêng." }
+    - { chon: "Gộp thành một hình phạt bổ sung là cấm hành nghề 3 năm, bỏ phạt tiền", vi_sao: "Không được bỏ hình phạt đã tuyên. Phải chấp hành tất cả." }
+  giai_thich: |
+    Phạt tiền và cấm hành nghề có cùng loại hình phạt bổ sung không? Không, là hai loại khác nhau. Điểm b khoản 2 Điều 55 xử lý hình phạt bổ sung khác loại thế nào? Người bị kết án phải chấp hành tất cả các hình phạt đã tuyên. Vậy Tín nộp 40 triệu đồng và chịu cấm hành nghề 3 năm, mỗi cái riêng.
+
+- id: c2-tong-hop-ctkgg-vuot-tran
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-toi
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ" }
+  tinh: tinh/tong-hop-ctkgg.py
+  de: Chị Lan bị Tòa án xét xử cùng một lần về hai tội, mỗi tội bị tuyên cải tạo không giam giữ, lần lượt {{a}} tháng và {{b}} tháng. Hình phạt chung là bao nhiêu?
+  dap_an: "{{chung}} cải tạo không giam giữ"
+  sai:
+    - { chon: "{{cong}} cải tạo không giam giữ", vi_sao: "Cộng đúng nhưng quên trần. Cải tạo không giam giữ không được vượt quá 3 năm." }
+    - { chon: "{{cao}} cải tạo không giam giữ", vi_sao: "Chỉ lấy hình phạt cao nhất. Hai hình phạt cùng loại thì cộng lại." }
+    - { chon: "{{tb}} cải tạo không giam giữ", vi_sao: "Lấy trung bình. Luật quy định cộng lại, rồi chặn bởi trần." }
+  giai_thich: |
+    Hai hình phạt của chị Lan có cùng loại không? Có, cùng là cải tạo không giam giữ. Cộng lại được bao nhiêu? {{a}} + {{b}} = {{cong}}. Có vượt trần 3 năm của loại này không? Có. Vậy hình phạt chung chỉ còn {{chung}} (điểm a khoản 1 Điều 55).
+  bien_the:
+    - { a: 20, b: 24, chung: "3 năm", cong: "3 năm 8 tháng", cao: "2 năm", tb: "1 năm 10 tháng" }
+    - { a: 18, b: 30, chung: "3 năm", cong: "4 năm", cao: "2 năm 6 tháng", tb: "2 năm" }
+    - { a: 22, b: 26, chung: "3 năm", cong: "4 năm", cao: "2 năm 2 tháng", tb: "2 năm" }
+    - { a: 16, b: 28, chung: "3 năm", cong: "3 năm 8 tháng", cao: "2 năm 4 tháng", tb: "1 năm 10 tháng" }
+
+- id: c2-tong-hop-co-chung-than
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-toi
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 1, diem: c, trich: "Nếu hình phạt nặng nhất trong số các hình phạt đã tuyên là tù chung thân thì hình phạt chung là tù chung thân" }
+  de: Tòa án xét xử cùng một lần ba tội, tuyên lần lượt 15 năm tù, 18 năm tù và tù chung thân. Hình phạt chung là gì?
+  dap_an: Tù chung thân
+  sai:
+    - { chon: "33 năm tù", vi_sao: "Cộng 15 và 18 rồi bỏ qua tù chung thân. Hình phạt nặng nhất là tù chung thân nên hình phạt chung là tù chung thân, không cộng." }
+    - { chon: "30 năm tù", vi_sao: "Áp trần 30 năm của tù có thời hạn. Trần đó chỉ dùng khi các hình phạt đều là tù có thời hạn." }
+    - { chon: "20 năm tù", vi_sao: "Lấy mức tối đa của tù có thời hạn cho một tội. Khi có tù chung thân thì hình phạt chung là tù chung thân." }
+  giai_thich: |
+    Trong ba hình phạt, hình phạt nào nặng nhất? Tù chung thân. Điểm c khoản 1 Điều 55 nói gì khi hình phạt nặng nhất là tù chung thân? Hình phạt chung là tù chung thân, không cộng với các hình phạt tù còn lại. Vậy hình phạt chung là tù chung thân.
+
+- id: c2-tru-tam-giam-vao-an-tu
+  dang: khac
+  tinh_huong: true
+  the: c2-tu-co-thoi-han
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 38, trich: "cứ 01 ngày tạm giữ, tạm giam bằng 01 ngày tù" }
+  tinh: tinh/tru-tam-giam-tu.py
+  de: Anh Lực bị Tòa án tuyên {{n}} năm tù. Trước đó anh đã bị tạm giam {{m}} tháng. Phần hình phạt tù anh còn phải chấp hành là bao nhiêu? (Tính theo tháng.)
+  dap_an: "{{con}} tù"
+  sai:
+    - { chon: "{{cong}} tù", vi_sao: "Cộng thời gian tạm giam vào án. Thời gian tạm giam phải được trừ ra." }
+    - { chon: "{{nhan3}} tù", vi_sao: "Nhân 3 khi trừ. Tỷ lệ 3 ngày chỉ dùng cho cải tạo không giam giữ, với tù là 1 ngày bằng 1 ngày." }
+    - { chon: "{{khong_tru}} tù", vi_sao: "Quên trừ thời gian đã tạm giam." }
+  giai_thich: |
+    Hình phạt anh Lực bị tuyên là loại nào? Tù. Một ngày tạm giam được tính bằng bao nhiêu ngày tù? Một ngày. Vậy phần còn phải chấp hành là {{n}} năm trừ {{m}} tháng, tức {{con}} tù (Điều 38).
+  bien_the:
+    - { n: 3, m: 5, con: "2 năm 7 tháng", cong: "3 năm 5 tháng", nhan3: "1 năm 9 tháng", khong_tru: "3 năm" }
+    - { n: 4, m: 6, con: "3 năm 6 tháng", cong: "4 năm 6 tháng", nhan3: "2 năm 6 tháng", khong_tru: "4 năm" }
+    - { n: 5, m: 9, con: "4 năm 3 tháng", cong: "5 năm 9 tháng", nhan3: "2 năm 9 tháng", khong_tru: "5 năm" }
+    - { n: 2, m: 4, con: "1 năm 8 tháng", cong: "2 năm 4 tháng", nhan3: "1 năm", khong_tru: "2 năm" }
+
+- id: c2-tru-tam-giam-vao-cai-tao
+  dang: khac
+  tinh_huong: true
+  the: c2-tam-giam-tru-vao-an
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 36, trich: "cứ 01 ngày tạm giữ, tạm giam bằng 03 ngày cải tạo không giam giữ" }
+  tinh: tinh/tru-tam-giam-ctkgg.py
+  de: Chị Hạ bị Tòa án phạt {{n}} tháng cải tạo không giam giữ. Trước đó chị đã bị tạm giam {{d}} ngày (quy ước 1 tháng là 30 ngày). Phần hình phạt chị còn phải chấp hành là bao nhiêu?
+  dap_an: "{{con}} cải tạo không giam giữ"
+  sai:
+    - { chon: "{{mot_mot}} cải tạo không giam giữ", vi_sao: "Trừ theo 1 ngày bằng 1 ngày. Với cải tạo không giam giữ, 1 ngày tạm giam bằng 3 ngày cải tạo." }
+    - { chon: "{{khong_tru}} cải tạo không giam giữ", vi_sao: "Quên trừ thời gian đã tạm giam." }
+    - { chon: "{{cong}} cải tạo không giam giữ", vi_sao: "Cộng thay vì trừ. Thời gian đã tạm giam được trừ vào hình phạt." }
+  giai_thich: |
+    Hình phạt của chị Hạ là loại nào? Cải tạo không giam giữ. Một ngày tạm giam bằng bao nhiêu ngày loại này? Ba ngày. Vậy {{d}} ngày tạm giam trừ đi bao nhiêu? Ba lần {{d}} ngày, tức {{k}} tháng. Còn lại {{n}} tháng trừ ra, tức {{con}} (Điều 36).
+  bien_the:
+    - { n: 18, d: 30, con: "1 năm 3 tháng", mot_mot: "1 năm 5 tháng", khong_tru: "1 năm 6 tháng", cong: "1 năm 9 tháng", k: 3 }
+    - { n: 24, d: 60, con: "1 năm 6 tháng", mot_mot: "1 năm 10 tháng", khong_tru: "2 năm", cong: "2 năm 6 tháng", k: 6 }
+    - { n: 12, d: 30, con: "9 tháng", mot_mot: "11 tháng", khong_tru: "1 năm", cong: "1 năm 3 tháng", k: 3 }
+    - { n: 30, d: 90, con: "1 năm 9 tháng", mot_mot: "2 năm 3 tháng", khong_tru: "2 năm 6 tháng", cong: "3 năm 3 tháng", k: 9 }
+
+- id: c2-hinh-phat-trong-bon-noi-dung
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-bien-phap-tu-phap
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 32, khoan: 1, diem: đ, trich: "Tù có thời hạn" }
+    - { van_ban: blhs, dieu: 46, khoan: 1, diem: b, trich: "Trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi" }
+    - { van_ban: blhs, dieu: 47, khoan: 1, diem: a, trich: "Công cụ, phương tiện dùng vào việc phạm tội" }
+  de: Bản án đối với bị cáo Nghị tuyên bốn nội dung. Nội dung nào là hình phạt?
+  dap_an: Phạt Nghị 4 năm tù
+  sai:
+    - { chon: "Tịch thu con dao Nghị dùng để gây án", vi_sao: "Tịch thu công cụ, phương tiện phạm tội là biện pháp tư pháp (Điều 46 và Điều 47), không phải hình phạt." }
+    - { chon: "Buộc Nghị trả lại 50 triệu đồng đã chiếm đoạt cho bị hại", vi_sao: "Trả lại tài sản là biện pháp tư pháp (Điều 48)." }
+    - { chon: "Buộc Nghị công khai xin lỗi người bị hại", vi_sao: "Công khai xin lỗi là biện pháp tư pháp, đi kèm để khắc phục hậu quả." }
+  giai_thich: |
+    Nội dung nào tước bỏ hoặc hạn chế quyền, lợi ích của Nghị để trừng phạt, và nằm trong danh sách hình phạt ở Điều 32? Phạt 4 năm tù. Tịch thu con dao thuộc nhóm nào? Tịch thu công cụ, phương tiện phạm tội, là biện pháp tư pháp. Trả lại tiền, công khai xin lỗi có trong danh sách hình phạt không? Không, đó là biện pháp tư pháp để khắc phục hậu quả.
+
+- id: c2-tich-thu-nao-la-hinh-phat-bo-sung
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tich-thu-vat-hay-tich-thu-tai-san
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 45, trich: "Tịch thu tài sản là tước một phần hoặc toàn bộ tài sản thuộc sở hữu của người bị kết án để nộp vào ngân sách nhà nước." }
+    - { van_ban: blhs, dieu: 47, khoan: 1, diem: b, trich: "Vật hoặc tiền do phạm tội hoặc do mua bán, đổi chác những thứ ấy mà có; khoản thu lợi bất chính từ việc phạm tội" }
+  de: Tòa án tuyên bị cáo Cảnh nhiều nội dung về việc tịch thu. Nội dung nào là hình phạt bổ sung chứ không phải biện pháp tư pháp?
+  dap_an: Tịch thu một phần tài sản thuộc sở hữu của Cảnh để nộp ngân sách, không gắn trực tiếp với tội
+  sai:
+    - { chon: "Tịch thu chiếc xe Cảnh dùng làm phương tiện phạm tội", vi_sao: "Tịch thu phương tiện phạm tội là biện pháp tư pháp." }
+    - { chon: "Tịch thu khoản tiền Cảnh thu lợi bất chính từ việc phạm tội", vi_sao: "Tịch thu khoản thu lợi bất chính là biện pháp tư pháp (Điều 47 khoản 1 điểm b)." }
+    - { chon: "Tịch thu số hàng cấm Cảnh tàng trữ", vi_sao: "Vật Nhà nước cấm tàng trữ bị tịch thu theo Điều 47, là biện pháp tư pháp." }
+  giai_thich: |
+    Thứ bị tịch thu có gắn trực tiếp với tội phạm không? Xe phạm tội, tiền thu lợi bất chính và hàng cấm đều gắn trực tiếp, nên là biện pháp tư pháp. Còn lại một phần tài sản chung của Cảnh thì sao? Không gắn trực tiếp với tội, là tước tài sản của người bị kết án, tức hình phạt bổ sung tịch thu tài sản (Điều 45).
+
+- id: c2-cai-tao-khong-co-cho-o
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-cai-tao-khong-giam-giu
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 36, khoan: 1, trich: "mà đang có nơi làm việc ổn định hoặc có nơi cư trú rõ ràng nếu xét thấy không cần thiết phải cách ly người phạm tội khỏi xã hội" }
+  de: Chị Thơm phạm tội ít nghiêm trọng. Chị không có việc làm ổn định và ở nhà trọ không hợp đồng, hay đổi chỗ. Tòa án có thể phạt chị cải tạo không giam giữ không?
+  dap_an: Không, vì luật đòi người bị phạt phải có nơi làm việc ổn định hoặc nơi cư trú rõ ràng để giám sát
+  sai:
+    - { chon: "Có, vì tội ít nghiêm trọng thì luôn được cải tạo không giam giữ", vi_sao: "Loại tội là điều kiện cần nhưng chưa đủ. Phải có nơi làm việc ổn định hoặc nơi cư trú rõ ràng." }
+    - { chon: "Có, nhưng bị khấu trừ 20% thu nhập", vi_sao: "Khấu trừ 5% đến 20% áp dụng khi đã đủ điều kiện, chị không đủ." }
+    - { chon: "Không, vì cải tạo không giam giữ chỉ áp dụng cho tội nghiêm trọng", vi_sao: "Hình phạt này áp dụng cho cả tội ít nghiêm trọng lẫn tội nghiêm trọng." }
+  giai_thich: |
+    Tội của chị Thơm thuộc loại nào? Ít nghiêm trọng, đúng loại có thể áp dụng. Chị có nơi làm việc ổn định hoặc nơi cư trú rõ ràng không? Không, nên cơ quan hoặc chính quyền không có chỗ giám sát. Điều 36 đòi một trong hai điều kiện đó, nên Tòa án không thể áp dụng.
+
+- id: c2-tinh-tiet-tang-nang-nao
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tinh-tiet-tang-nang
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 52, khoan: 1, diem: g, trich: "Phạm tội 02 lần trở lên" }
+    - { van_ban: blhs, dieu: 51, khoan: 1, diem: b, trich: "Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả" }
+  de: Bị cáo Mậu 71 tuổi, đã phạm tội 02 lần, sau đó tự nguyện bồi thường và thành khẩn khai báo. Tình tiết nào của Mậu là tình tiết tăng nặng trách nhiệm hình sự?
+  dap_an: Phạm tội 02 lần trở lên
+  sai:
+    - { chon: "Tự nguyện bồi thường thiệt hại", vi_sao: "Đây là tình tiết giảm nhẹ (điểm b khoản 1 Điều 51)." }
+    - { chon: "Thành khẩn khai báo", vi_sao: "Đây là tình tiết giảm nhẹ (điểm s khoản 1 Điều 51)." }
+    - { chon: "Là người đủ 70 tuổi trở lên", vi_sao: "Người phạm tội đủ 70 tuổi trở lên là tình tiết giảm nhẹ (điểm o khoản 1 Điều 51), không phải tăng nặng." }
+  giai_thich: |
+    Tình tiết nào làm tăng mức độ nguy hiểm của việc phạm tội? Phạm tội 02 lần trở lên, thuộc điểm g khoản 1 Điều 52. Việc bồi thường, thành khẩn khai báo và tuổi đủ 70 có thuộc danh sách tăng nặng không? Không, cả ba là tình tiết giảm nhẹ ở khoản 1 Điều 51.
+
+- id: c2-loi-dung-chuc-vu-tham-o
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-khong-tinh-hai-lan
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 52, khoan: 2, trich: "Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng." }
+    - { van_ban: blhs, dieu: 353, khoan: 1, trich: "Người nào lợi dụng chức vụ, quyền hạn chiếm đoạt tài sản mà mình có trách nhiệm quản lý" }
+  de: Ông Cát là giám đốc một đơn vị nhà nước, lợi dụng chức vụ chiếm đoạt tài sản mình có trách nhiệm quản lý và bị xét xử về tội tham ô tài sản. Khi quyết định hình phạt, Tòa án có coi "lợi dụng chức vụ, quyền hạn để phạm tội" là tình tiết tăng nặng đối với ông Cát không?
+  dap_an: Không, vì lợi dụng chức vụ, quyền hạn đã là dấu hiệu định tội của tham ô tài sản
+  sai:
+    - { chon: "Có, vì điểm c khoản 1 Điều 52 liệt kê rõ tình tiết này", vi_sao: "Danh sách có tình tiết này, nhưng khoản 2 loại trừ trường hợp nó đã là dấu hiệu định tội." }
+    - { chon: "Có, vì ông Cát là giám đốc nên trách nhiệm cao hơn", vi_sao: "Luật không có tình tiết tăng nặng dựa trên cương vị giám đốc. Tình tiết đã nằm trong cấu thành." }
+    - { chon: "Không, vì tình tiết tăng nặng chỉ áp dụng cho tội ít nghiêm trọng", vi_sao: "Tình tiết tăng nặng áp dụng với mọi tội, chỉ trừ khi đã là dấu hiệu định tội, định khung." }
+  giai_thich: |
+    Tham ô tài sản có đòi hỏi người phạm tội lợi dụng chức vụ, quyền hạn không? Có, điều luật ghi rõ. Vậy chi tiết này đã dùng để kết tội chưa? Rồi. Khoản 2 Điều 52 nói dấu hiệu định tội không được coi là tình tiết tăng nặng, nên Tòa án không tính thêm lần nữa.
+
+- id: c2-duoi-khung-cuop-giat
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-hinh-phat-duoi-muc-thap-nhat
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 54, khoan: 1, trich: "Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này." }
+    - { van_ban: blhs, dieu: 171, khoan: 1, trich: "Người nào cướp giật tài sản của người khác, thì bị phạt tù từ 01 năm đến 05 năm." }
+    - { van_ban: blhs, dieu: 171, khoan: 2, trich: "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 03 năm đến 10 năm:" }
+  de: Anh Tài phạm tội cướp giật tài sản thuộc khoản 2 Điều 171 (phạt tù từ 03 năm đến 10 năm). Anh có hai tình tiết giảm nhẹ ở khoản 1 Điều 51. Tòa án muốn tuyên dưới mức thấp nhất của khung này. Mức nào Tòa án có thể tuyên?
+  dap_an: 2 năm tù
+  sai:
+    - { chon: "9 tháng tù", vi_sao: "Thấp hơn cả mức thấp nhất của khung liền kề nhẹ hơn (khoản 1: 01 năm đến 05 năm), không được." }
+    - { chon: "6 năm tù", vi_sao: "6 năm nằm trong khung khoản 2, không phải mức dưới mức thấp nhất." }
+    - { chon: "Không được tuyên dưới 03 năm vì cần thêm điều kiện khác", vi_sao: "Anh Tài có hai tình tiết giảm nhẹ ở khoản 1 Điều 51, đã đủ điều kiện." }
+  giai_thich: |
+    Anh Tài có đủ điều kiện hạ dưới mức thấp nhất không? Có, anh có hai tình tiết giảm nhẹ ở khoản 1 Điều 51. Mức mới phải nằm ở khung nào? Khung liền kề nhẹ hơn, tức khoản 1 Điều 171, từ 01 năm đến 05 năm. Mức nào vừa dưới 03 năm vừa trong khoảng 01 đến 05 năm? 2 năm tù.
+
+- id: c2-an-treo-ba-nam
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c2-an-treo
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 65, khoan: 1, trich: "Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét thấy không cần phải bắt chấp hành hình phạt tù, thì Tòa án cho hưởng án treo và ấn định thời gian thử thách từ 01 năm đến 05 năm" }
+  de: Anh Nhật bị Tòa án tuyên 3 năm tù, nhân thân tốt, có nhiều tình tiết giảm nhẹ. Nhận định nào đúng về án treo?
+  dap_an: Có thể cho hưởng án treo vì mức tù không quá 3 năm, thời gian thử thách ấn định từ 1 đến 5 năm
+  sai:
+    - { chon: "Không thể, vì án treo chỉ áp dụng khi tù dưới 3 năm", vi_sao: "Luật ghi không quá 03 năm, nên đúng 3 năm vẫn đủ điều kiện." }
+    - { chon: "Có thể, nhưng thời gian thử thách chỉ từ 6 tháng đến 1 năm", vi_sao: "Thời gian thử thách là từ 01 năm đến 05 năm." }
+    - { chon: "Có thể, thời gian thử thách tối đa 10 năm", vi_sao: "Mức tối đa của thời gian thử thách là 05 năm." }
+  giai_thich: |
+    Mức tù 3 năm có thuộc "không quá 03 năm" không? Có, bằng 3 năm vẫn thỏa. Nhân thân tốt và nhiều tình tiết giảm nhẹ có phù hợp điều kiện không? Có. Thời gian thử thách khi đó ấn định trong khoảng nào? Từ 01 năm đến 05 năm (khoản 1 Điều 65).
+
+- id: c2-xoa-an-tich-tinh-nam
+  dang: moc-thoi-han
+  the: c2-xoa-an-tich
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 70, khoan: 2, diem: b, trich: "02 năm trong trường hợp bị phạt tù đến 05 năm" }
+    - { van_ban: blhs, dieu: 70, khoan: 2, diem: c, trich: "03 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm" }
+  tinh: tinh/xoa-an-tich.py
+  de: Ông Hậu bị phạt {{n}} năm tù. Sau khi chấp hành xong hình phạt và các quyết định khác của bản án, ông phải không phạm tội mới trong ít nhất bao nhiêu năm thì đương nhiên được xóa án tích?
+  dap_an: "{{dung}} năm"
+  sai:
+    - { chon: "{{s1}} năm", vi_sao: "Dùng mốc của mức tù khác. Xếp mức tù {{n}} năm vào bậc: đến 5 năm, trên 5 đến 15 năm, hoặc trên 15 năm." }
+    - { chon: "{{s2}} năm", vi_sao: "Dùng mốc của mức tù khác. Xếp mức tù {{n}} năm vào đúng bậc ở khoản 2 Điều 70." }
+    - { chon: "{{s3}} năm", vi_sao: "Dùng mốc của mức tù khác. Xếp mức tù {{n}} năm vào đúng bậc ở khoản 2 Điều 70." }
+  giai_thich: |
+    Mức tù {{n}} năm thuộc bậc nào trong khoản 2 Điều 70? Bậc đó yêu cầu không phạm tội mới trong bao nhiêu năm kể từ khi chấp hành xong? {{dung}} năm.
+  bien_the:
+    - { n: 3, dung: 2, s1: 1, s2: 3, s3: 5 }
+    - { n: 8, dung: 3, s1: 1, s2: 2, s3: 5 }
+    - { n: 20, dung: 5, s1: 1, s2: 2, s3: 3 }
+    - { n: 5, dung: 2, s1: 1, s2: 3, s3: 5 }
+
+# --- 2.3 ---
+- id: c2-pctn-chuc-vu-hop-dong-truong-phong
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-pctn-nguoi-co-chuc-vu-quyen-han
+  muc: "2.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: pctn, dieu: 3, khoan: 2, trich: "Người có chức vụ, quyền hạn là người do bổ nhiệm, do bầu cử, do tuyển dụng, do hợp đồng hoặc do một hình thức khác, có hưởng lương hoặc không hưởng lương, được giao thực hiện nhiệm vụ, công vụ nhất định và có quyền hạn nhất định trong khi thực hiện nhiệm vụ, công vụ đó" }
+  de: Anh Văn ký hợp đồng lao động giữ chức Trưởng phòng kế hoạch của một doanh nghiệp nhà nước, được giao quyền duyệt chi các khoản mua sắm. Anh không thuộc biên chế. Theo Luật Phòng, chống tham nhũng, anh Văn có phải người có chức vụ, quyền hạn không?
+  dap_an: Có, vì anh được giao nhiệm vụ, công vụ và có quyền hạn, hình thức hợp đồng cũng được tính
+  sai:
+    - { chon: "Không, vì chỉ cán bộ, công chức trong biên chế mới là người có chức vụ, quyền hạn", vi_sao: "Luật tính cả người do tuyển dụng, hợp đồng. Biên chế không phải điều kiện." }
+    - { chon: "Không, vì anh không hưởng lương từ ngân sách nhà nước", vi_sao: "Luật tính cả người có hưởng lương hoặc không hưởng lương, và không đòi lương từ ngân sách." }
+    - { chon: "Chỉ có nếu anh được bổ nhiệm bằng quyết định chứ không phải ký hợp đồng", vi_sao: "Bổ nhiệm, bầu cử, tuyển dụng, hợp đồng hoặc hình thức khác đều được." }
+  giai_thich: |
+    Anh Văn có được giao nhiệm vụ, công vụ và có quyền hạn không? Có, anh được giao quyền duyệt chi. Hình thức ký hợp đồng có loại anh ra khỏi định nghĩa không? Không, khoản 2 Điều 3 tính cả người do hợp đồng. Vậy anh là người có chức vụ, quyền hạn.
+
+- id: c2-pctn-qua-tet-ho-so
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-pctn-qua-tang
+  muc: "2.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: pctn, dieu: 22, khoan: 2, trich: "Cơ quan, tổ chức, đơn vị, người có chức vụ, quyền hạn không được trực tiếp hoặc gián tiếp nhận quà tặng dưới mọi hình thức của cơ quan, tổ chức, đơn vị, cá nhân có liên quan đến công việc do mình giải quyết hoặc thuộc phạm vi quản lý của mình." }
+  de: Chị Liễu là cán bộ phòng đăng ký kinh doanh đang thụ lý hồ sơ của doanh nghiệp B. Dịp Tết, doanh nghiệp B biếu chị phong bì 2 triệu đồng "cảm ơn". Việc chị Liễu nhận phong bì có vi phạm quy định về nhận quà tặng không?
+  dap_an: Có, vì quà đến từ doanh nghiệp có liên quan đến công việc chị đang giải quyết
+  sai:
+    - { chon: "Không, vì giá trị 2 triệu đồng là nhỏ", vi_sao: "Điều 22 cấm nhận quà từ người có liên quan đến công việc mình giải quyết, không chỉ rõ ngưỡng giá trị trong câu cấm." }
+    - { chon: "Không, vì doanh nghiệp B tự nguyện biếu", vi_sao: "Việc bên tặng tự nguyện không làm hết cấm. Cấm áp dụng dù bên tặng tự nguyện." }
+    - { chon: "Không, vì chị chưa giải quyết xong hồ sơ nên chưa liên quan", vi_sao: "Hồ sơ đang thụ lý chính là công việc chị đang giải quyết, đã liên quan." }
+  giai_thich: |
+    Doanh nghiệp B có liên quan đến công việc chị Liễu đang giải quyết không? Có, chị đang thụ lý hồ sơ của họ. Điều 22 cấm người có chức vụ nhận quà tặng từ ai trong trường hợp đó? Từ cá nhân, tổ chức có liên quan đến công việc mình giải quyết, trực tiếp hoặc gián tiếp. Vậy chị Liễu vi phạm.
+
+- id: c2-pctn-xung-dot-con-trai-ung-tuyen
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-pctn-xung-dot-loi-ich
+  muc: "2.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: pctn, dieu: 23, khoan: 1, trich: "Người được giao thực hiện nhiệm vụ, công vụ nếu biết hoặc buộc phải biết nhiệm vụ, công vụ được giao có xung đột lợi ích thì phải báo cáo người có thẩm quyền để xem xét, xử lý." }
+  de: Ông Quyền là trưởng ban tuyển dụng của một cơ quan. Con trai ông nộp hồ sơ dự tuyển vào chính cơ quan đó và ông biết điều này. Theo Luật Phòng, chống tham nhũng, ông Quyền phải làm gì?
+  dap_an: Báo cáo người có thẩm quyền để xem xét, xử lý xung đột lợi ích
+  sai:
+    - { chon: "Tiếp tục chấm hồ sơ vì ông cam kết chấm công bằng", vi_sao: "Xung đột lợi ích là lợi ích của người thân có thể tác động, không phụ thuộc lời cam kết của người đó." }
+    - { chon: "Nhờ đồng nghiệp chấm riêng phần của con trai mà không báo cáo ai", vi_sao: "Luật đòi báo cáo người có thẩm quyền, không tự xử lý ngầm." }
+    - { chon: "Chờ có người phát hiện rồi mới báo cáo", vi_sao: "Người biết hoặc buộc phải biết có xung đột lợi ích phải chủ động báo cáo." }
+  giai_thich: |
+    Con trai ông Quyền dự tuyển có phải người thân thích có lợi ích với việc tuyển dụng không? Có. Ông có biết điều này không? Có. Khoản 1 Điều 23 buộc người biết có xung đột lợi ích làm gì? Báo cáo người có thẩm quyền để xem xét, xử lý.
+
+- id: c2-pctn-chuyen-doi-thoi-han
+  dang: moc-thoi-han
+  the: c2-pctn-chuyen-doi-vi-tri
+  muc: "2.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: pctn, dieu: 25, khoan: 2, trich: "Thời hạn định kỳ chuyển đổi vị trí công tác là từ đủ 02 năm đến 05 năm theo đặc thù của từng ngành, lĩnh vực." }
+  de: Theo Luật Phòng, chống tham nhũng, thời hạn định kỳ chuyển đổi vị trí công tác của người có chức vụ, quyền hạn ở các vị trí dễ phát sinh tham nhũng là bao lâu?
+  dap_an: Từ đủ 2 năm đến 5 năm, tùy đặc thù từng ngành, lĩnh vực
+  sai:
+    - { chon: "Từ đủ 1 năm đến 3 năm", vi_sao: "Mốc dưới là 2 năm, mốc trên là 5 năm." }
+    - { chon: "Từ đủ 3 năm đến 7 năm", vi_sao: "Mốc dưới là 2 năm, mốc trên là 5 năm." }
+    - { chon: "Từ đủ 5 năm đến 10 năm", vi_sao: "Mức 5 năm là mức tối đa, không phải tối thiểu." }
+  giai_thich: |
+    Thời hạn tối thiểu để người đó làm quen công việc là bao nhiêu? 2 năm. Thời hạn tối đa trước khi phải chuyển, để tránh quan hệ lợi ích kéo dài, là bao nhiêu? 5 năm. Khoản 2 Điều 25 quy định từ đủ 02 năm đến 05 năm theo đặc thù ngành.
+
+- id: c2-pctn-ai-khong-phai-ke-khai
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-pctn-ai-phai-ke-khai
+  muc: "2.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: pctn, dieu: 34, khoan: 3, trich: "Người giữ chức vụ từ Phó Trưởng phòng và tương đương trở lên công tác tại đơn vị sự nghiệp công lập, người giữ chức vụ trong doanh nghiệp nhà nước, người được cử làm đại diện phần vốn nhà nước tại doanh nghiệp theo quy định của Chính phủ." }
+    - { van_ban: pctn, dieu: 34, khoan: 1, trich: "Cán bộ, công chức." }
+  de: Bốn người cùng làm việc trong khu vực nhà nước. Người nào KHÔNG thuộc diện phải kê khai tài sản, thu nhập theo Điều 34?
+  dap_an: Anh Lộc, nhân viên kỹ thuật ở một đơn vị sự nghiệp công lập, không giữ chức vụ quản lý
+  sai:
+    - { chon: "Chị Hà, Phó Trưởng phòng ở một trường đại học công lập", vi_sao: "Đơn vị sự nghiệp công lập: người giữ chức vụ từ Phó Trưởng phòng trở lên phải kê khai." }
+    - { chon: "Anh Tân, sĩ quan Công an nhân dân", vi_sao: "Sĩ quan Công an nhân dân thuộc diện kê khai (khoản 2)." }
+    - { chon: "Bà Ngọc, công chức Ủy ban nhân dân cấp xã", vi_sao: "Cán bộ, công chức thuộc diện kê khai (khoản 1)." }
+  giai_thich: |
+    Chị Hà giữ chức vụ nào trong đơn vị sự nghiệp công lập? Phó Trưởng phòng, đúng ngưỡng phải kê khai. Anh Tân và bà Ngọc thuộc nhóm nào? Sĩ quan Công an và công chức, đều thuộc diện kê khai. Anh Lộc có giữ chức vụ từ Phó Trưởng phòng không? Không, anh chỉ là nhân viên kỹ thuật, nên không thuộc diện kê khai.
+
+- id: c2-pctn-ke-khai-bo-sung-thua-ke
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c2-pctn-thoi-diem-ke-khai
+  muc: "2.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: pctn, dieu: 36, khoan: 2, trich: "Kê khai bổ sung được thực hiện khi người có nghĩa vụ kê khai có biến động về tài sản, thu nhập trong năm có giá trị từ 1.000.000.000 đồng trở lên. Việc kê khai phải hoàn thành trước ngày 31 tháng 12 của năm có biến động về tài sản, thu nhập" }
+  de: Anh Hải thuộc diện phải kê khai tài sản, thu nhập. Trong năm, anh nhận thừa kế một bất động sản trị giá 2 tỷ 500 triệu đồng. Anh phải làm gì?
+  dap_an: Kê khai bổ sung, hoàn thành trước ngày 31 tháng 12 của năm có biến động
+  sai:
+    - { chon: "Không phải kê khai gì, đợi kỳ kê khai hằng năm", vi_sao: "Biến động từ 1 tỷ đồng trở lên trong năm là trường hợp phải kê khai bổ sung." }
+    - { chon: "Kê khai bổ sung trong 10 ngày kể từ ngày nhận thừa kế", vi_sao: "10 ngày là hạn kê khai lần đầu khi mới giữ vị trí, không phải kê khai bổ sung." }
+    - { chon: "Kê khai bổ sung trước ngày 31 tháng 12 của năm sau", vi_sao: "Hạn là 31 tháng 12 của chính năm có biến động." }
+  giai_thich: |
+    Tài sản biến động trong năm của anh Hải là bao nhiêu? 2 tỷ 500 triệu đồng, vượt ngưỡng 1 tỷ đồng. Vậy đó là kê khai loại nào? Kê khai bổ sung. Hạn hoàn thành lúc nào? Trước ngày 31 tháng 12 của năm có biến động (khoản 2 Điều 36).
+
+# --- 2.4 ---
+- id: c2-tthh-ten-goi-sau-truy-to
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tthh-bi-can-bi-cao
+  muc: "2.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: bltths, dieu: 60, khoan: 1, trich: "Bị can là người hoặc pháp nhân bị khởi tố về hình sự." }
+    - { van_ban: bltths, dieu: 61, khoan: 1, trich: "Bị cáo là người hoặc pháp nhân đã bị Tòa án quyết định đưa ra xét xử." }
+  de: Viện kiểm sát đã ra quyết định truy tố ông Cường và chuyển hồ sơ sang Tòa án, nhưng Tòa án chưa ra quyết định đưa vụ án ra xét xử. Lúc này ông Cường được gọi là gì?
+  dap_an: Bị can
+  sai:
+    - { chon: "Bị cáo", vi_sao: "Bị cáo chỉ khi Tòa án đã quyết định đưa ra xét xử. Viện kiểm sát truy tố chưa đổi tên gọi." }
+    - { chon: "Người bị tạm giữ", vi_sao: "Tạm giữ là biện pháp ngăn chặn ở giai đoạn đầu, không phải tên gọi theo giai đoạn tố tụng ở thời điểm này." }
+    - { chon: "Người bị kết án", vi_sao: "Chưa có bản án kết tội đã có hiệu lực." }
+  giai_thich: |
+    Ông Cường đã bị khởi tố về hình sự chưa? Rồi, nên ông là bị can. Việc Viện kiểm sát truy tố có đổi tên gọi không? Không. Tòa án đã quyết định đưa ra xét xử chưa? Chưa, nên ông chưa là bị cáo. Vậy lúc này ông là bị can.
+
+- id: c2-tthh-thieu-chung-cu-ket-luan
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tthh-suy-doan-vo-toi
+  muc: "2.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: bltths, dieu: 13, trich: "Khi không đủ và không thể làm sáng tỏ căn cứ để buộc tội, kết tội theo trình tự, thủ tục do Bộ luật này quy định thì cơ quan, người có thẩm quyền tiến hành tố tụng phải kết luận người bị buộc tội không có tội." }
+  de: Tòa án xét xử anh Đức. Chứng cứ buộc tội không đủ và không thể thu thập thêm, trong khi anh Đức cũng không chứng minh được mình vô tội. Tòa án phải làm gì theo nguyên tắc suy đoán vô tội?
+  dap_an: Kết luận anh Đức không có tội
+  sai:
+    - { chon: "Kết luận anh Đức có tội vì anh không chứng minh được mình vô tội", vi_sao: "Người bị buộc tội không có nghĩa vụ chứng minh mình vô tội. Phải buộc tội đủ chứng cứ." }
+    - { chon: "Kết luận anh Đức có tội nhưng tuyên án nhẹ", vi_sao: "Không đủ chứng cứ thì không được kết tội, dù chỉ với án nhẹ." }
+    - { chon: "Tạm ngừng vụ án vô thời hạn cho đến khi tìm đủ chứng cứ", vi_sao: "Luật yêu cầu kết luận không có tội khi không đủ và không thể làm sáng tỏ căn cứ." }
+  giai_thich: |
+    Chứng cứ buộc tội anh Đức có đủ không? Không. Có thể bổ sung thêm không? Không. Điều 13 nói cơ quan, người có thẩm quyền phải làm gì trong trường hợp này? Kết luận người bị buộc tội không có tội. Anh Đức không phải tự chứng minh mình vô tội.
+
+- id: c2-tthh-tong-thoi-gian-tam-giu
+  dang: moc-thoi-han
+  the: c2-tthh-tam-giu
+  muc: "2.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: bltths, dieu: 118, khoan: 2, trich: "Trường hợp cần thiết, người ra quyết định tạm giữ có thể gia hạn tạm giữ nhưng không quá 03 ngày. Trường hợp đặc biệt, người ra quyết định tạm giữ có thể gia hạn tạm giữ lần thứ hai nhưng không quá 03 ngày." }
+  de: Thời hạn tạm giữ ban đầu không quá 03 ngày. Tính cả hai lần gia hạn tối đa theo luật, tổng thời gian tạm giữ một người tối đa là bao lâu?
+  dap_an: 9 ngày
+  sai:
+    - { chon: "3 ngày", vi_sao: "Đây chỉ là thời hạn ban đầu, chưa tính gia hạn." }
+    - { chon: "6 ngày", vi_sao: "Mới tính một lần gia hạn. Trường hợp đặc biệt còn gia hạn lần thứ hai." }
+    - { chon: "12 ngày", vi_sao: "Cộng thêm một lần gia hạn nữa. Luật chỉ cho hai lần gia hạn, mỗi lần không quá 3 ngày." }
+  giai_thich: |
+    Thời hạn ban đầu là bao lâu? Không quá 3 ngày. Được gia hạn mấy lần và mỗi lần bao nhiêu? Hai lần, mỗi lần không quá 3 ngày, và mọi lần gia hạn đều phải được Viện kiểm sát phê chuẩn. Tổng cộng 3 + 3 + 3 = 9 ngày.
+
+- id: c2-tthh-bat-qua-tang-bai-xe
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tthh-bat-nguoi
+  muc: "2.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: bltths, dieu: 111, khoan: 1, trich: "Đối với người đang thực hiện tội phạm hoặc ngay sau khi thực hiện tội phạm mà bị phát hiện hoặc bị đuổi bắt thì bất kỳ người nào cũng có quyền bắt và giải ngay người bị bắt đến cơ quan Công an, Viện kiểm sát hoặc Ủy ban nhân dân nơi gần nhất." }
+  de: Chị Thủy thấy một người đang cạy cốp xe máy của người khác ở bãi giữ xe. Chị hô hoán, cùng mọi người đuổi bắt được rồi giải người đó đến Công an phường. Việc làm của chị Thủy có đúng luật không?
+  dap_an: Đúng, vì người đang thực hiện tội phạm bị phát hiện thì bất kỳ ai cũng có quyền bắt và giải đến cơ quan có thẩm quyền gần nhất
+  sai:
+    - { chon: "Sai, vì chỉ lực lượng Công an mới có quyền bắt người", vi_sao: "Với người phạm tội quả tang, luật cho bất kỳ người nào cũng có quyền bắt." }
+    - { chon: "Sai, vì phải có lệnh của Viện kiểm sát mới được bắt", vi_sao: "Lệnh chỉ cần với các trường hợp bắt khác. Quả tang thì không cần lệnh." }
+    - { chon: "Đúng, nhưng phải giải thẳng đến Tòa án", vi_sao: "Phải giải đến cơ quan Công an, Viện kiểm sát hoặc Ủy ban nhân dân nơi gần nhất, không phải Tòa án." }
+  giai_thich: |
+    Người bị chị Thủy bắt có đang thực hiện tội phạm khi bị phát hiện không? Có, đang cạy cốp xe, là quả tang. Khoản 1 Điều 111 cho ai quyền bắt trong trường hợp này? Bất kỳ người nào. Chị phải giải người bị bắt đến đâu? Cơ quan Công an, Viện kiểm sát hoặc Ủy ban nhân dân nơi gần nhất, chị đã giải đến Công an phường, đúng luật.
+
+- id: c2-tthh-tam-giam-khong-co-cho-o
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tthh-tam-giam
+  muc: "2.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: bltths, dieu: 119, khoan: 2, diem: b, trich: "Không có nơi cư trú rõ ràng hoặc không xác định được lý lịch của bị can" }
+  de: Anh Lực là bị can về một tội nghiêm trọng, điều luật quy định hình phạt tù trên 02 năm. Anh không có nơi cư trú rõ ràng, chưa bỏ trốn và chưa vi phạm biện pháp ngăn chặn nào. Có thể tạm giam anh Lực không?
+  dap_an: Có thể, vì tội nghiêm trọng mà bị can không có nơi cư trú rõ ràng thuộc trường hợp được tạm giam
+  sai:
+    - { chon: "Không, vì chỉ tội rất nghiêm trọng mới bị tạm giam", vi_sao: "Tội nghiêm trọng vẫn có thể bị tạm giam nếu có căn cứ ở khoản 2 Điều 119." }
+    - { chon: "Không, vì anh chưa bỏ trốn", vi_sao: "Bỏ trốn chỉ là một trong các căn cứ. Không có nơi cư trú rõ ràng cũng đủ." }
+    - { chon: "Không, vì tạm giam chỉ áp dụng cho người bị tạm giữ", vi_sao: "Tạm giam áp dụng với bị can, bị cáo, không phải người bị tạm giữ." }
+  giai_thich: |
+    Anh Lực có phải bị can không? Có, nên thuộc đối tượng có thể bị tạm giam. Tội của anh nghiêm trọng, hình phạt tù trên 02 năm, có thuộc khoản 2 Điều 119 không? Có. Anh có căn cứ nào trong khoản 2? Có, anh không có nơi cư trú rõ ràng (điểm b). Vậy có thể tạm giam.
+
+- id: c2-tthh-thu-tu-giai-doan
+  dang: khai-niem
+  the: c2-tthh-cac-giai-doan
+  muc: "2.4"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: bltths, dieu: 20, trich: "việc khởi tố, điều tra, truy tố, xét xử, thi hành án đúng người, đúng tội, đúng pháp luật" }
+  de: Thứ tự đúng các giai đoạn của vụ án hình sự là gì?
+  dap_an: Khởi tố, điều tra, truy tố, xét xử, thi hành án
+  sai:
+    - { chon: "Điều tra, khởi tố, truy tố, xét xử, thi hành án", vi_sao: "Phải có khởi tố vụ án thì mới điều tra." }
+    - { chon: "Khởi tố, truy tố, điều tra, xét xử, thi hành án", vi_sao: "Điều tra xong, có kết luận thì Viện kiểm sát mới truy tố." }
+    - { chon: "Khởi tố, điều tra, xét xử, truy tố, thi hành án", vi_sao: "Phải truy tố rồi Tòa án mới xét xử." }
+  giai_thich: |
+    Điều 20 liệt kê theo trình tự nào? Khởi tố, điều tra, truy tố, xét xử, thi hành án. Cơ quan điều tra khởi tố, điều tra; Viện kiểm sát truy tố; Tòa án xét xử; rồi bản án có hiệu lực được thi hành.

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" font-family="sans-serif" font-size="14">
+  <rect x="0" y="0" width="640" height="260" fill="#ffffff"/>
+  <text x="20" y="24" fill="#1e293b" font-weight="bold">Sau khi hợp đồng hết hạn (ngày 0)</text>
+  <line x1="40" y1="110" x2="610" y2="110" stroke="#1e293b" stroke-width="2"/>
+  <line x1="40" y1="100" x2="40" y2="120" stroke="#1e293b" stroke-width="2"/>
+  <line x1="400" y1="100" x2="400" y2="120" stroke="#1e293b" stroke-width="2"/>
+  <text x="40" y="140" fill="#1e293b" text-anchor="middle">Ngày 0</text>
+  <text x="40" y="158" fill="#1e293b" text-anchor="middle">hết hạn</text>
+  <text x="400" y="140" fill="#1e293b" text-anchor="middle">Ngày 30</text>
+  <rect x="40" y="62" width="360" height="28" fill="#bbf7d0" stroke="#1e293b"/>
+  <text x="220" y="82" fill="#1e293b" text-anchor="middle">30 ngày: phải ký hợp đồng mới</text>
+  <rect x="400" y="62" width="210" height="28" fill="#fde68a" stroke="#1e293b"/>
+  <text x="505" y="82" fill="#1e293b" text-anchor="middle">Từ ngày thứ 31</text>
+  <text x="220" y="196" fill="#1e293b" text-anchor="middle">Phiên bản 1: ký mới ngày thứ 10, hợp lệ</text>
+  <text x="505" y="196" fill="#1e293b" text-anchor="middle">Phiên bản 2: chưa ký</text>
+  <text x="505" y="216" fill="#1e293b" text-anchor="middle">thành không xác định thời hạn</text>
+  <line x1="148" y1="165" x2="148" y2="180" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="148" y1="104" x2="148" y2="116" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="148" y="252" fill="#1e293b" text-anchor="middle">Ngày 10</text>
+</svg>

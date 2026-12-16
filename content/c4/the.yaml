@@ -1,0 +1,832 @@
+# C4 Lao động. Chuyện chung của chương: Công ty Hoa Sen (người sử dụng lao động) và các bạn Linh, Lan, Tuấn.
+# Dùng Bộ luật Lao động 2019 (bản hợp nhất 18/VBHN-VPQH). Không dùng Luật 52/2026/QH16.
+
+- id: c4-hoc-nghe-tap-nghe
+  muc: "4.1"
+  tieu_de: Học nghề và tập nghề để làm việc cho công ty
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty nhận một bạn trẻ vào để dạy nghề trước khi làm việc thật, vậy đó là "học nghề" hay "tập nghề"?
+
+        **Học nghề** là việc người sử dụng lao động (công ty, gọi tắt là NSDLĐ) tuyển người vào để **đào tạo nghề nghiệp** tại nơi làm việc; thời gian học theo chương trình đào tạo của từng trình độ. **Tập nghề** là tuyển người vào để **hướng dẫn thực hành công việc**, tập làm nghề theo một vị trí việc làm, và **không quá 03 tháng**.
+
+        Công ty Hoa Sen tuyển bạn Linh vào học trọn chương trình sơ cấp may công nghiệp ngay tại xưởng: đó là **học nghề**. Đổi một chi tiết: công ty chỉ hướng dẫn Linh làm quen vị trí đóng gói trong 2 tháng: đó là **tập nghề**, và 2 tháng không vượt mốc 03 tháng.
+
+        Khác với **thử việc** (xem mục 4.2): người học nghề, tập nghề được tuyển vào để *học*, còn người thử việc đã được giao việc thật để hai bên xem có hợp nhau không.
+
+        Vì sao tập nghề bị chặn ở 03 tháng? Vì tập nghề chỉ là làm quen thực hành một vị trí, không có chương trình đào tạo dài như học nghề, nên không cần (và không nên) kéo lâu.
+    - luat: { van_ban: blld, dieu: 61, khoan: 1, trich: "Học nghề để làm việc cho người sử dụng lao động là việc người sử dụng lao động tuyển người vào để đào tạo nghề nghiệp tại nơi làm việc." }
+    - luat: { van_ban: blld, dieu: 61, khoan: 2, trich: "Tập nghề để làm việc cho người sử dụng lao động là việc người sử dụng lao động tuyển người vào để hướng dẫn thực hành công việc, tập làm nghề theo vị trí việc làm tại nơi làm việc. Thời hạn tập nghề không quá 03 tháng." }
+
+- id: c4-hoc-nghe-khong-hoc-phi
+  muc: "4.1"
+  tieu_de: Học nghề để làm việc cho công ty có phải đóng học phí không
+  loai: khai-niem
+  khoi:
+    - md: |
+        Học nghề ngay tại công ty rồi làm việc cho chính công ty đó, có phải trả học phí không?
+
+        Không. Khi NSDLĐ **tuyển người vào học nghề, tập nghề để làm việc cho mình** thì **không được thu học phí**. Lý do: chính công ty hưởng lợi từ người học sau này, nên công ty gánh chi phí đào tạo.
+
+        Bạn Linh vào xưởng Hoa Sen học nghề may, tuần nào cũng thực hành trên dây chuyền và làm ra sản phẩm. Ba hệ quả:
+        - Linh **không** phải đóng học phí.
+        - Vì Linh **trực tiếp hoặc tham gia lao động**, Linh được công ty trả lương theo mức hai bên thỏa thuận.
+        - Hết thời hạn học nghề, hai bên phải ký **hợp đồng lao động** nếu đủ điều kiện theo Bộ luật Lao động.
+    - luat: { van_ban: blld, dieu: 61, khoan: 3, trich: "Người sử dụng lao động tuyển người vào học nghề, tập nghề để làm việc cho mình thì không được thu học phí." }
+    - luat: { van_ban: blld, dieu: 61, khoan: 5, trich: "Trong thời gian học nghề, tập nghề, nếu người học nghề, người tập nghề trực tiếp hoặc tham gia lao động thì được người sử dụng lao động trả lương theo mức do hai bên thỏa thuận." }
+    - luat: { van_ban: blld, dieu: 61, khoan: 6, trich: "Hết thời hạn học nghề, tập nghề, hai bên phải ký kết hợp đồng lao động khi đủ các điều kiện theo quy định của Bộ luật này." }
+
+- id: c4-hoc-nghe-do-tuoi
+  muc: "4.1"
+  tieu_de: Tuổi học nghề, tập nghề
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bao nhiêu tuổi thì được vào xưởng học nghề, và nghề nguy hiểm có đòi tuổi cao hơn không?
+
+        Người học nghề, tập nghề phải **đủ 14 tuổi trở lên** và có sức khỏe phù hợp. Nếu học nghề, công việc **nặng nhọc, độc hại, nguy hiểm** (thuộc danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành) thì phải **đủ 18 tuổi trở lên**, trừ lĩnh vực nghệ thuật, thể dục, thể thao.
+
+        Vì sao có hai mốc? Mốc 14 là mốc thấp nhất để vào học, vì học nghề nhẹ hơn làm việc thật. Mốc 18 cao hơn vì việc nặng nhọc, độc hại, nguy hiểm dễ làm hại cơ thể người chưa thành niên (chưa đủ 18 tuổi).
+
+        Công ty Hoa Sen nhận bạn Linh 14 tuổi học nghề may: được. Công ty nhận bạn Tuấn 16 tuổi học nghề vận hành lò hóa chất thuộc danh mục độc hại: không được, phải đủ 18 tuổi. Nếu Tuấn học diễn xuất nghệ thuật (dù nặng nhọc) thì ngoại lệ, không cần đủ 18.
+    - luat: { van_ban: blld, dieu: 61, khoan: 4, trich: "Người học nghề, người tập nghề phải đủ 14 tuổi trở lên và phải có đủ sức khỏe phù hợp với yêu cầu học nghề, tập nghề. Người học nghề, người tập nghề thuộc danh mục nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành phải từ đủ 18 tuổi trở lên, trừ lĩnh vực nghệ thuật, thể dục, thể thao." }
+
+- id: c4-bay-14-hay-15-tuoi
+  muc: "4.1"
+  tieu_de: Mốc 14 tuổi học nghề khác mốc 15 tuổi lao động
+  loai: bay
+  khoi:
+    - md: |
+        Bạn Linh 14 tuổi được công ty nhận học nghề, vậy công ty có được nhận Linh làm nhân viên như mọi người không?
+    - luat: { van_ban: blld, dieu: 3, trich: "Độ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi, trừ trường hợp quy định tại Mục 1 Chương XI của Bộ luật này." }
+    - luat: { van_ban: blld, dieu: 143, khoan: 3, trich: "Người từ đủ 13 tuổi đến chưa đủ 15 tuổi chỉ được làm công việc nhẹ theo danh mục do Bộ trưởng Bộ Lao động – Thương binh và Xã hội ban hành." }
+    - bay: Đừng lẫn mốc 14 với mốc 15
+      md: "Mốc 14 là tuổi tối thiểu để **học nghề, tập nghề** (Điều 61). Mốc 15 là **tuổi lao động tối thiểu** của người lao động (Điều 3). Người 14 tuổi được học nghề, nhưng làm việc theo hợp đồng lao động thì chỉ trong ngoại lệ của Mục 1 Chương XI: từ đủ 13 đến chưa đủ 15 tuổi chỉ được làm công việc nhẹ trong danh mục. Đề hỏi \"học nghề\" thì nhớ 14, hỏi \"tuổi lao động tối thiểu\" thì nhớ 15."
+
+- id: c4-dao-tao-hop-dong
+  muc: "4.1"
+  tieu_de: Công ty cử đi học thì ký hợp đồng đào tạo nghề
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty trả tiền cho nhân viên đi học thêm thì hai bên phải ký giấy tờ gì để tránh học xong bỏ đi?
+
+        Khi người lao động được **đào tạo nâng cao trình độ, kỹ năng nghề hoặc đào tạo lại**, trong nước hay nước ngoài, bằng **kinh phí của NSDLĐ** (kể cả kinh phí do đối tác tài trợ cho NSDLĐ), hai bên phải ký **hợp đồng đào tạo nghề**, làm thành **02 bản**, mỗi bên giữ 01 bản. Hợp đồng phải có sáu nội dung chủ yếu: nghề đào tạo; địa điểm, thời gian, tiền lương trong thời gian đào tạo; **thời hạn cam kết phải làm việc sau khi đào tạo**; chi phí đào tạo và trách nhiệm hoàn trả; trách nhiệm của NSDLĐ; trách nhiệm của người lao động.
+
+        Công ty Hoa Sen gửi chị Lan (đang làm kế toán) đi học lớp kế toán quốc tế, công ty chi toàn bộ học phí: hai bên phải ký hợp đồng đào tạo nghề, trong đó ghi chị Lan cam kết làm việc thêm một thời gian sau khóa học. Vì sao phải cam kết? Vì công ty bỏ tiền ra, cần được làm việc với người đã học xong một thời gian mới có lợi.
+    - luat: { van_ban: blld, dieu: 62, khoan: 1, trich: "Hai bên phải ký kết hợp đồng đào tạo nghề trong trường hợp người lao động được đào tạo nâng cao trình độ, kỹ năng nghề, đào tạo lại ở trong nước hoặc nước ngoài từ kinh phí của người sử dụng lao động, kể cả kinh phí do đối tác tài trợ cho người sử dụng lao động." }
+    - luat: { van_ban: blld, dieu: 62, khoan: 2, trich: "Hợp đồng đào tạo nghề phải có các nội dung chủ yếu sau đây:" }
+    - luat: { van_ban: blld, dieu: 62, khoan: 2, diem: c, trich: "Thời hạn cam kết phải làm việc sau khi được đào tạo;" }
+
+- id: c4-chi-phi-dao-tao
+  muc: "4.1"
+  tieu_de: Chi phí đào tạo gồm những khoản nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nghỉ việc sớm sau khi công ty cho đi học, chị Lan phải trả lại những khoản nào?
+
+        Theo Điều 62, **chi phí đào tạo** là các khoản chi **có chứng từ hợp lệ**: tiền trả người dạy, tài liệu, trường lớp, máy móc, vật liệu thực hành, các chi phí hỗ trợ học viên, và cả **tiền lương, tiền đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp** của người học trong thời gian đi học. Đi đào tạo **ở nước ngoài** thì thêm chi phí đi lại và sinh hoạt.
+
+        Chị Lan đi học trong nước thì chi phí gồm học phí và lương, bảo hiểm trong thời gian học. Đổi một chi tiết: chị Lan đi học ở nước ngoài thì cộng thêm tiền vé máy bay và tiền ăn ở. Khoản nào không có chứng từ hợp lệ thì không được tính. Nếu chị Lan đơn phương chấm dứt hợp đồng lao động trái luật, chị còn phải hoàn trả chi phí đào tạo này (Điều 40).
+    - luat: { van_ban: blld, dieu: 62, khoan: 3, trich: "Chi phí đào tạo bao gồm các khoản chi có chứng từ hợp lệ về chi phí trả cho người dạy, tài liệu học tập, trường, lớp, máy, thiết bị, vật liệu thực hành, các chi phí khác hỗ trợ cho người học và tiền lương, tiền đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người học trong thời gian đi học. Trường hợp người lao động được gửi đi đào tạo ở nước ngoài thì chi phí đào tạo còn bao gồm chi phí đi lại, chi phí sinh hoạt trong thời gian đào tạo." }
+    - luat: { van_ban: blld, dieu: 40, khoan: 3, trich: "Phải hoàn trả cho người sử dụng lao động chi phí đào tạo quy định tại Điều 62 của Bộ luật này." }
+
+- id: c4-bay-hoc-nghe-hay-dao-tao
+  muc: "4.1"
+  tieu_de: Học nghề (Điều 61) khác đào tạo nâng cao (Điều 62)
+  loai: bay
+  khoi:
+    - md: |
+        Công ty Hoa Sen tuyển bạn Linh vào học nghề may và cử chị Lan đi học kế toán quốc tế. Hai việc này có cùng quy định không?
+    - bay: Hai điều luật, hai tình huống
+      md: "Điều 61 nói về người được **tuyển vào** để học nghề, tập nghề làm việc cho công ty, **không thu học phí**. Điều 62 nói về **người lao động đang làm việc** được cử đi **nâng cao, đào tạo lại bằng kinh phí công ty**, phải ký hợp đồng đào tạo nghề có thời hạn cam kết và trách nhiệm hoàn trả chi phí. Đề cho \"người mới tuyển\" thì Điều 61, \"nhân viên được công ty cử đi học\" thì Điều 62."
+    - luat: { van_ban: blld, dieu: 61, khoan: 3, trich: "Người sử dụng lao động tuyển người vào học nghề, tập nghề để làm việc cho mình thì không được thu học phí." }
+
+- id: c4-thu-viec-hai-hinh-thuc
+  muc: "4.2"
+  tieu_de: Thử việc là gì và thỏa thuận ở đâu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty bảo "làm thử vài tuần rồi mới ký hợp đồng chính thức", như vậy có đúng luật không?
+ 
+        **Thử việc** là thời gian hai bên làm thử để người sử dụng lao động xem người đó có làm được việc không, và người lao động xem công việc có phù hợp không. Hai bên có thể thỏa thuận nội dung thử việc **ngay trong hợp đồng lao động**, hoặc ký một **hợp đồng thử việc** riêng. Không áp dụng thử việc cho hợp đồng lao động có thời hạn **dưới 01 tháng**, vì hợp đồng quá ngắn thì thời gian thử đã chiếm gần hết cả hợp đồng.
+
+        Khác với học nghề, tập nghề: người thử việc đã được giao **công việc thật**, hưởng lương thử việc, và hai bên cùng xem có hợp nhau không.
+
+        Công ty Hoa Sen nhận chị Lan làm kế toán, thử việc 30 ngày.
+        - Phiên bản 1: hợp đồng lao động 2 năm có một điều ghi "thử việc 30 ngày". Thử việc đạt thì hợp đồng **cứ thế tiếp tục**.
+        - Phiên bản 2: ký riêng một hợp đồng thử việc 30 ngày. Thử việc đạt thì công ty **phải ký thêm hợp đồng lao động**.
+        - Phiên bản 3: hợp đồng lao động chỉ 20 ngày mà vẫn bắt thử việc: **không được**.
+    - luat: { van_ban: blld, dieu: 24, khoan: 1, trich: "Người sử dụng lao động và người lao động có thể thỏa thuận nội dung thử việc ghi trong hợp đồng lao động hoặc thỏa thuận về thử việc bằng việc giao kết hợp đồng thử việc." }
+    - luat: { van_ban: blld, dieu: 24, khoan: 3, trich: "Không áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng." }
+
+- id: c4-thoi-gian-thu-viec
+  muc: "4.2"
+  tieu_de: Thời gian thử việc tối đa
+  loai: khai-niem
+  khoi:
+    - md: |
+        Thử việc tối đa bao lâu, và vì sao chị bán hàng chỉ thử vài ngày còn giám đốc thử được nửa năm?
+
+        Việc **đòi hỏi trình độ càng cao thì được thử việc càng lâu**, vì cần nhiều thời gian hơn để biết người đó làm được không. Hai bên thỏa thuận theo tính chất, mức độ phức tạp của công việc, nhưng **chỉ được thử việc một lần đối với một công việc**, và không quá: **180 ngày** (người quản lý doanh nghiệp), **60 ngày** (chức danh cần trình độ từ cao đẳng trở lên), **30 ngày** (trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ), **06 ngày làm việc** (công việc khác).
+
+        Hình 4.1 vẽ bốn bậc này.
+    - hinh: hinh/thoi-gian-thu-viec.svg
+      chu_thich: Hình 4.1. Thời gian thử việc tối đa theo công việc (180, 60, 30 ngày và 06 ngày làm việc).
+    - luat: { van_ban: blld, dieu: 25, trich: "Thời gian thử việc do hai bên thỏa thuận căn cứ vào tính chất và mức độ phức tạp của công việc nhưng chỉ được thử việc một lần đối với một công việc và bảo đảm điều kiện sau đây:" }
+    - luat: { van_ban: blld, dieu: 25, khoan: 2, trich: "Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên;" }
+    - luat: { van_ban: blld, dieu: 25, khoan: 3, trich: "Không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ;" }
+    - luat: { van_ban: blld, dieu: 25, khoan: 4, trich: "Không quá 06 ngày làm việc đối với công việc khác." }
+
+- id: c4-bay-thu-viec-theo-cong-viec
+  muc: "4.2"
+  tieu_de: Thời gian thử việc tính theo công việc, không theo bằng cấp người
+  loai: bay
+  khoi:
+    - md: |
+        Chị Lan tốt nghiệp đại học, xin làm nhân viên phục vụ căng-tin của công ty. Công ty được thử việc 60 ngày không?
+    - bay: Nhìn công việc, không nhìn bằng của người
+      md: "Điều 25 gắn thời gian thử việc với **trình độ mà công việc đòi hỏi**, không phải bằng cấp của người xin việc. Việc phục vụ căng-tin không cần trình độ cao đẳng hay trung cấp nên thuộc nhóm \"công việc khác\", tối đa 06 ngày làm việc, dù chị Lan có bằng đại học."
+    - luat: { van_ban: blld, dieu: 25, khoan: 4, trich: "Không quá 06 ngày làm việc đối với công việc khác." }
+
+- id: c4-luong-thu-viec
+  muc: "4.2"
+  tieu_de: Lương thử việc
+  loai: khai-niem
+  khoi:
+    - md: |
+        Đang thử việc thì có được trả lương thấp hơn nhân viên chính thức không?
+
+        Có, nhưng không được quá thấp. Lương thử việc do hai bên thỏa thuận, **ít nhất phải bằng 85% mức lương của công việc đó**. Lý do: người thử việc chưa chắc làm đạt nên được thấp hơn một chút, nhưng vẫn làm đúng công việc thật nên luật đặt mức sàn để họ không bị trả quá rẻ.
+
+        Công việc kế toán của chị Lan có mức lương chính thức 20 triệu đồng một tháng. Lương thử việc phải từ 85% × 20 = 17 triệu đồng trở lên. Trả 16 triệu là trái luật.
+    - luat: { van_ban: blld, dieu: 26, trich: "Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó." }
+
+- id: c4-ket-thuc-thu-viec
+  muc: "4.2"
+  tieu_de: Hết thử việc và hủy thử việc giữa chừng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Đang thử việc, công ty hay chị Lan muốn nghỉ giữa chừng thì có phải báo trước hoặc đền bù không?
+
+        Không. Trong thời gian thử việc, **mỗi bên có quyền hủy bỏ** hợp đồng thử việc hoặc hợp đồng lao động đã giao kết **không cần báo trước và không phải bồi thường**. Vì sao? Vì thử việc là để hai bên "thử nhau", nên rút lui sớm là chuyện bình thường.
+
+        Khi hết thử việc, công ty **phải thông báo kết quả** cho người lao động. Nếu đạt: tiếp tục thực hiện hợp đồng lao động (khi thử việc ghi ngay trong hợp đồng) hoặc phải ký hợp đồng lao động (khi đã ký hợp đồng thử việc riêng). Nếu không đạt: chấm dứt hợp đồng đã giao kết hoặc hợp đồng thử việc.
+    - luat: { van_ban: blld, dieu: 27, khoan: 2, trich: "Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường." }
+    - luat: { van_ban: blld, dieu: 27, khoan: 1, trich: "Khi kết thúc thời gian thử việc, người sử dụng lao động phải thông báo kết quả thử việc cho người lao động." }
+
+- id: c4-hdld-khai-niem
+  muc: "4.3"
+  tieu_de: Hợp đồng lao động là gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai bên ký giấy tên "hợp đồng cộng tác" thì có chắc không phải hợp đồng lao động không?
+
+        **Hợp đồng lao động** là thỏa thuận giữa người lao động và người sử dụng lao động về **việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ** của mỗi bên. Điểm mấu chốt là **nội dung**, không phải tên gọi: nếu có việc làm có trả công, có tiền lương và có **sự quản lý, điều hành, giám sát** của một bên thì vẫn là hợp đồng lao động. Chính sự quản lý, giám sát này phân biệt hợp đồng lao động với việc làm thuê tự do, không có quan hệ lao động.
+
+        Công ty Hoa Sen ký với anh Tuấn một "hợp đồng cộng tác".
+        - Phiên bản 1: anh Tuấn nhận lương hằng tháng, đi làm theo giờ công ty quy định và chịu sự giám sát của trưởng bộ phận. Đây **là hợp đồng lao động**.
+        - Phiên bản 2: anh Tuấn tự sắp xếp thời gian, được trả theo từng sản phẩm giao nộp, không chịu sự điều hành hay giám sát. Thiếu yếu tố quản lý, giám sát, nên **không phải** hợp đồng lao động.
+
+        Trước khi nhận người vào làm việc, NSDLĐ phải giao kết hợp đồng lao động.
+    - luat: { van_ban: blld, dieu: 13, khoan: 1, trich: "Hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động." }
+    - luat: { van_ban: blld, dieu: 13, trich: "Trường hợp hai bên thỏa thuận bằng tên gọi khác nhưng có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên thì được coi là hợp đồng lao động." }
+    - luat: { van_ban: blld, dieu: 13, khoan: 2, trich: "Trước khi nhận người lao động vào làm việc thì người sử dụng lao động phải giao kết hợp đồng lao động với người lao động." }
+
+- id: c4-hdld-hinh-thuc
+  muc: "4.3"
+  tieu_de: Hình thức hợp đồng lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công việc ngắn ngày thì có cần ký giấy không, hay nói miệng là đủ?
+
+        Nguyên tắc là **văn bản, 02 bản**, mỗi bên giữ 01 bản. Hợp đồng ký qua phương tiện điện tử dưới dạng thông điệp dữ liệu có giá trị như văn bản. Ngoại lệ: hợp đồng có thời hạn **dưới 01 tháng** có thể giao kết **bằng lời nói**. Vì sao? Việc quá ngắn thì không đáng làm thủ tục giấy tờ nặng.
+
+        Công ty Hoa Sen thuê anh Tuấn bốc hàng trong 2 tuần: có thể thỏa thuận bằng lời nói. Đổi một chi tiết: thuê anh Tuấn bốc hàng trong 3 tháng: **phải** ký văn bản, vì từ 01 tháng trở lên không còn ngoại lệ.
+    - luat: { van_ban: blld, dieu: 14, khoan: 1, trich: "Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành 02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này." }
+    - luat: { van_ban: blld, dieu: 14, khoan: 2, trich: "Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng, trừ trường hợp quy định tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162 của Bộ luật này." }
+
+- id: c4-bay-loi-noi-ngoai-le
+  muc: "4.3"
+  tieu_de: Dưới 01 tháng vẫn phải làm bằng văn bản
+  loai: bay
+  khoi:
+    - md: |
+        Hợp đồng chỉ 3 tuần, nói miệng cũng được. Vậy có trường hợp nào dưới 01 tháng mà vẫn bắt buộc ký văn bản?
+    - bay: "Ba ngoại lệ của \"dưới 01 tháng\""
+      md: 'Điều 14 khoản 2 loại ba nhóm ra khỏi ngoại lệ lời nói: (1) nhóm người lao động ủy quyền một người ký thay (khoản 2 Điều 18); (2) người lao động **chưa đủ 15 tuổi** (điểm a khoản 1 Điều 145); (3) lao động là **người giúp việc gia đình** (khoản 1 Điều 162). Ví dụ: gia đình thuê người giúp việc 3 tuần vẫn phải ký văn bản, dù dưới 01 tháng.'
+    - luat: { van_ban: blld, dieu: 162, khoan: 1, trich: "Người sử dụng lao động phải giao kết hợp đồng lao động bằng văn bản với lao động là người giúp việc gia đình." }
+    - luat: { van_ban: blld, dieu: 145, khoan: 1, diem: a, trich: "Phải giao kết hợp đồng lao động bằng văn bản với người chưa đủ 15 tuổi và người đại diện theo pháp luật của người đó;" }
+
+- id: c4-hdld-loai-hop-dong
+  muc: "4.3"
+  tieu_de: Hợp đồng không xác định thời hạn và xác định thời hạn
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hợp đồng lao động có phải lúc nào cũng ghi ngày kết thúc không?
+
+        Có hai loại. **Hợp đồng không xác định thời hạn**: hai bên **không** xác định thời hạn hay thời điểm chấm dứt. **Hợp đồng xác định thời hạn**: hai bên xác định thời hạn, thời điểm chấm dứt, **không quá 36 tháng** kể từ khi hợp đồng có hiệu lực. Mốc 36 tháng (3 năm) là trần để hợp đồng "có hạn" không bị kéo dài mãi mà thực chất như không hạn; ai làm việc lâu dài thì hợp đồng phải chuyển sang không xác định thời hạn.
+
+        Anh Tuấn ký hợp đồng ghi rõ "từ 01/01 đến hết 31/12 cùng năm": đó là hợp đồng **xác định thời hạn** (12 tháng, chưa vượt 36 tháng). Anh ký hợp đồng chỉ ghi "làm kỹ thuật viên" mà không ghi ngày kết thúc: đó là hợp đồng **không xác định thời hạn**. Một hợp đồng ghi 48 tháng thì **không hợp lệ** với loại xác định thời hạn.
+    - luat: { van_ban: blld, dieu: 20, khoan: 1, diem: a, trich: "Hợp đồng lao động không xác định thời hạn là hợp đồng mà trong đó hai bên không xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng;" }
+    - luat: { van_ban: blld, dieu: 20, khoan: 1, diem: b, trich: "Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng." }
+
+- id: c4-hdld-het-han
+  muc: "4.3"
+  tieu_de: Hợp đồng xác định thời hạn hết hạn mà vẫn đi làm
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hợp đồng đã hết hạn nhưng anh Tuấn vẫn đi làm, công ty không nói gì thì hợp đồng thành ra thế nào?
+
+        Trong **30 ngày kể từ ngày hợp đồng hết hạn**, hai bên **phải ký hợp đồng mới**; trong lúc chưa ký thì quyền và nghĩa vụ vẫn theo hợp đồng cũ. Hết 30 ngày mà **không ký**, hợp đồng cũ **tự trở thành hợp đồng không xác định thời hạn**. Mốc 30 ngày là khoảng thời gian cho hai bên bàn bạc ký mới, nhưng không để người lao động rơi vào tình trạng làm việc không hợp đồng quá lâu.
+
+        Hợp đồng 12 tháng của anh Tuấn hết hạn, anh vẫn đi làm.
+        - Phiên bản 1: ngày thứ 10 sau khi hết hạn hai bên ký hợp đồng mới. Hợp lệ, hợp đồng mới có hiệu lực.
+        - Phiên bản 2: sang ngày thứ 31 vẫn chưa ký gì. Hợp đồng cũ **trở thành không xác định thời hạn**.
+
+        Hình 4.2 vẽ hai phiên bản trên trục thời gian.
+    - hinh: hinh/het-han-hop-dong.svg
+      chu_thich: "Hình 4.2. Sau khi hợp đồng hết hạn (ngày 0): ký mới trong 30 ngày, hoặc qua ngày thứ 31 thì thành không xác định thời hạn."
+    - luat: { van_ban: blld, dieu: 20, khoan: 2, diem: a, trich: "Trong thời hạn 30 ngày kể từ ngày hợp đồng lao động hết hạn, hai bên phải ký kết hợp đồng lao động mới; trong thời gian chưa ký kết hợp đồng lao động mới thì quyền, nghĩa vụ và lợi ích của hai bên được thực hiện theo hợp đồng đã giao kết;" }
+    - luat: { van_ban: blld, dieu: 20, khoan: 2, diem: b, trich: "Nếu hết thời hạn 30 ngày kể từ ngày hợp đồng lao động hết hạn mà hai bên không ký kết hợp đồng lao động mới thì hợp đồng đã giao kết theo quy định tại điểm b khoản 1 Điều này trở thành hợp đồng lao động không xác định thời hạn;" }
+
+- id: c4-bay-ky-moi-mot-lan
+  muc: "4.3"
+  tieu_de: Ký mới hợp đồng xác định thời hạn chỉ được một lần
+  loai: bay
+  khoi:
+    - md: |
+        Hợp đồng xác định thời hạn hết hạn, hai bên ký mới tiếp một hợp đồng xác định thời hạn. Hết hợp đồng mới đó lại ký tiếp được không?
+    - bay: Chỉ ký thêm một lần
+      md: Sau hợp đồng xác định thời hạn đầu tiên, hai bên chỉ được ký mới **một lần nữa** loại xác định thời hạn. Hết hợp đồng thứ hai mà người lao động vẫn làm thì **phải** ký hợp đồng không xác định thời hạn (trừ giám đốc doanh nghiệp có vốn nhà nước và các trường hợp riêng nêu trong điểm c). Chị Mai ký hợp đồng 1 (12 tháng), rồi hợp đồng 2 (24 tháng), hợp đồng thứ ba chỉ được là không xác định thời hạn. Đừng nhầm với điểm b, nơi hợp đồng tự chuyển thành không xác định thời hạn vì quá 30 ngày không ký.
+    - luat: { van_ban: blld, dieu: 20, khoan: 2, diem: c, trich: "Trường hợp hai bên ký kết hợp đồng lao động mới là hợp đồng lao động xác định thời hạn thì cũng chỉ được ký thêm 01 lần, sau đó nếu người lao động vẫn tiếp tục làm việc thì phải ký kết hợp đồng lao động không xác định thời hạn, trừ hợp đồng lao động đối với người được thuê làm giám đốc trong doanh nghiệp có vốn nhà nước và trường hợp quy định tại khoản 1 Điều 149, khoản 2 Điều 151 và khoản 4 Điều 177 của Bộ luật này." }
+
+- id: c4-hdld-tham-quyen-nld
+  muc: "4.3"
+  tieu_de: Ai được ký hợp đồng lao động thay cho người lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Em 16 tuổi xin làm thêm thì tự ký hợp đồng lao động được không?
+
+        Tuổi càng nhỏ, càng cần người lớn đồng ý. Bên người lao động, người giao kết là:
+        - **Đủ 18 tuổi trở lên**: tự ký.
+        - **Từ đủ 15 đến chưa đủ 18 tuổi**: tự ký nhưng phải có **sự đồng ý bằng văn bản** của người đại diện theo pháp luật (thường là cha mẹ).
+        - **Chưa đủ 15 tuổi**: ký cùng **người đại diện theo pháp luật** của người đó.
+
+        Công ty Hoa Sen nhận ba bạn: Hòa (19 tuổi) tự ký; Bình (16 tuổi) ký kèm giấy đồng ý bằng văn bản của mẹ; An (14 tuổi, làm công việc nhẹ) phải do An cùng cha ký. Nếu Bình chỉ có sự đồng ý bằng lời nói của mẹ thì chưa đủ điều kiện.
+    - luat: { van_ban: blld, dieu: 18, khoan: 4, trich: "Người giao kết hợp đồng lao động bên phía người lao động là người thuộc một trong các trường hợp sau đây:" }
+    - luat: { van_ban: blld, dieu: 18, khoan: 4, diem: b, trich: "Người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật của người đó;" }
+    - luat: { van_ban: blld, dieu: 18, khoan: 4, diem: c, trich: "Người chưa đủ 15 tuổi và người đại diện theo pháp luật của người đó;" }
+
+- id: c4-hdld-nhom-uy-quyen
+  muc: "4.3"
+  tieu_de: Nhóm người lao động ủy quyền một người ký thay
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một đội thợ gặt vài chục người cùng nhận việc thì mỗi người phải ký riêng một hợp đồng?
+
+        Không bắt buộc. Với **công việc theo mùa vụ** hoặc **công việc nhất định có thời hạn dưới 12 tháng**, **nhóm** người lao động **từ đủ 18 tuổi trở lên** có thể **ủy quyền cho một người** trong nhóm ký hợp đồng. Hợp đồng đó **phải bằng văn bản**, có hiệu lực như ký với từng người, và kèm danh sách ghi họ tên, ngày sinh, giới tính, nơi cư trú, chữ ký của từng người. Người được ủy quyền không được ủy quyền lại cho người khác.
+
+        Đội thợ 6 người gặt lúa thuê 3 tháng cử anh Hòa ký thay: hợp lệ. Đổi một chi tiết: trong đội có một bạn 17 tuổi, hoặc công việc kéo dài 18 tháng: **không** dùng được cách ủy quyền này. Vì chưa đủ 18 tuổi thì phải tự ký (kèm đồng ý của người đại diện), còn việc dài 12 tháng trở lên thì cần hợp đồng riêng từng người.
+    - luat: { van_ban: blld, dieu: 18, khoan: 2, trich: "Đối với công việc theo mùa vụ, công việc nhất định có thời hạn dưới 12 tháng thì nhóm người lao động từ đủ 18 tuổi trở lên có thể ủy quyền cho một người lao động trong nhóm để giao kết hợp đồng lao động; trong trường hợp này, hợp đồng lao động phải được giao kết bằng văn bản và có hiệu lực như giao kết với từng người lao động." }
+    - luat: { van_ban: blld, dieu: 18, khoan: 5, trich: "Người được ủy quyền giao kết hợp đồng lao động không được ủy quyền lại cho người khác giao kết hợp đồng lao động." }
+
+- id: c4-hdld-hanh-vi-cam
+  muc: "4.3"
+  tieu_de: Công ty không được làm gì khi giao kết hợp đồng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty giữ bằng đại học bản chính của nhân viên mới "cho yên tâm" có được không?
+
+        Không. Khi giao kết, thực hiện hợp đồng lao động, NSDLĐ **không được**: (1) **giữ bản chính** giấy tờ tùy thân, văn bằng, chứng chỉ; (2) yêu cầu người lao động **đặt biện pháp bảo đảm bằng tiền hoặc tài sản khác** (đặt cọc); (3) **buộc làm việc để trả nợ** cho NSDLĐ. Lý do chung: người lao động ở thế yếu hơn, các biện pháp này dễ biến thành cách trói người lao động ở lại.
+
+        Công ty Hoa Sen giữ căn cước công dân bản chính của chị Lan: vi phạm khoản 1. Công ty thu 5 triệu đồng tiền cọc "bảo đảm gắn bó": vi phạm khoản 2. Công ty chỉ nhận một bản sao bằng tốt nghiệp để lưu hồ sơ: điều luật chỉ cấm giữ **bản chính**, nên không thuộc ba điều cấm này.
+    - luat: { van_ban: blld, dieu: 17, khoan: 1, trich: "Giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động." }
+    - luat: { van_ban: blld, dieu: 17, khoan: 2, trich: "Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động." }
+    - luat: { van_ban: blld, dieu: 17, khoan: 3, trich: "Buộc người lao động thực hiện hợp đồng lao động để trả nợ cho người sử dụng lao động." }
+
+- id: c4-hdld-sua-doi
+  muc: "4.3"
+  tieu_de: Sửa đổi, bổ sung hợp đồng lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty muốn đổi nội dung hợp đồng giữa chừng thì làm thế nào, và nếu người lao động không đồng ý thì sao?
+
+        Bên nào muốn sửa đổi, bổ sung phải **báo cho bên kia trước ít nhất 03 ngày làm việc**, để bên kia có thời gian cân nhắc. Hai bên thỏa thuận được thì ký **phụ lục hợp đồng** hoặc giao kết hợp đồng mới. **Không thỏa thuận được thì tiếp tục thực hiện hợp đồng đã giao kết**.
+
+        Công ty Hoa Sen đề nghị chuyển chị Lan sang chi nhánh xa nhà. Phiên bản 1: chị Lan đồng ý, hai bên ký phụ lục. Phiên bản 2: chị Lan từ chối, hai bên không thỏa thuận được: hợp đồng cũ vẫn tiếp tục như cũ, công ty không tự ý buộc chị đổi.
+    - luat: { van_ban: blld, dieu: 33, khoan: 1, trich: "Trong quá trình thực hiện hợp đồng lao động, nếu bên nào có yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động thì phải báo cho bên kia biết trước ít nhất 03 ngày làm việc về nội dung cần sửa đổi, bổ sung." }
+    - luat: { van_ban: blld, dieu: 33, khoan: 3, trich: "Trường hợp hai bên không thỏa thuận được việc sửa đổi, bổ sung nội dung hợp đồng lao động thì tiếp tục thực hiện hợp đồng lao động đã giao kết." }
+
+- id: c4-bay-phu-luc-thoi-han
+  muc: "4.3"
+  tieu_de: Phụ lục hợp đồng không được sửa thời hạn
+  loai: bay
+  khoi:
+    - md: |
+        Hợp đồng lao động của anh Tuấn còn 6 tháng. Công ty và anh muốn kéo thêm 1 năm bằng một phụ lục thì có được không?
+    - bay: Phụ lục sửa được nhiều thứ, trừ thời hạn
+      md: Phụ lục hợp đồng là bộ phận của hợp đồng lao động, có hiệu lực như hợp đồng, dùng để quy định chi tiết, sửa đổi, bổ sung điều khoản. Nhưng phụ lục **không được sửa đổi thời hạn** của hợp đồng. Muốn đổi thời hạn thì phải ký hợp đồng mới. Nếu phụ lục quy định chi tiết mà dẫn đến cách hiểu khác với hợp đồng thì theo nội dung **hợp đồng**.
+    - luat: { van_ban: blld, dieu: 22, khoan: 2, trich: "Phụ lục hợp đồng lao động quy định chi tiết, sửa đổi, bổ sung một số điều, khoản của hợp đồng lao động nhưng không được sửa đổi thời hạn của hợp đồng lao động." }
+
+- id: c4-hdld-chuyen-cong-viec
+  muc: "4.3"
+  tieu_de: Tạm thời chuyển người lao động sang công việc khác
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng bị sự cố điện, công ty tạm điều chị Lan sang việc khác. Chị Lan có bắt buộc theo không?
+
+        Khi gặp khó khăn đột xuất (thiên tai, hỏa hoạn, sự cố điện nước...) hoặc do nhu cầu sản xuất kinh doanh đã ghi trong nội quy, NSDLĐ được **tạm thời chuyển** người lao động sang công việc khác so với hợp đồng, nhưng **không quá 60 ngày làm việc cộng dồn trong 01 năm**. Quá 60 ngày thì phải có **sự đồng ý bằng văn bản** của người lao động. Phải **báo trước ít nhất 03 ngày làm việc**, nói rõ thời hạn, bố trí việc phù hợp sức khỏe, giới tính. Mốc 60 ngày là giới hạn để việc "tạm thời" không biến thành đổi hẳn công việc.
+
+        Công ty Hoa Sen điều chị Lan sang việc khác 40 ngày làm việc trong năm: chị Lan phải theo. Đổi một chi tiết: tổng cộng 80 ngày làm việc trong năm mà chị Lan không đồng ý bằng văn bản: **không được ép** chị làm tiếp. Lương: theo công việc mới; nếu thấp hơn thì giữ lương cũ 30 ngày làm việc, và lương mới ít nhất 85% lương cũ.
+    - luat: { van_ban: blld, dieu: 29, khoan: 1, trich: "trường hợp chuyển người lao động làm công việc khác so với hợp đồng lao động quá 60 ngày làm việc cộng dồn trong 01 năm thì chỉ được thực hiện khi người lao động đồng ý bằng văn bản." }
+    - luat: { van_ban: blld, dieu: 29, khoan: 2, trich: "Khi tạm thời chuyển người lao động làm công việc khác so với hợp đồng lao động quy định tại khoản 1 Điều này, người sử dụng lao động phải báo cho người lao động biết trước ít nhất 03 ngày làm việc, thông báo rõ thời hạn làm tạm thời và bố trí công việc phù hợp với sức khỏe, giới tính của người lao động." }
+
+- id: c4-hdld-vo-hieu
+  muc: "4.3"
+  tieu_de: Hợp đồng lao động vô hiệu toàn bộ và từng phần
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hợp đồng có một điều khoản trái luật thì cả hợp đồng bị coi như không có sao?
+
+        Không nhất thiết. **Vô hiệu toàn bộ** khi: toàn bộ nội dung vi phạm pháp luật; hoặc người ký **không đúng thẩm quyền** hay vi phạm nguyên tắc tự nguyện, bình đẳng, thiện chí, hợp tác, trung thực; hoặc công việc là việc pháp luật **cấm**. **Vô hiệu từng phần** khi chỉ **phần đó** vi phạm mà **không ảnh hưởng** các phần còn lại. Chỉ **Tòa án nhân dân** có quyền tuyên bố hợp đồng lao động vô hiệu.
+
+        Hợp đồng của chị Lan có một điều buộc chị đặt cọc 5 triệu đồng (trái Điều 17), các điều khác đúng luật: **vô hiệu từng phần**, hai bên sửa phần đó. Đổi một chi tiết: hợp đồng thuê làm công việc mà pháp luật cấm: **vô hiệu toàn bộ**. Đổi tiếp: hợp đồng do người không có thẩm quyền ký: vô hiệu toàn bộ, hai bên **ký lại**.
+    - luat: { van_ban: blld, dieu: 49, khoan: 1, trich: "Hợp đồng lao động vô hiệu toàn bộ trong trường hợp sau đây:" }
+    - luat: { van_ban: blld, dieu: 49, khoan: 2, trich: "Hợp đồng lao động vô hiệu từng phần khi nội dung của phần đó vi phạm pháp luật nhưng không ảnh hưởng đến các phần còn lại của hợp đồng." }
+    - luat: { van_ban: blld, dieu: 50, trich: "Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu." }
+
+- id: c4-cham-dut-nhom
+  muc: "4.4"
+  tieu_de: Ba cách để hợp đồng lao động chấm dứt
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hợp đồng lao động chấm dứt thì lúc nào cũng là có người "đuổi" hoặc "xin nghỉ"?
+
+        Không. Điều 34 liệt kê nhiều trường hợp, có thể gom ba nhóm cho dễ nhớ:
+        - **Tự chấm dứt hoặc hai bên thống nhất**: hết hạn hợp đồng, đã hoàn thành công việc, **hai bên thỏa thuận chấm dứt**, người lao động chết...
+        - **Một bên chấm dứt một mình** (**đơn phương**): người lao động theo Điều 35, người sử dụng lao động theo Điều 36.
+        - **Sa thải**: người lao động bị xử lý kỷ luật sa thải (Điều 125).
+
+        Điểm khác nhau cốt lõi: "thỏa thuận" cần **cả hai bên đồng ý**, còn "đơn phương" chỉ **một bên quyết định** nên luật đặt điều kiện và thời hạn báo trước.
+
+        Anh Tuấn và công ty cùng ký giấy thống nhất nghỉ từ cuối tháng: thỏa thuận. Anh Tuấn gửi thư báo nghỉ, công ty không đồng ý nhưng vẫn có hiệu lực nếu anh làm đúng Điều 35: đơn phương.
+    - luat: { van_ban: blld, dieu: 34, khoan: 3, trich: "Hai bên thỏa thuận chấm dứt hợp đồng lao động." }
+    - luat: { van_ban: blld, dieu: 34, khoan: 9, trich: "Người lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 35 của Bộ luật này." }
+    - luat: { van_ban: blld, dieu: 34, khoan: 10, trich: "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 36 của Bộ luật này." }
+
+- id: c4-nld-bao-truoc
+  muc: "4.4"
+  tieu_de: Người lao động nghỉ việc phải báo trước bao lâu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Muốn nghỉ việc thì phải báo trước bao lâu, và có cần lý do không?
+
+        Người lao động có quyền đơn phương chấm dứt hợp đồng **không cần nêu lý do**, nhưng phải **báo trước**:
+        - Hợp đồng **không xác định thời hạn**: ít nhất **45 ngày**.
+        - Hợp đồng xác định thời hạn **từ 12 đến 36 tháng**: ít nhất **30 ngày**.
+        - Hợp đồng xác định thời hạn **dưới 12 tháng**: ít nhất **03 ngày làm việc**.
+
+        Hợp đồng càng dài, công ty càng cần nhiều thời gian tìm người thay, nên thời hạn báo trước càng dài.
+
+        Chị Lan có hợp đồng không xác định thời hạn: báo trước 45 ngày. Đổi một chi tiết: hợp đồng 24 tháng: báo trước 30 ngày. Đổi tiếp: hợp đồng 6 tháng: báo trước 03 ngày làm việc.
+    - luat: { van_ban: blld, dieu: 35, khoan: 1, trich: "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động nhưng phải báo trước cho người sử dụng lao động như sau:" }
+    - luat: { van_ban: blld, dieu: 35, khoan: 1, diem: a, trich: "Ít nhất 45 ngày nếu làm việc theo hợp đồng lao động không xác định thời hạn;" }
+    - luat: { van_ban: blld, dieu: 35, khoan: 1, diem: b, trich: "Ít nhất 30 ngày nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng;" }
+    - luat: { van_ban: blld, dieu: 35, khoan: 1, diem: c, trich: "Ít nhất 03 ngày làm việc nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng;" }
+
+- id: c4-nld-khong-bao-truoc
+  muc: "4.4"
+  tieu_de: Người lao động nghỉ ngay không cần báo trước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty trả lương trễ liên tục, chị Lan nghỉ ngay hôm nay có phải báo trước 45 ngày không?
+
+        Không. Khi công ty **có lỗi hoặc có lý do đặc biệt**, người lao động được nghỉ **không cần báo trước**. Các trường hợp gồm: không được bố trí đúng công việc, địa điểm hoặc điều kiện làm việc theo thỏa thuận; **không được trả đủ lương hoặc trả lương không đúng hạn**; bị ngược đãi, nhục mạ, cưỡng bức lao động; bị quấy rối tình dục; lao động nữ mang thai phải nghỉ theo Điều 138; **đủ tuổi nghỉ hưu**; công ty cung cấp thông tin không trung thực làm ảnh hưởng việc thực hiện hợp đồng.
+
+        Nguyên tắc: người lao động chịu thiệt từ phía công ty hoặc có lý do chính đáng thì không bị buộc ở lại chờ báo trước. Chị Lan nghỉ vì công ty trả lương trễ: nghỉ ngay được. Đổi một chi tiết: chị Lan nghỉ vì "muốn đổi môi trường": phải báo trước theo loại hợp đồng.
+    - luat: { van_ban: blld, dieu: 35, khoan: 2, trich: "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động không cần báo trước trong trường hợp sau đây:" }
+    - luat: { van_ban: blld, dieu: 35, khoan: 2, diem: b, trich: "Không được trả đủ lương hoặc trả lương không đúng thời hạn, trừ trường hợp quy định tại khoản 4 Điều 97 của Bộ luật này;" }
+    - luat: { van_ban: blld, dieu: 35, khoan: 2, diem: e, trich: "Đủ tuổi nghỉ hưu theo quy định tại Điều 169 của Bộ luật này, trừ trường hợp các bên có thỏa thuận khác;" }
+
+- id: c4-nsdld-ly-do-vi-pham
+  muc: "4.4"
+  tieu_de: Công ty được chấm dứt hợp đồng vì lỗi của người lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty có được cho nhân viên nghỉ việc mà không cần sa thải không?
+
+        Có, trong các trường hợp Điều 36. Nhóm **do người lao động**: (a) **thường xuyên không hoàn thành công việc** theo tiêu chí trong quy chế đánh giá của công ty; (d) **không có mặt tại nơi làm việc** sau 15 ngày kể từ ngày hết tạm hoãn; (e) **tự ý bỏ việc** không có lý do chính đáng **từ 05 ngày làm việc liên tục** trở lên; (g) **cung cấp thông tin không trung thực** khi giao kết làm ảnh hưởng đến việc tuyển dụng.
+
+        Khác với **sa thải** (là hình thức kỷ luật, Điều 125), đây là quyền **đơn phương chấm dứt hợp đồng** của công ty (Điều 36). Anh Tuấn nghỉ liền 6 ngày làm việc không lý do: công ty có quyền chấm dứt hợp đồng theo điểm e. Đổi chi tiết: anh nghỉ 3 ngày liền rồi đi làm lại: chưa đủ 05 ngày liên tục, không áp dụng điểm e (nhưng xem thẻ bẫy về Điều 125).
+    - luat: { van_ban: blld, dieu: 36, trich: "Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên;" }
+    - luat: { van_ban: blld, dieu: 36, trich: "Người lao động không có mặt tại nơi làm việc sau thời hạn quy định tại Điều 31 của Bộ luật này;" }
+    - luat: { van_ban: blld, dieu: 36, trich: "Người lao động cung cấp không trung thực thông tin theo quy định tại khoản 2 Điều 16 của Bộ luật này khi giao kết hợp đồng lao động làm ảnh hưởng đến việc tuyển dụng người lao động." }
+    - luat: { van_ban: blld, dieu: 36, khoan: 1, diem: a, trich: "Người lao động thường xuyên không hoàn thành công việc theo hợp đồng lao động được xác định theo tiêu chí đánh giá mức độ hoàn thành công việc trong quy chế của người sử dụng lao động." }
+
+- id: c4-nsdld-ly-do-khach-quan
+  muc: "4.4"
+  tieu_de: Công ty được chấm dứt hợp đồng vì lý do khách quan
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhân viên ốm lâu ngày hoặc công ty buộc phải cắt giảm vị trí thì công ty có được chấm dứt hợp đồng không?
+
+        Có, trong ba trường hợp **không do lỗi** người lao động (Điều 36 khoản 1): (b) người lao động **ốm đau, tai nạn đã điều trị 12 tháng liên tục** (hợp đồng không xác định thời hạn), 06 tháng liên tục (hợp đồng 12 đến 36 tháng), hoặc quá nửa thời hạn hợp đồng (hợp đồng dưới 12 tháng) mà khả năng lao động chưa hồi phục; (c) do **thiên tai, hỏa hoạn, dịch bệnh nguy hiểm, địch họa** hoặc **di dời, thu hẹp sản xuất** theo yêu cầu cơ quan nhà nước mà công ty đã tìm mọi biện pháp khắc phục vẫn buộc phải giảm chỗ làm việc; (đ) người lao động **đủ tuổi nghỉ hưu**, trừ khi có thỏa thuận khác.
+
+        Mốc điều trị càng dài với hợp đồng càng dài vì hợp đồng dài thì công ty phải chờ lâu hơn mới hợp lý chấm dứt. Anh Tuấn hợp đồng không xác định thời hạn, điều trị bệnh 12 tháng liên tục mà chưa hồi phục: công ty được chấm dứt theo điểm b. Điều trị mới 8 tháng thì chưa đủ mốc.
+    - luat: { van_ban: blld, dieu: 36, khoan: 1, diem: b, trich: "Người lao động bị ốm đau, tai nạn đã điều trị 12 tháng liên tục đối với người làm việc theo hợp đồng lao động không xác định thời hạn hoặc đã điều trị 06 tháng liên tục đối với người làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng hoặc quá nửa thời hạn hợp đồng lao động đối với người làm việc theo hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng mà khả năng lao động chưa hồi phục." }
+    - luat: { van_ban: blld, dieu: 36, trich: "Người lao động đủ tuổi nghỉ hưu theo quy định tại Điều 169 của Bộ luật này, trừ trường hợp có thỏa thuận khác;" }
+
+- id: c4-nsdld-bao-truoc
+  muc: "4.4"
+  tieu_de: Công ty chấm dứt hợp đồng phải báo trước bao lâu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty chấm dứt hợp đồng với nhân viên thì có phải báo trước, và bao lâu?
+
+        Với các điểm a, b, c, đ, g khoản 1 Điều 36, công ty phải báo trước: **45 ngày** (hợp đồng không xác định thời hạn), **30 ngày** (12 đến 36 tháng), **03 ngày làm việc** (dưới 12 tháng, **và cả trường hợp ốm đau, tai nạn dài ngày ở điểm b**). Riêng điểm **d** (không có mặt sau thời hạn tạm hoãn) và điểm **e** (tự ý bỏ việc 05 ngày làm việc liên tục) thì công ty **không phải báo trước**, vì người lao động đã tự bỏ vị trí, không còn gì để chờ.
+
+        Anh Tuấn bỏ việc liền 6 ngày làm việc: công ty chấm dứt ngay, không báo trước. Đổi chi tiết: anh Tuấn hợp đồng không xác định thời hạn thường xuyên không hoàn thành công việc (điểm a): công ty phải báo trước 45 ngày.
+    - luat: { van_ban: blld, dieu: 36, khoan: 2, diem: c, trich: "Ít nhất 03 ngày làm việc đối với hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng và đối với trường hợp quy định tại điểm b khoản 1 Điều này;" }
+    - luat: { van_ban: blld, dieu: 36, khoan: 3, trich: "Khi đơn phương chấm dứt hợp đồng lao động quy định tại điểm d và điểm e khoản 1 Điều này thì người sử dụng lao động không phải báo trước cho người lao động." }
+
+- id: c4-bay-om-dau-bao-truoc-3-ngay
+  muc: "4.4"
+  tieu_de: Ốm đau dài ngày chỉ phải báo trước 03 ngày làm việc
+  loai: bay
+  khoi:
+    - md: |
+        Hợp đồng không xác định thời hạn của chị Lan, chị ốm 12 tháng liên tục chưa khỏi, công ty chấm dứt theo điểm b. Công ty có phải báo trước 45 ngày không?
+    - bay: Điểm b có mốc báo trước riêng
+      md: Hợp đồng không xác định thời hạn thông thường phải báo trước 45 ngày. Nhưng riêng trường hợp **ốm đau, tai nạn** ở điểm b khoản 1 thì chỉ cần báo trước **03 ngày làm việc**, bất kể loại hợp đồng, vì điểm c khoản 2 ghi riêng như vậy. Đừng áp 45 ngày một cách máy móc.
+    - luat: { van_ban: blld, dieu: 36, khoan: 2, diem: c, trich: "Ít nhất 03 ngày làm việc đối với hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng và đối với trường hợp quy định tại điểm b khoản 1 Điều này;" }
+
+- id: c4-nsdld-khong-duoc
+  muc: "4.4"
+  tieu_de: Công ty không được chấm dứt hợp đồng trong những trường hợp nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhân viên nữ đang mang thai mắc lỗi, công ty có được chấm dứt hợp đồng theo Điều 36 không?
+
+        Không. Điều 37 chặn quyền đơn phương chấm dứt của công ty khi người lao động ở **thời điểm cần bảo vệ**: (1) **ốm đau, tai nạn, bệnh nghề nghiệp đang điều trị**, điều dưỡng theo chỉ định của cơ sở y tế có thẩm quyền (trừ trường hợp điểm b khoản 1 Điều 36); (2) **đang nghỉ hằng năm, nghỉ việc riêng** hoặc nghỉ khác được công ty đồng ý; (3) **lao động nữ mang thai**, người đang **nghỉ thai sản** hoặc **nuôi con dưới 12 tháng tuổi**. Lý do: những lúc này người lao động rất dễ bị tổn thương, dễ mất thu nhập đúng lúc cần nhất.
+
+        Chị Lan đang mang thai, công ty không được chấm dứt hợp đồng với lý do thường xuyên không hoàn thành công việc. Đổi một chi tiết: chị Lan đang nghỉ phép năm: cũng không được. Anh Tuấn khỏe mạnh, bỏ việc 6 ngày liên tục, không thuộc ba nhóm này: công ty được áp dụng Điều 36.
+    - luat: { van_ban: blld, dieu: 37, khoan: 1, trich: "Người lao động ốm đau hoặc bị tai nạn, bệnh nghề nghiệp đang điều trị, điều dưỡng theo chỉ định của cơ sở khám bệnh, chữa bệnh có thẩm quyền, trừ trường hợp quy định tại điểm b khoản 1 Điều 36 của Bộ luật này." }
+    - luat: { van_ban: blld, dieu: 37, khoan: 2, trich: "Người lao động đang nghỉ hằng năm, nghỉ việc riêng và trường hợp nghỉ khác được người sử dụng lao động đồng ý." }
+    - luat: { van_ban: blld, dieu: 37, khoan: 3, trich: "Người lao động nữ mang thai; người lao động đang nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi." }
+
+- id: c4-trai-luat-nld
+  muc: "4.4"
+  tieu_de: Người lao động nghỉ trái luật phải chịu gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nghỉ việc mà không báo trước đủ ngày thì chị Lan phải trả những khoản nào?
+
+        **Đơn phương chấm dứt hợp đồng trái pháp luật** là chấm dứt không đúng Điều 35, 36, 37. Nếu người lao động làm trái, người đó phải: (1) **không được** trợ cấp thôi việc; (2) **bồi thường nửa tháng tiền lương** theo hợp đồng và **một khoản tương ứng tiền lương trong những ngày không báo trước**; (3) **hoàn trả chi phí đào tạo** theo Điều 62.
+
+        Chị Lan lương 12 triệu đồng/tháng, hợp đồng không xác định thời hạn, nghỉ ngay không báo trước, mỗi ngày không báo trước tương ứng 400 nghìn đồng, thiếu 45 ngày: bồi thường 6 triệu (nửa tháng lương) + 45 × 400 nghìn = 18 triệu, tổng cộng 24 triệu đồng, chưa kể chi phí đào tạo nếu có. Đổi một chi tiết: chị Lan báo trước đủ 45 ngày thì không phải bồi thường hai khoản này.
+    - luat: { van_ban: blld, dieu: 40, khoan: 1, trich: "Không được trợ cấp thôi việc." }
+    - luat: { van_ban: blld, dieu: 40, khoan: 2, trich: "Phải bồi thường cho người sử dụng lao động nửa tháng tiền lương theo hợp đồng lao động và một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước." }
+    - luat: { van_ban: blld, dieu: 39, trich: "Đơn phương chấm dứt hợp đồng lao động trái pháp luật là trường hợp chấm dứt hợp đồng lao động không đúng quy định tại các điều 35, 36 và 37 của Bộ luật này." }
+
+- id: c4-trai-luat-nsdld
+  muc: "4.4"
+  tieu_de: Công ty chấm dứt trái luật phải chịu gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty đuổi nhân viên trái luật thì phải đền gì, và nhân viên có buộc phải quay lại làm không?
+
+        Công ty chấm dứt trái luật phải: **nhận người lao động trở lại** làm việc; **trả lương, đóng bảo hiểm** (xã hội, y tế, thất nghiệp) cho những ngày người lao động không được làm; **trả thêm ít nhất 02 tháng tiền lương** theo hợp đồng; nếu vi phạm thời hạn báo trước thì trả thêm khoản tiền tương ứng tiền lương những ngày không báo trước. Người lao động **không muốn làm tiếp** thì công ty còn phải trả **trợ cấp thôi việc** (Điều 46). Công ty **không muốn nhận lại** mà người lao động đồng ý thì hai bên thỏa thuận khoản bồi thường thêm, **ít nhất 02 tháng lương**.
+
+        Anh Tuấn bị công ty chấm dứt trái luật, lương 10 triệu đồng/tháng: ngoài lương những ngày nghỉ, công ty trả thêm ít nhất 2 × 10 = 20 triệu đồng. Nếu anh Tuấn không muốn quay lại: công ty trả thêm trợ cấp thôi việc.
+    - luat: { van_ban: blld, dieu: 41, khoan: 1, trich: "Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động." }
+    - luat: { van_ban: blld, dieu: 41, khoan: 2, trich: "Trường hợp người lao động không muốn tiếp tục làm việc thì ngoài khoản tiền phải trả quy định tại khoản 1 Điều này người sử dụng lao động phải trả trợ cấp thôi việc theo quy định tại Điều 46 của Bộ luật này để chấm dứt hợp đồng lao động." }
+
+- id: c4-tro-cap-thoi-viec
+  muc: "4.4"
+  tieu_de: Trợ cấp thôi việc
+  loai: khai-niem
+  khoi:
+    - md: |
+        Làm cho công ty nhiều năm rồi nghỉ, mình được nhận bao nhiêu tiền trợ cấp?
+
+        **Trợ cấp thôi việc** là khoản công ty trả khi hợp đồng chấm dứt theo một số trường hợp (như hết hạn, hoàn thành công việc, hai bên thỏa thuận, người lao động hoặc công ty đơn phương đúng luật...) cho người đã làm **thường xuyên từ đủ 12 tháng trở lên**. Mức: **mỗi năm làm việc được nửa tháng tiền lương**. Cách tính: **thời gian làm việc để tính** = tổng thời gian làm việc thực tế **trừ** thời gian đã tham gia bảo hiểm thất nghiệp và thời gian đã được trả trợ cấp; **tiền lương tính** = bình quân **06 tháng liền kề** trước khi thôi việc. Dùng 06 tháng để số tiền phản ánh mức lương gần nhất, không bị lệch bởi một tháng bất thường.
+
+        Anh Tuấn làm 10 năm, trong đó 4 năm đã tham gia bảo hiểm thất nghiệp, lương bình quân 06 tháng liền kề là 12 triệu đồng. Thời gian tính = 10 − 4 = 6 năm. Trợ cấp = 6 × 0,5 × 12 = 36 triệu đồng.
+    - luat: { van_ban: blld, dieu: 46, khoan: 1, trich: "Khi hợp đồng lao động chấm dứt theo quy định tại các khoản 1, 2, 3, 4, 6, 7, 9 và 10 Điều 34 của Bộ luật này thì người sử dụng lao động có trách nhiệm trả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên cho mình từ đủ 12 tháng trở lên, mỗi năm làm việc được trợ cấp một nửa tháng tiền lương, trừ trường hợp đủ điều kiện hưởng lương hưu theo quy định của pháp luật về bảo hiểm xã hội và trường hợp quy định tại điểm e khoản 1 Điều 36 của Bộ luật này." }
+    - luat: { van_ban: blld, dieu: 46, khoan: 2, trich: "Thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm." }
+    - luat: { van_ban: blld, dieu: 46, khoan: 3, trich: "Tiền lương để tính trợ cấp thôi việc là tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao động thôi việc." }
+
+- id: c4-bay-thoi-viec-mat-viec
+  muc: "4.4"
+  tieu_de: Trợ cấp thôi việc khác trợ cấp mất việc làm
+  loai: bay
+  khoi:
+    - md: |
+        Hai khoản trợ cấp này đều tính theo số năm làm việc, vậy khác nhau chỗ nào?
+    - luat: { van_ban: blld, dieu: 47, khoan: 1, trich: "Người sử dụng lao động trả trợ cấp mất việc làm cho người lao động đã làm việc thường xuyên cho mình từ đủ 12 tháng trở lên mà bị mất việc làm theo quy định tại khoản 11 Điều 34 của Bộ luật này, cứ mỗi năm làm việc trả 01 tháng tiền lương nhưng ít nhất bằng 02 tháng tiền lương." }
+    - bay: Nửa tháng hay một tháng mỗi năm
+      md: 'Trợ cấp **thôi việc** (Điều 46): **nửa tháng** lương mỗi năm. Trợ cấp **mất việc làm** (Điều 47): **01 tháng** lương mỗi năm, và ít nhất 02 tháng lương, áp dụng khi mất việc do công ty thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế (khoản 11 Điều 34). Người làm 3 năm, lương 10 triệu đồng: trợ cấp thôi việc 3 × 0,5 × 10 = 15 triệu đồng; trợ cấp mất việc làm 3 × 10 = 30 triệu đồng (đã trên mức tối thiểu 20 triệu).'
+
+- id: c4-noi-quy-lao-dong
+  muc: "4.5"
+  tieu_de: Kỷ luật lao động và nội quy lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty nhỏ vài người có bắt buộc phải có nội quy lao động bằng văn bản không?
+
+        **Kỷ luật lao động** là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong **nội quy lao động** và do pháp luật quy định. Nội quy lao động là nơi ghi cụ thể hành vi nào là vi phạm và bị xử lý thế nào.
+
+        Mọi NSDLĐ đều **phải ban hành** nội quy lao động. Nếu sử dụng **từ 10 người lao động trở lên** thì nội quy **phải bằng văn bản**. Ban hành hoặc sửa nội quy, công ty phải **tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở** (nơi có tổ chức này), rồi **thông báo** đến người lao động và **niêm yết** nội dung chính ở nơi làm việc.
+
+        Cửa hàng Hoa Sen có 6 nhân viên: vẫn phải có nội quy nhưng không bắt buộc bằng văn bản. Xưởng may Hoa Sen có 120 công nhân: bắt buộc bằng văn bản. Mốc 10 người là ranh giới để đơn vị đủ lớn thì cần quy định rõ ràng, minh bạch bằng văn bản.
+    - luat: { van_ban: blld, dieu: 117, trich: "Kỷ luật lao động là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định." }
+    - luat: { van_ban: blld, dieu: 118, khoan: 1, trich: "Người sử dụng lao động phải ban hành nội quy lao động, nếu sử dụng từ 10 người lao động trở lên thì nội quy lao động phải bằng văn bản." }
+    - luat: { van_ban: blld, dieu: 118, khoan: 4, trich: "Nội quy lao động phải được thông báo đến người lao động và những nội dung chính phải được niêm yết ở những nơi cần thiết tại nơi làm việc." }
+
+- id: c4-noi-quy-dang-ky
+  muc: "4.5"
+  tieu_de: Đăng ký nội quy lao động và ngày nội quy có hiệu lực
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty ban hành nội quy rồi thì từ ngày nào nội quy có hiệu lực?
+
+        Công ty sử dụng **từ 10 người lao động trở lên** phải **đăng ký** nội quy tại cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh. Phải **nộp hồ sơ trong 10 ngày kể từ ngày ban hành** (thời gian vừa đủ để chuẩn bị hồ sơ). Trong **07 ngày làm việc** kể từ khi nhận hồ sơ, nếu nội quy có điều trái luật thì cơ quan thông báo, hướng dẫn sửa và đăng ký lại. Nội quy **có hiệu lực sau 15 ngày** kể từ ngày cơ quan nhận **đầy đủ hồ sơ**. Công ty dưới 10 người ban hành nội quy bằng văn bản thì hiệu lực do **công ty tự quyết định** trong nội quy.
+
+        Xưởng may Hoa Sen (120 công nhân) ban hành nội quy ngày 1, nộp đủ hồ sơ ngày 8: nội quy có hiệu lực sau 15 ngày kể từ ngày 8, tức ngày 23, không phải từ ngày 1. Hình 4.3 vẽ mốc thời gian này.
+    - hinh: hinh/noi-quy-hieu-luc.svg
+      chu_thich: Hình 4.3. Nội quy ban hành ngày 1, nộp đủ hồ sơ ngày 8 (trong hạn 10 ngày), có hiệu lực sau 15 ngày kể từ ngày nhận đủ hồ sơ.
+    - luat: { van_ban: blld, dieu: 119, khoan: 2, trich: "Trong thời hạn 10 ngày kể từ ngày ban hành nội quy lao động, người sử dụng lao động phải nộp hồ sơ đăng ký nội quy lao động." }
+    - luat: { van_ban: blld, dieu: 121, trich: "Nội quy lao động có hiệu lực sau 15 ngày kể từ ngày cơ quan nhà nước có thẩm quyền quy định tại Điều 119 của Bộ luật này nhận được đầy đủ hồ sơ đăng ký nội quy lao động." }
+
+- id: c4-xu-ly-nguyen-tac
+  muc: "4.5"
+  tieu_de: Điều kiện để công ty xử lý kỷ luật lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty muốn kỷ luật nhân viên thì phải làm đủ những bước nào để quyết định không bị coi là trái luật?
+
+        Điều 122 đặt bốn điều kiện, thiếu một là sai:
+        1. NSDLĐ **phải chứng minh được lỗi** của người lao động.
+        2. Phải có sự tham gia của **tổ chức đại diện người lao động tại cơ sở** mà người đó là thành viên.
+        3. Người lao động **phải có mặt**, có quyền tự bào chữa, nhờ luật sư hoặc tổ chức đại diện bào chữa; nếu **chưa đủ 15 tuổi** thì phải có người đại diện theo pháp luật.
+        4. Việc xử lý **lập thành biên bản**.
+
+        Lý do gom lại: kỷ luật ảnh hưởng nặng đến việc làm, nên phải công bằng, minh bạch, có chứng cứ và để người bị xử lý được nói.
+
+        Công ty họp xử lý anh Tuấn khi anh vắng mặt và không mời đại diện tổ chức đại diện người lao động: vi phạm điều kiện 2 và 3. Đổi một chi tiết: anh Tuấn có mặt, được bào chữa, có đại diện tổ chức và có biên bản, công ty chứng minh được lỗi: đủ điều kiện.
+    - luat: { van_ban: blld, dieu: 122, khoan: 1, diem: a, trich: "Người sử dụng lao động phải chứng minh được lỗi của người lao động;" }
+    - luat: { van_ban: blld, dieu: 122, khoan: 1, diem: c, trich: "Người lao động phải có mặt và có quyền tự bào chữa, nhờ luật sư hoặc tổ chức đại diện người lao động bào chữa; trường hợp là người chưa đủ 15 tuổi thì phải có sự tham gia của người đại diện theo pháp luật;" }
+
+- id: c4-xu-ly-mot-hanh-vi
+  muc: "4.5"
+  tieu_de: Một hành vi, nhiều hành vi thì xử lý mấy hình thức
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhân viên vừa đi muộn vừa làm hỏng máy, công ty xử lý hết cả hai thì chịu hai hình thức kỷ luật?
+
+        Hai nguyên tắc: (1) **một hành vi vi phạm** chỉ được áp dụng **một hình thức** kỷ luật; (2) khi **đồng thời nhiều hành vi** vi phạm thì chỉ áp dụng **hình thức cao nhất tương ứng với hành vi nặng nhất**. Lý do: không để một người bị phạt chồng chất vì cùng một sự việc.
+
+        Anh Tuấn bị khiển trách vì đi muộn. Phiên bản 1: công ty còn muốn kéo dài thời hạn nâng lương cũng vì chính lần đi muộn đó: **sai**, một hành vi một hình thức. Phiên bản 2: cùng lúc anh còn làm hỏng thiết bị do vi phạm nội quy nặng hơn: công ty chỉ áp dụng **một** hình thức, là hình thức cao nhất ứng với hành vi nặng nhất.
+    - luat: { van_ban: blld, dieu: 122, khoan: 2, trich: "Không được áp dụng nhiều hình thức xử lý kỷ luật lao động đối với một hành vi vi phạm kỷ luật lao động." }
+    - luat: { van_ban: blld, dieu: 122, khoan: 3, trich: "Khi một người lao động đồng thời có nhiều hành vi vi phạm kỷ luật lao động thì chỉ áp dụng hình thức kỷ luật cao nhất tương ứng với hành vi vi phạm nặng nhất." }
+
+- id: c4-khong-xu-ly-ky-luat
+  muc: "4.5"
+  tieu_de: Những người lao động không bị xử lý kỷ luật trong thời gian nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhân viên vi phạm nội quy nhưng đang nghỉ thai sản thì công ty xử lý được ngay không?
+
+        Không. Công ty **không được xử lý kỷ luật** người lao động đang: (a) **nghỉ ốm đau, điều dưỡng**, hoặc nghỉ việc được công ty đồng ý; (b) bị **tạm giữ, tạm giam**; (c) **chờ kết quả điều tra, xác minh** của cơ quan có thẩm quyền về hành vi thuộc khoản 1, 2 Điều 125; (d) **lao động nữ mang thai**, nghỉ thai sản, nuôi con dưới 12 tháng tuổi. Ngoài ra **không xử lý** người vi phạm **khi đang mắc bệnh tâm thần** hoặc bệnh khác làm mất khả năng nhận thức, điều khiển hành vi, vì người đó không có lỗi.
+
+        Chị Lan vi phạm khi bình thường, nhưng sau đó nghỉ thai sản: chưa xử lý được trong thời gian nghỉ. Anh Tuấn vi phạm khi đang mắc bệnh tâm thần làm mất khả năng điều khiển hành vi: **không bao giờ** xử lý kỷ luật việc đó.
+    - luat: { van_ban: blld, dieu: 122, khoan: 4, trich: "Không được xử lý kỷ luật lao động đối với người lao động đang trong thời gian sau đây:" }
+    - luat: { van_ban: blld, dieu: 122, khoan: 4, diem: d, trich: "Người lao động nữ mang thai; người lao động nghỉ thai sản, nuôi con dưới 12 tháng tuổi." }
+    - luat: { van_ban: blld, dieu: 122, khoan: 5, trich: "Không xử lý kỷ luật lao động đối với người lao động vi phạm kỷ luật lao động trong khi mắc bệnh tâm thần hoặc một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình." }
+
+- id: c4-thoi-hieu-ky-luat
+  muc: "4.5"
+  tieu_de: Thời hiệu xử lý kỷ luật lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhân viên sai phạm từ lâu, nay công ty mới phát hiện thì còn xử lý kỷ luật được không?
+
+        **Thời hiệu xử lý kỷ luật lao động** là khoảng thời gian tối đa, tính **từ ngày xảy ra hành vi**, trong đó công ty còn được xử lý. Là **06 tháng**; riêng hành vi liên quan trực tiếp đến **tài chính, tài sản, tiết lộ bí mật công nghệ, bí mật kinh doanh** thì **12 tháng**, vì loại này khó phát hiện và hậu quả nặng hơn. Công ty phải **ban hành quyết định** xử lý trong thời hiệu.
+
+        Anh Tuấn đi làm trễ ngày 10/1: thời hiệu 06 tháng. Anh Tuấn tham ô quỹ công ty ngày 10/1: liên quan tài chính nên thời hiệu 12 tháng. Hình 4.4 so hai bậc.
+    - hinh: hinh/thoi-hieu-ky-luat.svg
+      chu_thich: "Hình 4.4. Thời hiệu xử lý kỷ luật: 06 tháng (vi phạm thường), 12 tháng (liên quan tài chính, tài sản, bí mật)."
+    - luat: { van_ban: blld, dieu: 123, khoan: 1, trich: "Thời hiệu xử lý kỷ luật lao động là 06 tháng kể từ ngày xảy ra hành vi vi phạm; trường hợp hành vi vi phạm liên quan trực tiếp đến tài chính, tài sản, tiết lộ bí mật công nghệ, bí mật kinh doanh của người sử dụng lao động thì thời hiệu xử lý kỷ luật lao động là 12 tháng." }
+
+- id: c4-bay-keo-dai-thoi-hieu
+  muc: "4.5"
+  tieu_de: Thời hiệu có thể kéo dài tối đa 60 ngày
+  loai: bay
+  khoi:
+    - md: |
+        Chị Lan vi phạm, rồi nghỉ thai sản kéo dài, hết nghỉ thì thời hiệu đã quá hạn. Công ty còn xử lý được không?
+    - bay: Hết thời gian không được xử lý thì thời hiệu được kéo dài
+      md: "Sau khi hết thời gian không được xử lý kỷ luật (ốm, thai sản, tạm giam...), nếu **hết thời hiệu** hoặc **còn thời hiệu nhưng không đủ 60 ngày** thì thời hiệu được **kéo dài không quá 60 ngày** kể từ ngày hết thời gian đó. Mốc 60 ngày là khoảng đủ để công ty tổ chức họp xử lý sau khi người lao động quay lại. Đừng hiểu là \"thời hiệu mới 06 tháng\"."
+    - luat: { van_ban: blld, dieu: 123, khoan: 2, trich: "Khi hết thời gian quy định tại khoản 4 Điều 122 của Bộ luật này, nếu hết thời hiệu hoặc còn thời hiệu nhưng không đủ 60 ngày thì được kéo dài thời hiệu để xử lý kỷ luật lao động nhưng không quá 60 ngày kể từ ngày hết thời gian nêu trên." }
+
+- id: c4-hinh-thuc-ky-luat
+  muc: "4.5"
+  tieu_de: Bốn hình thức xử lý kỷ luật lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Có những hình thức kỷ luật nào, và phạt tiền, cắt lương có nằm trong đó không?
+
+        Bộ luật chỉ có **bốn hình thức** theo thứ tự nhẹ đến nặng: (1) **khiển trách**; (2) **kéo dài thời hạn nâng lương không quá 06 tháng**; (3) **cách chức**; (4) **sa thải**. Phạt tiền hay cắt lương **không** phải hình thức kỷ luật, nên không được dùng thay (xem thẻ về hành vi bị cấm).
+
+        Chị Lan lần đầu vi phạm nhẹ có thể bị khiển trách. Anh Tuấn là tổ trưởng vi phạm nặng hơn có thể bị cách chức. Nếu công ty ghi "giáng chức xuống nhân viên và trừ 30% thưởng" thì không thuộc bốn hình thức này.
+    - luat: { van_ban: blld, dieu: 124, khoan: 2, trich: "Kéo dài thời hạn nâng lương không quá 06 tháng." }
+    - luat: { van_ban: blld, dieu: 124, khoan: 4, trich: "Sa thải." }
+
+- id: c4-sa-thai-hanh-vi
+  muc: "4.5"
+  tieu_de: Sa thải khi người lao động có hành vi nghiêm trọng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hành vi nào đến mức công ty được sa thải ngay, không cần xử lý nhẹ trước?
+
+        **Sa thải** là hình thức kỷ luật nặng nhất, chỉ dùng trong các trường hợp Điều 125. Nhóm hành vi nghiêm trọng: **trộm cắp, tham ô, đánh bạc, cố ý gây thương tích, sử dụng ma túy** tại nơi làm việc; **tiết lộ bí mật kinh doanh, bí mật công nghệ, xâm phạm quyền sở hữu trí tuệ** của công ty; hành vi **gây thiệt hại nghiêm trọng** (hoặc đe dọa gây thiệt hại đặc biệt nghiêm trọng) về tài sản, lợi ích của công ty; **quấy rối tình dục** tại nơi làm việc được quy định trong nội quy.
+
+        Anh Tuấn lén bán nguyên liệu của công ty lấy tiền (trộm cắp): có thể bị sa thải ngay lần đầu. Chị Lan đi trễ vài lần (vi phạm nhẹ hơn): không thuộc danh sách sa thải, chỉ xử các hình thức nhẹ hơn.
+    - luat: { van_ban: blld, dieu: 125, khoan: 1, trich: "Người lao động có hành vi trộm cắp, tham ô, đánh bạc, cố ý gây thương tích, sử dụng ma tuý tại nơi làm việc;" }
+    - luat: { van_ban: blld, dieu: 125, khoan: 2, trich: "Người lao động có hành vi tiết lộ bí mật kinh doanh, bí mật công nghệ, xâm phạm quyền sở hữu trí tuệ của người sử dụng lao động, có hành vi gây thiệt hại nghiêm trọng hoặc đe dọa gây thiệt hại đặc biệt nghiêm trọng về tài sản, lợi ích của người sử dụng lao động hoặc quấy rối tình dục tại nơi làm việc được quy định trong nội quy lao động;" }
+
+- id: c4-sa-thai-tai-pham
+  muc: "4.5"
+  tieu_de: Sa thải vì tái phạm
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhân viên từng bị kỷ luật, nay lại vi phạm đúng như cũ thì có bị sa thải không?
+
+        **Tái phạm** là người lao động **lặp lại hành vi vi phạm đã bị xử lý kỷ luật** mà **chưa được xóa kỷ luật**. Bị sa thải vì tái phạm khi người đó **đã bị xử lý kéo dài thời hạn nâng lương hoặc cách chức** và tái phạm trong thời gian chưa xóa kỷ luật. Sa thải vì tái phạm cần cả hai: đã bị hình thức nhẹ hơn nhưng không phải nhẹ nhất, và lặp lại đúng hành vi cũ khi chưa xóa.
+
+        Anh Tuấn bị kéo dài thời hạn nâng lương vì tự ý dùng thiết bị của công ty, chưa được xóa kỷ luật mà lại dùng thiết bị công ty đúng như vậy: có thể bị sa thải. Đổi một chi tiết: lần sau anh Tuấn vi phạm một lỗi **khác** (đi trễ): không phải tái phạm theo nghĩa này.
+    - luat: { van_ban: blld, dieu: 125, khoan: 3, trich: "Người lao động bị xử lý kỷ luật kéo dài thời hạn nâng lương hoặc cách chức mà tái phạm trong thời gian chưa xóa kỷ luật. Tái phạm là trường hợp người lao động lặp lại hành vi vi phạm đã bị xử lý kỷ luật mà chưa được xóa kỷ luật theo quy định tại Điều 126 của Bộ luật này;" }
+
+- id: c4-bay-khien-trach-tai-pham
+  muc: "4.5"
+  tieu_de: Từng bị khiển trách rồi tái phạm thì chưa bị sa thải vì tái phạm
+  loai: bay
+  khoi:
+    - md: |
+        Chị Lan từng bị khiển trách vì đi trễ, chưa được xóa kỷ luật, nay lại đi trễ. Công ty sa thải chị theo điều tái phạm được không?
+    - bay: Khiển trách không nằm trong khoản 3 Điều 125
+      md: "Khoản 3 Điều 125 chỉ nói người lao động đã bị kỷ luật **kéo dài thời hạn nâng lương hoặc cách chức**. Bị **khiển trách** rồi tái phạm thì chưa đủ điều kiện sa thải theo khoản này (công ty chỉ có thể xử lý hình thức khác). Đây là chỗ đề thi hay đảo: đổi \"khiển trách\" thành \"kéo dài nâng lương\" thì kết quả khác."
+    - luat: { van_ban: blld, dieu: 125, khoan: 3, trich: "Người lao động bị xử lý kỷ luật kéo dài thời hạn nâng lương hoặc cách chức mà tái phạm trong thời gian chưa xóa kỷ luật." }
+
+- id: c4-sa-thai-bo-viec
+  muc: "4.5"
+  tieu_de: Sa thải vì tự ý bỏ việc cộng dồn
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhân viên nghỉ rải rác, mỗi lần một hai ngày không phép, công ty có sa thải được không?
+
+        Được, khi **tự ý bỏ việc không có lý do chính đáng** đạt một trong hai mốc **cộng dồn**: **05 ngày trong 30 ngày**, hoặc **20 ngày trong 365 ngày**, tính **từ ngày đầu tiên tự ý bỏ việc**. Hai mốc: mốc ngắn (5/30) bắt người nghỉ dồn dập; mốc dài (20/365) bắt người nghỉ lai rai cả năm. **Lý do chính đáng** gồm thiên tai, hỏa hoạn, bản thân hoặc thân nhân ốm có xác nhận của cơ sở y tế có thẩm quyền, và trường hợp nội quy quy định.
+
+        Anh Tuấn nghỉ không phép 2 ngày đầu tháng, rồi 3 ngày giữa tháng: cộng dồn 5 ngày trong 30 ngày kể từ ngày đầu: có thể sa thải. Đổi một chi tiết: 2 ngày đó anh nghỉ vì con ốm có giấy xác nhận của bệnh viện: là lý do chính đáng, không tính.
+    - luat: { van_ban: blld, dieu: 125, khoan: 4, trich: "Người lao động tự ý bỏ việc 05 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng." }
+    - luat: { van_ban: blld, dieu: 125, trich: "Trường hợp được coi là có lý do chính đáng bao gồm thiên tai, hỏa hoạn, bản thân, thân nhân bị ốm có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền và trường hợp khác được quy định trong nội quy lao động." }
+
+- id: c4-bay-bo-viec-hai-dieu
+  muc: "4.5"
+  tieu_de: Bỏ việc 05 ngày liên tục (Điều 36) khác bỏ việc 05 ngày cộng dồn (Điều 125)
+  loai: bay
+  khoi:
+    - md: |
+        Anh Tuấn nghỉ không phép 2 ngày, đi làm lại, rồi nghỉ tiếp 3 ngày, tất cả trong 20 ngày. Công ty được làm gì?
+    - bay: Hai điều luật, hai cách đếm
+      md: 'Điều 36 khoản 1 điểm e: bỏ việc **từ 05 ngày làm việc liên tục** thì công ty được **đơn phương chấm dứt hợp đồng** (không báo trước). Điều 125 khoản 4: bỏ việc **05 ngày cộng dồn trong 30 ngày** hoặc 20 ngày cộng dồn trong 365 ngày thì có thể **sa thải**. Trường hợp trên: nghỉ 2 rồi 3 ngày không liên tục nên **chưa** thuộc Điều 36 điểm e; nhưng cộng dồn 5 ngày trong 30 ngày nên **có thể sa thải** theo Điều 125.'
+    - luat: { van_ban: blld, dieu: 36, trich: "Người lao động tự ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục trở lên;" }
+    - luat: { van_ban: blld, dieu: 125, khoan: 4, trich: "Người lao động tự ý bỏ việc 05 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng." }
+
+- id: c4-xoa-ky-luat
+  muc: "4.5"
+  tieu_de: Khi nào kỷ luật lao động được xóa
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị khiển trách một lần thì bao lâu sau mới được "sạch hồ sơ"?
+
+        Người lao động **đương nhiên được xóa kỷ luật** nếu **không tiếp tục vi phạm** trong thời gian sau, tính từ ngày bị xử lý: **khiển trách** sau **03 tháng**; **kéo dài thời hạn nâng lương** sau **06 tháng**; **cách chức** sau **03 năm**. Hình thức càng nặng, thời gian chờ càng dài, vì cần thời gian dài hơn để chứng tỏ đã sửa. Riêng người bị kéo dài nâng lương, sau khi chấp hành **một nửa thời hạn** mà sửa chữa tiến bộ thì có thể được công ty xét **giảm thời hạn**.
+
+        Chị Lan bị khiển trách, sau 03 tháng không vi phạm: được xóa. Đổi một chi tiết: anh Tuấn bị cách chức, sau 2 năm 6 tháng chưa tới 03 năm: chưa được xóa.
+    - luat: { van_ban: blld, dieu: 126, khoan: 1, trich: "Người lao động bị khiển trách sau 03 tháng hoặc bị xử lý kỷ luật kéo dài thời hạn nâng lương sau 06 tháng hoặc bị xử lý kỷ luật cách chức sau 03 năm kể từ ngày bị xử lý, nếu không tiếp tục vi phạm kỷ luật lao động thì đương nhiên được xóa kỷ luật." }
+    - luat: { van_ban: blld, dieu: 126, khoan: 2, trich: "Người lao động bị xử lý kỷ luật kéo dài thời hạn nâng lương sau khi chấp hành được một nửa thời hạn nếu sửa chữa tiến bộ thì có thể được người sử dụng lao động xét giảm thời hạn." }
+
+- id: c4-hanh-vi-cam-ky-luat
+  muc: "4.5"
+  tieu_de: Hành vi bị nghiêm cấm khi xử lý kỷ luật
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty đi muộn thì trừ 200 nghìn đồng thay vì kỷ luật, có được không?
+
+        Không. Khi xử lý kỷ luật, **nghiêm cấm**: (1) **xâm phạm sức khỏe, danh dự, tính mạng, uy tín, nhân phẩm** của người lao động; (2) **phạt tiền, cắt lương thay việc xử lý kỷ luật**; (3) xử lý kỷ luật với hành vi **không được quy định trong nội quy** hoặc không thỏa thuận trong hợp đồng, hoặc pháp luật lao động không có quy định. Lý do: kỷ luật chỉ hợp pháp khi có căn cứ rõ ràng từ trước và trong bốn hình thức luật cho phép.
+
+        Công ty phạt chị Lan 200 nghìn đồng vì đi muộn thay cho khiển trách: vi phạm khoản 2. Công ty kỷ luật anh Tuấn vì "mặc áo màu đỏ", điều mà nội quy chưa hề quy định: vi phạm khoản 3.
+    - luat: { van_ban: blld, dieu: 127, khoan: 2, trich: "Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động." }
+    - luat: { van_ban: blld, dieu: 127, khoan: 3, trich: "Xử lý kỷ luật lao động đối với người lao động có hành vi vi phạm không được quy định trong nội quy lao động hoặc không thỏa thuận trong hợp đồng lao động đã giao kết hoặc pháp luật về lao động không có quy định." }
+
+- id: c4-tam-dinh-chi
+  muc: "4.5"
+  tieu_de: Tạm đình chỉ công việc
+  loai: khai-niem
+  khoi:
+    - md: |
+        Vụ việc phức tạp cần điều tra thì công ty có được cho nhân viên nghỉ việc tạm thời để xác minh không?
+
+        Có, gọi là **tạm đình chỉ công việc**, khi vụ việc có tình tiết phức tạp và để người lao động tiếp tục làm việc sẽ khó xác minh; phải **tham khảo ý kiến tổ chức đại diện người lao động** trước. Thời hạn **không quá 15 ngày**, trường hợp đặc biệt **không quá 90 ngày**. Trong thời gian này người lao động được **tạm ứng 50% tiền lương** trước khi bị đình chỉ. Mốc 50% là mức giữ cho người lao động còn thu nhập tối thiểu khi chưa có kết luận.
+
+        Anh Tuấn bị tạm đình chỉ 15 ngày để xác minh. Phiên bản 1: sau đó anh bị kỷ luật: anh **không phải trả lại** 50% đã tạm ứng. Phiên bản 2: anh không bị kỷ luật: công ty phải **trả đủ** tiền lương cho thời gian đình chỉ.
+    - luat: { van_ban: blld, dieu: 128, khoan: 2, trich: "Thời hạn tạm đình chỉ công việc không được quá 15 ngày, trường hợp đặc biệt không được quá 90 ngày. Trong thời gian bị tạm đình chỉ công việc, người lao động được tạm ứng 50% tiền lương trước khi bị đình chỉ công việc." }
+    - luat: { van_ban: blld, dieu: 128, khoan: 4, trich: "Trường hợp người lao động không bị xử lý kỷ luật lao động thì được người sử dụng lao động trả đủ tiền lương cho thời gian bị tạm đình chỉ công việc." }
+
+- id: c4-boi-thuong-hu-hong
+  muc: "4.6"
+  tieu_de: Bồi thường khi làm hư hỏng tài sản của công ty
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhân viên lỡ làm hỏng máy của công ty thì phải đền bao nhiêu?
+
+        **Trách nhiệm vật chất** là trách nhiệm **bồi thường thiệt hại về tài sản** của người lao động đối với công ty khi làm hư hỏng dụng cụ, thiết bị hoặc gây thiệt hại tài sản. Khác với kỷ luật (xử lý hành vi vi phạm kỷ luật), đây là **tiền đền bù thiệt hại**. Nguyên tắc: bồi thường theo pháp luật hoặc nội quy. Ngoại lệ có lợi cho người lao động: gây thiệt hại **không nghiêm trọng, do sơ suất**, giá trị **không quá 10 tháng lương tối thiểu vùng** thì chỉ bồi thường **nhiều nhất 03 tháng tiền lương**, khấu trừ dần hằng tháng. Lý do: lỗi sơ suất, thiệt hại không lớn thì không nên bắt đền quá nặng.
+
+        Lương tối thiểu vùng nơi làm việc là 5 triệu đồng/tháng, chị Lan lương 9 triệu đồng/tháng, sơ suất làm hỏng máy giá 30 triệu đồng (6 tháng lương tối thiểu vùng, không quá 10 tháng): bồi thường nhiều nhất 3 × 9 = 27 triệu đồng. Đổi chi tiết: máy giá 80 triệu đồng (16 tháng lương tối thiểu vùng, vượt 10 tháng): không được hưởng mức trần 03 tháng lương này.
+    - luat: { van_ban: blld, dieu: 129, khoan: 1, trich: "Người lao động làm hư hỏng dụng cụ, thiết bị hoặc có hành vi khác gây thiệt hại tài sản của người sử dụng lao động thì phải bồi thường theo quy định của pháp luật hoặc nội quy lao động của người sử dụng lao động." }
+    - luat: { van_ban: blld, dieu: 129, trich: "Trường hợp người lao động gây thiệt hại không nghiêm trọng do sơ suất với giá trị không quá 10 tháng lương tối thiểu vùng do Chính phủ công bố được áp dụng tại nơi người lao động làm việc thì người lao động phải bồi thường nhiều nhất là 03 tháng tiền lương và bị khấu trừ hằng tháng vào lương theo quy định tại khoản 3 Điều 102 của Bộ luật này." }
+
+- id: c4-boi-thuong-mat-tai-san
+  muc: "4.6"
+  tieu_de: Bồi thường khi làm mất tài sản hoặc tiêu hao vật tư quá định mức
+  loai: khai-niem
+  khoi:
+    - md: |
+        Làm mất tài sản công ty giao thì đền thế nào, và khi nào được miễn?
+
+        Người lao động **làm mất** dụng cụ, thiết bị, tài sản công ty hoặc tài sản khác công ty giao, hoặc **tiêu hao vật tư quá định mức** thì phải bồi thường **một phần hoặc toàn bộ** theo **thời giá thị trường** hoặc nội quy; nếu có **hợp đồng trách nhiệm** thì bồi thường theo hợp đồng đó. Được **không phải bồi thường** nếu do **thiên tai, hỏa hoạn, địch họa, dịch bệnh nguy hiểm, thảm họa, sự kiện khách quan** không thể lường trước và không thể khắc phục dù đã áp dụng mọi biện pháp cần thiết. Lý do miễn: người lao động không có lỗi.
+
+        Anh Tuấn làm mất xe nâng công ty giao vì bất cẩn: bồi thường theo thời giá, tùy nội quy hoặc hợp đồng trách nhiệm. Đổi một chi tiết: kho do anh quản lý bị cháy vì sét đánh, anh đã áp dụng mọi biện pháp phòng cháy cần thiết: không phải bồi thường.
+    - luat: { van_ban: blld, dieu: 129, khoan: 2, trich: "Người lao động làm mất dụng cụ, thiết bị, tài sản của người sử dụng lao động hoặc tài sản khác do người sử dụng lao động giao hoặc tiêu hao vật tư quá định mức cho phép thì phải bồi thường thiệt hại một phần hoặc toàn bộ theo thời giá thị trường hoặc nội quy lao động; trường hợp có hợp đồng trách nhiệm thì phải bồi thường theo hợp đồng trách nhiệm; trường hợp do thiên tai, hỏa hoạn, địch họa, dịch bệnh nguy hiểm, thảm họa, sự kiện xảy ra khách quan không thể lường trước được và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép thì không phải bồi thường." }
+
+- id: c4-xu-ly-boi-thuong
+  muc: "4.6"
+  tieu_de: Căn cứ quyết định mức bồi thường và quyền khiếu nại
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty có được bắt đền đúng bằng giá tài sản mà không xét hoàn cảnh người lao động không?
+
+        Không. Mức bồi thường phải căn cứ vào **lỗi**, **mức độ thiệt hại thực tế** và **hoàn cảnh thực tế** (gia đình, nhân thân, tài sản) của người lao động, để mức đền vừa sức người đó. Người bị xử lý kỷ luật, bị tạm đình chỉ công việc hoặc phải bồi thường mà thấy không thỏa đáng thì **có quyền khiếu nại** với công ty, với cơ quan có thẩm quyền, hoặc yêu cầu giải quyết tranh chấp lao động.
+
+        Anh Tuấn làm hỏng máy do sơ suất, gia đình đang khó khăn: công ty phải xét lỗi nhẹ, thiệt hại thực tế và hoàn cảnh khi quyết định mức. Nếu anh thấy mức không thỏa đáng, anh khiếu nại.
+    - luat: { van_ban: blld, dieu: 130, khoan: 1, trich: "Việc xem xét, quyết định mức bồi thường thiệt hại phải căn cứ vào lỗi, mức độ thiệt hại thực tế và hoàn cảnh thực tế gia đình, nhân thân và tài sản của người lao động." }
+    - luat: { van_ban: blld, dieu: 131, trich: "Người bị xử lý kỷ luật lao động, bị tạm đình chỉ công việc hoặc phải bồi thường theo chế độ trách nhiệm vật chất nếu thấy không thỏa đáng có quyền khiếu nại với người sử dụng lao động, với cơ quan có thẩm quyền theo quy định của pháp luật hoặc yêu cầu giải quyết tranh chấp lao động theo trình tự do pháp luật quy định." }
+
+- id: c4-bay-phat-tien-hay-boi-thuong
+  muc: "4.6"
+  tieu_de: Trừ tiền thay kỷ luật (cấm) khác trừ tiền bồi thường thiệt hại (được phép)
+  loai: bay
+  khoi:
+    - md: |
+        Công ty trừ lương anh Tuấn vì đi trễ thì cấm, nhưng trừ lương vì anh làm hỏng máy thì lại được. Khác nhau chỗ nào?
+    - bay: Trừ tiền để phạt hay để bù thiệt hại
+      md: Trừ lương **thay cho kỷ luật** (phạt tiền, cắt lương để phạt hành vi vi phạm) bị **cấm** theo khoản 2 Điều 127. Trừ vào lương để **bồi thường thiệt hại tài sản** do người lao động gây ra là **trách nhiệm vật chất**, được thực hiện theo Điều 129 (ví dụ khấu trừ hằng tháng khi thiệt hại không nghiêm trọng do sơ suất). Câu hỏi nằm ở **mục đích** của khoản bị trừ.
+    - luat: { van_ban: blld, dieu: 127, khoan: 2, trich: "Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động." }

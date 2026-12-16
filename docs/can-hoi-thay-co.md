@@ -10,3 +10,15 @@ Những chỗ chưa ra câu hỏi vì luật đang chuyển tiếp, hoặc slide
 
 ## Văn bản ngoài đề cương (16/12)
 Đề cương SP1007 HK252 (mục 3.3) chỉ liệt kê: Hiến pháp 2013, BLDS 2015, BLTTDS 2015, BLHS 2015 (sđ 2017), BLTTHS 2015, BLLĐ 2019, Luật PCTN 2018. Slide có nhắc thêm Luật Hôn nhân và gia đình, Luật Ban hành VBQPPL, NQ 04/2019/NQ-HĐTP nhưng đề cương không có và mục nội dung chương 1 và 3 không nêu: không đưa vào `van-ban`. Câu nào của slide dựa vào ba văn bản này thì để ngoài thi thử và ghi vào đây.
+
+## C2: chỗ slide khác luật (16/12)
+- **Thời gian thử thách án treo.** Slide chương 2 (tr. 102-103) nói "hai lần mức hình phạt tù, không dưới 1 năm, không quá 5 năm". Điều 65 khoản 1 Bộ luật Hình sự chỉ ghi "từ 01 năm đến 05 năm"; cách "hai lần" nằm ở nghị quyết hướng dẫn của Hội đồng Thẩm phán, không có trong `van-ban`. Thẻ và câu hỏi theo luật, không ra câu phụ thuộc cách tính "hai lần".
+- **Điều kiện án treo.** Slide liệt kê nhiều điều kiện (nhân thân, tình tiết giảm nhẹ, nơi cư trú) từ nghị quyết hướng dẫn. Thẻ chỉ dùng điều kiện ở Điều 65 khoản 1.
+- **Hình phạt tử hình.** Thẻ "Hình phạt chính và hình phạt bổ sung" ghi danh sách hình phạt đúng như Điều 32; không có câu hỏi nào về tội còn án tử hình.
+
+## C3 Dân sự (16/12)
+1. **Chia thừa kế khi có tài sản chung vợ chồng.** Slide chương 3 (P2) lấy tài sản chung của vợ chồng chia đôi theo Luật Hôn nhân và gia đình rồi mới tính di sản (ví dụ bài tập bà Thủy, ông Tài, 18 tỷ). Luật này không có trong `van-ban` và ngoài đề cương nên các câu chia thừa kế của C3 cho sẵn giá trị di sản, chỉ dựa Điều 612, 644, 651, 652 của Bộ luật Dân sự. Chưa ra câu nào cần chia đôi tài sản chung.
+2. **Con riêng, con nuôi thực tế, hôn nhân thực tế.** Slide (P2) nêu Nghị quyết 02/HĐTP, Nghị quyết 35/2000/QH10 và Luật Nuôi con nuôi. Các văn bản này không có trong `van-ban`, chưa ra câu về chúng.
+3. **Tố tụng dân sự.** Slide chương 3 (P1, P2, quyền đòi lại tài sản) không có phần tố tụng dân sự. Thẻ mục 3.6 và câu liên quan soạn từ Bộ luật Tố tụng dân sự (đã gồm Tòa án nhân dân khu vực, cấp tỉnh theo luật hiện hành), chưa đối chiếu slide. Cần hỏi thầy cô có ra phần này và đến mức nào.
+4. **Câu "vật rời khỏi chủ ngoài ý chí".** Slide (tr. 67 của file P1) liệt kê "mất cắp, lấy trộm", bản PowerPoint về quyền đòi lại tài sản thêm "cướp, lừa đảo". Chưa ra câu về trường hợp bị lừa đảo vì chưa rõ thầy xếp là ngoài hay theo ý chí.
+5. **Bồi thường thiệt hại ngoài hợp đồng, nghĩa vụ, hợp đồng, bảo đảm nghĩa vụ.** Slide có nội dung này (Điều 581 và các điều ngoài chương 1-14 và 21-24) nhưng các điều đó chưa nằm trong `van-ban` nên chưa ra câu.
