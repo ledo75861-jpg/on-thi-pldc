@@ -36,9 +36,9 @@
   de: Nam biết chị Hải đang nấp sau bụi cây. Vì thù chị, Nam bắn vào bụi cây để chị chết, chị Hải chết. Lỗi của Nam là gì?
   dap_an: Cố ý trực tiếp
   sai:
-    - { chon: Cố ý gián tiếp, vi_sao: "Gián tiếp là không mong muốn hậu quả nhưng để mặc. Nam mong muốn chị Hải chết." }
-    - { chon: Vô ý vì quá tự tin, vi_sao: "Quá tự tin là tin hậu quả sẽ không xảy ra. Nam muốn nó xảy ra." }
-    - { chon: Vô ý vì cẩu thả, vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam biết rõ chị Hải ở đó." }
+    - { chon: "Cố ý gián tiếp", vi_sao: "Gián tiếp là không mong muốn hậu quả nhưng để mặc. Nam mong muốn chị Hải chết." }
+    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin là tin hậu quả sẽ không xảy ra. Nam muốn nó xảy ra." }
+    - { chon: "Vô ý vì cẩu thả", vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam biết rõ chị Hải ở đó." }
   giai_thich: |
     Nam có thấy trước hậu quả không? Có, anh biết chị Hải nấp sau bụi cây nên biết đạn có thể giết chị. Nam có muốn hậu quả xảy ra không? Có, anh bắn để chị chết. Thấy trước và mong muốn là cố ý trực tiếp (khoản 1 Điều 10).
 
@@ -53,9 +53,9 @@
   de: Nam biết chị Hải đang nấp sau bụi cây. Nam chỉ định dọa, nghĩ đạn có thể trúng chị, không muốn vậy nhưng nghĩ "trúng thì thôi" và vẫn bắn. Chị Hải chết. Lỗi của Nam là gì?
   dap_an: Cố ý gián tiếp
   sai:
-    - { chon: Cố ý trực tiếp, vi_sao: "Trực tiếp cần mong muốn hậu quả. Nam chỉ định dọa, không muốn chị Hải chết." }
-    - { chon: Vô ý vì quá tự tin, vi_sao: "Quá tự tin là tin hậu quả sẽ không xảy ra. Nam không tin vậy, anh để mặc nó xảy ra." }
-    - { chon: Vô ý vì cẩu thả, vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam đã nghĩ đến khả năng trúng người." }
+    - { chon: "Cố ý trực tiếp", vi_sao: "Trực tiếp cần mong muốn hậu quả. Nam chỉ định dọa, không muốn chị Hải chết." }
+    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin là tin hậu quả sẽ không xảy ra. Nam không tin vậy, anh để mặc nó xảy ra." }
+    - { chon: "Vô ý vì cẩu thả", vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam đã nghĩ đến khả năng trúng người." }
   giai_thich: |
     Nam có thấy trước hậu quả không? Có, anh nghĩ đạn có thể trúng chị Hải. Nam có muốn hậu quả xảy ra không? Không, anh chỉ định dọa. Nam có chấp nhận hậu quả không? Có, anh nghĩ "trúng thì thôi", tức là để mặc nó xảy ra. Thấy trước, không mong muốn nhưng để mặc là cố ý gián tiếp (khoản 2 Điều 10).
 
@@ -70,9 +70,9 @@
   de: Nam nghĩ có thể có người nấp sau bụi cây, nhưng tin mình bắn giỏi nên bắn lên cao, tin chắc đạn bay qua đầu. Đạn trúng chị Hải, chị chết. Lỗi của Nam là gì?
   dap_an: Vô ý vì quá tự tin
   sai:
-    - { chon: Cố ý gián tiếp, vi_sao: "Gián tiếp là để mặc hậu quả xảy ra. Nam tin nó sẽ không xảy ra nên không để mặc." }
-    - { chon: Cố ý trực tiếp, vi_sao: "Trực tiếp cần mong muốn hậu quả. Nam không muốn ai chết." }
-    - { chon: Vô ý vì cẩu thả, vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam đã nghĩ có thể có người." }
+    - { chon: "Cố ý gián tiếp", vi_sao: "Gián tiếp là để mặc hậu quả xảy ra. Nam tin nó sẽ không xảy ra nên không để mặc." }
+    - { chon: "Cố ý trực tiếp", vi_sao: "Trực tiếp cần mong muốn hậu quả. Nam không muốn ai chết." }
+    - { chon: "Vô ý vì cẩu thả", vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam đã nghĩ có thể có người." }
   giai_thich: |
     Nam có thấy trước hậu quả không? Có, anh nghĩ có thể có người nấp. Nam có muốn hoặc để mặc hậu quả không? Không, anh tin mình bắn giỏi và đạn sẽ bay qua đầu. Vậy anh thấy trước nhưng cho rằng hậu quả sẽ không xảy ra, đó là vô ý vì quá tự tin (khoản 1 Điều 11).
 
@@ -87,9 +87,9 @@
   de: Bụi cây nằm cạnh biển "khu vực có người qua lại". Nam không để ý biển, không hề nghĩ có người, bắn vào bụi cây. Đạn trúng chị Hải đang nấp phía sau, chị chết. Lỗi của Nam là gì?
   dap_an: Vô ý vì cẩu thả
   sai:
-    - { chon: Vô ý vì quá tự tin, vi_sao: "Quá tự tin cần thấy trước hậu quả rồi tin nó không xảy ra. Nam không hề nghĩ có người." }
-    - { chon: Cố ý gián tiếp, vi_sao: "Gián tiếp cần thấy trước hậu quả và để mặc. Nam không thấy trước gì." }
-    - { chon: Cố ý trực tiếp, vi_sao: "Trực tiếp cần thấy trước và mong muốn hậu quả. Nam không thấy trước, càng không muốn." }
+    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin cần thấy trước hậu quả rồi tin nó không xảy ra. Nam không hề nghĩ có người." }
+    - { chon: "Cố ý gián tiếp", vi_sao: "Gián tiếp cần thấy trước hậu quả và để mặc. Nam không thấy trước gì." }
+    - { chon: "Cố ý trực tiếp", vi_sao: "Trực tiếp cần thấy trước và mong muốn hậu quả. Nam không thấy trước, càng không muốn." }
   giai_thich: |
     Nam có thấy trước hậu quả không? Không, anh không hề nghĩ có người. Nam có lẽ ra phải thấy trước không? Có, biển báo "khu vực có người qua lại" ngay cạnh bụi cây, một người cẩn thận sẽ nghĩ đến. Không thấy trước dù phải thấy và có thể thấy là vô ý vì cẩu thả (khoản 2 Điều 11).
 
@@ -198,7 +198,7 @@
   sai:
     - { chon: "Lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản", vi_sao: "Hành vi này chỉ có trong danh sách của khu vực nhà nước. Khu vực ngoài nhà nước chỉ có 3 hành vi." }
     - { chon: "Lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì vụ lợi", vi_sao: "Quỹ công ty tư nhân không phải tài sản công, và hành vi này chỉ thuộc khu vực nhà nước." }
-    - { chon: Nhận hối lộ, vi_sao: "Ông Bình không nhận lợi ích từ ai để làm hay không làm việc gì cho họ. Ông tự lấy tiền quỹ." }
+    - { chon: "Nhận hối lộ", vi_sao: "Ông Bình không nhận lợi ích từ ai để làm hay không làm việc gì cho họ. Ông tự lấy tiền quỹ." }
   giai_thich: |
     Ông Bình làm việc ở khu vực nào? Ngoài nhà nước, vì công ty cổ phần tư nhân. Vậy hành vi tham nhũng chỉ có thể là một trong 3 hành vi của khoản 2 Điều 2. Ông có lấy tiền quỹ mình đang quản lý làm của riêng không? Có, 200 triệu đồng. Đó là tham ô tài sản, điểm a khoản 2 Điều 2.
 
@@ -213,8 +213,8 @@
   de: Hành vi nào sau đây chỉ được coi là hành vi tham nhũng khi do người có chức vụ, quyền hạn trong khu vực nhà nước thực hiện?
   dap_an: Nhũng nhiễu vì vụ lợi
   sai:
-    - { chon: Tham ô tài sản, vi_sao: "Có trong danh sách của cả khu vực nhà nước (điểm a khoản 1) và ngoài nhà nước (điểm a khoản 2)." }
-    - { chon: Nhận hối lộ, vi_sao: "Có trong danh sách của cả hai khu vực (điểm b khoản 1 và điểm b khoản 2)." }
+    - { chon: "Tham ô tài sản", vi_sao: "Có trong danh sách của cả khu vực nhà nước (điểm a khoản 1) và ngoài nhà nước (điểm a khoản 2)." }
+    - { chon: "Nhận hối lộ", vi_sao: "Có trong danh sách của cả hai khu vực (điểm b khoản 1 và điểm b khoản 2)." }
     - { chon: "Đưa hối lộ, môi giới hối lộ vì vụ lợi", vi_sao: "Có trong danh sách của cả hai khu vực (điểm h khoản 1, điểm c khoản 2), chỉ khác công việc được nhắc tới." }
   giai_thich: |
     Khu vực ngoài nhà nước có những hành vi nào? Chỉ 3: tham ô tài sản, nhận hối lộ, đưa hối lộ hoặc môi giới hối lộ. Ba phương án sai đều nằm trong số đó, nên không phải hành vi "chỉ" của khu vực nhà nước. Còn lại nhũng nhiễu vì vụ lợi, chỉ có trong khoản 1 Điều 2.
@@ -233,6 +233,253 @@
   sai:
     - { chon: "Vì ông M không phải là người có chức vụ, quyền hạn", vi_sao: "Cán bộ xã thuộc nhóm người có chức vụ, quyền hạn (Điều 3 khoản 2 điểm a)." }
     - { chon: "Vì chiếc xe máy là tài sản riêng của hàng xóm, không phải tài sản công", vi_sao: "Luật không đòi hỏi tài sản phải là tài sản công. Điều kiện nằm ở việc có lợi dụng chức vụ, quyền hạn hay không." }
-    - { chon: Vì ông M không nhằm mục đích vụ lợi, vi_sao: "Ông bán xe lấy tiền tiêu, tức là có vụ lợi. Yếu tố thiếu là lợi dụng chức vụ, quyền hạn." }
+    - { chon: "Vì ông M không nhằm mục đích vụ lợi", vi_sao: "Ông bán xe lấy tiền tiêu, tức là có vụ lợi. Yếu tố thiếu là lợi dụng chức vụ, quyền hạn." }
   giai_thich: |
     Ông M có phải người có chức vụ, quyền hạn không? Có, ông là cán bộ xã. Ông có vụ lợi không? Có, ông bán xe lấy tiền tiêu. Ông có dùng chức vụ, quyền hạn để lấy được xe không? Không, ông chỉ tình cờ thấy xe ngoài ngõ vào ngày nghỉ, ai cũng làm được như vậy. Tham nhũng cần cả ba yếu tố, thiếu yếu tố lợi dụng chức vụ, quyền hạn nên không phải tham nhũng (Điều 3 khoản 1).
+
+# ===== Phần còn lại của C2: câu luyện tập =====
+# --- 2.1 ---
+- id: c2-khong-dang-ke
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-dau-hieu-toi-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 8, khoan: 2, trich: "Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác." }
+  de: Bin, 17 tuổi, lấy cây bút giá 5.000 đồng của bạn cùng lớp rồi trả lại sau một tiết học. Vì sao hành vi này không bị coi là tội phạm?
+  dap_an: Vì tính chất nguy hiểm cho xã hội của hành vi không đáng kể
+  sai:
+    - { chon: "Vì Bin chưa đủ 18 tuổi", vi_sao: "Từ đủ 16 tuổi đã chịu trách nhiệm hình sự về mọi tội. Tuổi của Bin không phải lý do." }
+    - { chon: "Vì Bin đã trả lại cây bút", vi_sao: "Việc trả lại chỉ có thể là tình tiết khi xem xét sau. Lý do chính là mức nguy hiểm khi làm hành vi." }
+    - { chon: "Vì tài sản của bạn cùng lớp không được luật hình sự bảo vệ", vi_sao: "Tài sản của mọi người đều được bảo vệ, không phân biệt là của bạn học hay người lạ." }
+  giai_thich: |
+    Hành vi của Bin có thiệt hại lớn không? Không, cây bút chỉ 5.000 đồng. Hành vi có nguy hiểm đáng kể cho xã hội không? Không, thiệt hại rất nhỏ và Bin đã trả lại ngay. Khoản 2 Điều 8 nói hành vi có dấu hiệu tội phạm nhưng nguy hiểm không đáng kể thì không phải tội phạm, xử lý bằng biện pháp khác.
+
+- id: c2-hau-qua-thuoc-yeu-to-nao
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-cau-thanh-toi-pham
+  muc: "2.1"
+  nguon: { loai: slide, chi_tiet: "Slide chương 2, tr. 28-30" }
+  de: Chị Hoa, 30 tuổi, tỉnh táo, cố ý đẩy ngã bà Sáu làm bà gãy tay. Việc bà Sáu bị gãy tay thuộc yếu tố nào của cấu thành tội phạm?
+  dap_an: Mặt khách quan
+  sai:
+    - { chon: "Khách thể", vi_sao: "Khách thể là quan hệ xã hội bị xâm hại (sức khỏe của bà Sáu được luật bảo vệ), không phải thiệt hại cụ thể xảy ra." }
+    - { chon: "Chủ thể", vi_sao: "Chủ thể là người thực hiện hành vi (chị Hoa), không phải hậu quả." }
+    - { chon: "Mặt chủ quan", vi_sao: "Mặt chủ quan là lỗi và mục đích trong đầu chị Hoa, không phải thiệt hại bên ngoài." }
+  giai_thich: |
+    Việc bà Sáu gãy tay là điều xảy ra bên ngoài hay trong đầu chị Hoa? Bên ngoài, đó là hậu quả. Hậu quả thuộc yếu tố nào? Mặt khách quan. Hậu quả cùng với hành vi và quan hệ nhân quả hợp thành mặt khách quan. Khách thể là quan hệ xã hội bị xâm hại, chủ thể là chị Hoa, mặt chủ quan là lỗi của chị.
+
+- id: c2-tuoi-134-khoan-1
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tuoi-chiu-trach-nhiem
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 12, khoan: 2, trich: "Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một trong các điều 123, 134, 141, 142, 143, 144, 150, 151, 168, 169, 170, 171, 173, 178, 248, 249, 250, 251, 252, 265, 266, 286, 287, 289, 290, 299, 303 và 304 của Bộ luật này." }
+  de: Thiện, 15 tuổi, cố ý gây thương tích cho bạn, tỷ lệ tổn thương cơ thể 20%, thuộc khoản 1 Điều 134 (phạt tù từ 06 tháng đến 03 năm). Thiện có chịu trách nhiệm hình sự không?
+  dap_an: Không, vì người từ đủ 14 đến dưới 16 tuổi chỉ chịu về tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng, còn khoản 1 này là tội ít nghiêm trọng
+  sai:
+    - { chon: "Có, vì Điều 134 nằm trong danh sách của khoản 2 Điều 12", vi_sao: "Phải thuộc danh sách và đồng thời là tội rất nghiêm trọng hoặc đặc biệt nghiêm trọng. Khoản 1 có mức cao nhất 3 năm nên chỉ là ít nghiêm trọng." }
+    - { chon: "Có, vì đã đủ 14 tuổi là chịu trách nhiệm về mọi tội", vi_sao: "Mọi tội chỉ áp dụng từ đủ 16 tuổi. Từ 14 đến dưới 16 tuổi bị giới hạn." }
+    - { chon: "Không, vì dưới 16 tuổi thì không bao giờ chịu trách nhiệm hình sự", vi_sao: "Từ đủ 14 đến dưới 16 tuổi vẫn chịu trách nhiệm về một số tội rất nghiêm trọng và đặc biệt nghiêm trọng." }
+  giai_thich: |
+    Thiện đã đủ 16 tuổi chưa? Chưa, mới 15 nên chỉ chịu trách nhiệm hình sự ở phạm vi hẹp. Tội của Thiện thuộc loại nào? Khoản 1 có mức cao nhất 3 năm tù, là tội ít nghiêm trọng. Danh sách khoản 2 Điều 12 chỉ áp dụng cho tội rất nghiêm trọng, đặc biệt nghiêm trọng. Vậy Thiện không chịu trách nhiệm hình sự.
+
+- id: c2-tuoi-chua-du-16-ngay-lam
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c2-tuoi-tinh-theo-ngay-sinh
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 12, khoan: 1, trich: "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm" }
+  de: Lam sinh ngày 25/10/2008. Ngày 20/10/2024, Lam trộm cắp tài sản trị giá 8 triệu đồng (khoản 1 Điều 173, phạt tù từ 06 tháng đến 03 năm). Đến lúc xét xử, Lam đã đủ 16 tuổi. Lam có chịu trách nhiệm hình sự không?
+  dap_an: Không, vì tuổi tính tại ngày làm hành vi, khi đó Lam mới 15 tuổi và tội này chỉ là ít nghiêm trọng
+  sai:
+    - { chon: "Có, vì chỉ thiếu 5 ngày nên coi như đủ 16 tuổi", vi_sao: "Luật đòi từ đủ 16 tuổi, không làm tròn. Thiếu 5 ngày vẫn là chưa đủ." }
+    - { chon: "Có, vì khi xét xử Lam đã đủ 16 tuổi", vi_sao: "Tuổi tính tại ngày làm hành vi, không phải ngày xét xử." }
+    - { chon: "Không, vì người dưới 16 tuổi không bao giờ chịu trách nhiệm hình sự", vi_sao: "Từ đủ 14 đến dưới 16 tuổi vẫn chịu về tội rất nghiêm trọng và đặc biệt nghiêm trọng, nhưng tội của Lam không thuộc nhóm đó." }
+  giai_thich: |
+    Ngày làm hành vi Lam bao nhiêu tuổi? 20/10/2024, chưa tới sinh nhật 25/10, nên 15 tuổi. Có tính tuổi lúc xét xử không? Không, chỉ tính lúc làm hành vi. Tội của Lam thuộc loại nào? Khoản 1 Điều 173 có mức cao nhất 3 năm, là tội ít nghiêm trọng, ngoài phạm vi 14 đến 16 tuổi phải chịu. Vậy Lam không chịu trách nhiệm hình sự.
+
+- id: c2-tam-than-dot-kho
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-nang-luc-trach-nhiem-hinh-su
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 21, trich: "Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần, một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình, thì không phải chịu trách nhiệm hình sự." }
+  de: Ông Bảy mắc bệnh tâm thần. Trong một cơn bệnh, ông không nhận thức được việc mình làm và đốt kho hàng của hàng xóm. Giám định kết luận lúc đó ông mất khả năng nhận thức. Ông Bảy có phải chịu trách nhiệm hình sự không?
+  dap_an: Không, vì khi làm hành vi ông mất khả năng nhận thức
+  sai:
+    - { chon: "Có, vì đã gây thiệt hại lớn cho hàng xóm", vi_sao: "Có thiệt hại chưa đủ. Phải có năng lực trách nhiệm hình sự lúc làm hành vi." }
+    - { chon: "Có, nhưng được giảm nhẹ vì mắc bệnh", vi_sao: "Mất hẳn khả năng nhận thức thì không có trách nhiệm hình sự, không phải chỉ được giảm nhẹ." }
+    - { chon: "Chỉ không chịu nếu gia đình bồi thường đầy đủ", vi_sao: "Việc bồi thường không quyết định. Điều kiện nằm ở tình trạng nhận thức lúc làm hành vi." }
+  giai_thich: |
+    Lúc đốt kho ông Bảy có nhận thức và điều khiển được hành vi không? Không, giám định kết luận ông mất khả năng nhận thức. Ông có năng lực trách nhiệm hình sự lúc đó không? Không. Điều 21 nói người mắc bệnh làm mất khả năng nhận thức hoặc điều khiển hành vi thì không chịu trách nhiệm hình sự. Ông có thể bị đưa đi bắt buộc chữa bệnh.
+
+- id: c2-say-bia-pha-hoai
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-say-ruou-van-chiu-trach-nhiem
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 13, trich: "Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình do dùng rượu, bia hoặc chất kích thích mạnh khác, thì vẫn phải chịu trách nhiệm hình sự." }
+  de: Anh Kỳ uống nhiều bia đến mức không điều khiển được hành vi rồi phạm tội. Anh Kỳ lập luận mình mất khả năng điều khiển hành vi nên không phải chịu trách nhiệm hình sự. Lập luận này đúng hay sai theo luật?
+  dap_an: Sai, vì mất khả năng do tự dùng bia thì vẫn phải chịu trách nhiệm hình sự
+  sai:
+    - { chon: "Đúng, vì Điều 21 miễn cho mọi người mất khả năng điều khiển hành vi", vi_sao: "Điều 21 chỉ nói mất khả năng do bệnh. Say do tự dùng bia thuộc Điều 13." }
+    - { chon: "Đúng, nhưng chỉ khi anh Kỳ say lần đầu", vi_sao: "Luật không phân biệt say lần đầu hay nhiều lần." }
+    - { chon: "Sai, vì anh Kỳ chỉ được giảm nhẹ chứ vẫn bị tuyên tù", vi_sao: "Kết luận đúng là vẫn chịu trách nhiệm, nhưng lý do là Điều 13, không phải chuyện giảm nhẹ hay hình phạt cụ thể." }
+  giai_thich: |
+    Anh Kỳ mất khả năng điều khiển hành vi vì bệnh hay vì tự dùng bia? Vì tự dùng bia. Có thể áp dụng Điều 21 cho anh không? Không, Điều 21 chỉ nói về bệnh. Điều 13 nói người phạm tội trong tình trạng mất khả năng do rượu, bia thì vẫn phải chịu trách nhiệm hình sự. Vậy lập luận của anh Kỳ sai.
+
+- id: c2-bat-ngo-nguoi-ngu-giua-duong
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-su-kien-bat-ngo
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
+  de: Anh Đông lái xe tải đúng tốc độ, đúng làn, trên đoạn đường cong vắng, ban đêm không có đèn. Một người say rượu nằm ngủ giữa đường, anh không thể nhìn thấy nên cán qua, người đó chết. Lỗi của anh Đông là gì?
+  dap_an: Không có lỗi, đây là sự kiện bất ngờ
+  sai:
+    - { chon: "Vô ý do cẩu thả", vi_sao: "Cẩu thả cần phải thấy trước và có thể thấy trước. Ở đây anh không thể thấy." }
+    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin cần đã thấy trước hậu quả. Anh không hề thấy người nằm giữa đường." }
+    - { chon: "Cố ý gián tiếp", vi_sao: "Cố ý gián tiếp cần thấy trước hậu quả và để mặc. Anh không thấy trước." }
+  giai_thich: |
+    Anh Đông có thấy trước hậu quả không? Không, trời tối, đường cong, không đèn. Một người cẩn thận ở hoàn cảnh đó có buộc phải thấy trước không? Không. Không thể thấy trước hoặc không buộc phải thấy trước thì là sự kiện bất ngờ, không chịu trách nhiệm hình sự (Điều 20).
+
+- id: c2-cau-tha-bien-truong-hoc
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-bat-ngo-hay-cau-tha
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 11, khoan: 2, trich: "không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
+  de: Chị Liên lái xe qua cổng trường, có biển "khu vực trường học" và học sinh đang tan học, vẫn chạy nhanh, không hề nghĩ tới chuyện có em bị đâm. Chị đâm phải một học sinh. Lỗi của chị Liên là gì?
+  dap_an: Vô ý do cẩu thả
+  sai:
+    - { chon: "Sự kiện bất ngờ", vi_sao: "Có biển báo và học sinh ngay trước mặt, chị buộc phải thấy trước. Bất ngờ chỉ khi không buộc phải thấy trước." }
+    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin là đã nghĩ tới nguy cơ nhưng tin sẽ không xảy ra. Chị không hề nghĩ tới." }
+    - { chon: "Cố ý gián tiếp", vi_sao: "Cố ý gián tiếp cần thấy trước nguy cơ và để mặc. Chị không thấy trước." }
+  giai_thich: |
+    Chị Liên có thấy trước hậu quả không? Không, chị không nghĩ tới. Chị có buộc phải thấy trước không? Có, biển báo trường học và học sinh tan học là dấu hiệu rõ ràng. Không thấy trước dù phải thấy trước và có thể thấy trước là vô ý do cẩu thả (khoản 2 Điều 11).
+
+- id: c2-chuan-bi-trom-cap-khong-bi-xu
+  dang: giai-doan
+  tinh_huong: true
+  the: c2-chuan-bi-khong-phai-luc-nao-cung-bi-xu
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 14, khoan: 2, trich: "Người chuẩn bị phạm tội quy định tại một trong các điều 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 123, 134, 168, 169, 207, 299, 300, 301, 302, 303 và 324 của Bộ luật này thì phải chịu trách nhiệm hình sự." }
+  de: Chị Nga mua chìa khóa giả và theo dõi nhà ông Giỏi để trộm tài sản (Điều 173). Chị chưa vào nhà thì bị công an phát hiện. Chị Nga có phải chịu trách nhiệm hình sự về hành vi chuẩn bị này không?
+  dap_an: Không, vì Điều 173 không nằm trong danh sách tội mà người chuẩn bị phải chịu trách nhiệm hình sự
+  sai:
+    - { chon: "Có, vì chuẩn bị công cụ phạm tội luôn là hành vi phạm tội", vi_sao: "Chỉ chuẩn bị ở một số tội nặng trong danh sách mới bị xử." }
+    - { chon: "Có, vì chị đã theo dõi nhà ông Giỏi", vi_sao: "Theo dõi cũng là chuẩn bị. Vấn đề là tội trộm cắp không thuộc danh sách khoản 2 Điều 14." }
+    - { chon: "Không, vì chuẩn bị phạm tội không bao giờ bị xử", vi_sao: "Với tội trong danh sách (giết người, cướp tài sản...) người chuẩn bị vẫn phải chịu trách nhiệm." }
+  giai_thich: |
+    Chị Nga mới ở giai đoạn nào? Chuẩn bị phạm tội. Tội định trộm là Điều 173, có nằm trong danh sách khoản 2 Điều 14 không? Không. Chỉ chuẩn bị tội trong danh sách mới chịu trách nhiệm hình sự, nên chị Nga chưa bị xử về hành vi chuẩn bị.
+
+- id: c2-chua-dat-mo-vi
+  dang: giai-doan
+  tinh_huong: true
+  the: c2-pham-toi-chua-dat
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 15, trich: "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội." }
+  de: Anh Dương thò tay vào túi áo khách để lấy ví nhưng bị khách tóm tay kịp, anh chưa lấy được gì. Anh Dương đang ở giai đoạn nào?
+  dap_an: Phạm tội chưa đạt
+  sai:
+    - { chon: "Chuẩn bị phạm tội", vi_sao: "Anh đã bắt đầu thực hiện hành vi lấy ví, không còn là sửa soạn." }
+    - { chon: "Tự ý nửa chừng chấm dứt việc phạm tội", vi_sao: "Anh dừng vì bị khách tóm tay, đó là ngăn cản từ bên ngoài, không phải tự dừng." }
+    - { chon: "Tội phạm hoàn thành", vi_sao: "Anh chưa lấy được ví nên chưa thỏa mãn dấu hiệu của tội." }
+  giai_thich: |
+    Anh Dương đã bắt đầu thực hiện hành vi chưa? Có, tay anh đã thò vào túi. Anh có làm đến cùng không? Không. Anh dừng vì ý muốn của mình hay vì bị cản? Vì bị khách tóm tay, đó là nguyên nhân ngoài ý muốn. Đó là phạm tội chưa đạt (Điều 15).
+
+- id: c2-tu-y-nua-chung-cat-dao
+  dang: giai-doan
+  tinh_huong: true
+  the: c2-tu-y-nua-chung-cham-dut
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 16, trich: "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản." }
+  de: Anh Vũ rút dao đe dọa chị Thủy để cướp xe. Thấy chị run sợ, anh thương, tự cất dao rồi bỏ đi. Chị Thủy không kêu cứu, xung quanh không có ai. Anh Vũ ở giai đoạn nào?
+  dap_an: Tự ý nửa chừng chấm dứt việc phạm tội
+  sai:
+    - { chon: "Phạm tội chưa đạt", vi_sao: "Chưa đạt là bị ngăn cản bởi chuyện ngoài ý muốn. Ở đây không có gì ngăn cản." }
+    - { chon: "Chuẩn bị phạm tội", vi_sao: "Anh đã rút dao đe dọa, đã bắt đầu thực hiện." }
+    - { chon: "Tội phạm hoàn thành", vi_sao: "Anh chưa lấy xe, chưa thỏa mãn dấu hiệu của tội." }
+  giai_thich: |
+    Anh Vũ có bị ai ngăn cản không? Không, chị Thủy không kêu cứu, xung quanh không ai. Anh dừng vì lý do gì? Do tự mình thương chị. Tự dừng khi không có gì ngăn cản là tự ý nửa chừng chấm dứt (Điều 16), anh được miễn trách nhiệm hình sự về tội định phạm, trừ khi hành vi đã làm đủ cấu thành tội khác.
+
+- id: c2-dong-pham-xui-giuc
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-dong-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 17, trich: "Người xúi giục là người kích động, dụ dỗ, thúc đẩy người khác thực hiện tội phạm." }
+  de: Bà Vân kích động, dụ dỗ anh Khánh đi hành hung ông Phúc, bà không trực tiếp ra tay và không chỉ huy ai. Anh Khánh đã hành hung ông Phúc. Bà Vân là loại người đồng phạm nào?
+  dap_an: Người xúi giục
+  sai:
+    - { chon: "Người thực hành", vi_sao: "Thực hành là người trực tiếp thực hiện. Bà Vân không ra tay." }
+    - { chon: "Người tổ chức", vi_sao: "Tổ chức là chủ mưu, cầm đầu, chỉ huy. Bà chỉ kích động, không chỉ huy." }
+    - { chon: "Người giúp sức", vi_sao: "Giúp sức là tạo điều kiện vật chất hoặc tinh thần. Bà thúc đẩy ý định, không cung cấp điều kiện." }
+  giai_thich: |
+    Bà Vân có trực tiếp hành hung không? Không, nên không phải người thực hành. Bà có chỉ huy hay cầm đầu không? Không, nên không phải người tổ chức. Bà làm gì? Kích động, dụ dỗ anh Khánh phạm tội, đó là người xúi giục (khoản 3 Điều 17).
+
+- id: c2-dong-pham-vuot-qua-danh-nguoi
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-dong-pham-hanh-vi-vuot-qua
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 17, khoan: 4, trich: "Người đồng phạm không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành." }
+  de: Ba người bàn nhau cùng đột nhập trộm cửa hàng. Khi đang lấy hàng, người thực hành Đạt đánh nhân viên trực để thoát, việc này không bàn trước. Hai người còn lại có phải chịu trách nhiệm hình sự về việc đánh nhân viên không?
+  dap_an: Không, vì đó là hành vi vượt quá của người thực hành
+  sai:
+    - { chon: "Có, vì cùng nhóm thì chịu chung mọi hành vi", vi_sao: "Đồng phạm là cùng cố ý với một tội cụ thể, không phải chịu mọi hành vi của nhau." }
+    - { chon: "Có, vì họ có mặt ở hiện trường", vi_sao: "Có mặt chưa đủ. Phải cùng cố ý với hành vi đó." }
+    - { chon: "Có, nhưng bị xử nhẹ hơn Đạt", vi_sao: "Họ không chịu trách nhiệm về hành vi đánh người, không phải chịu nhẹ hơn." }
+  giai_thich: |
+    Cả nhóm có bàn trước việc đánh người không? Không, chỉ bàn trộm. Hai người còn lại có cố ý cùng với việc đánh nhân viên không? Không. Khoản 4 Điều 17 nói người đồng phạm không chịu trách nhiệm về hành vi vượt quá của người thực hành. Chỉ Đạt chịu.
+
+- id: c2-thoi-hieu-tinh-nam
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c2-thoi-hieu-truy-cuu
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 27, khoan: 2, diem: a, trich: "05 năm đối với tội phạm ít nghiêm trọng" }
+    - { van_ban: blhs, dieu: 27, khoan: 2, diem: b, trich: "10 năm đối với tội phạm nghiêm trọng" }
+    - { van_ban: blhs, dieu: 27, khoan: 2, diem: c, trich: "15 năm đối với tội phạm rất nghiêm trọng" }
+    - { van_ban: blhs, dieu: 27, khoan: 2, diem: d, trich: "20 năm đối với tội phạm đặc biệt nghiêm trọng" }
+  tinh: tinh/thoi-hieu.py
+  de: Anh T phạm một tội mà mức cao nhất của khung hình phạt là {{max}} năm tù, vào ngày 15/6/{{nam}}. Sau đó anh không phạm tội mới và không trốn tránh. Thời hiệu truy cứu trách nhiệm hình sự hết vào ngày nào?
+  dap_an: "Ngày 15/6/{{het}}"
+  sai:
+    - { chon: "Ngày 15/6/{{s1}}", vi_sao: "Dùng thời hiệu của loại tội khác. Phải xếp loại theo mức cao nhất {{max}} năm tù rồi mới lấy thời hiệu." }
+    - { chon: "Ngày 15/6/{{s2}}", vi_sao: "Dùng thời hiệu của loại tội khác. Xếp loại theo mức cao nhất {{max}} năm tù." }
+    - { chon: "Ngày 15/6/{{s3}}", vi_sao: "Dùng thời hiệu của loại tội khác. Xếp loại theo mức cao nhất {{max}} năm tù." }
+  giai_thich: |
+    Mức cao nhất của khung là {{max}} năm tù, thuộc loại tội nào? Theo Điều 9, loại đó có thời hiệu bao nhiêu năm theo khoản 2 Điều 27? Thời hiệu tính từ ngày thực hiện tội phạm, 15/6/{{nam}}, nên hết vào ngày 15/6/{{het}}.
+  bien_the:
+    - { max: 3, nam: 2018, het: 2023, s1: 2028, s2: 2033, s3: 2038 }
+    - { max: 7, nam: 2019, het: 2029, s1: 2024, s2: 2034, s3: 2039 }
+    - { max: 12, nam: 2020, het: 2035, s1: 2025, s2: 2030, s3: 2040 }
+    - { max: 18, nam: 2021, het: 2041, s1: 2026, s2: 2031, s3: 2036 }

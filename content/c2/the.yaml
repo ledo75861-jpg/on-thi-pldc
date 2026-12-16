@@ -234,23 +234,33 @@
 
 - id: c2-giai-doan-pham-toi
   muc: "2.1"
-  tieu_de: Chuẩn bị, chưa đạt, hoàn thành
+  tieu_de: Chuẩn bị và hoàn thành
   loai: khai-niem
   khoi:
     - md: |
-        Anh Hưng mới mua kìm cắt khóa để lấy xe của chị Mai, chưa làm gì thì có phạm tội không? Và nếu đang cắt thì bị bảo vệ bắt?
+        Anh Hưng mới mua kìm cắt khóa để lấy xe của chị Mai, chưa làm gì thì có phạm tội không?
 
         Một tội cố ý đi qua các giai đoạn, và luật xử khác nhau ở từng giai đoạn:
         - **Chuẩn bị phạm tội**: tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo điều kiện khác để thực hiện tội.
-        - **Phạm tội chưa đạt**: cố ý thực hiện nhưng **không làm được đến cùng vì nguyên nhân ngoài ý muốn** của người phạm tội.
+        - **Phạm tội chưa đạt**: bắt đầu thực hiện nhưng không đến cùng vì chuyện ngoài ý muốn (thẻ sau).
         - **Tội phạm hoàn thành**: hành vi đã thỏa mãn các dấu hiệu của cấu thành tội phạm.
 
-        Hình 2.2 vẽ ba giai đoạn của câu chuyện Hưng muốn lấy xe của chị Mai: mua kìm là chuẩn bị, cắt khóa là bắt đầu thực hiện, dắt xe đi được là hoàn thành.
+        Hình 2.2 vẽ câu chuyện Hưng muốn lấy xe của chị Mai: mua kìm là chuẩn bị, cắt khóa là bắt đầu thực hiện, dắt xe đi được là hoàn thành. Hai nhánh bên dưới là hai cách dừng giữa chừng, nói ở hai thẻ sau.
     - hinh: hinh/giai-doan-pham-toi.svg
       chu_thich: Hình 2.2. Các giai đoạn khi Hưng định lấy xe của chị Mai, và hai cách dừng giữa chừng.
-    - md: |
-        Đổi một chi tiết: Hưng cắt khóa được nửa chừng thì bảo vệ chạy tới bắt. Hưng bị ngăn bởi chuyện **ngoài ý muốn** nên là **phạm tội chưa đạt**, và vẫn chịu trách nhiệm hình sự về tội chưa đạt. Thẻ sau nói về cách dừng thứ hai.
     - luat: { van_ban: blhs, dieu: 14, khoan: 1, trich: "Chuẩn bị phạm tội là tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo ra những điều kiện khác để thực hiện tội phạm" }
+
+- id: c2-pham-toi-chua-dat
+  muc: "2.1"
+  tieu_de: Phạm tội chưa đạt
+  loai: khai-niem
+  khoi:
+    - md: |
+        Đang cắt khóa xe thì bị bảo vệ bắt quả tang, chưa lấy được xe, có bị xử không?
+
+        **Phạm tội chưa đạt** là cố ý thực hiện tội phạm nhưng **không thực hiện được đến cùng vì nguyên nhân ngoài ý muốn** của người phạm tội. Người đó vẫn chịu trách nhiệm hình sự về tội chưa đạt, vì họ đã bắt đầu làm và chỉ không thành do hoàn cảnh.
+
+        Nhớ Hình 2.2: Hưng cắt khóa được nửa chừng thì bảo vệ chạy tới bắt. Hưng bị ngăn bởi chuyện ngoài ý muốn nên là **phạm tội chưa đạt**. Đổi một chi tiết: Hưng cắt xong khóa, dắt được xe ra khỏi bãi: hành vi đã thỏa mãn dấu hiệu của tội, là **tội phạm hoàn thành**.
     - luat: { van_ban: blhs, dieu: 15, trich: "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội." }
 
 - id: c2-chuan-bi-khong-phai-luc-nao-cung-bi-xu
@@ -732,11 +742,11 @@
     - md: |
         Từ lúc có người tố giác đến lúc bản án có hiệu lực, vụ án hình sự đi qua những bước nào và ai làm bước nào?
 
-        **Tố tụng hình sự** là hoạt động giải quyết vụ án hình sự theo thủ tục luật quy định, qua các bước **khởi tố, điều tra, truy tố, xét xử, thi hành án**. **Cơ quan điều tra** khởi tố và điều tra (tìm chứng cứ, xác định người phạm tội). **Viện kiểm sát** thực hành quyền công tố: quyết định truy tố đưa người ra Tòa, và kiểm sát việc tuân theo pháp luật. **Tòa án** xét xử, quyết định có tội hay không và hình phạt. Ba cơ quan này là **cơ quan tiến hành tố tụng**.
+        **Tố tụng hình sự** là hoạt động giải quyết vụ án hình sự theo thủ tục luật quy định, qua các bước **khởi tố, điều tra, truy tố, xét xử, thi hành án**. **Cơ quan điều tra** khởi tố và điều tra. **Viện kiểm sát** thực hành quyền công tố, quyết định truy tố đưa người ra Tòa. **Tòa án** xét xử, quyết định có tội hay không và hình phạt. Ba cơ quan này là **cơ quan tiến hành tố tụng**.
 
-        Công an nhận tố giác anh Hiếu lừa đảo, ra quyết định khởi tố vụ án rồi khởi tố bị can đối với anh, điều tra xong thì kết luận điều tra chuyển Viện kiểm sát. Viện kiểm sát quyết định truy tố. Tòa án quyết định đưa vụ án ra xét xử, tuyên án; bản án có hiệu lực thì được thi hành.
+        Công an nhận tố giác anh Hiếu lừa đảo, khởi tố vụ án rồi khởi tố bị can đối với anh. Điều tra xong, hồ sơ chuyển Viện kiểm sát, Viện kiểm sát truy tố. Tòa án quyết định đưa vụ án ra xét xử, tuyên án; bản án có hiệu lực thì được thi hành.
 
-        Hình 2.3 vẽ cùng câu chuyện nhưng nhìn theo **tên gọi của anh Hiếu** ở từng giai đoạn: bị can từ khi bị khởi tố bị can, bị cáo từ khi Tòa án quyết định đưa ra xét xử.
+        Hình 2.3 vẽ ba cơ quan và tên gọi của anh Hiếu: bị can từ khi bị khởi tố bị can, bị cáo từ khi Tòa án quyết định đưa ra xét xử.
     - hinh: hinh/bi-can-bi-cao.svg
       chu_thich: Hình 2.3. Ba cơ quan và tên gọi của người bị buộc tội trong câu chuyện anh Hiếu.
     - luat: { van_ban: bltths, dieu: 34, khoan: 1, trich: "Cơ quan tiến hành tố tụng gồm:" }
