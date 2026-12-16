@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 560" width="660" height="560" font-family="sans-serif" font-size="13">
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1d4ed8"/></marker></defs>
+<rect x="0" y="0" width="660" height="560" fill="#ffffff"/>
+<rect x="15" y="10" width="270" height="58" rx="8" fill="#dbeafe" stroke="#1e293b"/><text x="150.0" y="35.0" fill="#1e293b" text-anchor="middle">Người đang giữ tài sản có căn cứ</text><text x="150.0" y="51.0" fill="#1e293b" text-anchor="middle">pháp luật không?</text>
+<line x1="285" y1="40.0" x2="375" y2="40.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="293" y="34.0" fill="#1d4ed8" font-weight="bold">Có</text>
+<rect x="375" y="10" width="270" height="58" rx="8" fill="#e2e8f0" stroke="#1e293b"/><text x="510.0" y="35.0" fill="#1e293b" text-anchor="middle">Không đòi lại được từ người có quyền</text><text x="510.0" y="51.0" fill="#1e293b" text-anchor="middle">khác (Điều 166 khoản 2)</text>
+<line x1="150.0" y1="70" x2="150.0" y2="106" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="158.0" y="92.0" fill="#1d4ed8" font-weight="bold">Không</text>
+<rect x="15" y="106" width="270" height="58" rx="8" fill="#dbeafe" stroke="#1e293b"/><text x="150.0" y="139.0" fill="#1e293b" text-anchor="middle">Người đó ngay tình không?</text>
+<line x1="285" y1="136.0" x2="375" y2="136.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="293" y="130.0" fill="#1d4ed8" font-weight="bold">Không ngay tình</text>
+<rect x="375" y="106" width="270" height="58" rx="8" fill="#bbf7d0" stroke="#1e293b"/><text x="510.0" y="139.0" fill="#1e293b" text-anchor="middle">Đòi lại được (Điều 166 khoản 1)</text>
+<line x1="150.0" y1="166" x2="150.0" y2="202" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="158.0" y="188.0" fill="#1d4ed8" font-weight="bold">Ngay tình</text>
+<rect x="15" y="202" width="270" height="58" rx="8" fill="#dbeafe" stroke="#1e293b"/><text x="150.0" y="227.0" fill="#1e293b" text-anchor="middle">Tài sản là bất động sản hoặc động</text><text x="150.0" y="243.0" fill="#1e293b" text-anchor="middle">sản phải đăng ký?</text>
+<line x1="285" y1="232.0" x2="375" y2="232.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="293" y="226.0" fill="#1d4ed8" font-weight="bold">Có</text>
+<rect x="375" y="202" width="270" height="58" rx="8" fill="#bbf7d0" stroke="#1e293b"/><text x="510.0" y="227.0" fill="#1e293b" text-anchor="middle">Đòi lại được, trừ trường hợp khoản 2</text><text x="510.0" y="243.0" fill="#1e293b" text-anchor="middle">Điều 133 (Điều 168)</text>
+<line x1="150.0" y1="262" x2="150.0" y2="298" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="158.0" y="284.0" fill="#1d4ed8" font-weight="bold">Không</text>
+<rect x="15" y="298" width="270" height="58" rx="8" fill="#dbeafe" stroke="#1e293b"/><text x="150.0" y="323.0" fill="#1e293b" text-anchor="middle">Người đó nhận tài sản qua hợp đồng</text><text x="150.0" y="339.0" fill="#1e293b" text-anchor="middle">có đền bù không?</text>
+<line x1="285" y1="328.0" x2="375" y2="328.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="293" y="322.0" fill="#1d4ed8" font-weight="bold">Không đền bù</text>
+<rect x="375" y="298" width="270" height="58" rx="8" fill="#bbf7d0" stroke="#1e293b"/><text x="510.0" y="331.0" fill="#1e293b" text-anchor="middle">Đòi lại được (Điều 167)</text>
+<line x1="150.0" y1="358" x2="150.0" y2="394" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="158.0" y="380.0" fill="#1d4ed8" font-weight="bold">Có đền bù</text>
+<rect x="15" y="394" width="270" height="58" rx="8" fill="#dbeafe" stroke="#1e293b"/><text x="150.0" y="419.0" fill="#1e293b" text-anchor="middle">Tài sản rời khỏi chủ ngoài ý chí (bị</text><text x="150.0" y="435.0" fill="#1e293b" text-anchor="middle">lấy cắp, bị mất) không?</text>
+<line x1="285" y1="424.0" x2="375" y2="424.0" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="293" y="418.0" fill="#1d4ed8" font-weight="bold">Có</text>
+<rect x="375" y="394" width="270" height="58" rx="8" fill="#bbf7d0" stroke="#1e293b"/><text x="510.0" y="427.0" fill="#1e293b" text-anchor="middle">Đòi lại được (Điều 167)</text>
+<line x1="150.0" y1="454" x2="150.0" y2="490" stroke="#1d4ed8" stroke-width="2" marker-end="url(#m)"/><text x="158.0" y="476.0" fill="#1d4ed8" font-weight="bold">Không, chủ tự nguyện giao</text>
+<rect x="15" y="490" width="270" height="58" rx="8" fill="#fde68a" stroke="#1e293b"/><text x="150.0" y="515.0" fill="#1e293b" text-anchor="middle">Không đòi lại được tài sản, chỉ yêu</text><text x="150.0" y="531.0" fill="#1e293b" text-anchor="middle">cầu bồi thường thiệt hại (Điều 170)</text>
+</svg>

@@ -286,3 +286,93 @@
     - luat: { van_ban: blds, dieu: 159, khoan: 1, trich: "Quyền khác đối với tài sản là quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc quyền sở hữu của chủ thể khác." }
     - luat: { van_ban: blds, dieu: 257, trich: "Quyền hưởng dụng là quyền của chủ thể được khai thác công dụng và hưởng hoa lợi, lợi tức đối với tài sản thuộc quyền sở hữu của chủ thể khác trong một thời hạn nhất định." }
     - luat: { van_ban: blds, dieu: 160, trich: "Quyền khác đối với tài sản vẫn có hiệu lực trong trường hợp quyền sở hữu được chuyển giao, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác." }
+
+# ===== 3.3 Quyền đòi lại tài sản =====
+- id: c3-doi-lai-nguyen-tac
+  muc: "3.3"
+  tieu_de: Khi nào chủ sở hữu đòi lại được tài sản
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai đó đang giữ đồ của mình mà không có quyền gì, mình có đòi lại được không?
+
+        Được. **Quyền đòi lại tài sản** cho phép chủ sở hữu (hoặc người có quyền khác đối với tài sản) đòi từ người chiếm hữu, người sử dụng, người được lợi về tài sản **không có căn cứ pháp luật**. Nhắc lại: "có căn cứ pháp luật" là chủ sở hữu, người được ủy quyền, người nhận qua giao dịch hợp pháp, người nhặt giữ đúng điều kiện (xem thẻ chiếm hữu có căn cứ).
+
+        Chị Nga phát hiện chiếc laptop chị đánh rơi đang nằm trong tay anh Đạt. Anh Đạt nhặt được nhưng không trình báo mà giữ dùng như của mình, và biết rõ máy là của chị Nga. Anh Đạt chiếm hữu không có căn cứ pháp luật, lại còn không ngay tình, nên chị Nga đòi lại được theo Điều 166.
+
+        Đây là nguyên tắc chung. Các thẻ sau cho biết khi người giữ là **người ngay tình** thì luật có thể hạn chế quyền đòi lại.
+    - luat: { van_ban: blds, dieu: 166, khoan: 1, trich: "Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật." }
+
+- id: c3-bay-doi-lai-quyen-khac
+  muc: "3.3"
+  tieu_de: Đòi nhà từ người đang có quyền hưởng dụng
+  loai: bay
+  khoi:
+    - bay: Người giữ tài sản có quyền khác hợp pháp thì chủ sở hữu không đòi được
+      md: >-
+        Ông Cường là chủ ngôi nhà. Ông đã lập di chúc để bà Dung có quyền hưởng dụng ngôi nhà đến hết đời bà. Ông Cường không thể đòi nhà từ bà Dung, vì bà đang giữ nhà với một quyền khác đối với tài sản (khoản 2 Điều 166). Còn ông Em ở nhờ ngôi nhà đó mà không có thỏa thuận hay quyền nào thì ông Cường đòi được ngay. Hai người cùng đang ở trong nhà nhưng kết quả khác nhau vì chỉ bà Dung có căn cứ pháp luật.
+    - luat: { van_ban: blds, dieu: 166, khoan: 2, trich: "Chủ sở hữu không có quyền đòi lại tài sản từ sự chiếm hữu của chủ thể đang có quyền khác đối với tài sản đó." }
+
+- id: c3-doi-lai-dong-san-khong-dk
+  muc: "3.3"
+  tieu_de: Đòi lại động sản không phải đăng ký từ người ngay tình
+  loai: khai-niem
+  khoi:
+    - md: |
+        Người mua đồ đàng hoàng, không biết đồ có vấn đề, có phải trả lại cho chủ cũ không?
+
+        Với **động sản không phải đăng ký** (ví dụ bộ loa, xe đạp), luật cân giữa hai người vô tội. Nếu người ngay tình nhận tài sản **không đền bù** (được tặng, cho) thì họ không mất gì khi trả lại nên chủ được đòi. Nếu người ngay tình nhận **có đền bù** (đã trả tiền) thì phải xem tài sản rời khỏi chủ **theo ý chí** hay **ngoài ý chí** của chủ: ngoài ý chí (bị lấy cắp, bị mất) thì chủ đòi được; theo ý chí thì chủ không đòi được, vì chính chủ đã chọn giao tài sản cho người đó nên chủ chịu rủi ro.
+
+        Anh Hòa có bộ loa. Anh cho bạn là Phát mượn (chủ tự nguyện giao):
+        - Phiên bản 1: Phát **tặng** bộ loa cho anh Đức. Anh Đức ngay tình nhưng nhận không đền bù: anh Hòa **đòi lại được**.
+        - Phiên bản 2: Phát **bán** bộ loa cho anh Đức, nói là của mình. Anh Đức ngay tình, có đền bù, và bộ loa rời khỏi anh Hòa theo ý chí (anh tự cho mượn): anh Hòa **không đòi lại được**.
+        - Phiên bản 3: kẻ trộm lấy bộ loa của anh Hòa rồi bán cho anh Đức ngay tình. Có đền bù nhưng bộ loa rời khỏi chủ ngoài ý chí: anh Hòa **đòi lại được**.
+    - luat: { van_ban: blds, dieu: 167, trich: "Chủ sở hữu có quyền đòi lại động sản không phải đăng ký quyền sở hữu từ người chiếm hữu ngay tình trong trường hợp người chiếm hữu ngay tình có được động sản này thông qua hợp đồng không có đền bù với người không có quyền định đoạt tài sản; trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu." }
+
+- id: c3-bay-theo-y-chi
+  muc: "3.3"
+  tieu_de: Tự nguyện giao rồi bị bán thì chỉ đòi bồi thường
+  loai: bay
+  khoi:
+    - bay: Ngay tình, có đền bù, chủ tự nguyện giao thì không đòi lại tài sản
+      md: >-
+        Chủ sở hữu hay nghĩ "đồ của tôi thì tôi đòi được". Nhưng với động sản không phải đăng ký, nếu người nhận ngay tình, có trả tiền và chủ đã tự nguyện giao tài sản cho người bán (cho mượn, gửi giữ, thuê), thì chủ không đòi lại được từ người mua. Chủ vẫn không mất quyền hoàn toàn: có quyền yêu cầu người có hành vi xâm phạm (người đã đem bán) bồi thường thiệt hại theo Điều 170. Còn nếu cùng là người mua ngay tình có trả tiền nhưng đồ bị lấy cắp thì chủ lại đòi được. Hai trường hợp khác nhau ở chỗ tài sản rời khỏi chủ theo hay ngoài ý chí.
+    - luat: { van_ban: blds, dieu: 170, trich: "Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền yêu cầu người có hành vi xâm phạm quyền sở hữu, quyền khác đối với tài sản bồi thường thiệt hại." }
+
+- id: c3-doi-lai-bds
+  muc: "3.3"
+  tieu_de: Đòi lại bất động sản và động sản phải đăng ký
+  loai: khai-niem
+  khoi:
+    - md: |
+        Với nhà đất hoặc xe ô tô, người mua ngay tình có trả tiền đàng hoàng vẫn phải trả lại cho chủ thật?
+
+        Có, vì với **bất động sản** và **động sản phải đăng ký quyền sở hữu** (ô tô, xe máy), luật bảo vệ chủ sở hữu mạnh hơn. Nhóm tài sản này có giá trị lớn và có sổ đăng ký công khai, nên người mua có thể và cần kiểm tra chủ thật. Vì vậy chủ sở hữu được đòi lại từ người chiếm hữu ngay tình, **kể cả khi người đó mua có đền bù và chủ tự nguyện giao**, **trừ** trường hợp ngoại lệ ở khoản 2 Điều 133 (xem thẻ sau).
+
+        Chị Quyên có chiếc ô tô đã đăng ký. Chị cho em họ mượn, em họ mang bán cho ông Sinh. Ông Sinh ngay tình, đã trả tiền. Khác với bộ loa ở thẻ trước, ô tô thuộc nhóm phải đăng ký nên chị Quyên vẫn đòi lại được xe từ ông Sinh (Điều 168), dù xe rời khỏi chị theo ý chí của chị.
+    - luat: { van_ban: blds, dieu: 168, trich: "Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này." }
+
+- id: c3-bay-ngoai-le-133
+  muc: "3.3"
+  tieu_de: "Ngoại lệ khoản 2 Điều 133: tin vào sổ đăng ký"
+  loai: bay
+  khoi:
+    - bay: Người thứ ba ngay tình dựa vào đăng ký thì chủ không đòi lại được nhà
+      md: >-
+        Ông Nghĩa bị Lâm đe dọa nên ký hợp đồng bán đất, đất được sang tên Lâm trên sổ đăng ký. Hợp đồng đó vô hiệu. Lâm bán đất cho bà Oanh, bà tin vào sổ đã đăng ký tên Lâm, ngay tình. Giao dịch giữa Lâm và bà Oanh **không bị vô hiệu**, nên ông Nghĩa không đòi lại đất từ bà Oanh (khoản 2 và khoản 3 Điều 133). Ông chỉ khởi kiện Lâm, người có lỗi, đòi hoàn trả chi phí hợp lý và bồi thường thiệt hại. Nếu bà Oanh biết rõ Lâm có được đất bằng đe dọa thì bà không ngay tình, và ông Nghĩa đòi lại được theo Điều 168.
+    - luat: { van_ban: blds, dieu: 133, khoan: 2, trich: "Trường hợp giao dịch dân sự vô hiệu nhưng tài sản đã được đăng ký tại cơ quan nhà nước có thẩm quyền, sau đó được chuyển giao bằng một giao dịch dân sự khác cho người thứ ba ngay tình và người này căn cứ vào việc đăng ký đó mà xác lập, thực hiện giao dịch thì giao dịch đó không bị vô hiệu." }
+    - luat: { van_ban: blds, dieu: 133, khoan: 3, trich: "Chủ sở hữu không có quyền đòi lại tài sản từ người thứ ba ngay tình, nếu giao dịch dân sự với người này không bị vô hiệu theo quy định tại khoản 2 Điều này" }
+
+- id: c3-so-do-doi-lai
+  muc: "3.3"
+  tieu_de: Năm câu hỏi để xét quyền đòi lại tài sản
+  loai: tom-tat
+  khoi:
+    - md: |
+        Gặp một tình huống đòi lại tài sản, nên hỏi theo thứ tự nào?
+
+        Hỏi lần lượt năm câu như Hình 3.1: (1) người giữ có căn cứ pháp luật không (nếu có thì chủ không đòi từ người có quyền khác, khoản 2 Điều 166); (2) có ngay tình không (không ngay tình thì đòi được theo Điều 166); (3) tài sản là bất động sản hoặc động sản phải đăng ký không (đòi được theo Điều 168, trừ khoản 2 Điều 133); (4) nhận qua hợp đồng có đền bù không (không đền bù thì đòi được theo Điều 167); (5) tài sản rời khỏi chủ ngoài ý chí không (có thì đòi được theo Điều 167, không thì chỉ đòi bồi thường theo Điều 170).
+
+        Ôn lại bộ loa của anh Hòa bị trộm rồi bán cho anh Đức: câu 1 không có căn cứ, câu 2 ngay tình, câu 3 là động sản không phải đăng ký, câu 4 có đền bù, câu 5 bị lấy cắp là ngoài ý chí. Kết luận: anh Hòa đòi lại được.
+    - hinh: hinh/so-do-doi-lai.svg
+      chu_thich: Hình 3.1. Sơ đồ năm câu hỏi xét quyền đòi lại tài sản (Điều 166, 167, 168, 170 và khoản 2 Điều 133).
