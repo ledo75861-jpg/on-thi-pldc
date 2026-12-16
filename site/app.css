@@ -305,3 +305,6 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 .cau-thi-so { font-weight: 600; color: var(--muted); margin-bottom: 4px; }
 .thanh-thi { position: sticky; top: 0; z-index: 5; display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 10px 0; background: var(--bg); border-bottom: 1px solid var(--line); margin-bottom: 18px; }
 .cuon-ngang { overflow-x: auto; }
+
+/* Manrope không có nghiêng thật: trình duyệt tự nghiêng nên chữ cuối bị sát chữ sau. Thêm khoảng đệm. */
+em, i, cite { font-style: italic; padding-inline-end: 0.14em; }
