@@ -26,3 +26,6 @@ npm test                          # test script kiểm tra
 | `docs/can-hoi-thay-co.md` | Chỗ chưa ra câu hỏi, cần hỏi thầy cô. |
 
 Không đưa slide, giáo trình hay ảnh chụp quiz lên repo.
+
+## Chạy trang trên máy
+`npm ci`, rồi `npm run dev` (hoặc `npm run build` tạo `dist/`). Trang gồm học thẻ, luyện tập, thi thử 40 câu/50 phút, xem điều luật tại câu hỏi, tiến độ (xuất/nhập file), nút báo lỗi, giao diện sáng/tối. Chi tiết cấu hình: `docs/data-format.md`.
