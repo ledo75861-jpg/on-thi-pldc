@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="sans-serif" font-size="14">
+  <rect x="0" y="0" width="640" height="250" fill="#ffffff"/>
+  <text x="20" y="24" fill="#1e293b" font-weight="bold">Thời gian thử việc tối đa (độ dài thanh theo số ngày)</text>
+  <text x="20" y="62" fill="#1e293b">Người quản lý doanh nghiệp</text>
+  <rect x="250" y="44" width="360" height="26" fill="#e9d5ff" stroke="#1e293b"/>
+  <text x="430" y="62" fill="#1e293b" text-anchor="middle">180 ngày</text>
+  <text x="20" y="108" fill="#1e293b">Từ cao đẳng trở lên</text>
+  <rect x="250" y="90" width="120" height="26" fill="#dbeafe" stroke="#1e293b"/>
+  <text x="310" y="108" fill="#1e293b" text-anchor="middle">60 ngày</text>
+  <text x="20" y="154" fill="#1e293b">Trung cấp, công nhân kỹ thuật</text>
+  <rect x="250" y="136" width="60" height="26" fill="#bbf7d0" stroke="#1e293b"/>
+  <text x="280" y="154" fill="#1e293b" text-anchor="middle">30 ngày</text>
+  <text x="20" y="200" fill="#1e293b">Công việc khác</text>
+  <rect x="250" y="182" width="12" height="26" fill="#fde68a" stroke="#1e293b"/>
+  <text x="272" y="200" fill="#1e293b">06 ngày làm việc</text>
+  <text x="20" y="238" fill="#1e293b">Việc đòi hỏi trình độ càng cao thì được thử việc càng lâu.</text>
+</svg>
