@@ -1690,7 +1690,7 @@
   - chon: Quốc hội khóa XIII
     vi_sao: Khóa XIII thông qua Hiến pháp 2013.
   giai_thich: Hiến pháp 1980 được Quốc hội khóa VI thông qua ngày 18/12/1980.
-- id: c1-kc-tt-can-cu-ngay-phap-luat
+- id: c1-kc-tt-ngay-phap-luat-hien-phap
   nhom: thi-thu
   dang: kien-thuc-chung
   the: c1-kc-hien-phap-ngay-phap-luat
@@ -1699,13 +1699,13 @@
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/ngay-phap-luat-viet-nam-2026-dua-phap-luat-tro-thanh-dong-luc-kien-tao-phat-trien-102261106132012869.htm
     ngay_kiem_tra: '2026-12-16'
-  de: Hiện nay, việc tổ chức Ngày Pháp luật Việt Nam hằng năm (9/11) được thể chế hóa trong văn bản nào?
-  dap_an: Luật Phổ biến, giáo dục pháp luật năm 2012
+  de: Hiện nay, Ngày Pháp luật Việt Nam (9/11) được chọn theo ngày Quốc hội thông qua bản Hiến pháp nào?
+  dap_an: Hiến pháp năm 1946
   sai:
-  - chon: Hiến pháp năm 1946
-    vi_sao: Hiến pháp 1946 là mốc chọn ngày 9/11, không phải văn bản thể chế hóa Ngày Pháp luật.
-  - chon: Bộ luật Dân sự năm 2015
-    vi_sao: Bộ luật Dân sự không quy định Ngày Pháp luật.
-  - chon: Luật Ban hành văn bản quy phạm pháp luật năm 2025
-    vi_sao: Luật này quy định về ban hành văn bản, không nêu Ngày Pháp luật.
-  giai_thich: Bài của Báo điện tử Chính phủ nêu Ngày Pháp luật được thể chế hóa trong Luật Phổ biến, giáo dục pháp luật năm 2012.
+  - chon: Hiến pháp năm 1959
+    vi_sao: Hiến pháp 1959 được thông qua ngày 31/12/1959.
+  - chon: Hiến pháp năm 1992
+    vi_sao: Hiến pháp 1992 được thông qua ngày 15/4/1992.
+  - chon: Hiến pháp năm 2013
+    vi_sao: Hiến pháp 2013 được thông qua ngày 28/11/2013.
+  giai_thich: Ngày 9/11/1946 Quốc hội khóa I thông qua bản Hiến pháp đầu tiên, và ngày này được chọn làm Ngày Pháp luật.
