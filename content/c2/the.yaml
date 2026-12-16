@@ -101,7 +101,7 @@
         - **Tội cũ**: tội đã phạm *trước* khi có bản án đầu, nhưng đến nay mới bị xét xử (thẻ này).
         - **Tội mới**: tội phạm *sau* bản án đầu, khi đang chấp hành án (thẻ sau).
 
-        Anh Dũng bị 20 năm tù về tội lừa đảo chiếm đoạt tài sản và đã chấp hành 5 năm. Sau đó Dũng bị xét xử thêm về tội trộm cắp tài sản mà anh phạm **trước** bản án lừa đảo, bị 15 năm tù. Đây là **tội cũ**. Cộng 20 + 15 = 35 năm, vượt trần 30 năm nên hạ xuống 30 năm (hình phạt chung). Trừ 5 năm đã chấp hành, còn phải chấp hành 25 năm.
+        Anh Dũng bị 20 năm tù về tội lừa đảo chiếm đoạt tài sản và đã chấp hành 5 năm. Sau đó Dũng bị xét xử thêm về tội trộm cắp tài sản mà anh phạm **trước** bản án lừa đảo, bị 15 năm tù. Đây là **tội cũ**. Cộng 20 + 15 = 35 năm, vượt trần 30 năm nên hạ xuống 30 năm (hình phạt chung). Trừ 5 năm đã chấp hành, còn phải chấp hành 25 năm. Nói cách khác, 30 năm đã gồm cả 5 năm đã ngồi, nên án trộm cắp chỉ được tính 10 năm (15 năm trừ 5 năm vượt trần): 15 + 10 = 25 năm.
 
         Vì sao cộng cả hai rồi mới trừ? Vì tội cũ được xử như thể xét cùng lúc với bản án đầu: lẽ ra hai tội này được tổng hợp ngay từ đầu.
     - luat: { van_ban: blhs, dieu: 56, khoan: 1, trich: "Trong trường hợp một người đang phải chấp hành một bản án mà lại bị xét xử về tội đã phạm trước khi có bản án này, thì Tòa án quyết định hình phạt đối với tội đang bị xét xử, sau đó quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
@@ -119,9 +119,9 @@
 
         Nhắc lại thẻ trước: Dũng bị 20 năm tù (lừa đảo), đã chấp hành 5 năm, và với tội cũ thì cộng 20 + 15 = 35 năm, hạ xuống trần 30 năm, trừ 5 năm còn 25 năm. Đổi một chi tiết: Dũng trộm cắp tài sản lúc **đang ngồi tù**, bị 15 năm tù. Phần chưa chấp hành của bản án đầu là 20 − 5 = 15 năm, cộng 15 năm, hình phạt chung là 30 năm, cũng là phần còn phải chấp hành.
 
-        Vì sao 5 năm không được trừ lần nữa? Vì Dũng đã bị phạt mà vẫn phạm tiếp: 5 năm đã ngồi chỉ thuộc về bản án đầu, không được dùng để giảm cho tội mới. Hình 2.1 đặt hai cách cạnh nhau.
+        Vì sao 5 năm không được trừ lần nữa? Vì Dũng đã bị phạt mà vẫn phạm tiếp: 5 năm đã ngồi chỉ thuộc về bản án đầu, không được dùng để giảm cho tội mới. Hình 2.1 đặt hai cách cạnh nhau: tội cũ còn phải ngồi 15 + 10 = 25 năm (trần 30 năm tính cả 5 năm đã ngồi, án trộm cắp 15 năm chỉ tính 10 năm), tội mới còn phải ngồi 15 + 15 = 30 năm (trần 30 năm không tính 5 năm đã ngồi).
     - hinh: hinh/tong-hop-nhieu-ban-an.svg
-      chu_thich: Hình 2.1. Tội cũ và tội mới của Dũng (ô xám 5 năm đã chấp hành, ô xanh 15 năm còn lại, ô vàng 15 năm).
+      chu_thich: "Hình 2.1. Tội cũ (còn phải ngồi 25 năm) và tội mới (còn phải ngồi 30 năm) của Dũng: án đầu 20 năm đã ngồi 5 năm, án trộm cắp 15 năm."
     - luat: { van_ban: blhs, dieu: 56, khoan: 2, trich: "Khi xét xử một người đang phải chấp hành một bản án mà lại thực hiện hành vi phạm tội mới, Tòa án quyết định hình phạt đối với tội mới, sau đó tổng hợp với phần hình phạt chưa chấp hành của bản án trước rồi quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
 
 - id: c2-bay-hinh-phat-chung-hay-con-lai

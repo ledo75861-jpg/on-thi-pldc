@@ -1,0 +1,984 @@
+# C6 Quyền con người. Chuyện chung: Mai, Kenji, chú Tâm, bác Hùng, cô Lan, Bình, Cúc.
+# Dùng Hiến pháp 2013 (bản hợp nhất 52/VBHN-VPQH). Chưa có slide: chưa đối chiếu slide.
+
+- id: c6-moi-nguoi-va-cong-dan
+  muc: '6.1'
+  tieu_de: Chữ "mọi người" và chữ "công dân" trong Hiến pháp
+  loai: khai-niem
+  khoi:
+  - md: |
+      Điều 19 ghi "mọi người có quyền sống", còn Điều 27 ghi "công dân có quyền bầu cử": hai chữ ấy khác nhau chỗ nào?
+
+      **Công dân Việt Nam** là người có quốc tịch Việt Nam (quốc tịch là tư cách pháp lý ràng buộc một người với một nước). Chữ **"mọi người"** không đòi quốc tịch, còn chữ **"công dân"** thì đòi quốc tịch Việt Nam.
+
+      Mai có quốc tịch Việt Nam, Kenji có quốc tịch Nhật và đang làm kỹ sư ở Đà Nẵng. Quyền sống (Điều 19, "mọi người") thì cả hai đều có. Quyền bầu cử (Điều 27, "công dân") thì chỉ Mai có, vì Kenji không phải công dân Việt Nam.
+
+      Mẹo đọc: gặp điều luật về quyền, tìm chủ thể là "mọi người" hay "công dân" trước, rồi mới nghĩ đến nội dung.
+  - luat:
+      van_ban: hien-phap
+      dieu: 17
+      khoan: 1
+      trich: Công dân nước Cộng hòa xã hội chủ nghĩa Việt Nam là người có quốc tịch Việt Nam.
+  - luat:
+      van_ban: hien-phap
+      dieu: 14
+      khoan: 1
+      trich: Ở nước Cộng hòa xã hội chủ nghĩa Việt Nam, các quyền con người, quyền công dân về chính trị, dân sự, kinh tế, văn hóa, xã hội được công nhận, tôn trọng, bảo vệ, bảo đảm theo Hiến pháp và pháp luật.
+- id: c6-bay-quyen-con-nguoi-bang-quyen-cong-dan
+  muc: '6.1'
+  tieu_de: 'Bẫy: coi quyền con người và quyền công dân là một'
+  loai: bay
+  khoi:
+  - md: |
+      Điều 14 khoản 1 nhắc cả "quyền con người" lẫn "quyền công dân". Nếu hai thứ này là một thì Hiến pháp đã chỉ cần viết một cụm.
+
+      Quyền công dân là các quyền mà Hiến pháp gắn với tư cách **công dân** (người có quốc tịch Việt Nam), ví dụ quyền bầu cử ở Điều 27. Quyền con người rộng hơn: gắn với **mọi người**, ví dụ quyền sống ở Điều 19.
+  - luat:
+      van_ban: hien-phap
+      dieu: 14
+      khoan: 1
+      trich: Ở nước Cộng hòa xã hội chủ nghĩa Việt Nam, các quyền con người, quyền công dân về chính trị, dân sự, kinh tế, văn hóa, xã hội được công nhận, tôn trọng, bảo vệ, bảo đảm theo Hiến pháp và pháp luật.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Không phải mọi quyền trong Chương II đều dành cho công dân. Mỗi điều đều phải đọc chủ thể: "mọi người" hay "công dân".
+- id: c6-bay-nguoi-nuoc-ngoai-khong-co-quyen
+  muc: '6.1'
+  tieu_de: 'Bẫy: người nước ngoài ở Việt Nam không được bảo vệ'
+  loai: bay
+  khoi:
+  - md: |
+      Kenji (người Nhật, làm kỹ sư ở Đà Nẵng) bị cướp giật điện thoại giữa phố. Có phải vì Kenji không phải công dân nên pháp luật Việt Nam không bảo vệ không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 48
+      trich: Người nước ngoài cư trú ở Việt Nam phải tuân theo Hiến pháp và pháp luật Việt Nam; được bảo hộ tính mạng, tài sản và các quyền, lợi ích chính đáng theo pháp luật Việt Nam.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Người nước ngoài cư trú ở Việt Nam vừa phải tuân theo Hiến pháp và pháp luật Việt Nam, vừa được bảo hộ tính mạng, tài sản và các quyền, lợi ích chính đáng. Nhầm một vế là nhầm cả điều.
+- id: c6-cong-nhan-ton-trong-bao-ve-bao-dam
+  muc: '6.1'
+  tieu_de: Bốn việc Nhà nước làm với quyền con người
+  loai: khai-niem
+  khoi:
+  - md: |
+      Quyền con người là do Nhà nước "ban" cho, hay Nhà nước chỉ ghi nhận rồi giữ gìn?
+
+      Điều 14 khoản 1 dùng **bốn động từ**: được **công nhận**, **tôn trọng**, **bảo vệ**, **bảo đảm**. Không có động từ "ban" hay "cấp". Cách nhớ (cách hiểu để học, chưa đối chiếu slide): công nhận là ghi vào Hiến pháp; tôn trọng là chính Nhà nước không xâm phạm; bảo vệ là ngăn và xử lý người khác xâm phạm; bảo đảm là tạo điều kiện để thực hiện được.
+
+      Điều 3 nhắc lại cùng ý ở góc nhìn nhiệm vụ của Nhà nước.
+  - luat:
+      van_ban: hien-phap
+      dieu: 14
+      khoan: 1
+      trich: Ở nước Cộng hòa xã hội chủ nghĩa Việt Nam, các quyền con người, quyền công dân về chính trị, dân sự, kinh tế, văn hóa, xã hội được công nhận, tôn trọng, bảo vệ, bảo đảm theo Hiến pháp và pháp luật.
+  - luat:
+      van_ban: hien-phap
+      dieu: 3
+      trich: Nhà nước bảo đảm và phát huy quyền làm chủ của Nhân dân; công nhận, tôn trọng, bảo vệ và bảo đảm quyền con người, quyền công dân; thực hiện mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh, mọi người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện.
+- id: c6-nam-nhom-quyen
+  muc: '6.1'
+  tieu_de: Năm nhóm quyền theo Điều 14
+  loai: khai-niem
+  khoi:
+  - md: |
+      Hiến pháp xếp các quyền con người, quyền công dân vào mấy nhóm?
+
+      Điều 14 khoản 1 kể **năm nhóm**: **chính trị, dân sự, kinh tế, văn hóa, xã hội**. Dùng câu "ChÍnh DÂn KINh VĂn XÃ" để nhớ thứ tự chính trị - dân sự - kinh tế - văn hóa - xã hội.
+
+      Ví dụ dễ nhớ: bầu cử là quyền chính trị (Điều 27); quyền sống là quyền dân sự (Điều 19); tự do kinh doanh là quyền kinh tế (Điều 33). Các điều khác thì xếp nhóm nào còn tùy cách xếp của giáo trình, nên câu hỏi chỉ hỏi tên năm nhóm.
+  - luat:
+      van_ban: hien-phap
+      dieu: 14
+      khoan: 1
+      trich: Ở nước Cộng hòa xã hội chủ nghĩa Việt Nam, các quyền con người, quyền công dân về chính trị, dân sự, kinh tế, văn hóa, xã hội được công nhận, tôn trọng, bảo vệ, bảo đảm theo Hiến pháp và pháp luật.
+- id: c6-hoi-nhap-quoc-te
+  muc: '6.1'
+  tieu_de: Việt Nam và điều ước quốc tế về quyền con người
+  loai: khai-niem
+  khoi:
+  - md: |
+      Việt Nam tham gia điều ước quốc tế thì Hiến pháp nói gì về việc tuân thủ?
+
+      Điều 12 viết: Nhà nước **tuân thủ Hiến chương Liên hợp quốc và điều ước quốc tế mà Việt Nam là thành viên**. Điều ước quốc tế là thỏa thuận bằng văn bản giữa các quốc gia, có giá trị ràng buộc các bên tham gia.
+
+      Chú ý: chỉ ràng buộc **điều ước mà Việt Nam là thành viên**. Một điều ước mà Việt Nam chưa tham gia thì chưa ràng buộc Việt Nam theo cách này.
+
+      *Chưa đối chiếu slide.* Chương trình còn có nội dung pháp luật quốc tế về quyền con người (đề cương, mục 6.1); văn kiện quốc tế không có trong kho văn bản nên chưa soạn thẻ về từng văn kiện.
+  - luat:
+      van_ban: hien-phap
+      dieu: 12
+      trich: Nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện nhất quán đường lối đối ngoại độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ, chủ động và tích cực hội nhập, hợp tác quốc tế trên cơ sở tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ, không can thiệp vào công việc nội bộ của nhau, bình đẳng, cùng có lợi; tuân thủ Hiến chương Liên hợp quốc và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; là bạn, đối tác tin cậy và thành viên có trách nhiệm trong cộng đồng quốc tế vì lợi ích quốc gia, dân tộc, góp phần vào sự nghiệp hòa bình, độc lập dân tộc, dân chủ và tiến bộ xã hội trên thế giới.
+- id: c6-quyen-song
+  muc: '6.1'
+  tieu_de: Quyền sống
+  loai: khai-niem
+  khoi:
+  - md: |
+      Quyền đầu tiên và cơ bản nhất trong Chương II là gì?
+
+      **Quyền sống** (Điều 19) có ba vế: mọi người có quyền sống; tính mạng con người được pháp luật bảo hộ; không ai bị tước đoạt tính mạng trái luật. Chủ thể là **mọi người**, không đòi quốc tịch.
+
+      Chú Tâm mở quán ăn và bị một nhóm người dọa "xử" nếu không nộp tiền. Việc đe dọa tính mạng chú Tâm là xâm phạm quyền sống mà pháp luật phải bảo hộ.
+  - luat:
+      van_ban: hien-phap
+      dieu: 19
+      trich: Mọi người có quyền sống. Tính mạng con người được pháp luật bảo hộ. Không ai bị tước đoạt tính mạng trái luật.
+- id: c6-bat-kha-xam-pham-than-the
+  muc: '6.1'
+  tieu_de: Quyền bất khả xâm phạm về thân thể
+  loai: khai-niem
+  khoi:
+  - md: |
+      Cô Lan bị giữ lại và đánh để ép nhận lỗi. Hiến pháp xếp hành vi đó vào đâu?
+
+      **Bất khả xâm phạm về thân thể** nghĩa là không ai được động đến thân thể người khác một cách trái pháp luật. Điều 20 khoản 1 cấm tra tấn, bạo lực, truy bức, nhục hình và mọi hình thức đối xử khác xâm phạm thân thể, sức khỏe, xúc phạm danh dự, nhân phẩm.
+
+      Cô Lan bị đánh để ép nhận lỗi: đó là **tra tấn, bạo lực, truy bức**, vi phạm khoản 1. Đổi một chi tiết: nếu chỉ bị chửi bới làm nhục giữa chợ thì không đánh nhưng vẫn **xúc phạm danh dự, nhân phẩm**, cũng thuộc khoản 1.
+  - luat:
+      van_ban: hien-phap
+      dieu: 20
+      khoan: 1
+      trich: Mọi người có quyền bất khả xâm phạm về thân thể, được pháp luật bảo hộ về sức khoẻ, danh dự và nhân phẩm; không bị tra tấn, bạo lực, truy bức, nhục hình hay bất kỳ hình thức đối xử nào khác xâm phạm thân thể, sức khỏe, xúc phạm danh dự, nhân phẩm.
+- id: c6-bat-nguoi
+  muc: '6.1'
+  tieu_de: Ai được ra quyết định bắt người
+  loai: khai-niem
+  khoi:
+  - md: |
+      Công an có được tự ý bắt một người mà chưa ai cho phép không?
+
+      Theo Điều 20 khoản 2, **không ai bị bắt** nếu không có: quyết định của **Tòa án nhân dân**, hoặc quyết định hoặc **phê chuẩn** của **Viện kiểm sát nhân dân**. Ngoại lệ duy nhất trong câu này là **phạm tội quả tang** (bị phát hiện đang thực hiện tội phạm). Lý do ngoại lệ: người đang phạm tội ngay trước mắt phải được chặn lại tức thì, không thể chờ giấy tờ.
+
+      Bình đang giật túi xách giữa phố thì bị người dân và công an giữ lại: phạm tội quả tang, được bắt ngay. Đổi chi tiết: Cúc bị nghi lừa đảo từ tuần trước, hiện đang ở nhà: không còn quả tang, phải có quyết định hoặc phê chuẩn của Viện kiểm sát hoặc quyết định của Tòa án.
+  - luat:
+      van_ban: hien-phap
+      dieu: 20
+      khoan: 2
+      trich: Không ai bị bắt nếu không có quyết định của Tòa án nhân dân, quyết định hoặc phê chuẩn của Viện kiểm sát nhân dân, trừ trường hợp phạm tội quả tang. Việc bắt, giam, giữ người do luật định.
+- id: c6-bay-quyet-dinh-bat-cua-cong-an
+  muc: '6.1'
+  tieu_de: 'Bẫy: công an tự ra quyết định bắt là đủ'
+  loai: bay
+  khoi:
+  - md: |
+      Công an ra quyết định bắt Cúc (không phải quả tang) rồi đưa quân đi bắt ngay. Có hợp Hiến pháp không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 20
+      khoan: 2
+      trich: Không ai bị bắt nếu không có quyết định của Tòa án nhân dân, quyết định hoặc phê chuẩn của Viện kiểm sát nhân dân, trừ trường hợp phạm tội quả tang. Việc bắt, giam, giữ người do luật định.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Hiến pháp chỉ nêu quyết định của Tòa án nhân dân hoặc quyết định, phê chuẩn của Viện kiểm sát nhân dân. Quyết định của công an một mình không thuộc nhóm đó, trừ khi là quả tang. Ngoài ra "việc bắt, giam, giữ người do luật định": chi tiết thủ tục nằm ở luật, không ở Hiến pháp.
+- id: c6-hien-mo-thu-nghiem
+  muc: '6.1'
+  tieu_de: Hiến mô, hiến xác và thử nghiệm trên cơ thể người
+  loai: khai-niem
+  khoi:
+  - md: |
+      Bệnh viện muốn thử thuốc mới trên bác Hùng mà không hỏi bác. Làm vậy có được không?
+
+      Điều 20 khoản 3 có hai ý: mọi người có quyền **hiến mô, bộ phận cơ thể và hiến xác** theo luật; mọi **thử nghiệm y học, dược học, khoa học** trên cơ thể người phải có **sự đồng ý của người được thử nghiệm**. Vì cơ thể thuộc về mỗi người, người khác không thể tự quyết thay.
+  - luat:
+      van_ban: hien-phap
+      dieu: 20
+      khoan: 3
+      trich: Mọi người có quyền hiến mô, bộ phận cơ thể người và hiến xác theo quy định của luật. Việc thử nghiệm y học, dược học, khoa học hay bất kỳ hình thức thử nghiệm nào khác trên cơ thể người phải có sự đồng ý của người được thử nghiệm.
+- id: c6-doi-song-rieng-tu
+  muc: '6.1'
+  tieu_de: Quyền về đời sống riêng tư và bí mật
+  loai: khai-niem
+  khoi:
+  - md: |
+      Chị chủ nhà mở thư của người thuê trọ ra đọc thì vi phạm điều gì?
+
+      **Đời sống riêng tư, bí mật cá nhân, bí mật gia đình** là những chuyện riêng không phải để người ngoài biết. Điều 21 bảo vệ cả quyền **bí mật thư tín, điện thoại, điện tín** và các hình thức trao đổi thông tin riêng tư khác (ví dụ tin nhắn).
+
+      Chị chủ nhà bóc thư của người thuê trọ: đó là bóc mở thư tín trái luật, vi phạm khoản 2.
+  - luat:
+      van_ban: hien-phap
+      dieu: 21
+      khoan: 1
+      trich: Mọi người có quyền bất khả xâm phạm về đời sống riêng tư, bí mật cá nhân và bí mật gia đình; có quyền bảo vệ danh dự, uy tín của mình.
+  - luat:
+      van_ban: hien-phap
+      dieu: 21
+      khoan: 2
+      trich: Mọi người có quyền bí mật thư tín, điện thoại, điện tín và các hình thức trao đổi thông tin riêng tư khác.
+- id: c6-bay-trai-luat-thu-tin
+  muc: '6.1'
+  tieu_de: 'Bẫy: thư tín tuyệt đối không ai được đụng tới'
+  loai: bay
+  khoi:
+  - md: |
+      Cơ quan có thẩm quyền kiểm soát tin nhắn của một người đang bị điều tra, đúng thủ tục luật quy định. Có vi phạm Điều 21 không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 21
+      khoan: 2
+      trich: Mọi người có quyền bí mật thư tín, điện thoại, điện tín và các hình thức trao đổi thông tin riêng tư khác.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Điều 21 cấm bóc mở, kiểm soát, thu giữ **trái luật**. Làm đúng luật thì không phạm điều này. Dấu hiệu là chữ "trái luật", đừng đọc thành "cấm tuyệt đối".
+- id: c6-cho-o
+  muc: '6.1'
+  tieu_de: Quyền về chỗ ở
+  loai: khai-niem
+  khoi:
+  - md: |
+      Ai cũng có quyền được nhà nước bảo đảm nơi ở, hay chỉ có quyền không bị người khác vào nhà?
+
+      Điều 22 có hai quyền khác nhau. **Quyền có nơi ở hợp pháp** (khoản 1) thuộc về **công dân**. **Quyền bất khả xâm phạm về chỗ ở** (khoản 2) thuộc về **mọi người**: không ai được tự ý vào chỗ ở của người khác nếu người đó không đồng ý. Việc **khám xét** chỗ ở do **luật** định (khoản 3).
+
+      Cô Lan thuê phòng trọ. Hàng xóm tự mở cửa vào phòng khi cô vắng: xâm phạm chỗ ở của cô, dù phòng là thuê.
+  - luat:
+      van_ban: hien-phap
+      dieu: 22
+      khoan: 1
+      trich: Công dân có quyền có nơi ở hợp pháp.
+  - luat:
+      van_ban: hien-phap
+      dieu: 22
+      khoan: 2
+      trich: Mọi người có quyền bất khả xâm phạm về chỗ ở. Không ai được tự ý vào chỗ ở của người khác nếu không được người đó đồng ý.
+  - luat:
+      van_ban: hien-phap
+      dieu: 22
+      khoan: 3
+      trich: Việc khám xét chỗ ở do luật định.
+- id: c6-bay-noi-o-va-cho-o
+  muc: '6.1'
+  tieu_de: 'Bẫy: quyền có nơi ở hợp pháp thuộc về mọi người'
+  loai: bay
+  khoi:
+  - md: |
+      Kenji (người Nhật, thuê phòng ở Đà Nẵng) nói: "Điều 22 cho tôi quyền có nơi ở hợp pháp và cả quyền không ai vào phòng tôi." Nói vậy có đúng hết không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 22
+      khoan: 1
+      trich: Công dân có quyền có nơi ở hợp pháp.
+  - luat:
+      van_ban: hien-phap
+      dieu: 22
+      khoan: 2
+      trich: Mọi người có quyền bất khả xâm phạm về chỗ ở. Không ai được tự ý vào chỗ ở của người khác nếu không được người đó đồng ý.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Chỉ nửa đúng. Khoản 2 (bất khả xâm phạm về chỗ ở) ghi "mọi người" nên Kenji có. Khoản 1 (quyền có nơi ở hợp pháp) ghi "công dân" nên Kenji không có theo điều này.
+- id: c6-di-lai-cu-tru
+  muc: '6.1'
+  tieu_de: Quyền tự do đi lại và cư trú
+  loai: khai-niem
+  khoi:
+  - md: |
+      Chú Tâm muốn ra nước ngoài du lịch rồi trở về. Quyền này được Hiến pháp ghi ở đâu?
+
+      Điều 23: **công dân** có quyền tự do **đi lại và cư trú ở trong nước**, quyền **ra nước ngoài và từ nước ngoài về nước**. Cuối điều có chữ "việc thực hiện do pháp luật quy định", nghĩa là cách thực hiện (thủ tục, điều kiện) do luật chi tiết hóa.
+  - luat:
+      van_ban: hien-phap
+      dieu: 23
+      trich: Công dân có quyền tự do đi lại và cư trú ở trong nước, có quyền ra nước ngoài và từ nước ngoài về nước. Việc thực hiện các quyền này do pháp luật quy định.
+- id: c6-tu-do-tin-nguong
+  muc: '6.1'
+  tieu_de: Quyền tự do tín ngưỡng, tôn giáo
+  loai: khai-niem
+  khoi:
+  - md: |
+      Bác Hùng không theo tôn giáo nào. Bác có bị coi là đi ngược Hiến pháp không?
+
+      Điều 24 khoản 1: mọi người có quyền **tự do tín ngưỡng, tôn giáo, theo hoặc không theo** một tôn giáo nào. Các tôn giáo **bình đẳng** trước pháp luật. Tức là chọn theo và chọn không theo đều là thực hiện quyền, không ai bị buộc phải theo hay bị cấm theo.
+  - luat:
+      van_ban: hien-phap
+      dieu: 24
+      khoan: 1
+      trich: Mọi người có quyền tự do tín ngưỡng, tôn giáo, theo hoặc không theo một tôn giáo nào. Các tôn giáo bình đẳng trước pháp luật.
+- id: c6-bay-loi-dung-ton-giao
+  muc: '6.1'
+  tieu_de: 'Bẫy: tự do tín ngưỡng cho phép làm bất cứ điều gì'
+  loai: bay
+  khoi:
+  - md: |
+      Một người dùng danh nghĩa tôn giáo để kêu gọi dân góp tiền lừa đảo. Có phải thực hiện quyền tự do tín ngưỡng không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 24
+      khoan: 3
+      trich: Không ai được xâm phạm tự do tín ngưỡng, tôn giáo hoặc lợi dụng tín ngưỡng, tôn giáo để vi phạm pháp luật.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Điều 24 khoản 3 cấm cả hai chiều: xâm phạm tự do tín ngưỡng, tôn giáo và lợi dụng tín ngưỡng, tôn giáo để vi phạm pháp luật. Dùng danh nghĩa tôn giáo để lừa đảo là lợi dụng.
+- id: c6-sau-quyen-tu-do
+  muc: '6.1'
+  tieu_de: Sáu quyền tự do ở Điều 25
+  loai: khai-niem
+  khoi:
+  - md: |
+      Điều 25 có sáu quyền nối nhau: làm sao nhớ đủ và biết chủ thể là ai?
+
+      Điều 25 gồm **sáu quyền** của **công dân**: tự do **ngôn luận**, tự do **báo chí**, **tiếp cận thông tin**, **hội họp**, **lập hội**, **biểu tình**. Cách nhớ: ba quyền về nói và biết (ngôn luận, báo chí, thông tin), ba quyền về tụ họp (hội họp, lập hội, biểu tình). Việc thực hiện do pháp luật quy định.
+  - luat:
+      van_ban: hien-phap
+      dieu: 25
+      trich: Công dân có quyền tự do ngôn luận, tự do báo chí, tiếp cận thông tin, hội họp, lập hội, biểu tình. Việc thực hiện các quyền này do pháp luật quy định.
+- id: c6-ba-quyen-chinh-tri
+  muc: '6.1'
+  tieu_de: 'Bầu cử, ứng cử và biểu quyết: ba mốc tuổi'
+  loai: khai-niem
+  khoi:
+  - md: |
+      Bạn Mai vừa tròn 18 tuổi: bạn đi bầu được, nhưng ra ứng cử thì chưa. Vì sao?
+
+      Điều 27: công dân **đủ 18 tuổi** có quyền **bầu cử**, **đủ 21 tuổi** có quyền **ứng cử** vào Quốc hội và Hội đồng nhân dân. Điều 29: công dân **đủ 18 tuổi** có quyền **biểu quyết** khi Nhà nước tổ chức **trưng cầu ý dân** (lấy ý kiến toàn dân về một vấn đề quan trọng).
+
+      Vì sao ứng cử cao hơn bầu cử? Bầu cử chỉ là chọn người; ứng cử là tự mình đảm nhiệm vai trò đại biểu, nên cần thêm thời gian trưởng thành.
+  - luat:
+      van_ban: hien-phap
+      dieu: 27
+      trich: Công dân đủ mười tám tuổi trở lên có quyền bầu cử và đủ hai mươi mốt tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân. Việc thực hiện các quyền này do luật định.
+  - luat:
+      van_ban: hien-phap
+      dieu: 29
+      trich: Công dân đủ mười tám tuổi trở lên có quyền biểu quyết khi Nhà nước tổ chức trưng cầu ý dân.
+- id: c6-bay-ung-cu-18
+  muc: '6.1'
+  tieu_de: 'Bẫy: ứng cử cũng từ 18 tuổi'
+  loai: bay
+  khoi:
+  - md: |
+      Bạn Bình 19 tuổi muốn ra ứng cử đại biểu Hội đồng nhân dân. Có đủ tuổi chưa?
+  - luat:
+      van_ban: hien-phap
+      dieu: 27
+      trich: Công dân đủ mười tám tuổi trở lên có quyền bầu cử và đủ hai mươi mốt tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân. Việc thực hiện các quyền này do luật định.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Tuổi bầu cử là 18, tuổi ứng cử là 21. Bình mới 19 nên được bầu nhưng chưa đủ tuổi ứng cử.
+- id: c6-tham-gia-quan-ly
+  muc: '6.1'
+  tieu_de: Quyền tham gia quản lý nhà nước và xã hội
+  loai: khai-niem
+  khoi:
+  - md: |
+      Người dân góp ý về dự án đường qua khu phố của mình là thực hiện quyền gì?
+
+      Điều 28 khoản 1: **công dân** có quyền **tham gia quản lý nhà nước và xã hội**, tham gia **thảo luận và kiến nghị** với cơ quan nhà nước về vấn đề của cơ sở, địa phương và cả nước. Khoản 2 nói chiều ngược lại: Nhà nước **tạo điều kiện** và **công khai, minh bạch** trong việc tiếp nhận, phản hồi.
+  - luat:
+      van_ban: hien-phap
+      dieu: 28
+      khoan: 1
+      trich: Công dân có quyền tham gia quản lý nhà nước và xã hội, tham gia thảo luận và kiến nghị với cơ quan nhà nước về các vấn đề của cơ sở, địa phương và cả nước.
+  - luat:
+      van_ban: hien-phap
+      dieu: 28
+      khoan: 2
+      trich: Nhà nước tạo điều kiện để công dân tham gia quản lý nhà nước và xã hội; công khai, minh bạch trong việc tiếp nhận, phản hồi ý kiến, kiến nghị của công dân.
+- id: c6-khieu-nai-to-cao
+  muc: '6.1'
+  tieu_de: Quyền khiếu nại, tố cáo và quyền được bồi thường
+  loai: khai-niem
+  khoi:
+  - md: |
+      Anh Tâm bị cơ quan nhà nước phạt sai. Anh làm gì và được gì?
+
+      Điều 30: **mọi người** có quyền **khiếu nại, tố cáo** với cơ quan, tổ chức, cá nhân có thẩm quyền về việc làm **trái pháp luật**. Cơ quan có thẩm quyền **phải tiếp nhận, giải quyết**. Người bị thiệt hại được **bồi thường vật chất, tinh thần và phục hồi danh dự**.
+  - luat:
+      van_ban: hien-phap
+      dieu: 30
+      khoan: 1
+      trich: Mọi người có quyền khiếu nại, tố cáo với cơ quan, tổ chức, cá nhân có thẩm quyền về những việc làm trái pháp luật của cơ quan, tổ chức, cá nhân.
+  - luat:
+      van_ban: hien-phap
+      dieu: 30
+      khoan: 2
+      trich: Cơ quan, tổ chức, cá nhân có thẩm quyền phải tiếp nhận, giải quyết khiếu nại, tố cáo. Người bị thiệt hại có quyền được bồi thường về vật chất, tinh thần và phục hồi danh dự theo quy định của pháp luật.
+- id: c6-bay-vu-khong-to-cao
+  muc: '6.1'
+  tieu_de: 'Bẫy: tố cáo thoải mái, sai cũng không sao'
+  loai: bay
+  khoi:
+  - md: |
+      Một người bịa chuyện để tố cáo hàng xóm cho hả giận. Có được bảo vệ theo quyền tố cáo không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 30
+      khoan: 3
+      trich: Nghiêm cấm việc trả thù người khiếu nại, tố cáo hoặc lợi dụng quyền khiếu nại, tố cáo để vu khống, vu cáo làm hại người khác.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Khoản 3 cấm hai việc: trả thù người khiếu nại, tố cáo; và lợi dụng quyền để vu khống, vu cáo làm hại người khác. Bịa chuyện để làm hại người khác không phải thực hiện quyền, mà là lợi dụng quyền.
+- id: c6-suy-doan-vo-toi
+  muc: '6.1'
+  tieu_de: Nguyên tắc suy đoán vô tội
+  loai: khai-niem
+  khoi:
+  - md: |
+      Cúc bị khởi tố nhưng chưa xử. Cúc đã là "người có tội" chưa?
+
+      **Suy đoán vô tội**: người bị buộc tội được coi là **không có tội** cho đến khi được chứng minh theo trình tự luật định **và** có **bản án kết tội của Tòa án đã có hiệu lực pháp luật** (Điều 31 khoản 1). Hai điều kiện đi cùng nhau: chứng minh đúng trình tự, và bản án đã có hiệu lực.
+
+      Cúc mới bị khởi tố nên chưa có bản án. Đổi chi tiết: bản án sơ thẩm đã tuyên nhưng Cúc kháng cáo, bản án chưa có hiệu lực: Cúc vẫn được coi là không có tội.
+  - luat:
+      van_ban: hien-phap
+      dieu: 31
+      khoan: 1
+      trich: Người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự luật định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật.
+- id: c6-bay-khoi-to-la-co-toi
+  muc: '6.1'
+  tieu_de: 'Bẫy: bị bắt hoặc khởi tố là có tội'
+  loai: bay
+  khoi:
+  - md: |
+      Báo đưa tin "Bình bị bắt", cư dân mạng kết luận "Bình có tội". Điều 31 nói gì?
+  - luat:
+      van_ban: hien-phap
+      dieu: 31
+      khoan: 1
+      trich: Người bị buộc tội được coi là không có tội cho đến khi được chứng minh theo trình tự luật định và có bản án kết tội của Tòa án đã có hiệu lực pháp luật.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Bị bắt, khởi tố, truy tố hay thậm chí bị tuyên án sơ thẩm đều chưa đủ. Mốc để coi là có tội là bản án kết tội của Tòa án đã có hiệu lực pháp luật.
+- id: c6-xet-xu-cong-bang
+  muc: '6.1'
+  tieu_de: Xét xử kịp thời, công bằng, công khai
+  loai: khai-niem
+  khoi:
+  - md: |
+      Phiên xử kín thì bản án có được đọc kín không?
+
+      Điều 31 khoản 2: người bị buộc tội phải được Tòa án xét xử **kịp thời trong thời hạn luật định, công bằng, công khai**. Có trường hợp luật cho **xét xử kín**, nhưng khi đó **việc tuyên án vẫn phải công khai**.
+
+      Phiên xử một vụ có người chưa thành niên được xử kín. Đến lúc đọc bản án thì mở công khai, không đọc kín.
+  - luat:
+      van_ban: hien-phap
+      dieu: 31
+      khoan: 2
+      trich: Người bị buộc tội phải được Tòa án xét xử kịp thời trong thời hạn luật định, công bằng, công khai. Trường hợp xét xử kín theo quy định của luật thì việc tuyên án phải được công khai.
+- id: c6-bay-ket-an-hai-lan
+  muc: '6.1'
+  tieu_de: 'Bẫy: một người có thể bị kết án nhiều lần vì cùng một việc'
+  loai: bay
+  khoi:
+  - md: |
+      Bình đã bị Tòa kết án về một vụ trộm. Sau đó có người đề nghị xử lại để kết án lần nữa về đúng vụ trộm đó. Hiến pháp nói gì?
+  - luat:
+      van_ban: hien-phap
+      dieu: 31
+      khoan: 3
+      trich: Không ai bị kết án hai lần vì một tội phạm.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Không ai bị kết án hai lần vì **một tội phạm**. Chú ý chữ "một tội phạm": nếu Bình phạm thêm tội khác thì bị xử tội khác, không trái quy tắc này.
+- id: c6-quyen-bao-chua-boi-thuong
+  muc: '6.1'
+  tieu_de: Quyền bào chữa và quyền được bồi thường khi bị xử oan
+  loai: khai-niem
+  khoi:
+  - md: |
+      Người bị bắt có quyền nhờ luật sư không, và nếu bị bắt oan thì được gì?
+
+      Điều 31: người bị **bắt, tạm giữ, tạm giam, khởi tố, điều tra, truy tố, xét xử** có quyền **tự bào chữa, nhờ luật sư hoặc người khác bào chữa** (khoản 4). Người bị các việc đó **trái pháp luật** có quyền được **bồi thường thiệt hại về vật chất, tinh thần và phục hồi danh dự** (khoản 5).
+  - luat:
+      van_ban: hien-phap
+      dieu: 31
+      khoan: 4
+      trich: Người bị bắt, tạm giữ, tạm giam, khởi tố, điều tra, truy tố, xét xử có quyền tự bào chữa, nhờ luật sư hoặc người khác bào chữa.
+  - luat:
+      van_ban: hien-phap
+      dieu: 31
+      khoan: 5
+      trich: Người bị bắt, tạm giữ, tạm giam, khởi tố, điều tra, truy tố, xét xử, thi hành án trái pháp luật có quyền được bồi thường thiệt hại về vật chất, tinh thần và phục hồi danh dự. Người vi phạm pháp luật trong việc bắt, giam, giữ, khởi tố, điều tra, truy tố, xét xử, thi hành án gây thiệt hại cho người khác phải bị xử lý theo pháp luật.
+- id: c6-quyen-so-huu
+  muc: '6.1'
+  tieu_de: Quyền sở hữu và thừa kế
+  loai: khai-niem
+  khoi:
+  - md: |
+      Một người có thể sở hữu nhà, vốn góp, tư liệu sản xuất riêng không?
+
+      Điều 32 khoản 1: mọi người có quyền sở hữu về **thu nhập hợp pháp, của cải để dành, nhà ở, tư liệu sinh hoạt, tư liệu sản xuất, phần vốn góp** trong doanh nghiệp hoặc tổ chức kinh tế khác. Khoản 2: **quyền sở hữu tư nhân và quyền thừa kế** được pháp luật bảo hộ.
+  - luat:
+      van_ban: hien-phap
+      dieu: 32
+      khoan: 1
+      trich: Mọi người có quyền sở hữu về thu nhập hợp pháp, của cải để dành, nhà ở, tư liệu sinh hoạt, tư liệu sản xuất, phần vốn góp trong doanh nghiệp hoặc trong các tổ chức kinh tế khác.
+  - luat:
+      van_ban: hien-phap
+      dieu: 32
+      khoan: 2
+      trich: Quyền sở hữu tư nhân và quyền thừa kế được pháp luật bảo hộ.
+- id: c6-trung-mua-trung-dung
+  muc: '6.1'
+  tieu_de: Nhà nước trưng mua, trưng dụng tài sản
+  loai: khai-niem
+  khoi:
+  - md: |
+      Nhà nước có được lấy tài sản của dân vì phòng chống thiên tai không, và có phải trả tiền không?
+
+      Điều 32 khoản 3: **chỉ khi thật cần thiết** vì quốc phòng, an ninh, lợi ích quốc gia, tình trạng khẩn cấp hoặc phòng, chống thiên tai, Nhà nước mới **trưng mua hoặc trưng dụng**, và phải **bồi thường theo giá thị trường**.
+
+      Lũ lớn, Nhà nước cần dùng xe tải của anh Tâm để cứu dân: được trưng dụng, nhưng phải bồi thường theo giá thị trường.
+  - luat:
+      van_ban: hien-phap
+      dieu: 32
+      khoan: 3
+      trich: Trường hợp thật cần thiết vì lý do quốc phòng, an ninh hoặc vì lợi ích quốc gia, tình trạng khẩn cấp, phòng, chống thiên tai, Nhà nước trưng mua hoặc trưng dụng có bồi thường tài sản của tổ chức, cá nhân theo giá thị trường.
+- id: c6-tu-do-kinh-doanh
+  muc: '6.1'
+  tieu_de: Quyền tự do kinh doanh
+  loai: khai-niem
+  khoi:
+  - md: |
+      Muốn mở tiệm sửa xe, cần chờ luật cho phép hay chỉ cần luật không cấm?
+
+      Điều 33: mọi người có quyền **tự do kinh doanh trong những ngành nghề mà pháp luật không cấm**. Tức là mặc định được làm; chỉ ngành nghề luật cấm thì không được. Mở tiệm sửa xe không bị cấm nên chú Tâm được mở.
+  - luat:
+      van_ban: hien-phap
+      dieu: 33
+      trich: Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm.
+- id: c6-an-sinh-va-lam-viec
+  muc: '6.1'
+  tieu_de: Quyền an sinh xã hội và quyền làm việc
+  loai: khai-niem
+  khoi:
+  - md: |
+      Người đi làm công ăn lương được Hiến pháp bảo đảm những gì?
+
+      Điều 34: **công dân** có quyền được bảo đảm **an sinh xã hội**. Điều 35: công dân có quyền **làm việc, lựa chọn nghề nghiệp, việc làm, nơi làm việc**; người **làm công ăn lương** được bảo đảm **điều kiện làm việc công bằng, an toàn**, được hưởng **lương, chế độ nghỉ ngơi**.
+  - luat:
+      van_ban: hien-phap
+      dieu: 35
+      khoan: 1
+      trich: Công dân có quyền làm việc, lựa chọn nghề nghiệp, việc làm và nơi làm việc.
+  - luat:
+      van_ban: hien-phap
+      dieu: 35
+      khoan: 2
+      trich: Người làm công ăn lương được bảo đảm các điều kiện làm việc công bằng, an toàn; được hưởng lương, chế độ nghỉ ngơi.
+- id: c6-cam-trong-lao-dong
+  muc: '6.1'
+  tieu_de: Điều nghiêm cấm trong lao động
+  loai: khai-niem
+  khoi:
+  - md: |
+      Hiến pháp cấm những việc gì liên quan đến lao động?
+
+      Điều 35 khoản 3 **nghiêm cấm** ba việc: **phân biệt đối xử**, **cưỡng bức lao động**, **sử dụng nhân công dưới độ tuổi lao động tối thiểu**. Ví dụ: bắt cô Lan làm việc không lương và không cho nghỉ là cưỡng bức lao động; nhận trẻ 10 tuổi vào làm là dùng nhân công dưới độ tuổi tối thiểu.
+  - luat:
+      van_ban: hien-phap
+      dieu: 35
+      khoan: 3
+      trich: Nghiêm cấm phân biệt đối xử, cưỡng bức lao động, sử dụng nhân công dưới độ tuổi lao động tối thiểu.
+- id: c6-hon-nhan-gia-dinh
+  muc: '6.1'
+  tieu_de: Quyền kết hôn, ly hôn và nguyên tắc hôn nhân
+  loai: khai-niem
+  khoi:
+  - md: |
+      Hiến pháp quy định hôn nhân theo những nguyên tắc nào?
+
+      Điều 36 khoản 1: nam, nữ có quyền **kết hôn, ly hôn**. Hôn nhân theo nguyên tắc **tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng, tôn trọng lẫn nhau**. Khoản 2: Nhà nước **bảo hộ** hôn nhân, gia đình, quyền lợi của **người mẹ và trẻ em**.
+  - luat:
+      van_ban: hien-phap
+      dieu: 36
+      khoan: 1
+      trich: Nam, nữ có quyền kết hôn, ly hôn. Hôn nhân theo nguyên tắc tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng, tôn trọng lẫn nhau.
+  - luat:
+      van_ban: hien-phap
+      dieu: 36
+      khoan: 2
+      trich: Nhà nước bảo hộ hôn nhân và gia đình, bảo hộ quyền lợi của người mẹ và trẻ em.
+- id: c6-tre-em-thanh-nien-cao-tuoi
+  muc: '6.1'
+  tieu_de: Trẻ em, thanh niên, người cao tuổi
+  loai: khai-niem
+  khoi:
+  - md: |
+      Ba nhóm người này được Hiến pháp bảo vệ ra sao?
+
+      Điều 37: **trẻ em** được Nhà nước, gia đình, xã hội **bảo vệ, chăm sóc, giáo dục**, và **nghiêm cấm** xâm hại, hành hạ, ngược đãi, bỏ mặc, lạm dụng, bóc lột sức lao động trẻ em. **Thanh niên** được tạo điều kiện học tập, lao động, giải trí. **Người cao tuổi** được tôn trọng, chăm sóc.
+  - luat:
+      van_ban: hien-phap
+      dieu: 37
+      khoan: 1
+      trich: Trẻ em được Nhà nước, gia đình và xã hội bảo vệ, chăm sóc và giáo dục; được tham gia vào các vấn đề về trẻ em. Nghiêm cấm xâm hại, hành hạ, ngược đãi, bỏ mặc, lạm dụng, bóc lột sức lao động và những hành vi khác vi phạm quyền trẻ em.
+- id: c6-suc-khoe
+  muc: '6.1'
+  tieu_de: Quyền được bảo vệ sức khỏe
+  loai: khai-niem
+  khoi:
+  - md: |
+      Quyền chăm sóc sức khỏe có đi kèm nghĩa vụ gì không?
+
+      Điều 38 khoản 1: mọi người có quyền **được bảo vệ, chăm sóc sức khỏe**, **bình đẳng** trong sử dụng dịch vụ y tế, và có **nghĩa vụ thực hiện quy định về phòng bệnh, khám bệnh, chữa bệnh**. Khoản 2 nghiêm cấm hành vi đe dọa cuộc sống, sức khỏe của người khác và cộng đồng.
+  - luat:
+      van_ban: hien-phap
+      dieu: 38
+      khoan: 1
+      trich: Mọi người có quyền được bảo vệ, chăm sóc sức khỏe, bình đẳng trong việc sử dụng các dịch vụ y tế và có nghĩa vụ thực hiện các quy định về phòng bệnh, khám bệnh, chữa bệnh.
+- id: c6-hoc-tap-quyen-va-nghia-vu
+  muc: '6.1'
+  tieu_de: Học tập vừa là quyền vừa là nghĩa vụ
+  loai: khai-niem
+  khoi:
+  - md: |
+      Đi học chỉ là quyền của công dân, hay còn là nghĩa vụ?
+
+      Điều 39: **công dân** có **quyền và nghĩa vụ** học tập. Học tập vừa là quyền (không ai được cản trở), vừa là nghĩa vụ (phải học theo quy định).
+  - luat:
+      van_ban: hien-phap
+      dieu: 39
+      trich: Công dân có quyền và nghĩa vụ học tập.
+- id: c6-bay-hoc-tap-chi-la-quyen
+  muc: '6.1'
+  tieu_de: 'Bẫy: học tập chỉ là quyền'
+  loai: bay
+  khoi:
+  - md: |
+      Một phụ huynh nói: "Học là quyền, con tôi không muốn học thì thôi." Điều 39 có chấp nhận cách nghĩ này không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 39
+      trich: Công dân có quyền và nghĩa vụ học tập.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Điều 39 ghi cả "quyền và nghĩa vụ". Cũng chú ý chủ thể: "công dân", không phải "mọi người".
+- id: c6-khoa-hoc-van-hoa
+  muc: '6.1'
+  tieu_de: Quyền nghiên cứu khoa học và hưởng thụ văn hóa
+  loai: khai-niem
+  khoi:
+  - md: |
+      Sáng tác nhạc và nghe nhạc là hai quyền khác nhau hay cùng một quyền?
+
+      Điều 40: mọi người có quyền **nghiên cứu khoa học và công nghệ, sáng tạo văn học, nghệ thuật và thụ hưởng lợi ích** từ các hoạt động đó. Điều 41: mọi người có quyền **hưởng thụ và tiếp cận các giá trị văn hóa**, tham gia đời sống văn hóa, sử dụng cơ sở văn hóa.
+  - luat:
+      van_ban: hien-phap
+      dieu: 40
+      trich: Mọi người có quyền nghiên cứu khoa học và công nghệ, sáng tạo văn học, nghệ thuật và thụ hưởng lợi ích từ các hoạt động đó.
+  - luat:
+      van_ban: hien-phap
+      dieu: 41
+      trich: Mọi người có quyền hưởng thụ và tiếp cận các giá trị văn hoá, tham gia vào đời sống văn hóa, sử dụng các cơ sở văn hóa.
+- id: c6-dan-toc-ngon-ngu
+  muc: '6.1'
+  tieu_de: Quyền xác định dân tộc và dùng ngôn ngữ mẹ đẻ
+  loai: khai-niem
+  khoi:
+  - md: |
+      Một bạn nhỏ ở vùng cao nói tiếng mẹ đẻ ở nhà và tiếng phổ thông ở trường: có đúng với Hiến pháp không?
+
+      Điều 42: **công dân** có quyền **xác định dân tộc của mình, sử dụng ngôn ngữ mẹ đẻ, lựa chọn ngôn ngữ giao tiếp**.
+  - luat:
+      van_ban: hien-phap
+      dieu: 42
+      trich: Công dân có quyền xác định dân tộc của mình, sử dụng ngôn ngữ mẹ đẻ, lựa chọn ngôn ngữ giao tiếp.
+- id: c6-moi-truong
+  muc: '6.1'
+  tieu_de: Quyền sống trong môi trường trong lành
+  loai: khai-niem
+  khoi:
+  - md: |
+      Môi trường là quyền hay nghĩa vụ?
+
+      Điều 43: mọi người có quyền được **sống trong môi trường trong lành** và có **nghĩa vụ bảo vệ môi trường**: vừa là quyền, vừa là nghĩa vụ, chủ thể là mọi người.
+  - luat:
+      van_ban: hien-phap
+      dieu: 43
+      trich: Mọi người có quyền được sống trong môi trường trong lành và có nghĩa vụ bảo vệ môi trường.
+- id: c6-binh-dang
+  muc: '6.1'
+  tieu_de: Bình đẳng trước pháp luật và bình đẳng giới
+  loai: khai-niem
+  khoi:
+  - md: |
+      Hai người cùng phạm lỗi như nhau, một người nam một người nữ: pháp luật đối xử khác nhau được không?
+
+      Điều 16: mọi người **bình đẳng trước pháp luật**; **không ai bị phân biệt đối xử** trong đời sống chính trị, dân sự, kinh tế, văn hóa, xã hội. Điều 26: công dân nam, nữ **bình đẳng về mọi mặt**; Nhà nước có chính sách bảo đảm quyền và cơ hội bình đẳng giới; nghiêm cấm phân biệt đối xử về giới.
+  - luat:
+      van_ban: hien-phap
+      dieu: 16
+      khoan: 1
+      trich: Mọi người đều bình đẳng trước pháp luật.
+  - luat:
+      van_ban: hien-phap
+      dieu: 16
+      khoan: 2
+      trich: Không ai bị phân biệt đối xử trong đời sống chính trị, dân sự, kinh tế, văn hóa, xã hội.
+  - luat:
+      van_ban: hien-phap
+      dieu: 26
+      khoan: 1
+      trich: Công dân nam, nữ bình đẳng về mọi mặt. Nhà nước có chính sách bảo đảm quyền và cơ hội bình đẳng giới.
+- id: c6-quoc-tich-va-bao-ho
+  muc: '6.1'
+  tieu_de: 'Công dân Việt Nam: không bị trục xuất, được bảo hộ'
+  loai: khai-niem
+  khoi:
+  - md: |
+      Công dân Việt Nam sống ở nước ngoài thì Nhà nước còn bảo vệ không?
+
+      Điều 17: công dân Việt Nam là người có **quốc tịch Việt Nam**; công dân **không thể bị trục xuất, giao nộp cho nhà nước khác**; công dân ở nước ngoài được Nhà nước Việt Nam **bảo hộ**. Bảo hộ ở đây là bảo vệ quyền và lợi ích hợp pháp của công dân khi họ ở ngoài lãnh thổ Việt Nam.
+  - luat:
+      van_ban: hien-phap
+      dieu: 17
+      khoan: 2
+      trich: Công dân Việt Nam không thể bị trục xuất, giao nộp cho nhà nước khác.
+  - luat:
+      van_ban: hien-phap
+      dieu: 17
+      khoan: 3
+      trich: Công dân Việt Nam ở nước ngoài được Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam bảo hộ.
+- id: c6-nguoi-viet-dinh-cu
+  muc: '6.1'
+  tieu_de: Người Việt Nam định cư ở nước ngoài
+  loai: khai-niem
+  khoi:
+  - md: |
+      Người Việt sống lâu năm ở nước ngoài có còn là một phần của dân tộc Việt Nam không?
+
+      Điều 18: người Việt Nam định cư ở nước ngoài là **bộ phận không tách rời của cộng đồng dân tộc Việt Nam**; Nhà nước khuyến khích, tạo điều kiện giữ gìn bản sắc văn hóa, giữ quan hệ gắn bó với gia đình và quê hương, góp phần xây dựng quê hương, đất nước.
+  - luat:
+      van_ban: hien-phap
+      dieu: 18
+      khoan: 1
+      trich: Người Việt Nam định cư ở nước ngoài là bộ phận không tách rời của cộng đồng dân tộc Việt Nam.
+  - luat:
+      van_ban: hien-phap
+      dieu: 18
+      khoan: 2
+      trich: Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam khuyến khích và tạo điều kiện để người Việt Nam định cư ở nước ngoài giữ gìn và phát huy bản sắc văn hóa dân tộc Việt Nam, giữ quan hệ gắn bó với gia đình và quê hương, góp phần xây dựng quê hương, đất nước.
+- id: c6-han-che-quyen
+  muc: '6.1'
+  tieu_de: Khi nào quyền con người bị hạn chế
+  loai: khai-niem
+  khoi:
+  - md: |
+      Quyền con người có phải tuyệt đối, không bao giờ bị hạn chế?
+
+      Theo Điều 14 khoản 2, quyền chỉ bị hạn chế khi đủ ba điều: **theo quy định của luật**; **trong trường hợp cần thiết**; và vì một trong năm lý do: **quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng**.
+
+      Khi dịch bệnh lây mạnh, luật quy định hạn chế tụ tập đông người vì sức khỏe cộng đồng: hợp Điều 14 khoản 2. Đổi chi tiết: cơ quan muốn hạn chế quyền chỉ vì thuận tiện quản lý: lý do này không có trong danh sách nên không hợp Hiến pháp.
+  - luat:
+      van_ban: hien-phap
+      dieu: 14
+      khoan: 2
+      trich: Quyền con người, quyền công dân chỉ có thể bị hạn chế theo quy định của luật trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng.
+- id: c6-bay-han-che-tuy-y
+  muc: '6.1'
+  tieu_de: 'Bẫy: cơ quan thấy cần là hạn chế được'
+  loai: bay
+  khoi:
+  - md: |
+      Một cơ quan cho rằng hạn chế quyền đi lại của người dân "là cần thiết" nên tự ra quyết định, không dựa vào luật nào. Có hợp Hiến pháp không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 14
+      khoan: 2
+      trich: Quyền con người, quyền công dân chỉ có thể bị hạn chế theo quy định của luật trong trường hợp cần thiết vì lý do quốc phòng, an ninh quốc gia, trật tự, an toàn xã hội, đạo đức xã hội, sức khỏe của cộng đồng.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Chữ "cần thiết" chưa đủ. Phải có luật làm căn cứ và lý do thuộc danh sách của Điều 14 khoản 2. Thiếu một trong hai là sai.
+- id: c6-quyen-va-nghia-vu
+  muc: '6.1'
+  tieu_de: Quyền không tách rời nghĩa vụ
+  loai: khai-niem
+  khoi:
+  - md: |
+      Thực hiện quyền có được làm hại người khác không?
+
+      Điều 15: quyền công dân **không tách rời nghĩa vụ công dân**; mọi người có nghĩa vụ **tôn trọng quyền của người khác**; công dân có trách nhiệm thực hiện nghĩa vụ đối với Nhà nước và xã hội; việc thực hiện quyền **không được xâm phạm lợi ích quốc gia, dân tộc, quyền và lợi ích hợp pháp của người khác**.
+
+      Cô Lan dùng quyền tự do ngôn luận để tung tin bịa làm hại uy tín người khác: đó là xâm phạm quyền người khác, vượt giới hạn Điều 15 khoản 4.
+  - luat:
+      van_ban: hien-phap
+      dieu: 15
+      khoan: 1
+      trich: Quyền công dân không tách rời nghĩa vụ công dân.
+  - luat:
+      van_ban: hien-phap
+      dieu: 15
+      khoan: 2
+      trich: Mọi người có nghĩa vụ tôn trọng quyền của người khác.
+  - luat:
+      van_ban: hien-phap
+      dieu: 15
+      khoan: 4
+      trich: Việc thực hiện quyền con người, quyền công dân không được xâm phạm lợi ích quốc gia, dân tộc, quyền và lợi ích hợp pháp của người khác.
+- id: c6-nghia-vu-co-ban
+  muc: '6.1'
+  tieu_de: Các nghĩa vụ cơ bản trong Chương II
+  loai: khai-niem
+  khoi:
+  - md: |
+      Ngoài quyền, Hiến pháp ghi những nghĩa vụ nào cho công dân?
+
+      **Nghĩa vụ cơ bản** là những việc mà Hiến pháp bắt buộc mỗi người hoặc mỗi công dân phải làm. Chương II gồm: **trung thành với Tổ quốc** (Điều 44, công dân); **bảo vệ Tổ quốc, thực hiện nghĩa vụ quân sự** (Điều 45, công dân); **tuân theo Hiến pháp, pháp luật**, bảo vệ an ninh, trật tự (Điều 46, công dân); **nộp thuế theo luật định** (Điều 47, **mọi người**).
+  - luat:
+      van_ban: hien-phap
+      dieu: 44
+      trich: Công dân có nghĩa vụ trung thành với Tổ quốc.
+  - luat:
+      van_ban: hien-phap
+      dieu: 47
+      trich: Mọi người có nghĩa vụ nộp thuế theo luật định.
+- id: c6-bay-nghia-vu-chi-cua-cong-dan
+  muc: '6.1'
+  tieu_de: 'Bẫy: nghĩa vụ nào cũng chỉ của công dân'
+  loai: bay
+  khoi:
+  - md: |
+      Kenji (người Nhật) làm việc ở Đà Nẵng và có thu nhập. Kenji có phải nộp thuế theo Hiến pháp Việt Nam không?
+  - luat:
+      van_ban: hien-phap
+      dieu: 47
+      trich: Mọi người có nghĩa vụ nộp thuế theo luật định.
+  - bay: Chỗ dễ nhầm
+    md: |
+      Điều 47 ghi "mọi người", không phải "công dân". Nghĩa vụ trung thành với Tổ quốc (Điều 44) mới là của công dân. Nhìn chữ chủ thể ở từng điều.
+- id: c6-nguoi-nuoc-ngoai-bi-buc-hai
+  muc: '6.1'
+  tieu_de: Người nước ngoài đấu tranh bị bức hại
+  loai: khai-niem
+  khoi:
+  - md: |
+      Người nước ngoài bị truy bức vì đấu tranh cho hòa bình có xin ở lại Việt Nam được không?
+
+      Điều 49: người nước ngoài đấu tranh vì **tự do và độc lập dân tộc, chủ nghĩa xã hội, dân chủ và hòa bình** hoặc vì **sự nghiệp khoa học** mà bị bức hại thì được Nhà nước **xem xét cho cư trú**. Chữ "xem xét" nghĩa là Nhà nước cân nhắc từng trường hợp, chưa đảm bảo chắc chắn được ở lại.
+  - luat:
+      van_ban: hien-phap
+      dieu: 49
+      trich: Người nước ngoài đấu tranh vì tự do và độc lập dân tộc, vì chủ nghĩa xã hội, dân chủ và hòa bình hoặc vì sự nghiệp khoa học mà bị bức hại thì được Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam xem xét cho cư trú.
+- id: c6-bao-ve-hien-phap
+  muc: '6.1'
+  tieu_de: Hiến pháp có hiệu lực cao nhất
+  loai: khai-niem
+  khoi:
+  - md: |
+      Một thông tư trái Hiến pháp thì sao? Cơ chế bảo vệ quyền con người bắt đầu từ đâu?
+
+      Điều 119 khoản 1: **Hiến pháp là luật cơ bản, có hiệu lực pháp lý cao nhất**; mọi văn bản pháp luật khác phải phù hợp với Hiến pháp; mọi hành vi vi phạm Hiến pháp đều bị xử lý. Khoản 2: Quốc hội, Chủ tịch nước, Chính phủ, Tòa án, Viện kiểm sát, các cơ quan khác và toàn thể Nhân dân có trách nhiệm **bảo vệ Hiến pháp**; cơ chế bảo vệ do luật định.
+  - luat:
+      van_ban: hien-phap
+      dieu: 119
+      khoan: 1
+      trich: Hiến pháp là luật cơ bản của nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực pháp lý cao nhất.
+  - luat:
+      van_ban: hien-phap
+      dieu: 119
+      khoan: 2
+      trich: Quốc hội, các cơ quan của Quốc hội, Chủ tịch nước, Chính phủ, Tòa án nhân dân, Viện kiểm sát nhân dân, các cơ quan khác của Nhà nước và toàn thể Nhân dân có trách nhiệm bảo vệ Hiến pháp.
+- id: c6-toa-an-bao-ve
+  muc: '6.1'
+  tieu_de: Tòa án nhân dân bảo vệ quyền con người
+  loai: khai-niem
+  khoi:
+  - md: |
+      Khi quyền bị xâm phạm, cơ quan nào xét xử và giữ công lý?
+
+      Điều 102 khoản 3: Tòa án nhân dân có nhiệm vụ **bảo vệ công lý, bảo vệ quyền con người, quyền công dân**, bảo vệ chế độ xã hội chủ nghĩa, bảo vệ lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân.
+  - luat:
+      van_ban: hien-phap
+      dieu: 102
+      khoan: 3
+      trich: Tòa án nhân dân có nhiệm vụ bảo vệ công lý, bảo vệ quyền con người, quyền công dân, bảo vệ chế độ xã hội chủ nghĩa, bảo vệ lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân.
+- id: c6-nguyen-tac-xet-xu
+  muc: '6.1'
+  tieu_de: Nguyên tắc xét xử bảo đảm quyền con người
+  loai: khai-niem
+  khoi:
+  - md: |
+      Thẩm phán xét xử có chịu chỉ đạo của ai không?
+
+      Điều 103: **Thẩm phán, Hội thẩm xét xử độc lập và chỉ tuân theo pháp luật** (khoản 2); Tòa án **xét xử công khai** (khoản 3); **nguyên tắc tranh tụng** được bảo đảm (khoản 5); **quyền bào chữa** của bị can, bị cáo được bảo đảm (khoản 7). Tranh tụng là các bên được đưa chứng cứ, đưa ý kiến để Tòa xem xét.
+  - luat:
+      van_ban: hien-phap
+      dieu: 103
+      khoan: 2
+      trich: Thẩm phán, Hội thẩm xét xử độc lập và chỉ tuân theo pháp luật; nghiêm cấm cơ quan, tổ chức, cá nhân can thiệp vào việc xét xử của Thẩm phán, Hội thẩm.
+  - luat:
+      van_ban: hien-phap
+      dieu: 103
+      khoan: 5
+      trich: Nguyên tắc tranh tụng trong xét xử được bảo đảm.
+  - luat:
+      van_ban: hien-phap
+      dieu: 103
+      khoan: 7
+      trich: Quyền bào chữa của bị can, bị cáo, quyền bảo vệ lợi ích hợp pháp của đương sự được bảo đảm.
+- id: c6-vien-kiem-sat-bao-ve
+  muc: '6.1'
+  tieu_de: Viện kiểm sát nhân dân bảo vệ quyền con người
+  loai: khai-niem
+  khoi:
+  - md: |
+      Viện kiểm sát có chỉ truy tố, hay còn bảo vệ quyền con người?
+
+      Điều 107 khoản 3: Viện kiểm sát nhân dân có nhiệm vụ **bảo vệ pháp luật, bảo vệ quyền con người, quyền công dân**, bảo vệ chế độ xã hội chủ nghĩa, bảo vệ lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân, góp phần bảo đảm pháp luật được chấp hành nghiêm chỉnh và thống nhất.
+  - luat:
+      van_ban: hien-phap
+      dieu: 107
+      khoan: 3
+      trich: Viện kiểm sát nhân dân có nhiệm vụ bảo vệ pháp luật, bảo vệ quyền con người, quyền công dân, bảo vệ chế độ xã hội chủ nghĩa, bảo vệ lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân, góp phần bảo đảm pháp luật được chấp hành nghiêm chỉnh và thống nhất.
+- id: c6-chinh-phu-bao-ve
+  muc: '6.1'
+  tieu_de: Chính phủ bảo vệ quyền con người
+  loai: khai-niem
+  khoi:
+  - md: |
+      Cơ quan hành chính cao nhất của nước ta có nhiệm vụ bảo vệ quyền con người không?
+
+      Điều 96 khoản 6: Chính phủ có nhiệm vụ **bảo vệ quyền và lợi ích của Nhà nước và xã hội, quyền con người, quyền công dân**; bảo đảm trật tự, an toàn xã hội.
+  - luat:
+      van_ban: hien-phap
+      dieu: 96
+      khoan: 6
+      trich: Bảo vệ quyền và lợi ích của Nhà nước và xã hội, quyền con người, quyền công dân; bảo đảm trật tự, an toàn xã hội;
+- id: c6-quoc-hoi-giam-sat
+  muc: '6.1'
+  tieu_de: Quốc hội giám sát việc tuân theo Hiến pháp
+  loai: khai-niem
+  khoi:
+  - md: |
+      Ai giám sát việc cả bộ máy nhà nước tuân theo Hiến pháp, luật?
+
+      Điều 70 khoản 2: Quốc hội thực hiện **quyền giám sát tối cao** việc tuân theo Hiến pháp, luật và nghị quyết của Quốc hội. Giám sát tối cao nghĩa là cấp giám sát cao nhất, các cơ quan khác chịu sự giám sát đó.
+  - luat:
+      van_ban: hien-phap
+      dieu: 70
+      khoan: 2
+      trich: Thực hiện quyền giám sát tối cao việc tuân theo Hiến pháp, luật và nghị quyết của Quốc hội; xét báo cáo công tác của Chủ tịch nước, Ủy ban thường vụ Quốc hội, Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Hội đồng bầu cử quốc gia, Kiểm toán nhà nước và cơ quan khác do Quốc hội thành lập;
+- id: c6-bay-chi-toa-an-bao-ve
+  muc: '6.1'
+  tieu_de: 'Bẫy: chỉ Tòa án mới có nhiệm vụ bảo vệ quyền con người'
+  loai: bay
+  khoi:
+  - md: |
+      Học sinh đáp: "Tòa án là cơ quan duy nhất ghi nhiệm vụ bảo vệ quyền con người." Đúng hay sai?
+  - luat:
+      van_ban: hien-phap
+      dieu: 107
+      khoan: 3
+      trich: Viện kiểm sát nhân dân có nhiệm vụ bảo vệ pháp luật, bảo vệ quyền con người, quyền công dân, bảo vệ chế độ xã hội chủ nghĩa, bảo vệ lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân, góp phần bảo đảm pháp luật được chấp hành nghiêm chỉnh và thống nhất.
+  - luat:
+      van_ban: hien-phap
+      dieu: 96
+      khoan: 6
+      trich: Bảo vệ quyền và lợi ích của Nhà nước và xã hội, quyền con người, quyền công dân; bảo đảm trật tự, an toàn xã hội;
+  - bay: Chỗ dễ nhầm
+    md: |
+      Sai. Hiến pháp ghi nhiệm vụ bảo vệ quyền con người cho nhiều cơ quan: Tòa án (Điều 102), Viện kiểm sát (Điều 107), Chính phủ (Điều 96), cùng cơ chế giám sát của Quốc hội (Điều 70).
+- id: c6-boi-thuong-nha-nuoc
+  muc: '6.1'
+  tieu_de: Bồi thường khi cơ quan nhà nước làm sai
+  loai: khai-niem
+  khoi:
+  - md: |
+      Bị bắt oan, bị xử phạt sai, bị thiệt hại thì dựa vào đâu để đòi bồi thường?
+
+      Hiến pháp ghi quyền được bồi thường ở **hai chỗ**: Điều 30 khoản 2 (người bị thiệt hại do việc làm trái pháp luật bị khiếu nại, tố cáo) và Điều 31 khoản 5 (người bị bắt, tạm giữ, tạm giam, khởi tố, điều tra, truy tố, xét xử, thi hành án trái pháp luật). Cả hai gồm bồi thường vật chất, tinh thần và **phục hồi danh dự**; người vi phạm gây thiệt hại còn bị xử lý theo pháp luật.
+  - luat:
+      van_ban: hien-phap
+      dieu: 31
+      khoan: 5
+      trich: Người bị bắt, tạm giữ, tạm giam, khởi tố, điều tra, truy tố, xét xử, thi hành án trái pháp luật có quyền được bồi thường thiệt hại về vật chất, tinh thần và phục hồi danh dự. Người vi phạm pháp luật trong việc bắt, giam, giữ, khởi tố, điều tra, truy tố, xét xử, thi hành án gây thiệt hại cho người khác phải bị xử lý theo pháp luật.
