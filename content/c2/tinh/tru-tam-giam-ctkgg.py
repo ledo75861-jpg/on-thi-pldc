@@ -12,4 +12,5 @@ def tinh(bt):
     k = d // 10
     r = {'con': nt(n - k), 'mot_mot': nt(n - d // 30), 'khong_tru': nt(n), 'cong': nt(n + k)}
     assert len(set(r.values())) == 4
+    r['k'] = k
     return r

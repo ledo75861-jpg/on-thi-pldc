@@ -483,3 +483,279 @@
     - { max: 7, nam: 2019, het: 2029, s1: 2024, s2: 2034, s3: 2039 }
     - { max: 12, nam: 2020, het: 2035, s1: 2025, s2: 2030, s3: 2040 }
     - { max: 18, nam: 2021, het: 2041, s1: 2026, s2: 2031, s3: 2036 }
+
+# --- 2.2 ---
+- id: c2-tong-hop-phat-tien-bo-sung
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-hinh-phat-bo-sung
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 2, diem: a, trich: "riêng đối với hình phạt tiền thì các khoản tiền phạt được cộng lại thành hình phạt chung" }
+  tinh: tinh/tong-hop-bo-sung-tien.py
+  de: Anh Sơn bị Tòa án xét xử cùng một lần về hai tội. Tội thứ nhất bị {{a}} năm tù và phạt tiền {{x}} triệu đồng (hình phạt bổ sung). Tội thứ hai bị {{b}} năm tù và phạt tiền {{y}} triệu đồng (hình phạt bổ sung). Hình phạt chung về phần phạt tiền là bao nhiêu?
+  dap_an: "{{chung}} triệu đồng"
+  sai:
+    - { chon: "{{toi_nang}} triệu đồng", vi_sao: "Chỉ lấy tiền phạt của tội có tù dài hơn. Phạt tiền của mọi tội được cộng lại." }
+    - { chon: "{{cao}} triệu đồng", vi_sao: "Chỉ lấy khoản tiền phạt cao nhất. Luật cho cộng các khoản tiền phạt." }
+    - { chon: "{{tb}} triệu đồng", vi_sao: "Lấy trung bình. Luật quy định cộng lại, không lấy trung bình." }
+  giai_thich: |
+    Hai khoản tiền phạt của anh Sơn có cùng loại không? Có, cùng là phạt tiền bổ sung. Điểm a khoản 2 Điều 55 cho hình phạt tiền xử lý thế nào? Cộng lại thành hình phạt chung. Vậy {{x}} + {{y}} = {{chung}} triệu đồng. Phần tù là hình phạt chính, tính riêng.
+  bien_the:
+    - { a: 7, b: 5, x: 30, y: 50, chung: 80, toi_nang: 30, cao: 50, tb: 40 }
+    - { a: 8, b: 4, x: 20, y: 60, chung: 80, toi_nang: 20, cao: 60, tb: 40 }
+    - { a: 9, b: 6, x: 40, y: 100, chung: 140, toi_nang: 40, cao: 100, tb: 70 }
+    - { a: 6, b: 3, x: 10, y: 30, chung: 40, toi_nang: 10, cao: 30, tb: 20 }
+
+- id: c2-tong-hop-phat-tien-cam-hanh-nghe
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tong-hop-hinh-phat-bo-sung
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 2, diem: b, trich: "Nếu các hình phạt đã tuyên là khác loại thì người bị kết án phải chấp hành tất cả các hình phạt đã tuyên." }
+  de: Tín bị Tòa án xét xử cùng một lần về hai tội. Tội thứ nhất bị 6 năm tù và phạt tiền 40 triệu đồng. Tội thứ hai bị 5 năm tù và cấm hành nghề 3 năm. Hai hình phạt bổ sung này được xử lý thế nào?
+  dap_an: Tín chấp hành cả hai, mỗi hình phạt riêng, vì phạt tiền và cấm hành nghề khác loại
+  sai:
+    - { chon: "Chỉ chấp hành hình phạt bổ sung của tội có tù dài hơn", vi_sao: "Hình phạt bổ sung khác loại không bị loại bớt mà phải chấp hành tất cả." }
+    - { chon: "Đổi 3 năm cấm hành nghề thành tiền rồi cộng với 40 triệu đồng", vi_sao: "Luật không có quy đổi giữa cấm hành nghề và phạt tiền. Khác loại thì chấp hành riêng." }
+    - { chon: "Gộp thành một hình phạt bổ sung là cấm hành nghề 3 năm, bỏ phạt tiền", vi_sao: "Không được bỏ hình phạt đã tuyên. Phải chấp hành tất cả." }
+  giai_thich: |
+    Phạt tiền và cấm hành nghề có cùng loại hình phạt bổ sung không? Không, là hai loại khác nhau. Điểm b khoản 2 Điều 55 xử lý hình phạt bổ sung khác loại thế nào? Người bị kết án phải chấp hành tất cả các hình phạt đã tuyên. Vậy Tín nộp 40 triệu đồng và chịu cấm hành nghề 3 năm, mỗi cái riêng.
+
+- id: c2-tong-hop-ctkgg-vuot-tran
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-toi
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ" }
+  tinh: tinh/tong-hop-ctkgg.py
+  de: Chị Lan bị Tòa án xét xử cùng một lần về hai tội, mỗi tội bị tuyên cải tạo không giam giữ, lần lượt {{a}} tháng và {{b}} tháng. Hình phạt chung là bao nhiêu?
+  dap_an: "{{chung}} cải tạo không giam giữ"
+  sai:
+    - { chon: "{{cong}} cải tạo không giam giữ", vi_sao: "Cộng đúng nhưng quên trần. Cải tạo không giam giữ không được vượt quá 3 năm." }
+    - { chon: "{{cao}} cải tạo không giam giữ", vi_sao: "Chỉ lấy hình phạt cao nhất. Hai hình phạt cùng loại thì cộng lại." }
+    - { chon: "{{tb}} cải tạo không giam giữ", vi_sao: "Lấy trung bình. Luật quy định cộng lại, rồi chặn bởi trần." }
+  giai_thich: |
+    Hai hình phạt của chị Lan có cùng loại không? Có, cùng là cải tạo không giam giữ. Cộng lại được bao nhiêu? {{a}} + {{b}} = {{cong}}. Có vượt trần 3 năm của loại này không? Có. Vậy hình phạt chung chỉ còn {{chung}} (điểm a khoản 1 Điều 55).
+  bien_the:
+    - { a: 20, b: 24, chung: "3 năm", cong: "3 năm 8 tháng", cao: "2 năm", tb: "1 năm 10 tháng" }
+    - { a: 18, b: 30, chung: "3 năm", cong: "4 năm", cao: "2 năm 6 tháng", tb: "2 năm" }
+    - { a: 22, b: 26, chung: "3 năm", cong: "4 năm", cao: "2 năm 2 tháng", tb: "2 năm" }
+    - { a: 16, b: 28, chung: "3 năm", cong: "3 năm 8 tháng", cao: "2 năm 4 tháng", tb: "1 năm 10 tháng" }
+
+- id: c2-tong-hop-co-chung-than
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-toi
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 1, diem: c, trich: "Nếu hình phạt nặng nhất trong số các hình phạt đã tuyên là tù chung thân thì hình phạt chung là tù chung thân" }
+  de: Tòa án xét xử cùng một lần ba tội, tuyên lần lượt 15 năm tù, 18 năm tù và tù chung thân. Hình phạt chung là gì?
+  dap_an: Tù chung thân
+  sai:
+    - { chon: "33 năm tù", vi_sao: "Cộng 15 và 18 rồi bỏ qua chung thân. Tù có thời hạn cộng cũng không quá 30 năm, nhưng ở đây hình phạt nặng nhất là chung thân." }
+    - { chon: "30 năm tù", vi_sao: "Áp trần 30 năm của tù có thời hạn. Trần đó chỉ dùng khi các hình phạt đều là tù có thời hạn." }
+    - { chon: "20 năm tù", vi_sao: "Lấy mức tối đa của tù có thời hạn cho một tội. Khi có tù chung thân thì hình phạt chung là tù chung thân." }
+  giai_thich: |
+    Trong ba hình phạt, hình phạt nào nặng nhất? Tù chung thân. Điểm c khoản 1 Điều 55 nói gì khi hình phạt nặng nhất là tù chung thân? Hình phạt chung là tù chung thân, không cộng với các hình phạt tù còn lại. Vậy hình phạt chung là tù chung thân.
+
+- id: c2-tru-tam-giam-vao-an-tu
+  dang: khac
+  tinh_huong: true
+  the: c2-tu-co-thoi-han
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 38, trich: "cứ 01 ngày tạm giữ, tạm giam bằng 01 ngày tù" }
+  tinh: tinh/tru-tam-giam-tu.py
+  de: Anh Lực bị Tòa án tuyên {{n}} năm tù. Trước đó anh đã bị tạm giam {{m}} tháng. Phần hình phạt tù anh còn phải chấp hành là bao nhiêu? (Tính theo tháng.)
+  dap_an: "{{con}} tù"
+  sai:
+    - { chon: "{{cong}} tù", vi_sao: "Cộng thời gian tạm giam vào án. Thời gian tạm giam phải được trừ ra." }
+    - { chon: "{{nhan3}} tù", vi_sao: "Nhân 3 khi trừ. Tỷ lệ 3 ngày chỉ dùng cho cải tạo không giam giữ, với tù là 1 ngày bằng 1 ngày." }
+    - { chon: "{{khong_tru}} tù", vi_sao: "Quên trừ thời gian đã tạm giam." }
+  giai_thich: |
+    Hình phạt anh Lực bị tuyên là loại nào? Tù. Một ngày tạm giam được tính bằng bao nhiêu ngày tù? Một ngày. Vậy phần còn phải chấp hành là {{n}} năm trừ {{m}} tháng, tức {{con}} tù (Điều 38).
+  bien_the:
+    - { n: 3, m: 5, con: "2 năm 7 tháng", cong: "3 năm 5 tháng", nhan3: "1 năm 9 tháng", khong_tru: "3 năm" }
+    - { n: 4, m: 6, con: "3 năm 6 tháng", cong: "4 năm 6 tháng", nhan3: "2 năm 6 tháng", khong_tru: "4 năm" }
+    - { n: 5, m: 9, con: "4 năm 3 tháng", cong: "5 năm 9 tháng", nhan3: "2 năm 9 tháng", khong_tru: "5 năm" }
+    - { n: 2, m: 4, con: "1 năm 8 tháng", cong: "2 năm 4 tháng", nhan3: "1 năm", khong_tru: "2 năm" }
+
+- id: c2-tru-tam-giam-vao-cai-tao
+  dang: khac
+  tinh_huong: true
+  the: c2-tam-giam-tru-vao-an
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 36, trich: "cứ 01 ngày tạm giữ, tạm giam bằng 03 ngày cải tạo không giam giữ" }
+  tinh: tinh/tru-tam-giam-ctkgg.py
+  de: Chị Hạ bị Tòa án phạt {{n}} tháng cải tạo không giam giữ. Trước đó chị đã bị tạm giam {{d}} ngày (quy ước 1 tháng là 30 ngày). Phần hình phạt chị còn phải chấp hành là bao nhiêu?
+  dap_an: "{{con}} cải tạo không giam giữ"
+  sai:
+    - { chon: "{{mot_mot}} cải tạo không giam giữ", vi_sao: "Trừ theo 1 ngày bằng 1 ngày. Với cải tạo không giam giữ, 1 ngày tạm giam bằng 3 ngày cải tạo." }
+    - { chon: "{{khong_tru}} cải tạo không giam giữ", vi_sao: "Quên trừ thời gian đã tạm giam." }
+    - { chon: "{{cong}} cải tạo không giam giữ", vi_sao: "Cộng thay vì trừ. Thời gian đã tạm giam được trừ vào hình phạt." }
+  giai_thich: |
+    Hình phạt của chị Hạ là loại nào? Cải tạo không giam giữ. Một ngày tạm giam bằng bao nhiêu ngày loại này? Ba ngày. Vậy {{d}} ngày tạm giam trừ đi bao nhiêu? Ba lần {{d}} ngày, tức {{k}} tháng. Còn lại {{n}} tháng trừ ra, tức {{con}} (Điều 36).
+  bien_the:
+    - { n: 18, d: 30, con: "1 năm 3 tháng", mot_mot: "1 năm 5 tháng", khong_tru: "1 năm 6 tháng", cong: "1 năm 9 tháng", k: 3 }
+    - { n: 24, d: 60, con: "1 năm 6 tháng", mot_mot: "1 năm 10 tháng", khong_tru: "2 năm", cong: "2 năm 6 tháng", k: 6 }
+    - { n: 12, d: 30, con: "9 tháng", mot_mot: "11 tháng", khong_tru: "1 năm", cong: "1 năm 3 tháng", k: 3 }
+    - { n: 30, d: 90, con: "1 năm 9 tháng", mot_mot: "2 năm 3 tháng", khong_tru: "2 năm 6 tháng", cong: "3 năm 3 tháng", k: 9 }
+
+- id: c2-hinh-phat-trong-bon-noi-dung
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-bien-phap-tu-phap
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 32, khoan: 1, diem: đ, trich: "Tù có thời hạn" }
+    - { van_ban: blhs, dieu: 46, khoan: 1, diem: b, trich: "Trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi" }
+    - { van_ban: blhs, dieu: 47, khoan: 1, diem: a, trich: "Công cụ, phương tiện dùng vào việc phạm tội" }
+  de: Bản án đối với bị cáo Nghị tuyên bốn nội dung. Nội dung nào là hình phạt?
+  dap_an: Phạt Nghị 4 năm tù
+  sai:
+    - { chon: "Tịch thu con dao Nghị dùng để gây án", vi_sao: "Tịch thu công cụ, phương tiện phạm tội là biện pháp tư pháp (Điều 46 và Điều 47), không phải hình phạt." }
+    - { chon: "Buộc Nghị trả lại 50 triệu đồng đã chiếm đoạt cho bị hại", vi_sao: "Trả lại tài sản là biện pháp tư pháp (Điều 48)." }
+    - { chon: "Buộc Nghị công khai xin lỗi người bị hại", vi_sao: "Công khai xin lỗi là biện pháp tư pháp, đi kèm để khắc phục hậu quả." }
+  giai_thich: |
+    Nội dung nào tước bỏ hoặc hạn chế quyền, lợi ích của Nghị để trừng phạt, và nằm trong danh sách hình phạt ở Điều 32? Phạt 4 năm tù. Tịch thu con dao thuộc nhóm nào? Tịch thu công cụ, phương tiện phạm tội, là biện pháp tư pháp. Trả lại tiền, công khai xin lỗi có trong danh sách hình phạt không? Không, đó là biện pháp tư pháp để khắc phục hậu quả.
+
+- id: c2-tich-thu-nao-la-hinh-phat-bo-sung
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tich-thu-vat-hay-tich-thu-tai-san
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 45, trich: "Tịch thu tài sản là tước một phần hoặc toàn bộ tài sản thuộc sở hữu của người bị kết án để nộp vào ngân sách nhà nước." }
+    - { van_ban: blhs, dieu: 47, khoan: 1, diem: b, trich: "Vật hoặc tiền do phạm tội hoặc do mua bán, đổi chác những thứ ấy mà có; khoản thu lợi bất chính từ việc phạm tội" }
+  de: Tòa án tuyên bị cáo Cảnh nhiều nội dung về việc tịch thu. Nội dung nào là hình phạt bổ sung chứ không phải biện pháp tư pháp?
+  dap_an: Tịch thu một phần tài sản thuộc sở hữu của Cảnh để nộp ngân sách, không gắn trực tiếp với tội
+  sai:
+    - { chon: "Tịch thu chiếc xe Cảnh dùng làm phương tiện phạm tội", vi_sao: "Tịch thu phương tiện phạm tội là biện pháp tư pháp." }
+    - { chon: "Tịch thu khoản tiền Cảnh thu lợi bất chính từ việc phạm tội", vi_sao: "Tịch thu khoản thu lợi bất chính là biện pháp tư pháp (Điều 47 khoản 1 điểm b)." }
+    - { chon: "Tịch thu số hàng cấm Cảnh tàng trữ", vi_sao: "Vật Nhà nước cấm tàng trữ bị tịch thu theo Điều 47, là biện pháp tư pháp." }
+  giai_thich: |
+    Thứ bị tịch thu có gắn trực tiếp với tội phạm không? Xe phạm tội, tiền thu lợi bất chính và hàng cấm đều gắn trực tiếp, nên là biện pháp tư pháp. Còn lại một phần tài sản chung của Cảnh thì sao? Không gắn trực tiếp với tội, là tước tài sản của người bị kết án, tức hình phạt bổ sung tịch thu tài sản (Điều 45).
+
+- id: c2-cai-tao-khong-co-cho-o
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-cai-tao-khong-giam-giu
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 36, khoan: 1, trich: "mà đang có nơi làm việc ổn định hoặc có nơi cư trú rõ ràng nếu xét thấy không cần thiết phải cách ly người phạm tội khỏi xã hội" }
+  de: Chị Thơm phạm tội ít nghiêm trọng. Chị không có việc làm ổn định và ở nhà trọ không hợp đồng, hay đổi chỗ. Tòa án có thể phạt chị cải tạo không giam giữ không?
+  dap_an: Không, vì luật đòi người bị phạt phải có nơi làm việc ổn định hoặc nơi cư trú rõ ràng để giám sát
+  sai:
+    - { chon: "Có, vì tội ít nghiêm trọng thì luôn được cải tạo không giam giữ", vi_sao: "Loại tội là điều kiện cần nhưng chưa đủ. Phải có nơi làm việc ổn định hoặc nơi cư trú rõ ràng." }
+    - { chon: "Có, nhưng bị khấu trừ 20% thu nhập", vi_sao: "Khấu trừ 5% đến 20% áp dụng khi đã đủ điều kiện, chị không đủ." }
+    - { chon: "Không, vì cải tạo không giam giữ chỉ áp dụng cho tội nghiêm trọng", vi_sao: "Hình phạt này áp dụng cho cả tội ít nghiêm trọng lẫn tội nghiêm trọng." }
+  giai_thich: |
+    Tội của chị Thơm thuộc loại nào? Ít nghiêm trọng, đúng loại có thể áp dụng. Chị có nơi làm việc ổn định hoặc nơi cư trú rõ ràng không? Không, nên cơ quan hoặc chính quyền không có chỗ giám sát. Điều 36 đòi một trong hai điều kiện đó, nên Tòa án không thể áp dụng.
+
+- id: c2-tinh-tiet-tang-nang-nao
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tinh-tiet-tang-nang
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 52, khoan: 1, diem: g, trich: "Phạm tội 02 lần trở lên" }
+    - { van_ban: blhs, dieu: 51, khoan: 1, diem: b, trich: "Người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại hoặc khắc phục hậu quả" }
+  de: Bị cáo Mậu 71 tuổi, đã phạm tội 02 lần, sau đó tự nguyện bồi thường và thành khẩn khai báo. Tình tiết nào của Mậu là tình tiết tăng nặng trách nhiệm hình sự?
+  dap_an: Phạm tội 02 lần trở lên
+  sai:
+    - { chon: "Tự nguyện bồi thường thiệt hại", vi_sao: "Đây là tình tiết giảm nhẹ (điểm b khoản 1 Điều 51)." }
+    - { chon: "Thành khẩn khai báo", vi_sao: "Đây là tình tiết giảm nhẹ (điểm s khoản 1 Điều 51)." }
+    - { chon: "Là người đủ 70 tuổi trở lên", vi_sao: "Người phạm tội đủ 70 tuổi trở lên là tình tiết giảm nhẹ (điểm o khoản 1 Điều 51), không phải tăng nặng." }
+  giai_thich: |
+    Tình tiết nào làm tăng mức độ nguy hiểm của việc phạm tội? Phạm tội 02 lần trở lên, thuộc điểm g khoản 1 Điều 52. Việc bồi thường, thành khẩn khai báo và tuổi đủ 70 có thuộc danh sách tăng nặng không? Không, cả ba là tình tiết giảm nhẹ ở khoản 1 Điều 51.
+
+- id: c2-loi-dung-chuc-vu-tham-o
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-khong-tinh-hai-lan
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 52, khoan: 2, trich: "Các tình tiết đã được Bộ luật này quy định là dấu hiệu định tội hoặc định khung hình phạt thì không được coi là tình tiết tăng nặng." }
+    - { van_ban: blhs, dieu: 353, khoan: 1, trich: "Người nào lợi dụng chức vụ, quyền hạn chiếm đoạt tài sản mà mình có trách nhiệm quản lý" }
+  de: Ông Cát là giám đốc một đơn vị nhà nước, lợi dụng chức vụ chiếm đoạt tài sản mình có trách nhiệm quản lý và bị xét xử về tội tham ô tài sản. Khi quyết định hình phạt, Tòa án có coi "lợi dụng chức vụ, quyền hạn để phạm tội" là tình tiết tăng nặng đối với ông Cát không?
+  dap_an: Không, vì lợi dụng chức vụ, quyền hạn đã là dấu hiệu định tội của tham ô tài sản
+  sai:
+    - { chon: "Có, vì điểm c khoản 1 Điều 52 liệt kê rõ tình tiết này", vi_sao: "Danh sách có tình tiết này, nhưng khoản 2 loại trừ trường hợp nó đã là dấu hiệu định tội." }
+    - { chon: "Có, vì ông Cát là giám đốc nên trách nhiệm cao hơn", vi_sao: "Luật không có tình tiết tăng nặng dựa trên cương vị giám đốc. Tình tiết đã nằm trong cấu thành." }
+    - { chon: "Không, vì tình tiết tăng nặng chỉ áp dụng cho tội ít nghiêm trọng", vi_sao: "Tình tiết tăng nặng áp dụng với mọi tội, chỉ trừ khi đã là dấu hiệu định tội, định khung." }
+  giai_thich: |
+    Tham ô tài sản có đòi hỏi người phạm tội lợi dụng chức vụ, quyền hạn không? Có, điều luật ghi rõ. Vậy chi tiết này đã dùng để kết tội chưa? Rồi. Khoản 2 Điều 52 nói dấu hiệu định tội không được coi là tình tiết tăng nặng, nên Tòa án không tính thêm lần nữa.
+
+- id: c2-duoi-khung-cuop-giat
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-hinh-phat-duoi-muc-thap-nhat
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 54, khoan: 1, trich: "Tòa án có thể quyết định một hình phạt dưới mức thấp nhất của khung hình phạt được áp dụng nhưng phải trong khung hình phạt liền kề nhẹ hơn của điều luật khi người phạm tội có ít nhất hai tình tiết giảm nhẹ quy định tại khoản 1 Điều 51 của Bộ luật này." }
+    - { van_ban: blhs, dieu: 171, khoan: 1, trich: "Người nào cướp giật tài sản của người khác, thì bị phạt tù từ 01 năm đến 05 năm." }
+    - { van_ban: blhs, dieu: 171, khoan: 2, trich: "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 03 năm đến 10 năm:" }
+  de: Anh Tài phạm tội cướp giật tài sản thuộc khoản 2 Điều 171 (phạt tù từ 03 năm đến 10 năm). Anh có hai tình tiết giảm nhẹ ở khoản 1 Điều 51. Tòa án muốn tuyên dưới mức thấp nhất của khung này. Mức nào Tòa án có thể tuyên?
+  dap_an: 2 năm tù
+  sai:
+    - { chon: "9 tháng tù", vi_sao: "Thấp hơn cả mức thấp nhất của khung liền kề nhẹ hơn (khoản 1: 01 năm đến 05 năm), không được." }
+    - { chon: "6 năm tù", vi_sao: "6 năm nằm trong khung khoản 2, không phải mức dưới mức thấp nhất." }
+    - { chon: "Không được tuyên dưới 03 năm vì cần thêm điều kiện khác", vi_sao: "Anh Tài có hai tình tiết giảm nhẹ ở khoản 1 Điều 51, đã đủ điều kiện." }
+  giai_thich: |
+    Anh Tài có đủ điều kiện hạ dưới mức thấp nhất không? Có, anh có hai tình tiết giảm nhẹ ở khoản 1 Điều 51. Mức mới phải nằm ở khung nào? Khung liền kề nhẹ hơn, tức khoản 1 Điều 171, từ 01 năm đến 05 năm. Mức nào vừa dưới 03 năm vừa trong khoảng 01 đến 05 năm? 2 năm tù.
+
+- id: c2-an-treo-ba-nam
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c2-an-treo
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 65, khoan: 1, trich: "Khi xử phạt tù không quá 03 năm, căn cứ vào nhân thân của người phạm tội và các tình tiết giảm nhẹ, nếu xét thấy không cần phải bắt chấp hành hình phạt tù, thì Tòa án cho hưởng án treo và ấn định thời gian thử thách từ 01 năm đến 05 năm" }
+  de: Anh Nhật bị Tòa án tuyên 3 năm tù, nhân thân tốt, có nhiều tình tiết giảm nhẹ. Nhận định nào đúng về án treo?
+  dap_an: Có thể cho hưởng án treo vì mức tù không quá 3 năm, thời gian thử thách ấn định từ 1 đến 5 năm
+  sai:
+    - { chon: "Không thể, vì án treo chỉ áp dụng khi tù dưới 3 năm", vi_sao: "Luật ghi không quá 03 năm, nên đúng 3 năm vẫn đủ điều kiện." }
+    - { chon: "Có thể, nhưng thời gian thử thách chỉ từ 6 tháng đến 1 năm", vi_sao: "Thời gian thử thách là từ 01 năm đến 05 năm." }
+    - { chon: "Có thể, thời gian thử thách tối đa 10 năm", vi_sao: "Mức tối đa của thời gian thử thách là 05 năm." }
+  giai_thich: |
+    Mức tù 3 năm có thuộc "không quá 03 năm" không? Có, bằng 3 năm vẫn thỏa. Nhân thân tốt và nhiều tình tiết giảm nhẹ có phù hợp điều kiện không? Có. Thời gian thử thách khi đó ấn định trong khoảng nào? Từ 01 năm đến 05 năm (khoản 1 Điều 65).
+
+- id: c2-xoa-an-tich-tinh-nam
+  dang: moc-thoi-han
+  the: c2-xoa-an-tich
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 70, khoan: 2, diem: b, trich: "02 năm trong trường hợp bị phạt tù đến 05 năm" }
+    - { van_ban: blhs, dieu: 70, khoan: 2, diem: c, trich: "03 năm trong trường hợp bị phạt tù từ trên 05 năm đến 15 năm" }
+  tinh: tinh/xoa-an-tich.py
+  de: Ông Hậu bị phạt {{n}} năm tù. Sau khi chấp hành xong hình phạt và các quyết định khác của bản án, ông phải không phạm tội mới trong ít nhất bao nhiêu năm thì đương nhiên được xóa án tích?
+  dap_an: "{{dung}} năm"
+  sai:
+    - { chon: "{{s1}} năm", vi_sao: "Dùng mốc của mức tù khác. Xếp mức tù {{n}} năm vào bậc: đến 5 năm, trên 5 đến 15 năm, hoặc trên 15 năm." }
+    - { chon: "{{s2}} năm", vi_sao: "Dùng mốc của mức tù khác. Xếp mức tù {{n}} năm vào đúng bậc ở khoản 2 Điều 70." }
+    - { chon: "{{s3}} năm", vi_sao: "Dùng mốc của mức tù khác. Xếp mức tù {{n}} năm vào đúng bậc ở khoản 2 Điều 70." }
+  giai_thich: |
+    Mức tù {{n}} năm thuộc bậc nào trong khoản 2 Điều 70? Bậc đó yêu cầu không phạm tội mới trong bao nhiêu năm kể từ khi chấp hành xong? {{dung}} năm.
+  bien_the:
+    - { n: 3, dung: 2, s1: 1, s2: 3, s3: 5 }
+    - { n: 8, dung: 3, s1: 1, s2: 2, s3: 5 }
+    - { n: 20, dung: 5, s1: 1, s2: 2, s3: 3 }
+    - { n: 5, dung: 2, s1: 1, s2: 3, s3: 5 }
