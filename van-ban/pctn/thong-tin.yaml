@@ -1,0 +1,93 @@
+ma: pctn
+ten: Luật Phòng, chống tham nhũng
+so_hieu: 164/2026/VBHN-LQ-VPQH
+trang: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/164-vbhn-vpqh.signed.pdf
+tai_ngay: '2026-12-16'
+tep_goc:
+- tep: 164-vbhn-vpqh.signed.pdf
+  sha256: a83967993ea10de451f62dbd1d10f0b7acb3db7099336fd6ba21b39489ff6edd
+ngay_thi: '2026-12-23'
+van_ban_sua_doi:
+- 1. Luật Doanh nghiệp số 59/2020/QH14 ngày 17 tháng 6 năm 2020 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2021;
+- 2. Luật số 81/2025/QH15 ngày 24 tháng 6 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Luật Tổ chức Tòa án nhân dân, có hiệu lực kể từ ngày 01 tháng 7 năm 2025;
+- 3. Luật số 132/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 7 năm 2026;
+- 4. Luật số 15/2026/QH16 ngày 23 tháng 8 năm 2026 của Quốc hội sửa đổi, bổ sung một số điều của Luật Trách nhiệm bồi thường của Nhà nước, có hiệu lực kể từ ngày 01 tháng 3 năm 2027.
+tong_so_dieu_trong_van_ban: 96
+chuong_bai_bo: []
+so_dieu_da_tach: 96
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: null
+  ten: NHỮNG QUY ĐỊNH CHUNG
+  so_dieu: 8
+  tu_dieu: '1'
+  den_dieu: '8'
+- file: chuong-02.md
+  chuong: II
+  phan: null
+  ten: PHÒNG NGỪA THAM NHŨNG TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+  so_dieu: 46
+  tu_dieu: '9'
+  den_dieu: '54'
+- file: chuong-03.md
+  chuong: III
+  phan: null
+  ten: PHÁT HIỆN THAM NHŨNG TRONG CƠ QUAN, TỔ CHỨC, ĐƠN VỊ
+  so_dieu: 15
+  tu_dieu: '55'
+  den_dieu: '69'
+- file: chuong-04.md
+  chuong: IV
+  phan: null
+  ten: CHẾ ĐỘ TRÁCH NHIỆM CỦA NGƯỜI ĐỨNG ĐẦU CƠ QUAN, TỔ CHỨC, ĐƠN VỊ TRONG PHÒNG, CHỐNG THAM NHŨNG
+  so_dieu: 4
+  tu_dieu: '70'
+  den_dieu: '73'
+- file: chuong-05.md
+  chuong: V
+  phan: null
+  ten: TRÁCH NHIỆM CỦA XÃ HỘI TRONG PHÒNG, CHỐNG THAM NHŨNG
+  so_dieu: 4
+  tu_dieu: '74'
+  den_dieu: '77'
+- file: chuong-06.md
+  chuong: VI
+  phan: null
+  ten: PHÒNG, CHỐNG THAM NHŨNG TRONG DOANH NGHIỆP, TỔ CHỨC KHU VỰC NGOÀI NHÀ NƯỚC
+  so_dieu: 5
+  tu_dieu: '78'
+  den_dieu: '82'
+- file: chuong-07.md
+  chuong: VII
+  phan: null
+  ten: TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC TRONG PHÒNG, CHỐNG THAM NHŨNG
+  so_dieu: 6
+  tu_dieu: '83'
+  den_dieu: '88'
+- file: chuong-08.md
+  chuong: VIII
+  phan: null
+  ten: HỢP TÁC QUỐC TẾ VỀ PHÒNG, CHỐNG THAM NHŨNG
+  so_dieu: 3
+  tu_dieu: '89'
+  den_dieu: '91'
+- file: chuong-09.md
+  chuong: IX
+  phan: null
+  ten: XỬ LÝ THAM NHŨNG VÀ HÀNH VI KHÁC VI PHẠM PHÁP LUẬT VỀ PHÒNG, CHỐNG THAM NHŨNG
+  so_dieu: 4
+  tu_dieu: '92'
+  den_dieu: '95'
+- file: chuong-10.md
+  chuong: X
+  phan: null
+  ten: ĐIỀU KHOẢN THI HÀNH
+  so_dieu: 1
+  tu_dieu: '96'
+  den_dieu: '96'
+doan_chua_co_hieu_luc_vao_ngay_thi: 2
+doi_chieu_pdf:
+  so_dieu_pdf: 96
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []

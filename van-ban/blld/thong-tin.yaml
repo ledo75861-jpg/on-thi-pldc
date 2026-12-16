@@ -1,0 +1,64 @@
+ma: blld
+ten: Bộ luật Lao động
+so_hieu: 18/VBHN-VPQH
+trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm
+tai_ngay: '2026-12-16'
+tep_goc:
+- tep: 2026_131_18/VBHN-VPQH.docx
+  sha256: 1386441b1f513defdd55186d7e65b8432dcac87c2e0d78676de25facb9c5e6ff
+ngay_thi: '2026-12-23'
+van_ban_sua_doi:
+- 1. Luật Công nghiệp công nghệ số số 71/2025/QH15 ngày 14 tháng 6 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2026;
+- 2. Luật Dân số số 113/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2026;
+- 3. Luật Giáo dục nghề nghiệp số 124/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.
+tong_so_dieu_trong_van_ban: 220
+chuong_bai_bo: []
+so_dieu_da_tach: 100
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: null
+  ten: NHỮNG QUY ĐỊNH CHUNG
+  so_dieu: 8
+  tu_dieu: '1'
+  den_dieu: '8'
+- file: chuong-03.md
+  chuong: III
+  phan: null
+  ten: HỢP ĐỒNG LAO ĐỘNG
+  so_dieu: 46
+  tu_dieu: '13'
+  den_dieu: '58'
+- file: chuong-04.md
+  chuong: IV
+  phan: null
+  ten: GIÁO DỤC NGHỀ NGHIỆP VÀ PHÁT TRIỂN KỸ NĂNG NGHỀ
+  so_dieu: 4
+  tu_dieu: '59'
+  den_dieu: '62'
+- file: chuong-08.md
+  chuong: VIII
+  phan: null
+  ten: KỶ LUẬT LAO ĐỘNG, TRÁCH NHIỆM VẬT CHẤT
+  so_dieu: 15
+  tu_dieu: '117'
+  den_dieu: '131'
+- file: chuong-11.md
+  chuong: XI
+  phan: null
+  ten: NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG CHƯA THÀNH NIÊN VÀ MỘT SỐ LAO ĐỘNG KHÁC
+  so_dieu: 25
+  tu_dieu: '143'
+  den_dieu: '167'
+- file: chuong-12.md
+  chuong: XII
+  phan: null
+  ten: BẢO HIỂM XÃ HỘI, BẢO HIỂM Y TẾ, BẢO HIỂM THẤT NGHIỆP
+  so_dieu: 2
+  tu_dieu: '168'
+  den_dieu: '169'
+doan_chua_co_hieu_luc_vao_ngay_thi: 0
+doi_chieu_pdf:
+  so_dieu_pdf: 220
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []

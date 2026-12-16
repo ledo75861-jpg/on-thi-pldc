@@ -1,0 +1,92 @@
+# Nguồn văn bản luật. Chỉ tải từ trang nhà nước (congbao.chinhphu.vn, vanban.chinhphu.vn,
+# datafiles.chinhphu.vn, vbpl.vn). Không dùng thuvienphapluat, luatvietnam.
+# Mỗi văn bản: trang công báo (trang) và tên file trên trang đó (tep), đúng thứ tự trang công báo.
+# File .doc được LibreOffice đổi sang .docx; .docx đọc thẳng; .pdf đọc bằng pdfplumber.
+# doi_chieu_pdf: bản PDF cùng số hiệu, dùng để đếm lại số điều độc lập với bản Word.
+# giu: phần, chương giữ lại theo phạm vi đề cương SP1007 (các chương khác không đưa vào repo).
+
+ngay_thi: 2026-12-23
+
+van_ban:
+  - ma: hien-phap
+    ten: Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam
+    so_hieu: 52/VBHN-VPQH
+    trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-52-vbhn-vpqh-45714.htm
+    tep: ["2025_1045 + 1046_52-VBHN-VPQH.doc"]
+    doi_chieu_pdf: ["2025_1045 + 1046_52-VBHN-VPQH.pdf"]
+    giu: { chuong: all }
+    dung_cho: [c1, c6]
+
+  - ma: blhs
+    ten: Bộ luật Hình sự
+    so_hieu: 135/VBHN-VPQH
+    trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-135-vbhn-vpqh-46165.htm
+    tep:
+      - "2025_1351 + 1352_135-VBHN-VPQH.doc"
+      - "2025_1353 + 1354_135-VBHN-VPQH.doc"
+      - "2025_1355 + 1356_135-VBHN-VPQH.doc"
+      - "2025_1357 + 1358_135-VBHN-VPQH.doc"
+    doi_chieu_pdf:
+      - "2025_1351 + 1352_135-VBHN-VPQH.pdf"
+      - "2025_1353 + 1354_135-VBHN-VPQH.pdf"
+      - "2025_1355 + 1356_135-VBHN-VPQH.pdf"
+      - "2025_1357 + 1358_135-VBHN-VPQH.pdf"
+    # Phần chung + các tội hay dùng trong tình huống + tội phạm về chức vụ (tham nhũng)
+    giu: { phan: ["Phần thứ nhất"], chuong: [XIV, XVI, XXIII] }
+    dung_cho: [c2]
+
+  - ma: bltths
+    ten: Bộ luật Tố tụng hình sự
+    so_hieu: 172/2026/VBHN-LQ-VPQH
+    trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-172-2026-vbhn-lq-vpqh-470669.htm
+    tep: ["2026_544-VBHN_172/2026/VBHN-LQ-VPQH.docx"]
+    doi_chieu_pdf: ["2026_544-VBHN_172/2026/VBHN-LQ-VPQH.pdf"]
+    giu: { phan: ["Phần thứ nhất"] }      # tố tụng hình sự chỉ soạn mức cơ bản
+    dung_cho: [c2]
+
+  - ma: pctn
+    ten: Luật Phòng, chống tham nhũng
+    so_hieu: 164/2026/VBHN-LQ-VPQH
+    trang: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/164-vbhn-vpqh.signed.pdf
+    tep: ["164-vbhn-vpqh.signed.pdf"]
+    doi_chieu_pdf: ["164-vbhn-vpqh.signed.pdf"]   # chỉ có PDF: đếm lại bằng pdftotext
+    giu: { chuong: all }
+    dung_cho: [c2]
+
+  - ma: blds
+    ten: Bộ luật Dân sự
+    so_hieu: 91/2015/QH13
+    trang: https://congbao.chinhphu.vn/van-ban/luat-so-91-2015-qh13-18397.htm
+    tep:
+      - "91_2015_QH13(13017).pdf"   # Công báo số 1243 + 1244: Điều 1 đến 364
+      - "91_2015_QH13(13019).pdf"   # Công báo số 1245 + 1246: Điều 365 đến 689
+    doi_chieu_pdf: ["91_2015_QH13(13017).pdf", "91_2015_QH13(13019).pdf"]   # chỉ có PDF: đếm lại bằng pdftotext
+    giu: { phan: ["Phần thứ nhất", "Phần thứ hai", "Phần thứ tư"] }
+    dung_cho: [c3]
+
+  - ma: bltds
+    ten: Bộ luật Tố tụng dân sự
+    so_hieu: 21/VBHN-VPQH
+    trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-468974.htm
+    tep: ["2026_134_21/VBHN-VPQH.docx"]
+    doi_chieu_pdf: ["2026_134_21/VBHN-VPQH.pdf"]
+    giu: { phan: ["Phần thứ nhất"], chuong: [XII] }
+    dung_cho: [c3]
+
+  - ma: blld
+    ten: Bộ luật Lao động
+    so_hieu: 18/VBHN-VPQH
+    trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm
+    tep: ["2026_131_18/VBHN-VPQH.docx"]
+    doi_chieu_pdf: ["2026_131_18/VBHN-VPQH.pdf"]
+    giu: { chuong: [I, III, IV, VIII, XI, XII] }
+    dung_cho: [c4]
+
+  - ma: shtt
+    ten: Luật Sở hữu trí tuệ
+    so_hieu: 160/2026/VBHN-LQ-VPQH
+    trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-160-2026-vbhn-lq-vpqh-470657.htm
+    tep: ["2026_540-VBHN_160/2026/VBHN-LQ-VPQH.docx"]
+    doi_chieu_pdf: ["2026_540-VBHN_160/2026/VBHN-LQ-VPQH.pdf"]
+    giu: { chuong: all }
+    dung_cho: [c5]

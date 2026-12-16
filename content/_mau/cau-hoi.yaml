@@ -1,0 +1,21 @@
+# Câu hỏi trắc nghiệm 4 phương án. Định dạng: docs/data-format.md, mục 4.
+# Câu để riêng cho đề thi thử: nhom: thi-thu (không hiện khi luyện tập).
+#
+# - id: cX-ten-cau
+#   dang: xac-dinh-loi           # khai-niem | tach-qppl | xac-dinh-loi | giai-doan | chia-thua-ke | tong-hop-hinh-phat | moc-thoi-han | kien-thuc-chung | khac
+#   tinh_huong: true
+#   the: cX-ten-the
+#   muc: "X.1"
+#   nguon: { loai: luat }        # luat | slide | giao-trinh (kèm chi_tiet có số trang) | kien-thuc-chung (kèm url, ngay_kiem_tra)
+#   can_cu:
+#     - { van_ban: blhs, dieu: 10, khoan: 2, trich: "…" }
+#   de: Đề bài gọn, đủ dữ kiện.
+#   dap_an: Phương án đúng
+#   sai:
+#     - { chon: Phương án sai 1, vi_sao: Nhầm ... }
+#     - { chon: Phương án sai 2, vi_sao: Nhầm ... }
+#     - { chon: Đáp án khác, vi_sao: ... }      # nếu dùng thì viết đúng chữ này; trang luôn để nó cuối
+#   giai_thich: |
+#     X có thấy trước hậu quả không? Có ... X có mong muốn không? Không ... Vậy ...
+#   # Câu tính số: tinh: tinh/ten.py và ít nhất 3 bien_the; dùng {{ten_bien}} trong đề và phương án.
+[]

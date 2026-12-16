@@ -1,0 +1,36 @@
+- so: '0_2'
+  chuong: I
+  dieu: '9'
+  noi_dung: Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Nghị quyết số 203/2025/QH15 sửa đổi, bổ sung một số điều của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực thi hành từ ngày 16 tháng 6 năm 2025.
+  hieu_luc: '2025-06-16'
+  sau_ngay_thi: false
+  ca_dieu: true
+- so: '0_3'
+  chuong: I
+  dieu: '10'
+  noi_dung: Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Nghị quyết số 203/2025/QH15 sửa đổi, bổ sung một số điều của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực thi hành từ ngày 16 tháng 6 năm 2025.
+  hieu_luc: '2025-06-16'
+  sau_ngay_thi: false
+  ca_dieu: true
+- so: '0_4'
+  chuong: V
+  dieu: '84'
+  noi_dung: Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Nghị quyết số 203/2025/QH15 sửa đổi, bổ sung một số điều của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực thi hành từ ngày 16 tháng 6 năm 2025.
+  hieu_luc: '2025-06-16'
+  sau_ngay_thi: false
+  doan:
+  - 1. Chủ tịch nước, Ủy ban thường vụ Quốc hội, Hội đồng dân tộc, Ủy ban của Quốc hội, Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Kiểm toán nhà nước, Ủy ban trung ương Mặt trận Tổ quốc Việt Nam và cơ quan trung ương của tổ chức chính trị - xã hội có quyền trình dự án luật trước Quốc hội, trình dự án pháp lệnh trước Ủy ban thường vụ Quốc hội.
+- so: '0_5'
+  chuong: IX
+  dieu: '110'
+  noi_dung: Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Nghị quyết số 203/2025/QH15 sửa đổi, bổ sung một số điều của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực thi hành từ ngày 16 tháng 6 năm 2025.
+  hieu_luc: '2025-06-16'
+  sau_ngay_thi: false
+  ca_dieu: true
+- so: '0_6'
+  chuong: IX
+  dieu: '111'
+  noi_dung: Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Nghị quyết số 203/2025/QH15 sửa đổi, bổ sung một số điều của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực thi hành từ ngày 16 tháng 6 năm 2025.
+  hieu_luc: '2025-06-16'
+  sau_ngay_thi: false
+  ca_dieu: true

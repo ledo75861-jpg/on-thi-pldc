@@ -1,0 +1,127 @@
+ma: blhs
+ten: Bộ luật Hình sự
+so_hieu: 135/VBHN-VPQH
+trang: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-135-vbhn-vpqh-46165.htm
+tai_ngay: '2026-12-16'
+tep_goc:
+- tep: 2025_1351 + 1352_135-VBHN-VPQH.doc
+  sha256: 57336f626c4687da33ff6df56bb979032673a21cde3d58b8be7e8a98a173c0ed
+- tep: 2025_1353 + 1354_135-VBHN-VPQH.doc
+  sha256: 2677b71710d70f0558125a94c0979f997720db92d5557f77c15ce3afa1042ee7
+- tep: 2025_1355 + 1356_135-VBHN-VPQH.doc
+  sha256: 1344921bb621cfbc55adc0976cb63ebe5e31c1cc27366ab9514f4dd337852ff8
+- tep: 2025_1357 + 1358_135-VBHN-VPQH.doc
+  sha256: 52b51f47877b22e6dc01167529e90db3f1db6130a84138143868cb9a73542c0f
+ngay_thi: '2026-12-23'
+van_ban_sua_doi:
+- 1. Luật số 12/2017/QH14 ngày 20 tháng 6 năm 2017 của Quốc hội sửa đổi, bổ sung một số điều của Bộ luật Hình sự số 100/2015/QH13, có hiệu lực kể từ ngày 01 tháng 01 năm 2018;
+- 2. Luật Tư pháp người chưa thành niên số 59/2024/QH15 ngày 30 tháng 11 năm 2024 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2026;
+- 3. Luật số 86/2025/QH15 ngày 25 tháng 6 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Bộ luật Hình sự, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.
+tong_so_dieu_trong_van_ban: 410
+chuong_bai_bo:
+- XII
+so_dieu_da_tach: 151
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: Phần thứ nhất
+  ten: ĐIỀU KHOẢN CƠ BẢN
+  so_dieu: 4
+  tu_dieu: '1'
+  den_dieu: '4'
+- file: chuong-02.md
+  chuong: II
+  phan: Phần thứ nhất
+  ten: HIỆU LỰC CỦA BỘ LUẬT HÌNH SỰ
+  so_dieu: 3
+  tu_dieu: '5'
+  den_dieu: '7'
+- file: chuong-03.md
+  chuong: III
+  phan: Phần thứ nhất
+  ten: TỘI PHẠM
+  so_dieu: 12
+  tu_dieu: '8'
+  den_dieu: '19'
+- file: chuong-04.md
+  chuong: IV
+  phan: Phần thứ nhất
+  ten: NHỮNG TRƯỜNG HỢP LOẠI TRỪ TRÁCH NHIỆM HÌNH SỰ
+  so_dieu: 7
+  tu_dieu: '20'
+  den_dieu: '26'
+- file: chuong-05.md
+  chuong: V
+  phan: Phần thứ nhất
+  ten: THỜI HIỆU TRUY CỨU TRÁCH NHIỆM HÌNH SỰ, MIỄN TRÁCH NHIỆM HÌNH SỰ
+  so_dieu: 3
+  tu_dieu: '27'
+  den_dieu: '29'
+- file: chuong-06.md
+  chuong: VI
+  phan: Phần thứ nhất
+  ten: HÌNH PHẠT
+  so_dieu: 16
+  tu_dieu: '30'
+  den_dieu: '45'
+- file: chuong-07.md
+  chuong: VII
+  phan: Phần thứ nhất
+  ten: CÁC BIỆN PHÁP TƯ PHÁP
+  so_dieu: 4
+  tu_dieu: '46'
+  den_dieu: '49'
+- file: chuong-08.md
+  chuong: VIII
+  phan: Phần thứ nhất
+  ten: QUYẾT ĐỊNH HÌNH PHẠT
+  so_dieu: 10
+  tu_dieu: '50'
+  den_dieu: '59'
+- file: chuong-09.md
+  chuong: IX
+  phan: Phần thứ nhất
+  ten: THỜI HIỆU THI HÀNH BẢN ÁN, MIỄN CHẤP HÀNH HÌNH PHẠT, GIẢM THỜI HẠN CHẤP HÀNH HÌNH PHẠT
+  so_dieu: 9
+  tu_dieu: '60'
+  den_dieu: '68'
+- file: chuong-10.md
+  chuong: X
+  phan: Phần thứ nhất
+  ten: XÓA ÁN TÍCH
+  so_dieu: 5
+  tu_dieu: '69'
+  den_dieu: '73'
+- file: chuong-11.md
+  chuong: XI
+  phan: Phần thứ nhất
+  ten: NHỮNG QUY ĐỊNH ĐỐI VỚI PHÁP NHÂN THƯƠNG MẠI PHẠM TỘI
+  so_dieu: 16
+  tu_dieu: '74'
+  den_dieu: '89'
+- file: chuong-14.md
+  chuong: XIV
+  phan: Phần thứ hai
+  ten: CÁC TỘI XÂM PHẠM TÍNH MẠNG, SỨC KHỎE, NHÂN PHẨM, DANH DỰ CỦA CON NGƯỜI
+  so_dieu: 34
+  tu_dieu: '123'
+  den_dieu: '156'
+- file: chuong-16.md
+  chuong: XVI
+  phan: Phần thứ hai
+  ten: CÁC TỘI XÂM PHẠM SỞ HỮU
+  so_dieu: 13
+  tu_dieu: '168'
+  den_dieu: '180'
+- file: chuong-23.md
+  chuong: XXIII
+  phan: Phần thứ hai
+  ten: CÁC TỘI PHẠM VỀ CHỨC VỤ
+  so_dieu: 15
+  tu_dieu: '352'
+  den_dieu: '366'
+doan_chua_co_hieu_luc_vao_ngay_thi: 0
+doi_chieu_pdf:
+  so_dieu_pdf: 410
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []

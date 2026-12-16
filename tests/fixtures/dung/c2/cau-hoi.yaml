@@ -1,0 +1,38 @@
+- id: c2-loi-ban-nham
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-loi-co-y-truc-tiep
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 10, khoan: 2, trich: "thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn … để mặc cho hậu quả xảy ra" }
+  de: A bắn vào đám đông, biết có thể trúng người nhưng mặc kệ. Lỗi của A là gì?
+  dap_an: Cố ý gián tiếp
+  sai:
+    - { chon: Cố ý trực tiếp, vi_sao: A không mong muốn hậu quả. }
+    - { chon: Vô ý vì quá tự tin, vi_sao: A không tin hậu quả sẽ không xảy ra. }
+    - { chon: Đáp án khác, vi_sao: Đã có phương án đúng. }
+  giai_thich: |
+    A có thấy trước hậu quả không? Có. A có mong muốn không? Không, nhưng mặc kệ. Vậy là cố ý gián tiếp.
+- id: c2-tong-hop-tu
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-loi-co-y-truc-tiep
+  muc: "2.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "các hình phạt đó được cộng lại thành hình phạt chung" }
+  tinh: tinh/tong-hop.py
+  de: B bị xử cùng lúc hai tội, {{a}} năm tù và {{b}} năm tù. Hình phạt chung là bao nhiêu?
+  dap_an: "{{chung}} năm tù"
+  sai:
+    - { chon: "{{a}} năm tù", vi_sao: Chỉ lấy hình phạt của một tội. }
+    - { chon: "{{b}} năm tù", vi_sao: Chỉ lấy hình phạt của tội kia. }
+    - { chon: "{{sai_cong}} năm tù", vi_sao: Cộng sai. }
+  giai_thich: |
+    Hai hình phạt cùng loại không? Có, cùng là tù có thời hạn. Cộng lại được bao nhiêu? {{chung}} năm.
+  bien_the:
+    - { a: 5, b: 3, chung: 8, sai_cong: 9 }
+    - { a: 7, b: 2, chung: 9, sai_cong: 10 }
+    - { a: 4, b: 6, chung: 10, sai_cong: 11 }

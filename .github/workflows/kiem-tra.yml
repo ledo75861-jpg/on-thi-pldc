@@ -1,0 +1,33 @@
+# Chạy trên mọi pull request và mỗi lần gộp vào main.
+# Job "kiem-tra" là required status check của nhánh main: PR không qua thì không gộp được.
+name: Kiểm tra
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  kiem-tra:
+    name: kiem-tra
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Cài gói
+        run: npm ci
+      - name: Test script kiểm tra
+        run: npm test
+      - name: Kiểm tra nội dung (định dạng, trích luật, hiệu lực, kiến thức chung, script tính số, hình)
+        run: npm run kiem-tra

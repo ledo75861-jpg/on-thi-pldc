@@ -1,0 +1,64 @@
+- id: c2-trich-sai
+  dang: khai-niem
+  the: c2-the-loi-hinh
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 10, khoan: 1, trich: "Người phạm tội nhận thức rõ hành vi của mình là nguy hại cho xã hội" }
+  de: Câu trích sai chữ.
+  dap_an: A
+  sai: [{ chon: B, vi_sao: x }, { chon: C, vi_sao: x }, { chon: D, vi_sao: x }]
+  giai_thich: x
+- id: c2-sau-ngay-thi
+  dang: khai-niem
+  the: c2-the-loi-hinh
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: pctn, dieu: 5, khoan: 1, trich: "Công dân có quyền phát hiện, phản ánh, tố cáo" }
+  de: Câu trích phần có hiệu lực sau ngày thi.
+  dap_an: A
+  sai: [{ chon: B, vi_sao: x }, { chon: C, vi_sao: x }, { chon: D, vi_sao: x }]
+  giai_thich: x
+- id: c2-luat-cam
+  dang: khai-niem
+  the: c2-the-loi-hinh
+  muc: "2.1"
+  nguon: { loai: slide, chi_tiet: "Slide chương 2, tr. 5" }
+  de: Theo Bộ luật Hình sự 36/2026/QH16 thì sao?
+  dap_an: A
+  sai: [{ chon: B, vi_sao: x }, { chon: C, vi_sao: x }, { chon: D, vi_sao: x }]
+  giai_thich: x
+- id: c2-tinh-sai
+  dang: tong-hop-hinh-phat
+  the: c2-the-loi-hinh
+  muc: "2.2"
+  nguon: { loai: slide, chi_tiet: "Slide chương 2, tr. 9" }
+  tinh: tinh/tong-hop.py
+  de: Tổng hợp {{a}} năm tù và {{b}} năm tù thì thế nào?
+  dap_an: "{{chung}}"
+  sai: [{ chon: "{{a}}", vi_sao: x }, { chon: "{{b}}", vi_sao: x }, { chon: "{{sai_cong}}", vi_sao: x }]
+  giai_thich: x
+  bien_the:
+    - { a: 5, b: 3, chung: 8, sai_cong: 9 }
+    - { a: 7, b: 2, chung: 10, sai_cong: 10 }
+    - { a: 4, b: 6, chung: 10, sai_cong: 11 }
+- id: c2-ca-a-va-b
+  dang: khai-niem
+  the: c2-the-loi-hinh
+  muc: "2.1"
+  nguon: { loai: slide, chi_tiet: "Slide chương 2, tr. 3" }
+  de: Câu có phương án cấm.
+  dap_an: Cả A và B đều đúng
+  sai: [{ chon: B, vi_sao: x }, { chon: C, vi_sao: x }, { chon: D, vi_sao: x }]
+  giai_thich: x
+- id: c2-tinh-huong-thieu-hoi
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-the-loi-hinh
+  muc: "2.1"
+  nguon: { loai: slide, chi_tiet: "Slide chương 2, tr. 7" }
+  de: Tình huống.
+  dap_an: A
+  sai: [{ chon: B, vi_sao: x }, { chon: C, vi_sao: x }, { chon: D, vi_sao: x }]
+  giai_thich: Kết luận luôn.
