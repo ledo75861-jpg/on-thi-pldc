@@ -105,3 +105,9 @@ từng giá trị trả về với biến thể. Lời giải và phương án d
 `van-ban/<mã>/thong-tin.yaml`: số hiệu, link nguồn, mã băm file gốc, các chương đã tách.
 `van-ban/<mã>/chu-thich.yaml`: chú thích cuối trang của bản hợp nhất, kèm ngày hiệu lực.
 Tạo lại: `python3 tools/van-ban/tao.py` (cần curl, libreoffice, pdftotext, python3-pdfplumber, pyyaml).
+
+## Trang web
+- `npm run build` tạo `dist/` (danh sách chương tự lấy từ `content/`); `npm run dev` build rồi mở trang thử trên máy.
+- Cấu hình trang và đề thi thử (40 câu, 50 phút, số câu mỗi chương) ở `config/site.yaml`; sửa số ở đó, không sửa code. Câu `nhom: thi-thu` được ghép thành tối đa 3 đề không trùng nhau.
+- Nút "Báo lỗi câu này": điền `bao_loi.form_url` (và `truong_ma_cau`) trong `config/site.yaml` để dùng Google Form; để trống thì mở issue GitHub có sẵn mã câu.
+- GitHub Pages: Settings → Pages → Source = GitHub Actions.
