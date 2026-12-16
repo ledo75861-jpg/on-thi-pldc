@@ -1,0 +1,17 @@
+{
+  "name": "on-thi-pldc",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Trang ôn thi Pháp luật Việt Nam đại cương SP1007 (HCMUT)",
+  "type": "module",
+  "scripts": {
+    "kiem-tra": "node tools/kiem-tra.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "js-yaml": "^5.6.0"
+  }
+}

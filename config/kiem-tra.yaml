@@ -1,0 +1,41 @@
+# Cấu hình cho script kiểm tra (tools/kiem-tra.mjs). Chỉ thread khung sửa file này.
+
+# Đề thật dùng số liệu đúng vào ngày thi: phần luật có hiệu lực sau ngày này không được dùng.
+ngay_thi: 2026-12-23
+
+# Văn bản chưa có hiệu lực vào ngày thi (01/3/2027 mới có hiệu lực). Nội dung nhắc tới số hiệu này là lỗi.
+van_ban_cam:
+  - { so_hieu: 36/2026/QH16, ten: Bộ luật Hình sự mới }
+  - { so_hieu: 50/2026/QH16, ten: Bộ luật Tố tụng hình sự mới }
+  - { so_hieu: 52/2026/QH16, ten: Luật sửa Bộ luật Lao động }
+
+# Số câu mỗi chương (hướng dẫn project, mục 4). Script nhắc khi chưa đủ, không chặn PR,
+# vì mỗi chương nộp hai PR (luyện tập trước, câu để riêng sau).
+so_cau:
+  c1: { luyen_tap: 65, thi_thu: 21, kien_thuc_chung_luyen_tap: 15, kien_thuc_chung_thi_thu: 3 }
+  c2: { luyen_tap: 50, thi_thu: 21 }
+  c3: { luyen_tap: 50, thi_thu: 21 }
+  c4: { luyen_tap: 50, thi_thu: 21 }
+  c5: { luyen_tap: 50, thi_thu: 18 }
+  c6: { luyen_tap: 50, thi_thu: 18 }
+# C2, C3, C4: ít nhất một nửa câu luyện tập là tình huống.
+ti_le_tinh_huong_toi_thieu: { c2: 0.5, c3: 0.5, c4: 0.5 }
+
+# Nguồn được phép cho câu kiến thức chung (c1-kc-...): trang cơ quan nhà nước (*.gov.vn) và báo chính thống.
+nguon_kien_thuc_chung:
+  duoi_ten_mien: [.gov.vn]
+  ten_mien:
+    - quochoi.vn
+    - baochinhphu.vn
+    - chinhphu.vn
+    - nhandan.vn
+    - dangcongsan.vn
+    - vietnamplus.vn
+    - qdnd.vn
+    - cand.com.vn
+    - vov.vn
+    - vtv.vn
+    - daibieunhandan.vn
+    - tapchicongsan.org.vn
+  # "còn mới": ngày kiểm tra không quá số ngày này trước ngày thi
+  toi_da_ngay_truoc_ngay_thi: 60

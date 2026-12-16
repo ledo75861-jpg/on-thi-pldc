@@ -1,0 +1,9 @@
+- id: c1-kc-so-tinh
+  dang: kien-thuc-chung
+  the: c1-the-kc
+  muc: "1.1"
+  nguon: { loai: kien-thuc-chung, url: "https://vi.wikipedia.org/wiki/Tinh", ngay_kiem_tra: 2025-01-01 }
+  de: Việt Nam có bao nhiêu tỉnh?
+  dap_an: A
+  sai: [{ chon: B, vi_sao: x }, { chon: C, vi_sao: x }, { chon: D, vi_sao: x }]
+  giai_thich: x

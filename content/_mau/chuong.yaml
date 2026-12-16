@@ -1,0 +1,13 @@
+# CHƯƠNG MẪU. Cách dùng:
+#   1. Chép cả thư mục: cp -r content/_mau content/c2
+#   2. Đổi mọi "cX" thành mã chương, điền tên chương và các mục theo đề cương.
+# Thư mục bắt đầu bằng "_" không được build và không bị kiểm.
+ma: cX
+so: 0
+ten: Tên chương theo đề cương
+gioi_thieu: Một câu giới thiệu chương.
+# false: trang ghi "Chưa đối chiếu slide" (C5, C6 khi soạn trước lúc có slide)
+doi_chieu_slide: true
+muc:
+  "X.1": Tên mục 1
+  "X.2": Tên mục 2

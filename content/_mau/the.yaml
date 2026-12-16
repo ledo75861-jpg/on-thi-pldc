@@ -1,0 +1,17 @@
+# Thẻ học, theo thứ tự học. Định dạng: docs/data-format.md, mục 3.
+# Thứ tự trong thẻ: câu hỏi đời thường -> định nghĩa một câu -> câu chuyện có nhân vật -> trích luật -> chỗ dễ nhầm.
+#
+# - id: cX-ten-the
+#   muc: "X.1"
+#   tieu_de: Tiêu đề thẻ
+#   loai: khai-niem              # khai-niem | bay | tinh-huong | tom-tat
+#   khoi:
+#     - md: |
+#         Câu hỏi đời thường?
+#         **Thuật ngữ** là ... (định nghĩa một câu). Hình X.1 cho thấy ...
+#     - hinh: hinh/ten-hinh.svg
+#       chu_thich: Hình X.1. Chú thích
+#     - luat: { van_ban: blhs, dieu: 10, khoan: 1, trich: "nguyên văn, có thể lược bằng …" }
+#     - bay: Tên bẫy (mỗi thẻ tối đa một bẫy)
+#       md: Giải thích chỗ dễ nhầm.
+[]

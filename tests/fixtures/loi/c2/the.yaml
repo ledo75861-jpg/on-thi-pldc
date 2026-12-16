@@ -1,0 +1,8 @@
+- id: c2-the-loi-hinh
+  muc: "2.1"
+  tieu_de: Hình màu cứng
+  loai: tom-tat
+  khoi:
+    - md: Hình 2.1 có màu cứng.
+    - hinh: hinh/mau-cung.svg
+      chu_thich: Hình 2.1. Màu cứng

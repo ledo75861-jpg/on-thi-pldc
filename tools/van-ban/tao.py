@@ -272,3 +272,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+    import bao_cao
+    bao_cao.main()

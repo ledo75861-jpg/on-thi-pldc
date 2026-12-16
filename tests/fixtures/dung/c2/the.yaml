@@ -1,0 +1,18 @@
+- id: c2-loi-co-y-truc-tiep
+  muc: "2.1"
+  tieu_de: Cố ý trực tiếp
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bắn người mà mong người đó chết thì lỗi gì?
+        **Cố ý trực tiếp** là thấy trước hậu quả và mong muốn hậu quả xảy ra. Hình 2.1 tóm tắt hai câu hỏi.
+    - hinh: hinh/hai-cau-hoi.svg
+      chu_thich: Hình 2.1. Hai câu hỏi xác định lỗi
+    - luat: { van_ban: blhs, dieu: 10, khoan: 1, trich: "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra" }
+- id: c2-bay-de-mac
+  muc: "2.1"
+  tieu_de: Để mặc không phải là vô ý
+  loai: bay
+  khoi:
+    - bay: Không mong muốn thì chưa chắc là vô ý
+      md: Thấy trước, không mong muốn nhưng để mặc là cố ý gián tiếp.

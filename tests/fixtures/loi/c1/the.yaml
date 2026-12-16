@@ -1,0 +1,5 @@
+- id: c1-the-kc
+  muc: "1.1"
+  tieu_de: Kiến thức chung
+  loai: tom-tat
+  khoi: [{ md: Thẻ. }]
