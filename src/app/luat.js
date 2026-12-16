@@ -21,7 +21,7 @@ export function veLuat(l, { moSan = false } = {}) {
   const sang = doanDuocTrich(l);
   return h(
     'div.luat',
-    h('div.luat-dau', h('span.luat-nguon', `${l.van_ban} (${l.so_hieu})`), h('strong', viTri(l))),
+    h('div.luat-dau', h('span.luat-nguon', `${l.van_ban} (${l.so_hieu}) · `), h('strong', viTri(l))),
     h('blockquote.luat-trich', l.trich),
     h(
       'details.luat-ca-dieu',

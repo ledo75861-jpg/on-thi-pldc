@@ -1,4 +1,4 @@
-/* Giao diện trang ôn thi NMLT.
+/* Giao diện trang ôn thi PLDC.
    Bảng màu và cặp font lấy theo taste skill (tasteskill 2.5.1): palette "soot-pale-lime",
    cặp chữ "Manrope + JetBrains Mono", bo góc "soft". Chế độ sáng dùng bảng màu đảo (inv) của palette đó.
    Không dùng màu tím. */
@@ -197,37 +197,7 @@ figcaption { font-size: 15px; color: var(--muted); margin-top: 6px; }
   border-radius: var(--r-m); padding: 14px 16px; margin: 0 0 18px;
 }
 .bay-tieu-de { font-weight: 700; margin-bottom: 8px; display: flex; gap: 8px; }
-.bay .code { background: var(--bg); }
 .nguon { font-size: 14px; color: var(--muted); margin-top: 8px; }
-
-/* ---------- khối code ---------- */
-.code {
-  font: 400 15px / 1.6 var(--font-mono); font-variant-ligatures: none;
-  background: var(--surface); border-radius: var(--r-m); border: 1px solid var(--line);
-  padding: 10px 0; margin: 0 0 14px; overflow-x: auto;
-}
-.code-dong { display: grid; grid-template-columns: 3.2ch 1fr; gap: 0 12px; padding: 0 14px 0 6px; }
-.code-dong .so { color: var(--muted); text-align: right; user-select: none; opacity: 0.7; }
-/* Dòng dài thì xuống dòng có thụt vào, để hạn chế cuộn ngang trên điện thoại */
-.code-dong .nd { white-space: pre-wrap; overflow-wrap: anywhere; padding-left: 2ch; text-indent: -2ch; }
-.code-dong.sang { background: var(--hl); box-shadow: inset 3px 0 0 var(--hl-line); }
-@media (max-width: 480px) { .code { font-size: 13.5px; } }
-.tk-kw { color: var(--c-kw); font-weight: 500; }
-.tk-type { color: var(--c-type); }
-.tk-str { color: var(--c-str); }
-.tk-num { color: var(--c-num); }
-.tk-com { color: var(--c-com); font-style: italic; }
-.tk-pre { color: var(--c-pre); }
-.tk-fn { color: var(--c-fn); }
-:root[data-theme='dark'] .tk-kw { font-weight: 400; }
-
-.output { font: 400 15px / 1.5 var(--font-mono); white-space: pre-wrap; background: var(--surface-2); border-radius: var(--r-s); padding: 10px 12px; margin: 0 0 14px; overflow-wrap: anywhere; }
-.output-nhan { font: 600 13px var(--font-text); color: var(--muted); margin-bottom: 4px; }
-
-.giai-dong { border: 1px solid var(--line); border-radius: var(--r-m); padding: 12px 14px; margin: -4px 0 18px; }
-.giai-dong-dau { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); margin-bottom: 6px; }
-.giai-dong-nut { display: flex; gap: 6px; }
-.giai-dong-nut .nut { min-height: 40px; padding: 0 12px; font-size: 14px; }
 
 /* ---------- câu hỏi ---------- */
 .cau-de { font-size: 18px; }
@@ -288,29 +258,6 @@ a.o:hover { transform: translateY(-2px); border-color: var(--ink); }
 .thong-bao.canh { background: var(--warn-bg); }
 .thong-bao.loi { background: var(--bad-bg); }
 
-/* ---------- bài code ---------- */
-.bai-luoi { display: grid; gap: 20px; }
-@media (min-width: 1000px) { .bai-luoi { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; } }
-.trinh-soan { border: 1px solid var(--line); border-radius: var(--r-m); overflow: hidden; background: var(--surface); }
-.trinh-soan .cm-editor { font-size: 15px; min-height: 280px; max-height: 70vh; }
-.trinh-soan .cm-scroller { font-family: var(--font-mono); font-variant-ligatures: none; line-height: 1.6; }
-.trinh-soan textarea.du-phong { width: 100%; min-height: 300px; font: 15px/1.6 var(--font-mono); border: 0; padding: 12px; background: var(--surface); color: var(--ink); resize: vertical; tab-size: 4; }
-.khuon-chi-doc { font-size: 14px; }
-.khuon-chi-doc summary { cursor: pointer; color: var(--muted); padding: 6px 0; min-height: 40px; display: flex; align-items: center; }
-.ket-qua-test { display: grid; gap: 8px; margin: 12px 0; }
-.test { border: 1px solid var(--line); border-radius: var(--r-s); padding: 10px 12px; font-size: 15px; }
-.test.dung { border-color: var(--ok); }
-.test.sai { border-color: var(--bad); }
-.test-dau { display: flex; gap: 8px; align-items: center; font-weight: 600; }
-.test.dung .test-dau { color: var(--ok); }
-.test.sai .test-dau { color: var(--bad); }
-.test pre { margin: 6px 0 0; font: 14px/1.5 var(--font-mono); white-space: pre-wrap; overflow-wrap: anywhere; }
-.loi-bien-dich { font: 14px/1.5 var(--font-mono); white-space: pre-wrap; background: var(--bad-bg); border-radius: var(--r-s); padding: 10px 12px; overflow-x: auto; }
-.cm-dong-loi { background: color-mix(in srgb, var(--bad) 18%, transparent); }
-.nap-trinh-bien-dich { border: 1px dashed var(--line); border-radius: var(--r-m); padding: 14px; margin: 0 0 14px; }
-.chi-may-tinh { display: none; }
-@media (max-width: 759px) { .chi-may-tinh { display: block; } }
-
 /* ---------- hộp thoại xem lại thẻ ---------- */
 dialog { border: 1px solid var(--line); border-radius: var(--r-l); background: var(--bg); color: var(--ink); padding: 0; width: min(760px, 94vw); max-height: 88vh; }
 dialog::backdrop { background: rgb(0 0 0 / 0.45); }
@@ -345,3 +292,16 @@ dialog::backdrop { background: rgb(0 0 0 / 0.45); }
 .o-soan-the textarea.du-phong { width: 100%; min-height: 200px; font: 15px/1.6 var(--font-mono); border: 0; padding: 12px; background: var(--surface); color: var(--ink); }
 .sua-chay .o-nhap { margin-top: 4px; }
 .sua-chay .hang-nut { margin-top: 10px; }
+
+/* ---------- điều luật ---------- */
+.luat { border: 1px solid var(--line); border-radius: var(--r-s); background: var(--surface); padding: 12px 14px; margin: 14px 0; }
+.luat-nguon { font-weight: 600; font-size: 14px; color: var(--muted); margin: 0 0 6px; }
+.luat-trich { margin: 0; padding-left: 12px; border-left: 3px solid var(--accent); overflow-wrap: anywhere; }
+.luat details { margin-top: 10px; }
+.luat summary { cursor: pointer; font-weight: 500; min-height: 32px; }
+.luat .duoc-trich { background: var(--hl); box-shadow: inset 3px 0 0 var(--hl-line); padding-left: 8px; }
+.so-cu { border-left: 3px solid var(--line); padding-left: 10px; color: var(--muted); }
+.cau-thi { margin: 0 0 28px; }
+.cau-thi-so { font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+.thanh-thi { position: sticky; top: 0; z-index: 5; display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 10px 0; background: var(--bg); border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.cuon-ngang { overflow-x: auto; }

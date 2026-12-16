@@ -10,6 +10,8 @@ on:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -31,3 +33,21 @@ jobs:
         run: npm test
       - name: Kiểm tra nội dung (định dạng, trích luật, hiệu lực, kiến thức chung, script tính số, hình)
         run: npm run kiem-tra
+      - name: Build trang
+        run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        with:
+          path: dist
+
+  trien-khai:
+    # Chỉ đăng trang khi gộp vào main và kiem-tra đã qua.
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    needs: kiem-tra
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.dang.outputs.page_url }}
+    steps:
+      - id: dang
+        uses: actions/deploy-pages@v4
