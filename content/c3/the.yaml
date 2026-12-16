@@ -774,3 +774,129 @@
         Ông Thành chết để lại di sản 400 triệu và còn nợ 500 triệu. Con ông là Nam được chia toàn bộ 400 triệu. Nam chỉ phải trả tối đa 400 triệu nợ của cha, không phải trả thêm 100 triệu bằng tài sản riêng của mình.
     - luat: { van_ban: blds, dieu: 615, khoan: 1, trich: "Những người hưởng thừa kế có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại, trừ trường hợp có thỏa thuận khác." }
     - luat: { van_ban: blds, dieu: 615, khoan: 3, trich: "Trường hợp di sản đã được chia thì mỗi người thừa kế thực hiện nghĩa vụ tài sản do người chết để lại tương ứng nhưng không vượt quá phần tài sản mà mình đã nhận, trừ trường hợp có thỏa thuận khác." }
+
+# ===== 3.6 Tố tụng dân sự (soạn từ Bộ luật Tố tụng dân sự; slide chương 3 không có phần này) =====
+- id: c3-vu-an-viec-dan-su
+  muc: "3.6"
+  tieu_de: Vụ án dân sự và việc dân sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai anh em cãi nhau về căn nhà thừa kế và một người xin Tòa tuyên bố cha mất tích, hai việc này có cùng loại thủ tục không?
+
+        Không. **Vụ án dân sự** phát sinh từ **tranh chấp** giữa các bên: có nguyên đơn (người khởi kiện) và bị đơn (người bị kiện). **Việc dân sự** phát sinh từ **yêu cầu** Tòa án công nhận hoặc không công nhận một sự kiện pháp lý, hoặc công nhận cho mình một quyền, nên không có hai bên đối đầu: chỉ có **người yêu cầu**. Điều 26 liệt kê tranh chấp (quyền sở hữu, hợp đồng, thừa kế...), Điều 27 liệt kê yêu cầu (tuyên bố mất năng lực hành vi dân sự, mất tích, chết...).
+
+        Anh Hưng và chị Hạnh tranh chấp quyền chia căn nhà do cha để lại: đây là tranh chấp về thừa kế tài sản, thành **vụ án**, Hưng là nguyên đơn nếu khởi kiện, Hạnh là bị đơn. Bà Sương xin Tòa tuyên bố chồng bà là người mất tích: đây là **việc dân sự**, bà là người yêu cầu.
+    - luat: { van_ban: bltds, dieu: 26, khoan: 5, trich: "Tranh chấp về thừa kế tài sản." }
+    - luat: { van_ban: bltds, dieu: 27, khoan: 3, trich: "Yêu cầu tuyên bố hoặc hủy bỏ quyết định tuyên bố một người mất tích." }
+    - luat: { van_ban: bltds, dieu: 68, khoan: 5, trich: "Người yêu cầu giải quyết việc dân sự là người yêu cầu Tòa án công nhận hoặc không công nhận một sự kiện pháp lý làm căn cứ phát sinh quyền, nghĩa vụ về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động của mình hoặc của cơ quan, tổ chức, cá nhân khác; yêu cầu Tòa án công nhận cho mình quyền về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động." }
+
+- id: c3-duong-su
+  muc: "3.6"
+  tieu_de: Nguyên đơn, bị đơn, người có quyền lợi, nghĩa vụ liên quan
+  loai: khai-niem
+  khoi:
+    - md: |
+        Trong một vụ kiện, ai là bên khởi kiện, ai là bên bị kiện, và ai là "người ngoài" nhưng vẫn dính đến kết quả?
+
+        **Đương sự** trong vụ án dân sự gồm ba loại. **Nguyên đơn** là người khởi kiện (hoặc người được người khác khởi kiện thay) khi cho rằng quyền, lợi ích hợp pháp của mình bị xâm phạm. **Bị đơn** là người bị nguyên đơn khởi kiện khi bị cho là xâm phạm quyền, lợi ích của nguyên đơn. **Người có quyền lợi, nghĩa vụ liên quan** là người không khởi kiện, không bị kiện, nhưng việc giải quyết vụ án có liên quan đến quyền lợi, nghĩa vụ của họ, nên họ được đưa vào tham gia tố tụng.
+
+        Ông Nam kiện ông Bắc đòi lại chiếc xe. Ông Nam là **nguyên đơn**, ông Bắc là **bị đơn**. Ông Bắc nói đã mua xe từ anh Tây, Tòa đưa anh Tây vào vì kết quả vụ án ảnh hưởng đến nghĩa vụ của anh: anh Tây là **người có quyền lợi, nghĩa vụ liên quan**. Nếu không ai đề nghị đưa anh Tây vào mà việc giải quyết liên quan đến anh thì Tòa án phải đưa anh vào.
+    - luat: { van_ban: bltds, dieu: 68, khoan: 2, trich: "Nguyên đơn trong vụ án dân sự là người khởi kiện, người được cơ quan, tổ chức, cá nhân khác do Bộ luật này quy định khởi kiện để yêu cầu Tòa án giải quyết vụ án dân sự khi cho rằng quyền và lợi ích hợp pháp của người đó bị xâm phạm." }
+    - luat: { van_ban: bltds, dieu: 68, khoan: 3, trich: "Bị đơn trong vụ án dân sự là người bị nguyên đơn khởi kiện hoặc bị cơ quan, tổ chức, cá nhân khác do Bộ luật này quy định khởi kiện để yêu cầu Tòa án giải quyết vụ án dân sự khi cho rằng quyền và lợi ích hợp pháp của nguyên đơn bị người đó xâm phạm." }
+    - luat: { van_ban: bltds, dieu: 68, khoan: 4, trich: "Người có quyền lợi, nghĩa vụ liên quan trong vụ án dân sự là người tuy không khởi kiện, không bị kiện, nhưng việc giải quyết vụ án dân sự có liên quan đến quyền lợi, nghĩa vụ của họ" }
+
+- id: c3-nguyen-tac-tu-dinh-doat
+  muc: "3.6"
+  tieu_de: Đương sự quyết định việc kiện
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tòa án thấy có tranh chấp dân sự trong xóm thì có tự mở vụ án xử không?
+
+        Không. Trong tố tụng dân sự, **đương sự có quyền quyết định việc khởi kiện**. Tòa án chỉ thụ lý khi **có đơn khởi kiện, đơn yêu cầu** của đương sự và chỉ giải quyết **trong phạm vi** đơn đó. Trong quá trình giải quyết, đương sự có quyền chấm dứt, thay đổi yêu cầu hoặc thỏa thuận với nhau, miễn không vi phạm điều cấm của luật, không trái đạo đức xã hội. Lý do: quan hệ dân sự là việc riêng của các bên nên họ tự chủ việc có đòi quyền của mình hay không.
+
+        Chị Bình đòi chị Cúc trả 20 triệu tiền nợ. Giữa chừng hai chị thỏa thuận chị Cúc trả 15 triệu và chị Bình rút yêu cầu phần còn lại: hợp lệ. Tòa án không được tự ý buộc chị Cúc trả thêm khoản mà chị Bình không yêu cầu.
+    - luat: { van_ban: bltds, dieu: 5, khoan: 1, trich: "Đương sự có quyền quyết định việc khởi kiện, yêu cầu Tòa án có thẩm quyền giải quyết vụ việc dân sự. Tòa án chỉ thụ lý giải quyết vụ việc dân sự khi có đơn khởi kiện, đơn yêu cầu của đương sự và chỉ giải quyết trong phạm vi đơn khởi kiện, đơn yêu cầu đó." }
+    - luat: { van_ban: bltds, dieu: 5, khoan: 2, trich: "Trong quá trình giải quyết vụ việc dân sự, đương sự có quyền chấm dứt, thay đổi yêu cầu của mình hoặc thoả thuận với nhau một cách tự nguyện, không vi phạm điều cấm của luật và không trái đạo đức xã hội." }
+
+- id: c3-tham-quyen-cap
+  muc: "3.6"
+  tieu_de: Tòa án cấp nào xử sơ thẩm, phúc thẩm
+  loai: khai-niem
+  khoi:
+    - md: |
+        Vụ kiện đầu tiên nộp ở Tòa nào, và nếu không phục thì kháng cáo lên Tòa nào?
+
+        **Sơ thẩm** là lần xét xử đầu tiên. **Phúc thẩm** là xét lại bản án, quyết định chưa có hiệu lực bị kháng cáo, kháng nghị. Theo luật hiện hành, **Tòa án nhân dân khu vực** giải quyết **sơ thẩm** các tranh chấp, yêu cầu thuộc Điều 26 đến 33 (trừ yêu cầu hủy hoặc đăng ký phán quyết trọng tài thuộc Tòa án nhân dân cấp tỉnh). **Tòa án nhân dân cấp tỉnh** giải quyết **phúc thẩm** bản án, quyết định chưa có hiệu lực của Tòa án nhân dân khu vực bị kháng cáo, kháng nghị. Lý do chia cấp: lần đầu xét gần dân, lần sau do cấp cao hơn xem lại để bảo đảm công bằng.
+
+        Anh Hưng kiện chị Hạnh chia thừa kế (tranh chấp thuộc Điều 26): nộp tại Tòa án nhân dân khu vực. Hạnh không phục bản án sơ thẩm và kháng cáo: Tòa án nhân dân cấp tỉnh xét phúc thẩm.
+    - luat: { van_ban: bltds, dieu: 35, trich: "Tòa án nhân dân khu vực có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp quy định tại các điều 26, 28, 30 và 32 của Bộ luật này" }
+    - luat: { van_ban: bltds, dieu: 37, khoan: 1, trich: "Tòa án nhân dân cấp tỉnh có thẩm quyền giải quyết theo thủ tục phúc thẩm những vụ việc mà bản án, quyết định chưa có hiệu lực pháp luật của Tòa án nhân dân khu vực bị kháng cáo, kháng nghị" }
+
+- id: c3-tham-quyen-lanh-tho
+  muc: "3.6"
+  tieu_de: Nộp đơn ở Tòa án nơi nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai người ở hai tỉnh khác nhau tranh chấp thì kiện ở tỉnh nào?
+
+        Nguyên tắc: **Tòa án nơi bị đơn cư trú, làm việc** (nếu bị đơn là cá nhân) hoặc **nơi bị đơn có trụ sở** (nếu là cơ quan, tổ chức) có thẩm quyền sơ thẩm. Lý do: người bị kiện thường là bên bị động, kiện ở nơi họ sống thì họ đỡ tốn kém đi lại để tự bảo vệ mình. Các bên cũng có thể **thỏa thuận bằng văn bản** chọn Tòa án nơi nguyên đơn cư trú, làm việc.
+
+        Chị Hạnh ở Cần Thơ, anh Hưng ở Đồng Nai. Anh Hưng khởi kiện chị Hạnh về tranh chấp tiền: nộp tại Tòa án nơi chị Hạnh (bị đơn) cư trú, tức Cần Thơ. Nếu hai bên có văn bản thỏa thuận chọn Tòa án nơi nguyên đơn cư trú thì nộp ở Đồng Nai.
+    - luat: { van_ban: bltds, dieu: 39, khoan: 1, diem: a, trich: "Tòa án nơi bị đơn cư trú, làm việc, nếu bị đơn là cá nhân hoặc nơi bị đơn có trụ sở, nếu bị đơn là cơ quan, tổ chức có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động quy định tại các điều 26, 28, 30 và 32 của Bộ luật này;" }
+
+- id: c3-bay-tham-quyen-bds
+  muc: "3.6"
+  tieu_de: Tranh chấp bất động sản chỉ Tòa nơi có bất động sản
+  loai: bay
+  khoi:
+    - bay: Đối tượng tranh chấp là bất động sản thì không chọn Tòa theo ý mình
+      md: >-
+        Chị Hạnh ở Cần Thơ, anh Hưng ở Đồng Nai. Họ tranh chấp ngôi nhà ở Long An. Dù hai bên thỏa thuận kiện tại Đồng Nai, **chỉ** Tòa án nơi có bất động sản (Long An) có thẩm quyền (điểm c khoản 1 Điều 39). Lý do: nhà đất gắn với một nơi cụ thể, Tòa nơi đó thuận lợi nhất cho việc xem xét, thẩm định tại chỗ. Với tranh chấp tiền không phải bất động sản thì hai bên mới được thỏa thuận chọn Tòa.
+    - luat: { van_ban: bltds, dieu: 39, khoan: 1, diem: c, trich: "Đối tượng tranh chấp là bất động sản thì chỉ Tòa án nơi có bất động sản có thẩm quyền giải quyết." }
+
+- id: c3-khoi-kien-thu-ly
+  muc: "3.6"
+  tieu_de: Khởi kiện và thụ lý vụ án (7 ngày, 3 ngày làm việc)
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nộp đơn khởi kiện rồi thì vụ án đã chính thức "có" chưa?
+
+        Chưa. Sau khi nhận đơn, nếu vụ án thuộc thẩm quyền, Thẩm phán thông báo cho người khởi kiện nộp **tạm ứng án phí**. Trong **07 ngày** kể từ ngày nhận giấy báo, họ phải nộp tiền và nộp biên lai cho Tòa. **Thẩm phán thụ lý vụ án khi người khởi kiện nộp biên lai** thu tiền tạm ứng án phí (nếu được miễn hoặc không phải nộp thì thụ lý khi nhận đơn và tài liệu). Trong **03 ngày làm việc** kể từ ngày thụ lý, Thẩm phán thông báo bằng văn bản cho nguyên đơn, bị đơn, người có quyền lợi, nghĩa vụ liên quan và Viện kiểm sát cùng cấp. Mốc 3 ngày làm việc ngắn vì bị đơn cần biết sớm để chuẩn bị ý kiến.
+
+        Chị Thơ nộp đơn ngày 02/3, ngày 05/3 Tòa gửi giấy báo nộp tạm ứng án phí, ngày 08/3 chị nộp biên lai. Vụ án được thụ lý **ngày 08/3**, không phải ngày 02/3.
+    - luat: { van_ban: bltds, dieu: 195, khoan: 3, trich: "Thẩm phán thụ lý vụ án khi người khởi kiện nộp cho Tòa án biên lai thu tiền tạm ứng án phí." }
+    - luat: { van_ban: bltds, dieu: 195, khoan: 2, trich: "Trong thời hạn 07 ngày, kể từ ngày nhận được giấy báo của Tòa án về việc nộp tiền tạm ứng án phí, người khởi kiện phải nộp tiền tạm ứng án phí và nộp cho Tòa án biên lai thu tiền tạm ứng án phí." }
+    - luat: { van_ban: bltds, dieu: 196, khoan: 1, trich: "Trong thời hạn 03 ngày làm việc, kể từ ngày thụ lý vụ án, Thẩm phán phải thông báo bằng văn bản cho nguyên đơn, bị đơn, cơ quan, tổ chức, cá nhân có quyền lợi, nghĩa vụ liên quan đến việc giải quyết vụ án, cho Viện kiểm sát cùng cấp về việc Tòa án đã thụ lý vụ án." }
+
+- id: c3-nghia-vu-chung-minh
+  muc: "3.6"
+  tieu_de: Ai phải chứng minh
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai nói điều gì thì người đó phải đưa bằng chứng, đúng không? Có trường hợp nào ngoại lệ?
+
+        Đúng, đó là nguyên tắc. **Đương sự có yêu cầu** Tòa án bảo vệ quyền, lợi ích của mình phải thu thập, cung cấp, giao nộp **chứng cứ** chứng minh yêu cầu đó có căn cứ, hợp pháp. Đương sự **phản đối** yêu cầu của người khác cũng phải thể hiện bằng văn bản và đưa chứng cứ chứng minh sự phản đối đó. Đương sự có nghĩa vụ chứng minh mà không đưa ra được thì Tòa giải quyết theo chứng cứ có trong hồ sơ. Những tình tiết **không phải chứng minh** gồm: sự kiện ai cũng biết và được Tòa thừa nhận; đã được xác định trong bản án có hiệu lực; đã ghi trong văn bản công chứng, chứng thực hợp pháp; hoặc bên kia thừa nhận.
+
+        Anh Dương kiện anh Em đòi 50 triệu theo giấy vay. Anh Dương phải đưa giấy vay (chứng minh yêu cầu). Anh Em nói đã trả rồi thì phải đưa chứng từ trả tiền để chứng minh sự phản đối. Nếu anh Em thừa nhận có vay thì anh Dương không phải chứng minh việc vay nữa.
+    - luat: { van_ban: bltds, dieu: 91, khoan: 1, trich: "Đương sự có yêu cầu Tòa án bảo vệ quyền và lợi ích hợp pháp của mình phải thu thập, cung cấp, giao nộp cho Tòa án tài liệu, chứng cứ để chứng minh cho yêu cầu đó là có căn cứ và hợp pháp" }
+    - luat: { van_ban: bltds, dieu: 91, khoan: 2, trich: "Đương sự phản đối yêu cầu của người khác đối với mình phải thể hiện bằng văn bản và phải thu thập, cung cấp, giao nộp cho Tòa án tài liệu, chứng cứ để chứng minh cho sự phản đối đó." }
+    - luat: { van_ban: bltds, dieu: 92, khoan: 2, trich: "Một bên đương sự thừa nhận hoặc không phản đối những tình tiết, sự kiện, tài liệu, văn bản, kết luận của cơ quan chuyên môn mà bên đương sự kia đưa ra thì bên đương sự đó không phải chứng minh." }
+
+- id: c3-phan-to
+  muc: "3.6"
+  tieu_de: Yêu cầu phản tố của bị đơn
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị kiện rồi, bị đơn có chỉ biết phòng thủ hay có thể "kiện ngược" lại luôn trong cùng vụ án?
+
+        Được, gọi là **yêu cầu phản tố**: bị đơn yêu cầu ngược lại nguyên đơn trong cùng vụ án. Được chấp nhận khi thuộc một trong ba trường hợp: (a) để **bù trừ nghĩa vụ** với yêu cầu của nguyên đơn; (b) nếu được chấp nhận thì **loại trừ** một phần hoặc toàn bộ yêu cầu của nguyên đơn; (c) có **liên quan** với yêu cầu của nguyên đơn và giải quyết chung làm cho việc giải quyết **chính xác và nhanh hơn**. Bị đơn đưa ra trước thời điểm mở phiên họp kiểm tra việc giao nộp, tiếp cận, công khai chứng cứ và hòa giải.
+
+        Chị Thu kiện anh Vinh đòi 100 triệu tiền hàng. Anh Vinh nói chị còn nợ anh 40 triệu tiền công vận chuyển và yêu cầu Tòa trừ vào: đây là phản tố nhằm **bù trừ nghĩa vụ**. Anh Vinh cùng lúc kiện chị Thu về một việc hoàn toàn khác không liên quan (tranh chấp ranh đất) thì không phải phản tố, anh phải kiện thành vụ án khác.
+    - luat: { van_ban: bltds, dieu: 200, khoan: 2, diem: a, trich: "Yêu cầu phản tố để bù trừ nghĩa vụ với yêu cầu của nguyên đơn, người có quyền lợi, nghĩa vụ liên quan có yêu cầu độc lập;" }
+    - luat: { van_ban: bltds, dieu: 200, khoan: 3, trich: "Bị đơn có quyền đưa ra yêu cầu phản tố trước thời điểm mở phiên họp kiểm tra việc giao nộp, tiếp cận, công khai chứng cứ và hòa giải." }
