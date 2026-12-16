@@ -143,3 +143,146 @@
     - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: b, trich: "Biệt tích trong chiến tranh sau 05 năm, kể từ ngày chiến tranh kết thúc mà vẫn không có tin tức xác thực là còn sống;" }
     - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: c, trich: "Bị tai nạn hoặc thảm họa, thiên tai mà sau 02 năm, kể từ ngày tai nạn hoặc thảm hoạ, thiên tai đó chấm dứt vẫn không có tin tức xác thực là còn sống" }
     - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: d, trich: "Biệt tích 05 năm liền trở lên và không có tin tức xác thực là còn sống" }
+
+# ===== 3.2 Tài sản và quyền sở hữu =====
+- id: c3-tai-san
+  muc: "3.2"
+  tieu_de: Bốn loại tài sản
+  loai: khai-niem
+  khoi:
+    - md: |
+        Quyền sử dụng một lô đất có phải là "tài sản" không, khi ta không cầm nắm được nó?
+
+        **Tài sản** theo luật gồm bốn thứ: **vật**, **tiền**, **giấy tờ có giá** và **quyền tài sản**. **Quyền tài sản** là quyền trị giá được bằng tiền (như quyền sử dụng đất, quyền của tác giả đối với tác phẩm). Chữ "trị giá được bằng tiền" là chỗ phân biệt với quyền nhân thân (quyền với tên, danh dự), vốn không quy ra tiền.
+
+        Chị Mai có chiếc xe máy (vật), 50 triệu đồng trong ví (tiền), một sổ tiết kiệm (giấy tờ có giá) và quyền sử dụng mảnh đất ở quê (quyền tài sản). Cả bốn đều là tài sản của chị. Còn danh dự của chị là quyền nhân thân, không phải tài sản.
+    - luat: { van_ban: blds, dieu: 105, khoan: 1, trich: "Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản." }
+    - luat: { van_ban: blds, dieu: 115, trich: "Quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng quyền sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác." }
+
+- id: c3-dong-san-bds
+  muc: "3.2"
+  tieu_de: Bất động sản và động sản
+  loai: khai-niem
+  khoi:
+    - md: |
+        Cái cây đang trồng trong vườn và cái chậu cây đặt ở hiên nhà, cái nào là bất động sản?
+
+        **Bất động sản** là đất đai, nhà và công trình xây dựng gắn liền với đất, và tài sản khác gắn liền với đất, nhà, công trình xây dựng. **Động sản** là mọi tài sản **không phải** bất động sản. Luật định nghĩa động sản bằng cách loại trừ, nên chỉ cần xét "có phải bất động sản không".
+
+        Anh Long có mảnh đất, ngôi nhà xây trên đất và hàng cây lâu năm trồng trên đất. Cả ba là bất động sản vì gắn liền với đất. Chậu cây cảnh anh đặt ở hiên có thể mang đi chỗ khác, không gắn liền với đất, là động sản. Vì sao phải phân biệt? Vì bất động sản giá trị lớn, di chuyển được không nên luật bảo vệ chặt hơn (xem thẻ đòi lại bất động sản).
+    - luat: { van_ban: blds, dieu: 107, khoan: 1, trich: "Bất động sản bao gồm:" }
+    - luat: { van_ban: blds, dieu: 107, khoan: 1, diem: b, trich: "Nhà, công trình xây dựng gắn liền với đất đai;" }
+    - luat: { van_ban: blds, dieu: 107, khoan: 2, trich: "Động sản là những tài sản không phải là bất động sản." }
+
+- id: c3-bay-dong-san-dang-ky
+  muc: "3.2"
+  tieu_de: Xe cộ phải đăng ký vẫn là động sản
+  loai: bay
+  khoi:
+    - bay: Phải đăng ký không có nghĩa là bất động sản
+      md: >-
+        Chiếc ô tô phải đăng ký quyền sở hữu, còn chiếc xe đạp thì không, nhưng cả hai đều là **động sản** vì không phải đất hay vật gắn liền với đất. "Đăng ký" chỉ làm khác cách bảo vệ khi đòi lại tài sản (động sản phải đăng ký được xếp chung với bất động sản, xem thẻ Điều 168), không làm ô tô thành bất động sản. Ngược lại, ngôi nhà không có giấy chứng nhận vẫn là bất động sản vì gắn liền với đất.
+    - luat: { van_ban: blds, dieu: 107, khoan: 2, trich: "Động sản là những tài sản không phải là bất động sản." }
+
+- id: c3-hoa-loi-loi-tuc
+  muc: "3.2"
+  tieu_de: Hoa lợi và lợi tức
+  loai: khai-niem
+  khoi:
+    - md: |
+        Quả xoài rụng từ cây của mình và tiền lãi gửi ngân hàng, hai thứ đó có giống nhau không?
+
+        Cả hai là thứ do tài sản sinh ra, nhưng luật gọi khác nhau. **Hoa lợi** là sản vật tự nhiên mà tài sản mang lại. **Lợi tức** là khoản lợi thu được từ việc khai thác tài sản. Hỏi: thứ thu về là do thiên nhiên cho ra (hoa lợi) hay là khoản tiền, lợi ích thu được nhờ người ta khai thác (lợi tức)?
+
+        Bà Tư có vườn xoài và một căn nhà. Xoài thu hoạch hằng năm là **hoa lợi** của vườn. Tiền thuê nhà hằng tháng bà nhận từ người thuê là **lợi tức** của căn nhà. Con bê do đàn bò của bà sinh ra là hoa lợi. Tiền lãi từ khoản bà cho vay là lợi tức.
+    - luat: { van_ban: blds, dieu: 109, khoan: 1, trich: "Hoa lợi là sản vật tự nhiên mà tài sản mang lại." }
+    - luat: { van_ban: blds, dieu: 109, khoan: 2, trich: "Lợi tức là khoản lợi thu được từ việc khai thác tài sản." }
+
+- id: c3-quyen-so-huu
+  muc: "3.2"
+  tieu_de: Ba quyền của chủ sở hữu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Chủ nhà được làm gì với nhà của mình: ở, cho thuê, bán, tặng? Ba việc đó thuộc quyền nào?
+
+        **Quyền sở hữu** gồm ba quyền: **chiếm hữu** (nắm giữ, chi phối tài sản), **sử dụng** (khai thác công dụng, hưởng hoa lợi, lợi tức) và **định đoạt** (chuyển giao quyền sở hữu, từ bỏ quyền sở hữu, tiêu dùng hoặc tiêu hủy tài sản). Chủ sở hữu được làm mọi việc theo ý chí nhưng không được trái luật hay gây thiệt hại cho lợi ích của người khác.
+
+        Ông Tám có một căn nhà. Ông giữ chìa khóa, trông nom nhà: **chiếm hữu**. Ông ở và cho thuê một phòng lấy tiền: **sử dụng** (hưởng công dụng và lợi tức). Ông bán căn nhà cho con trai: **định đoạt**, vì chuyển quyền sở hữu sang người khác. Mỗi quyền khác nhau nên có thể tách ra: ông cho người khác thuê nhà thì người thuê dùng được nhà nhưng không bán được.
+    - luat: { van_ban: blds, dieu: 158, trich: "Quyền sở hữu bao gồm quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản của chủ sở hữu theo quy định của luật." }
+    - luat: { van_ban: blds, dieu: 189, trich: "Quyền sử dụng là quyền khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản." }
+    - luat: { van_ban: blds, dieu: 192, trich: "Quyền định đoạt là quyền chuyển giao quyền sở hữu tài sản, từ bỏ quyền sở hữu, tiêu dùng hoặc tiêu hủy tài sản." }
+
+- id: c3-chiem-huu-can-cu
+  muc: "3.2"
+  tieu_de: Chiếm hữu có căn cứ pháp luật
+  loai: khai-niem
+  khoi:
+    - md: |
+        Giữ chiếc điện thoại trong tay có đồng nghĩa là được pháp luật công nhận quyền giữ không?
+
+        Không. **Chiếm hữu** là nắm giữ, chi phối tài sản như người có quyền đối với tài sản. Luật hỏi tiếp: việc chiếm hữu đó **có căn cứ pháp luật** không? Có khi là chủ sở hữu, người được chủ ủy quyền quản lý, người được chuyển giao quyền chiếm hữu qua giao dịch hợp pháp, hoặc người nhặt được và giữ tài sản đánh rơi đúng điều kiện luật. Mọi cách chiếm hữu khác là **không có căn cứ pháp luật**.
+
+        Cùng một chiếc điện thoại của chị Vy:
+        - Phiên bản 1: chị Vy tự giữ. Chủ sở hữu chiếm hữu: **có** căn cứ.
+        - Phiên bản 2: chị Vy nhờ anh Tín giữ hộ một tuần. Người được chủ ủy quyền quản lý: **có** căn cứ.
+        - Phiên bản 3: anh Quân lấy trộm điện thoại. Không thuộc trường hợp nào: **không có** căn cứ.
+    - luat: { van_ban: blds, dieu: 179, khoan: 1, trich: "Chiếm hữu là việc chủ thể nắm giữ, chi phối tài sản một cách trực tiếp hoặc gián tiếp như chủ thể có quyền đối với tài sản." }
+    - luat: { van_ban: blds, dieu: 165, khoan: 1, diem: b, trich: "Người được chủ sở hữu ủy quyền quản lý tài sản;" }
+    - luat: { van_ban: blds, dieu: 165, khoan: 2, trich: "Việc chiếm hữu tài sản không phù hợp với quy định tại khoản 1 Điều này là chiếm hữu không có căn cứ pháp luật." }
+
+- id: c3-chiem-huu-ngay-tinh
+  muc: "3.2"
+  tieu_de: Chiếm hữu ngay tình
+  loai: khai-niem
+  khoi:
+    - md: |
+        Mua phải đồ ăn trộm mà không biết thì có khác gì người biết rõ là đồ trộm mà vẫn mua?
+
+        Khác, và khác ở **tâm lý**. **Chiếm hữu ngay tình** là chiếm hữu mà người chiếm hữu có căn cứ để tin rằng mình có quyền đối với tài sản. **Chiếm hữu không ngay tình** là chiếm hữu mà người chiếm hữu biết hoặc phải biết mình không có quyền đối với tài sản. Chú ý "phải biết": giá rẻ bất thường, bán lén lút thì người mua không thể nói là không biết.
+
+        Tiếp câu chuyện chiếc điện thoại của chị Vy bị anh Quân lấy trộm (không có căn cứ pháp luật):
+        - Phiên bản 4: anh Quân bán cho cô Lụa, nói đây là điện thoại của mình, giá thị trường, có hóa đơn giả rất giống thật. Cô Lụa có căn cứ để tin mình có quyền: **ngay tình**.
+        - Phiên bản 5: anh Quân bán cho cô Lụa với giá bằng một phần ba, nói "máy này lấy được". Cô Lụa biết rõ: **không ngay tình**.
+        Cả hai phiên bản đều không có căn cứ pháp luật, chỉ khác ở ngay tình hay không.
+    - luat: { van_ban: blds, dieu: 180, trich: "Chiếm hữu ngay tình là việc chiếm hữu mà người chiếm hữu có căn cứ để tin rằng mình có quyền đối với tài sản đang chiếm hữu." }
+    - luat: { van_ban: blds, dieu: 181, trich: "Chiếm hữu không ngay tình là việc chiếm hữu mà người chiếm hữu biết hoặc phải biết rằng mình không có quyền đối với tài sản đang chiếm hữu." }
+
+- id: c3-bay-giu-lau-thanh-chu
+  muc: "3.2"
+  tieu_de: Giữ lâu năm có thành chủ sở hữu không?
+  loai: bay
+  khoi:
+    - bay: Người mượn, người được ủy quyền giữ bao lâu cũng không thành chủ
+      md: >-
+        Anh Hải mượn chiếc xe máy của bạn rồi giữ suốt 15 năm. Dù thời gian dài hơn mốc 10 năm của động sản, anh Hải vẫn không thành chủ sở hữu, vì anh nhận xe qua giao dịch không chuyển quyền sở hữu, nên luật nói rõ người được giao tài sản không thể trở thành chủ sở hữu theo Điều 236. Điều 236 chỉ dành cho người chiếm hữu **không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai**. Nói chung chiếm hữu của người không phải chủ sở hữu không phải căn cứ xác lập quyền sở hữu, trừ các trường hợp luật liệt kê.
+    - luat: { van_ban: blds, dieu: 188, khoan: 3, trich: "Người được giao tài sản không thể trở thành chủ sở hữu đối với tài sản được giao theo quy định tại Điều 236 của Bộ luật này." }
+    - luat: { van_ban: blds, dieu: 179, trich: "Việc chiếm hữu của người không phải là chủ sở hữu không thể là căn cứ xác lập quyền sở hữu, trừ trường hợp quy định tại các điều 228, 229, 230, 231, 232, 233 và 236 của Bộ luật này." }
+
+- id: c3-xac-lap-thoi-hieu
+  muc: "3.2"
+  tieu_de: Thành chủ sở hữu nhờ chiếm hữu lâu năm (10 và 30 năm)
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ông A nhận nhầm mảnh đất của người khác và ở trên đó rất lâu, thì đến lúc nào ông thành chủ?
+
+        Luật cho phép **xác lập quyền sở hữu theo thời hiệu** (thời hạn luật định, hết thời hạn thì phát sinh hậu quả pháp lý). Điều kiện: chiếm hữu **không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai** đủ **10 năm với động sản, 30 năm với bất động sản**. Động sản dễ đổi chủ, giá trị thường nhỏ hơn nên thời hạn ngắn. Bất động sản giá trị lớn, chủ cần nhiều thời gian hơn để phát hiện và đòi lại nên thời hạn dài hơn.
+
+        Ông Bình mua nhầm chiếc xe cũ từ người không phải chủ, không hay biết, dùng công khai liên tục 12 năm: đủ 10 năm của động sản, ông thành chủ sở hữu. Nếu ông Bình biết xe là đồ gian mà vẫn dùng 40 năm thì **không** thành chủ, vì chiếm hữu không ngay tình.
+    - luat: { van_ban: blds, dieu: 236, trich: "Người chiếm hữu, người được lợi về tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai trong thời hạn 10 năm đối với động sản, 30 năm đối với bất động sản thì trở thành chủ sở hữu tài sản đó, kể từ thời điểm bắt đầu chiếm hữu, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác." }
+
+- id: c3-quyen-khac
+  muc: "3.2"
+  tieu_de: Quyền khác đối với tài sản
+  loai: khai-niem
+  khoi:
+    - md: |
+        Người thuê nhà dài hạn sống trong nhà người khác. Họ có "quyền sở hữu" ngôi nhà đó không?
+
+        Không. Họ chỉ có **quyền khác đối với tài sản**: quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc quyền sở hữu của người khác. Luật liệt kê ba loại: **quyền đối với bất động sản liền kề**, **quyền hưởng dụng** và **quyền bề mặt**. Quyền hưởng dụng là quyền khai thác công dụng và hưởng hoa lợi, lợi tức đối với tài sản của người khác trong một thời hạn nhất định.
+
+        Bà Sáu để lại cho cháu là Nam ngôi nhà, đồng thời cho phép bà Bảy được ở và thu tiền cho thuê phòng đến hết đời bà Bảy. Nam là chủ sở hữu, bà Bảy có quyền hưởng dụng. Quyền khác đối với tài sản vẫn có hiệu lực kể cả khi chủ sở hữu bán nhà cho người khác (trừ khi luật quy định khác), vì quyền này gắn với tài sản chứ không chỉ gắn với người chủ cũ.
+    - luat: { van_ban: blds, dieu: 159, khoan: 1, trich: "Quyền khác đối với tài sản là quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc quyền sở hữu của chủ thể khác." }
+    - luat: { van_ban: blds, dieu: 257, trich: "Quyền hưởng dụng là quyền của chủ thể được khai thác công dụng và hưởng hoa lợi, lợi tức đối với tài sản thuộc quyền sở hữu của chủ thể khác trong một thời hạn nhất định." }
+    - luat: { van_ban: blds, dieu: 160, trich: "Quyền khác đối với tài sản vẫn có hiệu lực trong trường hợp quyền sở hữu được chuyển giao, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác." }
