@@ -1,0 +1,145 @@
+# C3: Dân sự và tố tụng dân sự. Luật dùng: Bộ luật Dân sự 91/2015/QH13 (blds), Bộ luật Tố tụng dân sự 21/VBHN-VPQH (bltds).
+# Slide chương 3 (P1, P2, quyền đòi lại tài sản) không có phần tố tụng dân sự: thẻ mục 3.6 soạn từ luật, chưa đối chiếu slide.
+
+# ===== 3.1 Chủ thể =====
+- id: c3-nlpl-nlhv
+  muc: "3.1"
+  tieu_de: Năng lực pháp luật và năng lực hành vi
+  loai: khai-niem
+  khoi:
+    - md: |
+        Em bé mới sinh đã đứng tên một căn nhà được thừa kế, nhưng em không tự đi bán nhà được. Hai chuyện đó khác nhau chỗ nào?
+
+        Luật tách làm hai thứ. **Năng lực pháp luật dân sự** là khả năng *có* quyền và nghĩa vụ dân sự. **Năng lực hành vi dân sự** là khả năng *tự mình bằng hành vi* xác lập, thực hiện quyền và nghĩa vụ đó (ví dụ tự ký hợp đồng).
+
+        Bé Minh vừa sinh ra. Nhờ năng lực pháp luật, Minh có quyền sở hữu căn nhà ông nội để lại. Nhưng chưa đủ 6 tuổi nên Minh chưa tự ký được hợp đồng, mẹ Minh phải ký thay (đại diện theo pháp luật).
+
+        Vì sao tách đôi? Có quyền thì ai cũng có như nhau (kể cả trẻ sơ sinh), còn tự mình làm được hay không thì tùy mức hiểu biết và làm chủ hành vi, nên mỗi người một khác.
+    - luat: { van_ban: blds, dieu: 16, khoan: 3, trich: "Năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết." }
+    - luat: { van_ban: blds, dieu: 19, trich: "Năng lực hành vi dân sự của cá nhân là khả năng của cá nhân bằng hành vi của mình xác lập, thực hiện quyền, nghĩa vụ dân sự." }
+
+- id: c3-bay-nlpl-nlhv
+  muc: "3.1"
+  tieu_de: Hai loại năng lực, đừng đảo chữ
+  loai: bay
+  khoi:
+    - bay: Năng lực pháp luật giống nhau, năng lực hành vi thì không
+      md: Mọi cá nhân có năng lực pháp luật dân sự như nhau, kể cả người mất năng lực hành vi. Năng lực hành vi mới khác nhau theo tuổi và tình trạng nhận thức. Đề hay đảo hai chữ này để gài, nên gặp "mọi cá nhân đều như nhau" thì nghĩ ngay tới năng lực pháp luật.
+    - luat: { van_ban: blds, dieu: 16, khoan: 2, trich: "Mọi cá nhân đều có năng lực pháp luật dân sự như nhau." }
+
+- id: c3-tuoi-giao-dich
+  muc: "3.1"
+  tieu_de: Ba mốc tuổi 6, 15, 18
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bạn 14 tuổi tự mua điện thoại 10 triệu có được không? Mua ly trà sữa thì sao?
+
+        Luật dùng ba mốc tuổi để xác định ai tự làm được giao dịch nào, và **giao dịch** (việc thỏa thuận làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ) càng quan trọng thì đòi hỏi người lớn tham gia càng nhiều.
+
+        Bé Lan lớn dần qua từng mốc:
+        - **Chưa đủ 6 tuổi** (Lan 5 tuổi): giao dịch do người đại diện theo pháp luật (cha mẹ) xác lập, thực hiện. Lý do: ở tuổi này trẻ chưa hiểu ý nghĩa của giao dịch.
+        - **Từ đủ 6 đến chưa đủ 15 tuổi** (Lan 10 tuổi): phải được người đại diện đồng ý, trừ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày hợp lứa tuổi (mua ly trà sữa). Lý do: hiểu được việc nhỏ nhưng chưa tự cân nhắc được việc lớn.
+        - **Từ đủ 15 đến chưa đủ 18 tuổi** (Lan 16 tuổi): tự mình giao dịch, trừ bất động sản, động sản phải đăng ký (như xe máy) và giao dịch khác mà luật đòi người đại diện đồng ý. Lý do: đã khá trưởng thành nhưng việc giá trị lớn vẫn cần người lớn.
+        - **Từ đủ 18 tuổi**: người thành niên, năng lực hành vi đầy đủ.
+    - luat: { van_ban: blds, dieu: 21, khoan: 3, trich: "Người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý, trừ giao dịch dân sự phục vụ nhu cầu sinh hoạt hàng ngày phù hợp với lứa tuổi." }
+    - luat: { van_ban: blds, dieu: 21, khoan: 4, trich: "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý." }
+
+- id: c3-bay-tuoi-sinh-hoat
+  muc: "3.1"
+  tieu_de: Chưa đủ 15 tuổi vẫn tự mua đồ nhỏ
+  loai: bay
+  khoi:
+    - bay: Chưa đủ 15 tuổi không có nghĩa là không được tự giao dịch
+      md: >-
+        Từ đủ 6 đến chưa đủ 15 tuổi vẫn tự mua đồ phục vụ nhu cầu sinh hoạt hằng ngày phù hợp lứa tuổi (vở, bánh, trà sữa) mà không cần người đại diện đồng ý. Ngược lại, từ đủ 15 đến chưa đủ 18 tuổi không phải việc gì cũng tự làm: bất động sản, động sản phải đăng ký vẫn cần người đại diện đồng ý. Chỉ chưa đủ 6 tuổi mới luôn do người đại diện làm thay.
+    - luat: { van_ban: blds, dieu: 21, khoan: 2, trich: "Giao dịch dân sự của người chưa đủ sáu tuổi do người đại diện theo pháp luật của người đó xác lập, thực hiện." }
+
+- id: c3-tuyen-bo-nang-luc
+  muc: "3.1"
+  tieu_de: Mất năng lực, khó khăn nhận thức, hạn chế năng lực hành vi
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một người lớn tuổi bị bệnh, có phải cứ bệnh là mất quyền tự ký giấy tờ?
+
+        Không. Người thành niên thường có năng lực hành vi đầy đủ. Chỉ khi **Tòa án ra quyết định tuyên bố** thì họ mới rơi vào một trong ba trường hợp đặc biệt, vì việc hạn chế quyền của một người lớn là chuyện nghiêm trọng nên phải do Tòa án quyết định, dựa trên căn cứ rõ ràng.
+        - **Mất năng lực hành vi dân sự** (bệnh tâm thần hoặc bệnh khác, không thể nhận thức, làm chủ hành vi; có kết luận giám định pháp y tâm thần): giao dịch do người đại diện theo pháp luật xác lập.
+        - **Khó khăn trong nhận thức, làm chủ hành vi** (không đủ khả năng nhưng chưa đến mức mất; có giám định pháp y tâm thần): Tòa án chỉ định người giám hộ.
+        - **Hạn chế năng lực hành vi dân sự** (nghiện ma túy, chất kích thích khác dẫn đến phá tán tài sản gia đình): giao dịch về tài sản phải được người đại diện đồng ý, trừ nhu cầu sinh hoạt hằng ngày.
+
+        Ông Bảy nghiện ma túy, bán dần đồ đạc trong nhà. Vợ ông yêu cầu Tòa án. Tòa tuyên bố ông bị hạn chế năng lực hành vi dân sự và chỉ định người đại diện. Từ đó ông muốn bán tài sản phải có người đại diện đồng ý.
+    - luat: { van_ban: blds, dieu: 22, khoan: 1, trich: "Khi một người do bị bệnh tâm thần hoặc mắc bệnh khác mà không thể nhận thức, làm chủ được hành vi thì theo yêu cầu của người có quyền, lợi ích liên quan hoặc của cơ quan, tổ chức hữu quan, Tòa án ra quyết định tuyên bố người này là người mất năng lực hành vi dân sự trên cơ sở kết luận giám định pháp y tâm thần." }
+    - luat: { van_ban: blds, dieu: 23, khoan: 1, trich: "Người thành niên do tình trạng thể chất hoặc tinh thần mà không đủ khả năng nhận thức, làm chủ hành vi nhưng chưa đến mức mất năng lực hành vi dân sự" }
+    - luat: { van_ban: blds, dieu: 24, khoan: 1, trich: "Người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan hoặc của cơ quan, tổ chức hữu quan, Tòa án có thể ra quyết định tuyên bố người này là người bị hạn chế năng lực hành vi dân sự." }
+
+- id: c3-bay-chua-co-quyet-dinh
+  muc: "3.1"
+  tieu_de: Bệnh nặng nhưng chưa có quyết định của Tòa án
+  loai: bay
+  khoi:
+    - bay: Chưa tuyên bố thì vẫn là người có năng lực hành vi đầy đủ
+      md: |
+        Bà Hoa bị bệnh, ký hợp đồng bán đất đúng lúc không còn nhận thức được hành vi. Tòa án chưa từng tuyên bố bà mất năng lực hành vi dân sự. Bà vẫn được coi là người thành niên có năng lực hành vi đầy đủ (khoản 2 Điều 20), nên không thể nói giao dịch vô hiệu vì "bà mất năng lực hành vi". Nhưng luật có điều khác bảo vệ bà: người có năng lực hành vi nhưng xác lập giao dịch đúng lúc không nhận thức, làm chủ được hành vi thì có quyền yêu cầu Tòa án tuyên bố giao dịch **vô hiệu** (Điều 128, xem thẻ về giao dịch vô hiệu).
+    - luat: { van_ban: blds, dieu: 20, khoan: 2, trich: "Người thành niên có năng lực hành vi dân sự đầy đủ, trừ trường hợp quy định tại các điều 22, 23 và 24 của Bộ luật này." }
+    - luat: { van_ban: blds, dieu: 128, trich: "Người có năng lực hành vi dân sự nhưng đã xác lập giao dịch vào đúng thời điểm không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu." }
+
+- id: c3-phap-nhan
+  muc: "3.1"
+  tieu_de: Điều kiện để một tổ chức là pháp nhân
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty nợ tiền thì chủ nợ đòi công ty, không đòi thẳng ông chủ. Vì sao công ty lại đứng riêng như một "người"?
+
+        Vì công ty là **pháp nhân**: một tổ chức được pháp luật coi như một chủ thể độc lập. Tổ chức phải có đủ **bốn điều kiện**: (1) được thành lập theo luật; (2) có cơ cấu tổ chức (cơ quan điều hành); (3) có tài sản độc lập với cá nhân và pháp nhân khác và tự chịu trách nhiệm bằng tài sản đó; (4) nhân danh mình tham gia quan hệ pháp luật một cách độc lập.
+
+        Công ty TNHH Sen Xanh được thành lập đúng luật, có giám đốc điều hành, có vốn riêng và tự ký hợp đồng bằng tên công ty. Đủ bốn điều kiện nên là pháp nhân. Khi công ty nợ, chủ nợ đòi bằng tài sản của công ty. Vì tài sản độc lập nên tài sản riêng của ông chủ không bị lẫn vào.
+    - luat: { van_ban: blds, dieu: 74, khoan: 1, diem: a, trich: "Được thành lập theo quy định của Bộ luật này, luật khác có liên quan;" }
+    - luat: { van_ban: blds, dieu: 74, khoan: 1, diem: b, trich: "Có cơ cấu tổ chức theo quy định tại Điều 83 của Bộ luật này;" }
+    - luat: { van_ban: blds, dieu: 74, khoan: 1, diem: c, trich: "Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình;" }
+    - luat: { van_ban: blds, dieu: 74, khoan: 1, diem: d, trich: "Nhân danh mình tham gia quan hệ pháp luật một cách độc lập." }
+
+- id: c3-bay-chi-nhanh
+  muc: "3.1"
+  tieu_de: Chi nhánh có phải pháp nhân không?
+  loai: bay
+  khoi:
+    - bay: Chi nhánh và văn phòng đại diện không phải pháp nhân
+      md: |
+        Công ty Sen Xanh (pháp nhân) mở chi nhánh ở Đà Nẵng. Chi nhánh làm một phần hoặc toàn bộ chức năng của công ty nhưng chỉ là **đơn vị phụ thuộc**, không có tài sản độc lập, nên không phải pháp nhân. Chi nhánh ký hợp đồng thì quyền, nghĩa vụ phát sinh cho chính công ty Sen Xanh (khoản 6 Điều 84). Văn phòng đại diện cũng vậy, chỉ đại diện và bảo vệ lợi ích của công ty.
+    - luat: { van_ban: blds, dieu: 84, khoan: 1, trich: "Chi nhánh, văn phòng đại diện là đơn vị phụ thuộc của pháp nhân, không phải là pháp nhân." }
+    - luat: { van_ban: blds, dieu: 84, khoan: 6, trich: "Pháp nhân có quyền, nghĩa vụ dân sự phát sinh từ giao dịch dân sự do chi nhánh, văn phòng đại diện xác lập, thực hiện." }
+
+- id: c3-phap-nhan-loai
+  muc: "3.1"
+  tieu_de: Pháp nhân thương mại và phi thương mại
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công ty bán hàng và quỹ từ thiện đều là pháp nhân, nhưng vì sao luật xếp vào hai nhóm khác nhau?
+
+        Luật xếp theo **mục tiêu chính**. **Pháp nhân thương mại** có mục tiêu chính là tìm kiếm lợi nhuận và chia lợi nhuận cho thành viên (doanh nghiệp, tổ chức kinh tế khác). **Pháp nhân phi thương mại** không có mục tiêu chính là lợi nhuận; nếu có lợi nhuận cũng không chia cho thành viên (cơ quan nhà nước, tổ chức chính trị, quỹ từ thiện...).
+
+        Công ty Sen Xanh bán cà phê và chia lãi cho các thành viên góp vốn: thương mại. Quỹ Hạt Giống thu tiền ủng hộ làm học bổng, có dư cũng giữ lại làm học bổng, không chia cho ai: phi thương mại. Điểm phân biệt không phải "có thu tiền hay không" mà là lợi nhuận có được chia cho thành viên hay không.
+    - luat: { van_ban: blds, dieu: 75, khoan: 1, trich: "Pháp nhân thương mại là pháp nhân có mục tiêu chính là tìm kiếm lợi nhuận và lợi nhuận được chia cho các thành viên." }
+    - luat: { van_ban: blds, dieu: 76, khoan: 1, trich: "Pháp nhân phi thương mại là pháp nhân không có mục tiêu chính là tìm kiếm lợi nhuận; nếu có lợi nhuận thì cũng không được phân chia cho các thành viên." }
+
+- id: c3-mat-tich-chet
+  muc: "3.1"
+  tieu_de: Tuyên bố mất tích và tuyên bố chết
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một người đi xa rồi mất liên lạc nhiều năm. Bao lâu thì người nhà có thể xin Tòa án tuyên bố họ đã chết?
+
+        Luật đi hai bước. **Tuyên bố mất tích**: biệt tích **2 năm liền trở lên**, đã tìm kiếm đầy đủ mà vẫn không có tin tức xác thực. **Tuyên bố chết**: sau **3 năm** kể từ ngày quyết định tuyên bố mất tích có hiệu lực; hoặc sau 5 năm kể từ khi chiến tranh kết thúc; hoặc sau 2 năm kể từ khi tai nạn, thảm họa chấm dứt; hoặc biệt tích 5 năm liền trở lên.
+
+        Anh Dũng đi làm xa, tin tức cuối cùng là ngày 01/3/2020. Đến 01/3/2022 đủ 2 năm, Tòa có thể tuyên bố anh mất tích. Quyết định có hiệu lực ngày 01/6/2022 thì sau 3 năm (01/6/2025) người nhà mới có thể xin tuyên bố chết. Thời hạn tai nạn (2 năm) ngắn hơn vì khả năng còn sống thấp hơn nhiều, còn chiến tranh dài hơn (5 năm) vì thông tin thất lạc nhiều.
+
+        Tòa án xác định ngày chết trong quyết định, và ngày đó là thời điểm mở thừa kế (xem thẻ thừa kế).
+    - luat: { van_ban: blds, dieu: 68, khoan: 1, trich: "Khi một người biệt tích 02 năm liền trở lên, mặc dù đã áp dụng đầy đủ các biện pháp thông báo, tìm kiếm theo quy định của pháp luật về tố tụng dân sự nhưng vẫn không có tin tức xác thực về việc người đó còn sống hay đã chết thì theo yêu cầu của người có quyền, lợi ích liên quan, Tòa án có thể tuyên bố người đó mất tích." }
+    - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: a, trich: "Sau 03 năm, kể từ ngày quyết định tuyên bố mất tích của Tòa án có hiệu lực pháp luật mà vẫn không có tin tức xác thực là còn sống;" }
+    - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: b, trich: "Biệt tích trong chiến tranh sau 05 năm, kể từ ngày chiến tranh kết thúc mà vẫn không có tin tức xác thực là còn sống;" }
+    - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: c, trich: "Bị tai nạn hoặc thảm họa, thiên tai mà sau 02 năm, kể từ ngày tai nạn hoặc thảm hoạ, thiên tai đó chấm dứt vẫn không có tin tức xác thực là còn sống" }
+    - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: d, trich: "Biệt tích 05 năm liền trở lên và không có tin tức xác thực là còn sống" }
