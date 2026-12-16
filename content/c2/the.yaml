@@ -1,4 +1,4 @@
-# Mẫu C2: 6 thẻ (khái niệm, lỗi, tổng hợp hình phạt, phòng chống tham nhũng).
+# Mẫu C2 (đã sửa theo góp ý): thẻ khái niệm, lỗi, tổng hợp hình phạt, phòng chống tham nhũng; mỗi bẫy một thẻ riêng.
 - id: c2-phan-loai-toi-pham
   muc: "2.1"
   tieu_de: Bốn loại tội phạm
@@ -11,16 +11,21 @@
 
         Anh Hùng phạm một tội mà điều luật quy định "phạt tù từ 01 năm đến 05 năm". Mức cao nhất là 5 năm, thuộc khoảng trên 3 đến 7 năm, nên đây là tội phạm **nghiêm trọng**.
 
-        Bốn loại, tính theo mức cao nhất của khung:
-        - Ít nghiêm trọng: đến 3 năm tù (kể cả khung chỉ có phạt tiền hoặc cải tạo không giam giữ).
-        - Nghiêm trọng: trên 3 đến 7 năm tù.
-        - Rất nghiêm trọng: trên 7 đến 15 năm tù.
-        - Đặc biệt nghiêm trọng: trên 15 đến 20 năm tù, hoặc tù chung thân, hoặc hình phạt còn nặng hơn.
-
-        Vì sao dùng *mức cao nhất*? Vì đó là mức nặng nhất nhà làm luật sẵn sàng dành cho tội ấy, nên cho thấy rõ nhất họ coi tội đó nguy hiểm đến đâu. Các mốc 3, 7, 15 năm là ranh giới giữa các bậc.
+        Vì sao dùng *mức cao nhất*? Vì đó là mức nặng nhất nhà làm luật sẵn sàng dành cho tội ấy, nên cho thấy rõ nhất họ coi tội đó nguy hiểm đến đâu. Các mốc 3, 7, 15 năm là ranh giới giữa bốn bậc; bậc cao nhất là trên 15 đến 20 năm tù, tù chung thân hoặc tử hình.
+    - luat: { van_ban: blhs, dieu: 9, khoan: 1, diem: a, trich: "Tội phạm ít nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội không lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm" }
     - luat: { van_ban: blhs, dieu: 9, khoan: 1, diem: b, trich: "Tội phạm nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 03 năm tù đến 07 năm tù" }
-    - bay: Nhìn mức cao nhất, không nhìn mức thấp nhất
-      md: Điều luật "tù từ 01 năm đến 05 năm" không phải tội ít nghiêm trọng chỉ vì mức thấp nhất là 1 năm. Cũng không phụ thuộc mức Tòa án tuyên sau cùng. Điều luật có nhiều khoản thì mỗi khoản là một khung riêng, xét khung của khoản đang áp dụng.
+    - luat: { van_ban: blhs, dieu: 9, khoan: 1, diem: c, trich: "Tội phạm rất nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội rất lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 07 năm tù đến 15 năm tù" }
+    - luat: { van_ban: blhs, dieu: 9, khoan: 1, diem: d, trich: "Tội phạm đặc biệt nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội đặc biệt lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 15 năm tù đến 20 năm tù, tù chung thân hoặc tử hình" }
+
+- id: c2-bay-muc-cao-nhat
+  muc: "2.1"
+  tieu_de: Bẫy khi phân loại tội phạm, nhìn mức cao nhất
+  loai: bay
+  khoi:
+    - md: |
+        Cùng một điều luật "phạt tù từ 01 năm đến 05 năm", mà anh Hùng bị Tòa án tuyên 1 năm tù. Vậy tội của anh là loại nào?
+    - bay: Nhìn mức cao nhất, không nhìn mức thấp nhất hay mức Tòa tuyên
+      md: Mức thấp nhất 1 năm và mức tuyên 1 năm đều thuộc "đến 3 năm" (ít nghiêm trọng), nhưng mức cao nhất của khung là 5 năm nên tội vẫn là **nghiêm trọng**. Điều luật có nhiều khoản thì mỗi khoản là một khung riêng, xét khung của khoản đang áp dụng.
 
 - id: c2-co-y-pham-toi
   muc: "2.1"
@@ -30,32 +35,43 @@
     - md: |
         Cùng một phát súng làm chết người, vì sao luật vẫn phân biệt người muốn giết và người chỉ "kệ"?
 
-        Vì luật xét **lỗi**, tức là thái độ tâm lý của người phạm tội đối với hành vi của mình và **hậu quả** (thiệt hại xảy ra, ở đây là có người chết). Lỗi có hai khâu: **lý trí** (biết gì, thấy trước gì) và **ý chí** (muốn hay không muốn). **Cố ý phạm tội** là khi người đó biết hành vi nguy hiểm và thấy trước hậu quả. Hai kiểu cố ý khác nhau ở khâu ý chí.
+        Vì luật xét **lỗi**, tức là thái độ tâm lý của người phạm tội đối với hành vi của mình và **hậu quả** (thiệt hại xảy ra, ở đây là có người chết). Lỗi có hai khâu: **lý trí** (biết gì, thấy trước gì) và **ý chí** (muốn hay không muốn).
+
+        **Cố ý phạm tội** là khi người phạm tội nhận thức rõ hành vi của mình nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó, **và** mong muốn hậu quả xảy ra (cố ý trực tiếp) **hoặc** để mặc cho hậu quả xảy ra (cố ý gián tiếp). Khác với vô ý (thẻ sau): người cố ý luôn thấy trước hậu quả, và hoặc muốn nó, hoặc chấp nhận nó.
 
         Anh Nam giương súng bắn vào bụi cây ven đường, nơi anh biết có chị Hải đang nấp phía sau.
         - Phiên bản 1: Nam thù chị Hải, bắn để chị chết. Nam thấy trước hậu quả và **mong muốn** nó xảy ra, đó là **cố ý trực tiếp**.
         - Phiên bản 2: Nam chỉ định dọa, nghĩ rằng có thể trúng người, không muốn vậy nhưng nghĩ "trúng thì thôi" và vẫn bắn. Nam thấy trước hậu quả, không mong muốn nhưng **để mặc** nó xảy ra, đó là **cố ý gián tiếp**.
 
         Hai câu hỏi chẩn đoán: có thấy trước hậu quả không? Muốn hay mặc kệ?
-    - luat: { van_ban: blhs, dieu: 10, khoan: 2, trich: "thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra" }
+    - luat: { van_ban: blhs, dieu: 10, khoan: 1, trich: "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra" }
+    - luat: { van_ban: blhs, dieu: 10, khoan: 2, trich: "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra" }
 
 - id: c2-vo-y-pham-toi
   muc: "2.1"
-  tieu_de: Vô ý vì quá tự tin và vô ý vì cẩu thả
+  tieu_de: Vô ý vì quá tự tin và vô ý do cẩu thả
   loai: khai-niem
   khoi:
     - md: |
         Bắn chết người mà không hề muốn thì có bị truy cứu hình sự không?
 
-        Có thể có. **Vô ý phạm tội** là khi người đó không mong muốn hậu quả và cũng không để mặc nó. Hai kiểu vô ý khác nhau ở khâu lý trí: có thấy trước hậu quả hay không.
+        Có thể có. **Vô ý phạm tội** là khi người đó không mong muốn hậu quả và cũng không để mặc nó (khác cố ý, thẻ trước). Hai kiểu vô ý khác nhau ở khâu lý trí: có thấy trước hậu quả hay không. Slide ghi "vô ý vì cẩu thả", quiz ghi "vô ý do cẩu thả", cùng một lỗi.
 
         Vẫn là anh Nam bắn vào bụi cây ven đường, sau đó là chị Hải.
         - Phiên bản 3: Nam nghĩ có thể có người nấp, nhưng tin mình bắn giỏi nên bắn lên cao, tin chắc đạn bay qua đầu. Nam **thấy trước** hậu quả nhưng cho rằng nó **sẽ không xảy ra**, đó là **vô ý vì quá tự tin**.
-        - Phiên bản 4: bụi cây nằm cạnh biển "khu vực có người qua lại", Nam không để ý và không hề nghĩ có người. Nam **không thấy trước** hậu quả, dù đáng lẽ phải thấy và có thể thấy, đó là **vô ý vì cẩu thả**.
-    - luat: { van_ban: blhs, dieu: 11, khoan: 1, trich: "tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được" }
-    - bay: Gián tiếp hay quá tự tin?
-      md: >-
-        Cả hai đều thấy trước hậu quả có thể xảy ra và đều không mong muốn nó. Khác nhau ở thái độ. Phiên bản 2 (gián tiếp) là để mặc, "trúng thì thôi". Phiên bản 3 (quá tự tin) là tin hậu quả sẽ không xảy ra. Hỏi "người này có chấp nhận hậu quả không?": có là gián tiếp, không là quá tự tin.
+        - Phiên bản 4: bụi cây nằm cạnh biển "khu vực có người qua lại", Nam không để ý và không hề nghĩ có người. Nam **không thấy trước** hậu quả, dù đáng lẽ phải thấy và có thể thấy, đó là **vô ý do cẩu thả**.
+    - luat: { van_ban: blhs, dieu: 11, khoan: 1, trich: "Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được" }
+    - luat: { van_ban: blhs, dieu: 11, khoan: 2, trich: "Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
+
+- id: c2-bay-gian-tiep-hay-qua-tu-tin
+  muc: "2.1"
+  tieu_de: Bẫy cố ý gián tiếp hay vô ý vì quá tự tin
+  loai: bay
+  khoi:
+    - md: |
+        Nam thấy trước đạn có thể trúng chị Hải và không muốn chị chết. Vậy Nam là cố ý gián tiếp (phiên bản 2) hay vô ý vì quá tự tin (phiên bản 3)?
+    - bay: Có chấp nhận hậu quả không?
+      md: Cả hai đều thấy trước hậu quả có thể xảy ra và đều không mong muốn nó. Phiên bản 2 nghĩ "trúng thì thôi", tức là **chấp nhận** hậu quả, nên là cố ý gián tiếp. Phiên bản 3 tin chắc đạn bay qua đầu, tức là tin hậu quả **sẽ không xảy ra**, nên là vô ý vì quá tự tin. Đổi đúng một chi tiết trong suy nghĩ của Nam là đổi cả loại lỗi.
 
 - id: c2-tong-hop-nhieu-toi
   muc: "2.2"
@@ -65,34 +81,58 @@
     - md: |
         Một người bị xử cùng lúc hai tội, mỗi tội 10 năm tù, có phải ngồi 10 năm hay 20 năm?
 
-        **Tổng hợp hình phạt** là gộp các hình phạt đã tuyên thành một **hình phạt chung** khi một người bị xét xử cùng lúc nhiều tội. Với hình phạt chính **cùng loại**, các hình phạt được **cộng lại**. Chị Mai bị xử hai tội, 10 năm và 10 năm tù, nên hình phạt chung là 20 năm tù.
+        **Tổng hợp hình phạt khi phạm nhiều tội** là gộp các hình phạt đã tuyên trong **một lần xét xử** thành một **hình phạt chung** (khác thẻ sau, nơi người đó đã có bản án trước). Với hình phạt chính **cùng loại**, các hình phạt được **cộng lại**. Chị Mai bị xử hai tội, 10 năm và 10 năm tù, nên hình phạt chung là 20 năm tù.
 
         Cộng lại nhưng có **trần**: tù có thời hạn không quá 30 năm, cải tạo không giam giữ không quá 3 năm. Trần ngăn việc cộng dồn nhiều tội thành mức vượt xa sức người chịu được.
 
         Nếu **khác loại** (tù và cải tạo không giam giữ), phải đổi cùng một đơn vị rồi cộng: **3 ngày cải tạo không giam giữ đổi thành 1 ngày tù**. Cải tạo không giam giữ nhẹ hơn vì người đó vẫn sống ngoài xã hội, nên 3 ngày mới bằng 1 ngày tù. Chị Mai bị 6 năm tù và 2 năm cải tạo không giam giữ: 2 năm cải tạo đổi ra 8 tháng tù, hình phạt chung là 6 năm 8 tháng tù.
-    - luat: { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "các hình phạt đó được cộng lại thành hình phạt chung; hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn" }
-    - luat: { van_ban: blhs, dieu: 55, khoan: 1, diem: b, trich: "cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù" }
+    - luat: { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "Nếu các hình phạt đã tuyên cùng là cải tạo không giam giữ hoặc cùng là tù có thời hạn, thì các hình phạt đó được cộng lại thành hình phạt chung; hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn" }
+    - luat: { van_ban: blhs, dieu: 55, khoan: 1, diem: b, trich: "Nếu các hình phạt đã tuyên là cải tạo không giam giữ, tù có thời hạn, thì hình phạt cải tạo không giam giữ được chuyển đổi thành hình phạt tù theo tỷ lệ cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù để tổng hợp thành hình phạt chung theo quy định tại điểm a khoản 1 Điều này" }
 
 - id: c2-tong-hop-nhieu-ban-an
   muc: "2.2"
-  tieu_de: Đang chấp hành án lại bị xử thêm
+  tieu_de: Đang chấp hành án lại bị xử thêm, tội cũ
   loai: khai-niem
   khoi:
     - md: |
         Đang ngồi tù mà bị xét xử thêm một tội nữa thì những năm đã ngồi có được tính không?
 
-        **Tổng hợp hình phạt của nhiều bản án** là gộp bản án đang chấp hành với bản án mới. Cách làm phụ thuộc vào thời điểm phạm tội đang xét: **tội cũ** (xảy ra *trước* bản án đầu) hay **tội mới** (xảy ra *sau* bản án đầu, khi đang chấp hành án).
+        **Tổng hợp hình phạt của nhiều bản án** là gộp bản án đang chấp hành với bản án mới (khác thẻ trước, nơi các tội được xét một lần). Tòa án làm theo hai khoản khác nhau, tùy tội đang xét xử là **tội cũ** hay **tội mới**:
+        - **Tội cũ**: tội đã phạm *trước* khi có bản án đầu, nhưng đến nay mới bị xét xử (thẻ này).
+        - **Tội mới**: tội phạm *sau* bản án đầu, khi đang chấp hành án (thẻ sau).
 
-        Anh Dũng bị 10 năm tù về tội lừa đảo, đã chấp hành 3 năm, rồi bị xét xử thêm một tội, bị 6 năm tù.
-        - **Tội cũ** (giết người, xảy ra trước bản án lừa đảo): hình phạt chung là 10 + 6 = 16 năm, rồi **trừ** 3 năm đã chấp hành, còn phải chấp hành 13 năm.
-        - **Tội mới** (giết người, xảy ra khi Dũng đang ngồi tù): chỉ lấy **phần chưa chấp hành** của bản án trước là 10 − 3 = 7 năm, cộng 6 năm, hình phạt chung là 13 năm.
+        Anh Dũng bị 20 năm tù về tội lừa đảo chiếm đoạt tài sản và đã chấp hành 5 năm. Sau đó Dũng bị xét xử thêm về tội trộm cắp tài sản mà anh phạm **trước** bản án lừa đảo, bị 15 năm tù. Đây là **tội cũ**. Cộng 20 + 15 = 35 năm, vượt trần 30 năm nên hạ xuống 30 năm (hình phạt chung). Trừ 5 năm đã chấp hành, còn phải chấp hành 25 năm.
 
-        Hình 2.1 vẽ hai cách này.
-    - hinh: hinh/tong-hop-nhieu-ban-an.svg
-      chu_thich: Hình 2.1. Tội cũ và tội mới của Dũng (ô xám 3 năm đã chấp hành, ô xanh 7 năm còn lại, ô vàng 6 năm).
+        Vì sao cộng cả hai rồi mới trừ? Vì tội cũ được xử như thể xét cùng lúc với bản án đầu: lẽ ra hai tội này được tổng hợp ngay từ đầu.
+    - luat: { van_ban: blhs, dieu: 56, khoan: 1, trich: "Trong trường hợp một người đang phải chấp hành một bản án mà lại bị xét xử về tội đã phạm trước khi có bản án này, thì Tòa án quyết định hình phạt đối với tội đang bị xét xử, sau đó quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
     - luat: { van_ban: blhs, dieu: 56, trich: "Thời gian đã chấp hành hình phạt của bản án trước được trừ vào thời hạn chấp hành hình phạt chung." }
-    - bay: Hình phạt chung hay phần còn phải chấp hành?
-      md: Cùng còn phải ngồi 13 năm, nhưng "hình phạt chung" là 16 năm (tội cũ) hay 13 năm (tội mới), vì tội cũ chỉ trừ 3 năm sau khi đã có hình phạt chung. Đọc kỹ đề hỏi số nào.
+
+- id: c2-tong-hop-toi-moi
+  muc: "2.2"
+  tieu_de: Đang chấp hành án lại phạm tội mới
+  loai: khai-niem
+  khoi:
+    - md: |
+        Đang ngồi tù mà phạm thêm tội, thì 5 năm đã ngồi có được trừ cho tội mới không?
+
+        **Tội mới** là tội phạm *sau* bản án đầu, khi người đó đang chấp hành án. Tòa án chỉ lấy **phần chưa chấp hành** của bản án trước, cộng với bản án của tội mới, rồi quyết định hình phạt chung theo Điều 55.
+
+        Nhắc lại thẻ trước: Dũng bị 20 năm tù (lừa đảo), đã chấp hành 5 năm, và với tội cũ thì cộng 20 + 15 = 35 năm, hạ xuống trần 30 năm, trừ 5 năm còn 25 năm. Đổi một chi tiết: Dũng trộm cắp tài sản lúc **đang ngồi tù**, bị 15 năm tù. Phần chưa chấp hành của bản án đầu là 20 − 5 = 15 năm, cộng 15 năm, hình phạt chung là 30 năm, cũng là phần còn phải chấp hành.
+
+        Vì sao 5 năm không được trừ lần nữa? Vì Dũng đã bị phạt mà vẫn phạm tiếp: 5 năm đã ngồi chỉ thuộc về bản án đầu, không được dùng để giảm cho tội mới. Hình 2.1 đặt hai cách cạnh nhau.
+    - hinh: hinh/tong-hop-nhieu-ban-an.svg
+      chu_thich: Hình 2.1. Tội cũ và tội mới của Dũng (ô xám 5 năm đã chấp hành, ô xanh 15 năm còn lại, ô vàng 15 năm).
+    - luat: { van_ban: blhs, dieu: 56, khoan: 2, trich: "Khi xét xử một người đang phải chấp hành một bản án mà lại thực hiện hành vi phạm tội mới, Tòa án quyết định hình phạt đối với tội mới, sau đó tổng hợp với phần hình phạt chưa chấp hành của bản án trước rồi quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
+
+- id: c2-bay-hinh-phat-chung-hay-con-lai
+  muc: "2.2"
+  tieu_de: Bẫy hình phạt chung hay phần còn phải chấp hành
+  loai: bay
+  khoi:
+    - md: |
+        Cùng Dũng với bản án 20 năm (đã chấp hành 5 năm) và tội trộm cắp 15 năm. Đề hỏi "hình phạt chung" và đề hỏi "còn phải chấp hành" có cho cùng một số không?
+    - bay: Đọc kỹ đề hỏi số nào
+      md: Hỏi "còn phải chấp hành" thì tội cũ là 25 năm, tội mới là 30 năm. Hỏi "hình phạt chung" thì cả hai đều là 30 năm, nhưng ở tội cũ 30 năm là con số chưa trừ 5 năm đã ngồi, còn ở tội mới 5 năm đã được bỏ ra từ đầu. Cùng một đề bài, đổi chữ "chung" thành "còn phải chấp hành" là đổi đáp án.
 
 - id: c2-hanh-vi-tham-nhung
   muc: "2.3"
@@ -100,17 +140,27 @@
   loai: khai-niem
   khoi:
     - md: |
-        Nhân viên công ty tư nhân lấy tiền quỹ của công ty thì có phải "tham nhũng" không?
+        Kế toán trưởng công ty tư nhân lấy tiền quỹ của công ty thì có phải "tham nhũng" không?
 
-        **Tham nhũng** là hành vi của người có chức vụ, quyền hạn đã **lợi dụng** chức vụ, quyền hạn đó **vì vụ lợi** (đạt lợi ích không chính đáng). Thiếu một trong ba yếu tố thì chưa phải tham nhũng.
+        **Tham nhũng** là hành vi của **người có chức vụ, quyền hạn** đã **lợi dụng** chức vụ, quyền hạn đó **vì vụ lợi** (đạt lợi ích không chính đáng). Thiếu một trong ba yếu tố thì chưa phải tham nhũng, và đó là chỗ phân biệt với trộm cắp, lừa đảo thông thường.
 
-        Luật liệt kê các hành vi, chia theo nơi làm việc của người thực hiện. Khu vực nhà nước có **12 hành vi**, trong đó có tham ô, nhận hối lộ, nhũng nhiễu. Khu vực ngoài nhà nước (doanh nghiệp, tổ chức tư) chỉ có **3 hành vi**: tham ô tài sản, nhận hối lộ, đưa hối lộ hoặc môi giới hối lộ.
+        Luật liệt kê các hành vi, chia theo nơi làm việc của người thực hiện. Khu vực nhà nước có **12 hành vi**, trong đó có tham ô, nhận hối lộ, nhũng nhiễu, giả mạo trong công tác. Khu vực ngoài nhà nước chỉ có **3 hành vi**: tham ô tài sản, nhận hối lộ, đưa hối lộ hoặc môi giới hối lộ.
 
-        Chị Hà là kế toán trưởng công ty cổ phần tư nhân, chiếm tiền quỹ công ty: đó là **tham ô tài sản**, một trong 3 hành vi, nên là tham nhũng. Đổi chi tiết: chị Hà là cán bộ phường, cố tình gây khó cho dân để đòi quà: đó là **nhũng nhiễu** (cửa quyền, đòi hỏi, gây khó khăn, phiền hà), nằm trong 12 hành vi của khu vực nhà nước, nên là tham nhũng. Đổi tiếp: chị Hà là trưởng phòng công ty tư, gây khó cho nhân viên để đòi quà: nhũng nhiễu **không** nằm trong 3 hành vi của khu vực ngoài nhà nước, nên không phải tham nhũng theo luật này.
+        Chị Hà là kế toán trưởng công ty cổ phần tư nhân, chiếm tiền quỹ công ty: đó là **tham ô tài sản**, một trong 3 hành vi, nên là tham nhũng. Đổi chi tiết: chị Hà là người ngoài công ty, lẻn vào lấy tiền quỹ: chị không có chức vụ, quyền hạn trong công ty, nên đó là trộm cắp, không phải tham nhũng.
     - luat: { van_ban: pctn, dieu: 3, khoan: 1, trich: "Tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi." }
-    - luat: { van_ban: pctn, dieu: 2, khoan: 2, trich: "Tham ô tài sản" }
+    - luat: { van_ban: pctn, dieu: 3, khoan: 7, trich: "Vụ lợi là việc người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn nhằm đạt được lợi ích vật chất hoặc lợi ích phi vật chất không chính đáng." }
+    - luat: { van_ban: pctn, dieu: 2, khoan: 2, trich: "Các hành vi tham nhũng trong khu vực ngoài nhà nước do người có chức vụ, quyền hạn trong doanh nghiệp, tổ chức khu vực ngoài nhà nước thực hiện bao gồm: a) Tham ô tài sản; b) Nhận hối lộ; c) Đưa hối lộ, môi giới hối lộ để giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi." }
+
+- id: c2-bay-cung-hanh-vi-khac-khu-vuc
+  muc: "2.3"
+  tieu_de: Bẫy cùng hành vi, khác khu vực
+  loai: bay
+  khoi:
+    - md: |
+        Chị Hà sửa số liệu báo cáo trái sự thật để được thưởng thành tích. Có phải tham nhũng không?
     - bay: Cùng hành vi, khác khu vực
-      md: Nhũng nhiễu vì vụ lợi chỉ là tham nhũng khi người thực hiện thuộc khu vực nhà nước. Nhớ khu vực ngoài nhà nước chỉ có 3 hành vi.
+      md: Nếu chị Hà là cán bộ phường, đó là **giả mạo trong công tác vì vụ lợi**, một trong 12 hành vi của khu vực nhà nước, nên là tham nhũng. Nếu chị Hà là kế toán trưởng công ty tư nhân, giả mạo trong công tác **không** nằm trong 3 hành vi của khu vực ngoài nhà nước, nên không phải tham nhũng theo Điều 2 Luật này (có thể vi phạm quy định khác). Phải xác định khu vực trước, rồi mới tra danh sách.
+    - luat: { van_ban: pctn, dieu: 2, khoan: 1, diem: g, trich: "Giả mạo trong công tác vì vụ lợi" }
 
 # ===== Phần còn lại của C2 =====
 # --- 2.1 Tội phạm, cấu thành, lỗi ---

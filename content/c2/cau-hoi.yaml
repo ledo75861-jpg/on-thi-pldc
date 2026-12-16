@@ -1,97 +1,99 @@
 # Mẫu C2: 12 câu luyện tập (4 xác định lỗi, 4 tổng hợp hình phạt, 3 phòng chống tham nhũng, 1 phân loại).
+# Câu luyện dùng tình huống khác với thẻ. Câu có số: bien_the do script trong tinh/ sinh ra khi soạn.
 
 - id: c2-phan-loai-theo-khung
   dang: moc-thoi-han
+  tinh_huong: true
   the: c2-phan-loai-toi-pham
   muc: "2.1"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: blhs, dieu: 9, khoan: 1, diem: a, trich: "phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm" }
-    - { van_ban: blhs, dieu: 9, khoan: 1, diem: b, trich: "từ trên 03 năm tù đến 07 năm tù" }
-    - { van_ban: blhs, dieu: 9, khoan: 1, diem: c, trich: "từ trên 07 năm tù đến 15 năm tù" }
-    - { van_ban: blhs, dieu: 9, khoan: 1, diem: d, trich: "từ trên 15 năm tù đến 20 năm tù" }
+    - { van_ban: blhs, dieu: 9, khoan: 1, diem: a, trich: "Tội phạm ít nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội không lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm" }
+    - { van_ban: blhs, dieu: 9, khoan: 1, diem: b, trich: "Tội phạm nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 03 năm tù đến 07 năm tù" }
+    - { van_ban: blhs, dieu: 9, khoan: 1, diem: c, trich: "Tội phạm rất nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội rất lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 07 năm tù đến 15 năm tù" }
+    - { van_ban: blhs, dieu: 9, khoan: 1, diem: d, trich: "Tội phạm đặc biệt nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội đặc biệt lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 15 năm tù đến 20 năm tù" }
   tinh: tinh/phan-loai.py
-  de: Một điều luật quy định khung hình phạt "phạt tù từ {{a}} năm đến {{b}} năm". Theo Bộ luật Hình sự, tội này thuộc loại nào?
+  de: Anh Tiến bị xét xử về một tội mà khoản điều luật áp dụng quy định "phạt tù từ {{a}} năm đến {{b}} năm". Tòa án tuyên mức thấp nhất của khung, {{a}} năm tù. Tội của anh Tiến thuộc loại nào?
   dap_an: "{{dung}}"
   sai:
-    - { chon: "{{s1}}", vi_sao: "Nhìn mức thấp nhất ({{a}} năm, thuộc khoảng {{khoang_s1}}). Luật xếp loại theo mức cao nhất của khung." }
+    - { chon: "{{s1}}", vi_sao: "Nhìn mức Tòa án tuyên ({{a}} năm, thuộc khoảng {{khoang_s1}}). Luật xếp loại theo mức cao nhất của khung, không theo mức tuyên." }
     - { chon: "{{s2}}", vi_sao: "Mức cao nhất {{b}} năm không thuộc khoảng {{khoang_s2}} của loại này." }
     - { chon: "{{s3}}", vi_sao: "Mức cao nhất {{b}} năm không thuộc khoảng {{khoang_s3}} của loại này." }
   giai_thich: |
-    Điều 9 xếp loại theo **mức cao nhất của khung hình phạt**, không theo mức thấp nhất. Mức cao nhất ở đây là {{b}} năm tù, thuộc khoảng {{khoang_dung}}. Vậy đây là {{dung}}.
-  bien_the:
-    - { a: 1, b: 5, dung: Tội phạm nghiêm trọng, s1: Tội phạm ít nghiêm trọng, s2: Tội phạm rất nghiêm trọng, s3: Tội phạm đặc biệt nghiêm trọng, khoang_dung: trên 03 đến 07 năm tù, khoang_s1: đến 03 năm tù, khoang_s2: trên 07 đến 15 năm tù, khoang_s3: trên 15 đến 20 năm tù }
-    - { a: 4, b: 12, dung: Tội phạm rất nghiêm trọng, s1: Tội phạm nghiêm trọng, s2: Tội phạm ít nghiêm trọng, s3: Tội phạm đặc biệt nghiêm trọng, khoang_dung: trên 07 đến 15 năm tù, khoang_s1: trên 03 đến 07 năm tù, khoang_s2: đến 03 năm tù, khoang_s3: trên 15 đến 20 năm tù }
-    - { a: 2, b: 18, dung: Tội phạm đặc biệt nghiêm trọng, s1: Tội phạm ít nghiêm trọng, s2: Tội phạm nghiêm trọng, s3: Tội phạm rất nghiêm trọng, khoang_dung: trên 15 đến 20 năm tù, khoang_s1: đến 03 năm tù, khoang_s2: trên 03 đến 07 năm tù, khoang_s3: trên 07 đến 15 năm tù }
-    - { a: 6, b: 14, dung: Tội phạm rất nghiêm trọng, s1: Tội phạm nghiêm trọng, s2: Tội phạm ít nghiêm trọng, s3: Tội phạm đặc biệt nghiêm trọng, khoang_dung: trên 07 đến 15 năm tù, khoang_s1: trên 03 đến 07 năm tù, khoang_s2: đến 03 năm tù, khoang_s3: trên 15 đến 20 năm tù }
+    Luật xếp loại theo mức nào của khung? Mức cao nhất, không phải mức thấp nhất và không phải mức Tòa án tuyên. Mức cao nhất của khung ở đây là bao nhiêu? {{b}} năm tù, thuộc khoảng {{khoang_dung}}. Vậy tội của anh Tiến là {{dung}}.
+  bien_the: 
+    - {a: 2, b: 6, dung: Tội phạm nghiêm trọng, s1: Tội phạm ít nghiêm trọng, s2: Tội phạm rất nghiêm trọng, s3: Tội phạm đặc biệt nghiêm trọng, khoang_dung: trên 03 đến 07 năm tù, khoang_s1: đến 03 năm tù, khoang_s2: trên 07 đến 15 năm tù, khoang_s3: trên 15 đến 20 năm tù}
+    - {a: 3, b: 10, dung: Tội phạm rất nghiêm trọng, s1: Tội phạm ít nghiêm trọng, s2: Tội phạm nghiêm trọng, s3: Tội phạm đặc biệt nghiêm trọng, khoang_dung: trên 07 đến 15 năm tù, khoang_s1: đến 03 năm tù, khoang_s2: trên 03 đến 07 năm tù, khoang_s3: trên 15 đến 20 năm tù}
+    - {a: 4, b: 13, dung: Tội phạm rất nghiêm trọng, s1: Tội phạm nghiêm trọng, s2: Tội phạm ít nghiêm trọng, s3: Tội phạm đặc biệt nghiêm trọng, khoang_dung: trên 07 đến 15 năm tù, khoang_s1: trên 03 đến 07 năm tù, khoang_s2: đến 03 năm tù, khoang_s3: trên 15 đến 20 năm tù}
+    - {a: 8, b: 18, dung: Tội phạm đặc biệt nghiêm trọng, s1: Tội phạm rất nghiêm trọng, s2: Tội phạm ít nghiêm trọng, s3: Tội phạm nghiêm trọng, khoang_dung: trên 15 đến 20 năm tù, khoang_s1: trên 07 đến 15 năm tù, khoang_s2: đến 03 năm tù, khoang_s3: trên 03 đến 07 năm tù}
 
-- id: c2-loi-ban-truc-tiep
+- id: c2-loi-xe-truc-tiep
   dang: xac-dinh-loi
   tinh_huong: true
   the: c2-co-y-pham-toi
   muc: "2.1"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: blhs, dieu: 10, khoan: 1, trich: "thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra" }
-  de: Nam biết chị Hải đang nấp sau bụi cây. Vì thù chị, Nam bắn vào bụi cây để chị chết, chị Hải chết. Lỗi của Nam là gì?
+    - { van_ban: blhs, dieu: 10, khoan: 1, trich: "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra" }
+  de: Long lái xe tải trên đường làng, thấy em Bảo đang băng qua đường phía trước. Vì có thù với gia đình em, Long tăng ga lao vào để em chết. Em Bảo chết. Lỗi của Long là gì?
   dap_an: Cố ý trực tiếp
   sai:
-    - { chon: "Cố ý gián tiếp", vi_sao: "Gián tiếp là không mong muốn hậu quả nhưng để mặc. Nam mong muốn chị Hải chết." }
-    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin là tin hậu quả sẽ không xảy ra. Nam muốn nó xảy ra." }
-    - { chon: "Vô ý vì cẩu thả", vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam biết rõ chị Hải ở đó." }
+    - { chon: Cố ý gián tiếp, vi_sao: "Gián tiếp là không mong muốn hậu quả nhưng để mặc. Long mong muốn em Bảo chết." }
+    - { chon: Vô ý vì quá tự tin, vi_sao: "Quá tự tin là tin hậu quả sẽ không xảy ra. Long muốn nó xảy ra." }
+    - { chon: Vô ý do cẩu thả, vi_sao: "Cẩu thả là không thấy trước hậu quả. Long thấy em Bảo và biết xe lao vào sẽ làm em chết." }
   giai_thich: |
-    Nam có thấy trước hậu quả không? Có, anh biết chị Hải nấp sau bụi cây nên biết đạn có thể giết chị. Nam có muốn hậu quả xảy ra không? Có, anh bắn để chị chết. Thấy trước và mong muốn là cố ý trực tiếp (khoản 1 Điều 10).
+    Long có nhận thức hành vi nguy hiểm và thấy trước hậu quả không? Có, anh thấy em Bảo ngay trước mũi xe và biết tăng ga lao vào sẽ làm em chết. Long có muốn hậu quả xảy ra không? Có, anh làm vậy để em chết. Thấy trước và mong muốn là cố ý trực tiếp (khoản 1 Điều 10).
 
-- id: c2-loi-ban-gian-tiep
+- id: c2-loi-xe-gian-tiep
   dang: xac-dinh-loi
   tinh_huong: true
   the: c2-co-y-pham-toi
   muc: "2.1"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: blhs, dieu: 10, khoan: 2, trich: "thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra" }
-  de: Nam biết chị Hải đang nấp sau bụi cây. Nam chỉ định dọa, nghĩ đạn có thể trúng chị, không muốn vậy nhưng nghĩ "trúng thì thôi" và vẫn bắn. Chị Hải chết. Lỗi của Nam là gì?
+    - { van_ban: blhs, dieu: 10, khoan: 2, trich: "Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra" }
+  de: Long đang trễ giờ giao hàng, thấy em Bảo băng qua đường ngay phía trước. Long biết xe có thể đâm em, không muốn vậy nhưng nghĩ "đâm thì đâm" và không giảm tốc. Xe đâm chết em Bảo. Lỗi của Long là gì?
   dap_an: Cố ý gián tiếp
   sai:
-    - { chon: "Cố ý trực tiếp", vi_sao: "Trực tiếp cần mong muốn hậu quả. Nam chỉ định dọa, không muốn chị Hải chết." }
-    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin là tin hậu quả sẽ không xảy ra. Nam không tin vậy, anh để mặc nó xảy ra." }
-    - { chon: "Vô ý vì cẩu thả", vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam đã nghĩ đến khả năng trúng người." }
+    - { chon: Cố ý trực tiếp, vi_sao: "Trực tiếp cần mong muốn hậu quả. Long không muốn em Bảo chết." }
+    - { chon: Vô ý vì quá tự tin, vi_sao: "Quá tự tin là tin hậu quả sẽ không xảy ra. Long không tin vậy, anh để mặc nó xảy ra." }
+    - { chon: Vô ý do cẩu thả, vi_sao: "Cẩu thả là không thấy trước hậu quả. Long đã nghĩ đến việc xe có thể đâm em." }
   giai_thich: |
-    Nam có thấy trước hậu quả không? Có, anh nghĩ đạn có thể trúng chị Hải. Nam có muốn hậu quả xảy ra không? Không, anh chỉ định dọa. Nam có chấp nhận hậu quả không? Có, anh nghĩ "trúng thì thôi", tức là để mặc nó xảy ra. Thấy trước, không mong muốn nhưng để mặc là cố ý gián tiếp (khoản 2 Điều 10).
+    Long có thấy trước hậu quả không? Có, anh biết xe có thể đâm em Bảo. Long có muốn hậu quả xảy ra không? Không. Long có chấp nhận hậu quả không? Có, anh nghĩ "đâm thì đâm" và không giảm tốc, tức là để mặc nó xảy ra. Thấy trước, không mong muốn nhưng để mặc là cố ý gián tiếp (khoản 2 Điều 10).
 
-- id: c2-loi-ban-qua-tu-tin
+- id: c2-loi-xe-qua-tu-tin
   dang: xac-dinh-loi
   tinh_huong: true
   the: c2-vo-y-pham-toi
   muc: "2.1"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: blhs, dieu: 11, khoan: 1, trich: "tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được" }
-  de: Nam nghĩ có thể có người nấp sau bụi cây, nhưng tin mình bắn giỏi nên bắn lên cao, tin chắc đạn bay qua đầu. Đạn trúng chị Hải, chị chết. Lỗi của Nam là gì?
+    - { van_ban: blhs, dieu: 11, khoan: 1, trich: "Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được" }
+  de: Long thấy em Bảo băng qua đường phía trước. Long biết xe có thể đâm em, nhưng tin tay lái mình giỏi nên đánh lái lách sát em, tin chắc lách kịp. Xe quệt vào em Bảo, em chết. Lỗi của Long là gì?
   dap_an: Vô ý vì quá tự tin
   sai:
-    - { chon: "Cố ý gián tiếp", vi_sao: "Gián tiếp là để mặc hậu quả xảy ra. Nam tin nó sẽ không xảy ra nên không để mặc." }
-    - { chon: "Cố ý trực tiếp", vi_sao: "Trực tiếp cần mong muốn hậu quả. Nam không muốn ai chết." }
-    - { chon: "Vô ý vì cẩu thả", vi_sao: "Cẩu thả là không thấy trước hậu quả. Nam đã nghĩ có thể có người." }
+    - { chon: Cố ý gián tiếp, vi_sao: "Gián tiếp là để mặc hậu quả xảy ra. Long tin nó sẽ không xảy ra nên không để mặc." }
+    - { chon: Cố ý trực tiếp, vi_sao: "Trực tiếp cần mong muốn hậu quả. Long không muốn em Bảo chết." }
+    - { chon: Vô ý do cẩu thả, vi_sao: "Cẩu thả là không thấy trước hậu quả. Long đã thấy trước là xe có thể đâm em." }
   giai_thich: |
-    Nam có thấy trước hậu quả không? Có, anh nghĩ có thể có người nấp. Nam có muốn hoặc để mặc hậu quả không? Không, anh tin mình bắn giỏi và đạn sẽ bay qua đầu. Vậy anh thấy trước nhưng cho rằng hậu quả sẽ không xảy ra, đó là vô ý vì quá tự tin (khoản 1 Điều 11).
+    Long có thấy trước hậu quả không? Có, anh biết xe có thể đâm em Bảo. Long có muốn hoặc để mặc hậu quả không? Không, anh tin tay lái giỏi nên chắc chắn lách kịp. Vậy anh thấy trước nhưng cho rằng hậu quả sẽ không xảy ra, đó là vô ý vì quá tự tin (khoản 1 Điều 11).
 
-- id: c2-loi-ban-cau-tha
+- id: c2-loi-xe-cau-tha
   dang: xac-dinh-loi
   tinh_huong: true
   the: c2-vo-y-pham-toi
   muc: "2.1"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: blhs, dieu: 11, khoan: 2, trich: "không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
-  de: Bụi cây nằm cạnh biển "khu vực có người qua lại". Nam không để ý biển, không hề nghĩ có người, bắn vào bụi cây. Đạn trúng chị Hải đang nấp phía sau, chị chết. Lỗi của Nam là gì?
-  dap_an: Vô ý vì cẩu thả
+    - { van_ban: blhs, dieu: 11, khoan: 2, trich: "Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
+  de: Long vừa lái xe vừa nhắn tin, không nhìn đường nên không hề thấy em Bảo đang đi qua vạch dành cho người đi bộ. Xe đâm chết em Bảo. Lỗi của Long là gì?
+  dap_an: Vô ý do cẩu thả
   sai:
-    - { chon: "Vô ý vì quá tự tin", vi_sao: "Quá tự tin cần thấy trước hậu quả rồi tin nó không xảy ra. Nam không hề nghĩ có người." }
-    - { chon: "Cố ý gián tiếp", vi_sao: "Gián tiếp cần thấy trước hậu quả và để mặc. Nam không thấy trước gì." }
-    - { chon: "Cố ý trực tiếp", vi_sao: "Trực tiếp cần thấy trước và mong muốn hậu quả. Nam không thấy trước, càng không muốn." }
+    - { chon: Vô ý vì quá tự tin, vi_sao: "Quá tự tin cần thấy trước hậu quả rồi tin nó không xảy ra. Long không hề thấy em Bảo." }
+    - { chon: Cố ý gián tiếp, vi_sao: "Gián tiếp cần thấy trước hậu quả và để mặc. Long không thấy trước gì." }
+    - { chon: Cố ý trực tiếp, vi_sao: "Trực tiếp cần thấy trước và mong muốn hậu quả. Long không thấy trước, càng không muốn." }
   giai_thich: |
-    Nam có thấy trước hậu quả không? Không, anh không hề nghĩ có người. Nam có lẽ ra phải thấy trước không? Có, biển báo "khu vực có người qua lại" ngay cạnh bụi cây, một người cẩn thận sẽ nghĩ đến. Không thấy trước dù phải thấy và có thể thấy là vô ý vì cẩu thả (khoản 2 Điều 11).
+    Long có thấy trước hậu quả không? Không, anh không nhìn đường nên không thấy em Bảo. Long đáng lẽ phải thấy và có thể thấy không? Có, người lái xe phải nhìn đường, nhất là chỗ vạch dành cho người đi bộ. Không thấy trước dù phải thấy và có thể thấy là vô ý do cẩu thả (khoản 2 Điều 11).
 
 - id: c2-tong-hop-cung-loai-tu
   dang: tong-hop-hinh-phat
@@ -100,21 +102,21 @@
   muc: "2.2"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "các hình phạt đó được cộng lại thành hình phạt chung; hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn" }
+    - { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "Nếu các hình phạt đã tuyên cùng là cải tạo không giam giữ hoặc cùng là tù có thời hạn, thì các hình phạt đó được cộng lại thành hình phạt chung; hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn" }
   tinh: tinh/tong-hop-cung-loai.py
-  de: Chị Mai bị Tòa án xét xử cùng một lần về hai tội, mỗi tội bị tuyên lần lượt {{a}} năm tù và {{b}} năm tù. Hình phạt chung là bao nhiêu?
-  dap_an: "{{chung}} năm tù"
+  de: Anh Quân bị Tòa án xét xử cùng một lần về hai tội, mỗi tội bị tuyên lần lượt {{a_txt}} tù và {{b_txt}} tù. Hình phạt chung là bao nhiêu?
+  dap_an: "{{chung}}"
   sai:
-    - { chon: "{{cao_nhat}} năm tù", vi_sao: "Chỉ lấy hình phạt nặng nhất. Hai hình phạt cùng là tù có thời hạn thì phải cộng lại." }
-    - { chon: "{{trung_binh}} năm tù", vi_sao: "Lấy trung bình. Luật quy định cộng lại, không lấy trung bình." }
-    - { chon: "{{tran}} năm tù", vi_sao: "Áp luôn mức trần 30 năm. Trần chỉ là giới hạn không được vượt, hình phạt chung ở đây thấp hơn trần." }
+    - { chon: "{{cao_nhat}}", vi_sao: "Chỉ lấy hình phạt nặng nhất. Hai hình phạt cùng là tù có thời hạn thì phải cộng lại." }
+    - { chon: "{{trung_binh}}", vi_sao: "Lấy trung bình. Luật quy định cộng lại, không lấy trung bình." }
+    - { chon: "{{tran}}", vi_sao: "Áp luôn mức trần 30 năm. Trần chỉ là giới hạn không được vượt, hình phạt chung ở đây thấp hơn trần." }
   giai_thich: |
-    Hai hình phạt của chị Mai có cùng loại không? Có, cùng là tù có thời hạn. Vậy luật cho cộng lại: {{a}} + {{b}} = {{chung}} năm. Có vượt trần 30 năm không? Không, {{chung}} năm nhỏ hơn 30. Hình phạt chung là {{chung}} năm tù (điểm a khoản 1 Điều 55).
-  bien_the:
-    - { a: 6, b: 8, chung: 14, cao_nhat: 8, trung_binh: 7, tran: 30 }
-    - { a: 10, b: 12, chung: 22, cao_nhat: 12, trung_binh: 11, tran: 30 }
-    - { a: 9, b: 13, chung: 22, cao_nhat: 13, trung_binh: 11, tran: 30 }
-    - { a: 7, b: 11, chung: 18, cao_nhat: 11, trung_binh: 9, tran: 30 }
+    Hai hình phạt của anh Quân có cùng loại không? Có, cùng là tù có thời hạn. Vậy luật cho cộng lại: {{a_txt}} + {{b_txt}} = {{tong}}. Có vượt trần 30 năm không? Không. Hình phạt chung là {{chung}} (điểm a khoản 1 Điều 55).
+  bien_the: 
+    - {a: 78, b: 104, a_txt: 6 năm 6 tháng, b_txt: 8 năm 8 tháng, tong: 15 năm 2 tháng, chung: 15 năm 2 tháng tù, cao_nhat: 8 năm 8 tháng tù, trung_binh: 7 năm 7 tháng tù, tran: 30 năm tù}
+    - {a: 111, b: 153, a_txt: 9 năm 3 tháng, b_txt: 12 năm 9 tháng, tong: 22 năm, chung: 22 năm tù, cao_nhat: 12 năm 9 tháng tù, trung_binh: 11 năm tù, tran: 30 năm tù}
+    - {a: 102, b: 86, a_txt: 8 năm 6 tháng, b_txt: 7 năm 2 tháng, tong: 15 năm 8 tháng, chung: 15 năm 8 tháng tù, cao_nhat: 8 năm 6 tháng tù, trung_binh: 7 năm 10 tháng tù, tran: 30 năm tù}
+    - {a: 45, b: 171, a_txt: 3 năm 9 tháng, b_txt: 14 năm 3 tháng, tong: 18 năm, chung: 18 năm tù, cao_nhat: 14 năm 3 tháng tù, trung_binh: 9 năm tù, tran: 30 năm tù}
 
 - id: c2-tong-hop-khac-loai
   dang: tong-hop-hinh-phat
@@ -123,21 +125,21 @@
   muc: "2.2"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: blhs, dieu: 55, khoan: 1, diem: b, trich: "cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù" }
+    - { van_ban: blhs, dieu: 55, khoan: 1, diem: b, trich: "Nếu các hình phạt đã tuyên là cải tạo không giam giữ, tù có thời hạn, thì hình phạt cải tạo không giam giữ được chuyển đổi thành hình phạt tù theo tỷ lệ cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù để tổng hợp thành hình phạt chung theo quy định tại điểm a khoản 1 Điều này" }
   tinh: tinh/tong-hop-khac-loai.py
-  de: Anh Tùng bị Tòa án xét xử cùng một lần về hai tội, bị tuyên {{t}} năm tù và {{c}} năm cải tạo không giam giữ. Đổi ra tù rồi cộng lại, hình phạt chung là bao nhiêu tháng tù?
-  dap_an: "{{dap}} tháng tù"
+  de: Anh Tùng bị Tòa án xét xử cùng một lần về hai tội, bị tuyên {{t}} năm tù và {{c}} tháng cải tạo không giam giữ. Đổi ra tù rồi cộng lại, hình phạt chung là bao nhiêu?
+  dap_an: "{{dap}}"
   sai:
-    - { chon: "{{cong_thang}} tháng tù", vi_sao: "Cộng thẳng {{t}} năm với {{c}} năm mà không đổi. Cải tạo không giam giữ phải đổi theo tỷ lệ 3 ngày thành 1 ngày tù trước." }
-    - { chon: "{{nhan}} tháng tù", vi_sao: "Nhân 3 thay vì chia 3. Cải tạo không giam giữ nhẹ hơn tù, nên đổi ra tù thì số ngày giảm đi." }
-    - { chon: "{{chi_tu}} tháng tù", vi_sao: "Bỏ phần cải tạo không giam giữ. Luật yêu cầu đổi rồi cộng lại, không bỏ." }
+    - { chon: "{{cong_thang}}", vi_sao: "Cộng thẳng {{t}} năm tù với {{c}} tháng cải tạo mà không đổi. Cải tạo không giam giữ phải đổi theo tỷ lệ 3 ngày thành 1 ngày tù trước." }
+    - { chon: "{{nhan}}", vi_sao: "Nhân 3 thay vì chia 3. Cải tạo không giam giữ nhẹ hơn tù, nên đổi ra tù thì thời gian ngắn đi." }
+    - { chon: "{{chi_tu}}", vi_sao: "Bỏ phần cải tạo không giam giữ. Luật yêu cầu đổi rồi cộng lại, không bỏ." }
   giai_thich: |
-    Hai hình phạt của anh Tùng có cùng loại không? Không, một tù và một cải tạo không giam giữ. Vậy cần đổi gì? Cứ 3 ngày cải tạo không giam giữ đổi 1 ngày tù, tức {{c}} năm cải tạo bằng {{c}} × 12 ÷ 3 = {{c4}} tháng tù. {{t}} năm tù là {{t12}} tháng. Cộng lại: {{t12}} + {{c4}} = {{dap}} tháng tù (điểm b khoản 1 Điều 55).
-  bien_the:
-    - { t: 6, c: 2, t12: 72, c4: 8, dap: 80, cong_thang: 96, nhan: 144, chi_tu: 72 }
-    - { t: 5, c: 3, t12: 60, c4: 12, dap: 72, cong_thang: 96, nhan: 168, chi_tu: 60 }
-    - { t: 4, c: 1, t12: 48, c4: 4, dap: 52, cong_thang: 60, nhan: 84, chi_tu: 48 }
-    - { t: 8, c: 2, t12: 96, c4: 8, dap: 104, cong_thang: 120, nhan: 168, chi_tu: 96 }
+    Hai hình phạt của anh Tùng có cùng loại không? Không, một tù và một cải tạo không giam giữ. Vậy cần đổi gì? Cứ 3 ngày cải tạo đổi 1 ngày tù, nên {{c}} tháng cải tạo ÷ 3 = {{c3}} tháng tù. Cộng với {{t}} năm tù được {{dap}} (điểm b khoản 1 Điều 55).
+  bien_the: 
+    - {t: 8, c: 21, c3: 7, dap: 8 năm 7 tháng tù, cong_thang: 9 năm 9 tháng tù, nhan: 13 năm 3 tháng tù, chi_tu: 8 năm tù}
+    - {t: 5, c: 30, c3: 10, dap: 5 năm 10 tháng tù, cong_thang: 7 năm 6 tháng tù, nhan: 12 năm 6 tháng tù, chi_tu: 5 năm tù}
+    - {t: 11, c: 15, c3: 5, dap: 11 năm 5 tháng tù, cong_thang: 12 năm 3 tháng tù, nhan: 14 năm 9 tháng tù, chi_tu: 11 năm tù}
+    - {t: 3, c: 33, c3: 11, dap: 3 năm 11 tháng tù, cong_thang: 5 năm 9 tháng tù, nhan: 11 năm 3 tháng tù, chi_tu: 3 năm tù}
 
 - id: c2-tong-hop-ban-an-toi-cu
   dang: tong-hop-hinh-phat
@@ -146,44 +148,45 @@
   muc: "2.2"
   nguon: { loai: luat }
   can_cu:
+    - { van_ban: blhs, dieu: 56, khoan: 1, trich: "Trong trường hợp một người đang phải chấp hành một bản án mà lại bị xét xử về tội đã phạm trước khi có bản án này, thì Tòa án quyết định hình phạt đối với tội đang bị xét xử, sau đó quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
     - { van_ban: blhs, dieu: 56, trich: "Thời gian đã chấp hành hình phạt của bản án trước được trừ vào thời hạn chấp hành hình phạt chung." }
   tinh: tinh/ban-an-toi-cu.py
-  de: Dũng đang chấp hành bản án {{a}} năm tù về tội lừa đảo, đã chấp hành {{d}} năm thì bị xét xử thêm về tội trộm cắp mà Dũng phạm trước khi có bản án lừa đảo, bị tuyên {{b}} năm tù. Phần hình phạt Dũng còn phải chấp hành là bao nhiêu?
-  dap_an: "{{con}} năm tù"
+  de: Ông Thịnh đang chấp hành bản án {{a_txt}} tù, đã chấp hành {{d_txt}} thì bị xét xử thêm về một tội ông phạm trước khi có bản án đó, bị tuyên {{b_txt}} tù. Phần hình phạt ông Thịnh còn phải chấp hành là bao nhiêu?
+  dap_an: "{{con}}"
   sai:
-    - { chon: "{{quen_tru}} năm tù", vi_sao: "Quên trừ {{d}} năm đã chấp hành. Đó là hình phạt chung, chưa phải phần còn phải chấp hành." }
-    - { chon: "{{tru_vao_moi}} năm tù", vi_sao: "Trừ {{d}} năm vào bản án mới ({{b}} năm). Thời gian đã chấp hành phải trừ vào hình phạt chung." }
-    - { chon: "{{nang_hon}} năm tù", vi_sao: "Chỉ lấy bản án nặng hơn. Điều 56 yêu cầu tổng hợp hai bản án theo Điều 55." }
+    - { chon: "{{s1}}", vi_sao: "{{ly1}}" }
+    - { chon: "{{s2}}", vi_sao: "{{ly2}}" }
+    - { chon: "{{s3}}", vi_sao: "{{ly3}}" }
   giai_thich: |
-    Tội trộm cắp Dũng phạm trước hay sau bản án lừa đảo? Trước, nên áp dụng khoản 1 Điều 56. Hình phạt chung là bao nhiêu? {{a}} + {{b}} = {{quen_tru}} năm. Thời gian đã chấp hành xử lý thế nào? Trừ vào hình phạt chung: {{quen_tru}} − {{d}} = {{con}} năm. Vậy Dũng còn phải chấp hành {{con}} năm tù.
-  bien_the:
-    - { a: 10, b: 6, d: 3, con: 13, quen_tru: 16, tru_vao_moi: 3, nang_hon: 10 }
-    - { a: 5, b: 8, d: 3, con: 10, quen_tru: 13, tru_vao_moi: 5, nang_hon: 8 }
-    - { a: 12, b: 7, d: 4, con: 15, quen_tru: 19, tru_vao_moi: 3, nang_hon: 12 }
-    - { a: 8, b: 9, d: 2, con: 15, quen_tru: 17, tru_vao_moi: 7, nang_hon: 9 }
+    Tội bị xét xử thêm, ông Thịnh phạm trước hay sau khi có bản án đang chấp hành? Trước, nên áp dụng khoản 1 Điều 56. Hình phạt chung là bao nhiêu? Cộng {{a_txt}} với {{b_txt}} được {{tong_txt}}, {{buoc_tran}}, nên hình phạt chung là {{chung_txt}}. Thời gian đã chấp hành ({{d_txt}}) xử lý thế nào? Trừ vào hình phạt chung. Vậy ông Thịnh còn phải chấp hành {{con}}.
+  bien_the: 
+    - {a: 150, b: 108, d: 48, a_txt: 12 năm 6 tháng, b_txt: 9 năm, d_txt: 4 năm, tong_txt: 21 năm 6 tháng, buoc_tran: không vượt trần 30 năm nên giữ nguyên, chung_txt: 21 năm 6 tháng, con: 17 năm 6 tháng tù, s1: 21 năm 6 tháng tù, ly1: 'Quên trừ 4 năm đã chấp hành. Đó mới là hình phạt chung, chưa phải phần còn phải chấp hành.', s2: 5 năm tù, ly2: Trừ 4 năm vào bản án mới (9 năm). Thời gian đã chấp hành phải trừ vào hình phạt chung., s3: 12 năm 6 tháng tù, ly3: Chỉ lấy bản án nặng hơn. Điều 56 yêu cầu tổng hợp hai bản án theo Điều 55 (cộng lại).}
+    - {a: 228, b: 204, d: 84, a_txt: 19 năm, b_txt: 17 năm, d_txt: 7 năm, tong_txt: 36 năm, buoc_tran: vượt trần 30 năm nên hạ xuống 30 năm, chung_txt: 30 năm, con: 23 năm tù, s1: 30 năm tù, ly1: 'Quên trừ 7 năm đã chấp hành. Đó mới là hình phạt chung, chưa phải phần còn phải chấp hành.', s2: 10 năm tù, ly2: Trừ 7 năm vào bản án mới (17 năm). Thời gian đã chấp hành phải trừ vào hình phạt chung., s3: 29 năm tù, ly3: 'Quên trần 30 năm: cộng cả hai bản án rồi trừ luôn, không hạ hình phạt chung xuống 30 năm trước.'}
+    - {a: 192, b: 210, d: 54, a_txt: 16 năm, b_txt: 17 năm 6 tháng, d_txt: 4 năm 6 tháng, tong_txt: 33 năm 6 tháng, buoc_tran: vượt trần 30 năm nên hạ xuống 30 năm, chung_txt: 30 năm, con: 25 năm 6 tháng tù, s1: 30 năm tù, ly1: 'Quên trừ 4 năm 6 tháng đã chấp hành. Đó mới là hình phạt chung, chưa phải phần còn phải chấp hành.', s2: 13 năm tù, ly2: Trừ 4 năm 6 tháng vào bản án mới (17 năm 6 tháng). Thời gian đã chấp hành phải trừ vào hình phạt chung., s3: 29 năm tù, ly3: 'Quên trần 30 năm: cộng cả hai bản án rồi trừ luôn, không hạ hình phạt chung xuống 30 năm trước.'}
+    - {a: 168, b: 84, d: 72, a_txt: 14 năm, b_txt: 7 năm, d_txt: 6 năm, tong_txt: 21 năm, buoc_tran: không vượt trần 30 năm nên giữ nguyên, chung_txt: 21 năm, con: 15 năm tù, s1: 21 năm tù, ly1: 'Quên trừ 6 năm đã chấp hành. Đó mới là hình phạt chung, chưa phải phần còn phải chấp hành.', s2: 1 năm tù, ly2: Trừ 6 năm vào bản án mới (7 năm). Thời gian đã chấp hành phải trừ vào hình phạt chung., s3: 14 năm tù, ly3: Chỉ lấy bản án nặng hơn. Điều 56 yêu cầu tổng hợp hai bản án theo Điều 55 (cộng lại).}
 
 - id: c2-tong-hop-ban-an-toi-moi
   dang: tong-hop-hinh-phat
   tinh_huong: true
-  the: c2-tong-hop-nhieu-ban-an
+  the: c2-tong-hop-toi-moi
   muc: "2.2"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: blhs, dieu: 56, khoan: 2, trich: "tổng hợp với phần hình phạt chưa chấp hành của bản án trước rồi quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này" }
+    - { van_ban: blhs, dieu: 56, khoan: 2, trich: "Khi xét xử một người đang phải chấp hành một bản án mà lại thực hiện hành vi phạm tội mới, Tòa án quyết định hình phạt đối với tội mới, sau đó tổng hợp với phần hình phạt chưa chấp hành của bản án trước rồi quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
   tinh: tinh/ban-an-toi-moi.py
-  de: Hùng đang chấp hành bản án {{a}} năm tù, đã chấp hành {{d}} năm thì phạm tội mới và bị tuyên {{b}} năm tù. Theo Điều 56, hình phạt chung là bao nhiêu?
-  dap_an: "{{chung}} năm tù"
+  de: Chị Vân đang chấp hành bản án {{a_txt}} tù, đã chấp hành {{d_txt}} thì phạm tội mới và bị tuyên {{b_txt}} tù. Theo Điều 56, hình phạt chung là bao nhiêu?
+  dap_an: "{{chung}}"
   sai:
-    - { chon: "{{quen_tru}} năm tù", vi_sao: "Cộng cả {{a}} và {{b}} mà không bỏ phần đã chấp hành. Với tội mới, chỉ lấy phần chưa chấp hành của bản án trước." }
-    - { chon: "{{chi_cu}} năm tù", vi_sao: "Chỉ lấy phần còn lại của bản án trước ({{a}} − {{d}}), bỏ quên tội mới." }
-    - { chon: "{{chi_moi}} năm tù", vi_sao: "Chỉ lấy bản án mới. Luật yêu cầu tổng hợp với phần chưa chấp hành của bản án trước." }
+    - { chon: "{{s1}}", vi_sao: "{{ly1}}" }
+    - { chon: "{{s2}}", vi_sao: "{{ly2}}" }
+    - { chon: "{{s3}}", vi_sao: "{{ly3}}" }
   giai_thich: |
-    Hùng phạm tội mới trong lúc đang chấp hành án nên áp dụng khoản 2 Điều 56. Phần nào của bản án trước được đưa vào tổng hợp? Chỉ phần chưa chấp hành: {{a}} − {{d}} = {{chi_cu}} năm. Cộng với tội mới thì được bao nhiêu? {{chi_cu}} + {{b}} = {{chung}} năm. Đây là hình phạt chung, và cũng chính là phần Hùng còn phải chấp hành.
-  bien_the:
-    - { a: 10, b: 6, d: 3, chung: 13, quen_tru: 16, chi_cu: 7, chi_moi: 6 }
-    - { a: 9, b: 7, d: 4, chung: 12, quen_tru: 16, chi_cu: 5, chi_moi: 7 }
-    - { a: 12, b: 8, d: 5, chung: 15, quen_tru: 20, chi_cu: 7, chi_moi: 8 }
-    - { a: 8, b: 9, d: 2, chung: 15, quen_tru: 17, chi_cu: 6, chi_moi: 9 }
+    Chị Vân phạm tội trước hay sau khi có bản án đang chấp hành? Sau, trong lúc đang chấp hành án, nên áp dụng khoản 2 Điều 56. Phần nào của bản án trước được đưa vào tổng hợp? Chỉ phần chưa chấp hành: {{a_txt}} − {{d_txt}} = {{con_lai_txt}}. Cộng với tội mới thì được bao nhiêu? {{con_lai_txt}} + {{b_txt}} = {{tong_txt}}, {{buoc_tran}}. Hình phạt chung là {{chung}}.
+  bien_the: 
+    - {a: 228, b: 216, d: 48, a_txt: 19 năm, b_txt: 18 năm, d_txt: 4 năm, con_lai_txt: 15 năm, tong_txt: 33 năm, buoc_tran: vượt trần 30 năm nên hạ xuống 30 năm, chung: 30 năm tù, s2: 15 năm tù, ly2: 'Chỉ lấy phần còn lại của bản án trước (19 năm − 4 năm), bỏ quên tội mới.', s3: 18 năm tù, ly3: Chỉ lấy bản án mới (18 năm). Luật yêu cầu tổng hợp với phần chưa chấp hành của bản án trước., s1: 33 năm tù, ly1: 'Quên trần 30 năm: hình phạt chung không được vượt 30 năm tù.'}
+    - {a: 216, b: 204, d: 36, a_txt: 18 năm, b_txt: 17 năm, d_txt: 3 năm, con_lai_txt: 15 năm, tong_txt: 32 năm, buoc_tran: vượt trần 30 năm nên hạ xuống 30 năm, chung: 30 năm tù, s2: 15 năm tù, ly2: 'Chỉ lấy phần còn lại của bản án trước (18 năm − 3 năm), bỏ quên tội mới.', s3: 17 năm tù, ly3: Chỉ lấy bản án mới (17 năm). Luật yêu cầu tổng hợp với phần chưa chấp hành của bản án trước., s1: 32 năm tù, ly1: 'Quên trần 30 năm: hình phạt chung không được vượt 30 năm tù.'}
+    - {a: 156, b: 96, d: 48, a_txt: 13 năm, b_txt: 8 năm, d_txt: 4 năm, con_lai_txt: 9 năm, tong_txt: 17 năm, buoc_tran: không vượt trần 30 năm nên giữ nguyên, chung: 17 năm tù, s2: 9 năm tù, ly2: 'Chỉ lấy phần còn lại của bản án trước (13 năm − 4 năm), bỏ quên tội mới.', s3: 8 năm tù, ly3: Chỉ lấy bản án mới (8 năm). Luật yêu cầu tổng hợp với phần chưa chấp hành của bản án trước., s1: 21 năm tù, ly1: 'Cộng cả 13 năm và 8 năm mà không bỏ phần đã chấp hành. Với tội mới, chỉ lấy phần chưa chấp hành của bản án trước.'}
+    - {a: 204, b: 72, d: 36, a_txt: 17 năm, b_txt: 6 năm, d_txt: 3 năm, con_lai_txt: 14 năm, tong_txt: 20 năm, buoc_tran: không vượt trần 30 năm nên giữ nguyên, chung: 20 năm tù, s2: 14 năm tù, ly2: 'Chỉ lấy phần còn lại của bản án trước (17 năm − 3 năm), bỏ quên tội mới.', s3: 6 năm tù, ly3: Chỉ lấy bản án mới (6 năm). Luật yêu cầu tổng hợp với phần chưa chấp hành của bản án trước., s1: 23 năm tù, ly1: 'Cộng cả 17 năm và 6 năm mà không bỏ phần đã chấp hành. Với tội mới, chỉ lấy phần chưa chấp hành của bản án trước.'}
 
 - id: c2-pctn-ngoai-nha-nuoc
   dang: khai-niem
@@ -192,7 +195,7 @@
   muc: "2.3"
   nguon: { loai: luat }
   can_cu:
-    - { van_ban: pctn, dieu: 2, khoan: 2, diem: a, trich: "Tham ô tài sản" }
+    - { van_ban: pctn, dieu: 2, khoan: 2, trich: "Các hành vi tham nhũng trong khu vực ngoài nhà nước do người có chức vụ, quyền hạn trong doanh nghiệp, tổ chức khu vực ngoài nhà nước thực hiện bao gồm: a) Tham ô tài sản; b) Nhận hối lộ; c) Đưa hối lộ, môi giới hối lộ để giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi." }
   de: Ông Bình là giám đốc điều hành được thuê của một công ty cổ phần tư nhân, trực tiếp quản lý quỹ công ty. Ông chuyển 200 triệu đồng từ quỹ vào tài khoản cá nhân để mua xe riêng. Theo Điều 2 Luật Phòng, chống tham nhũng, hành vi này là hành vi tham nhũng nào?
   dap_an: Tham ô tài sản
   sai:
@@ -208,8 +211,8 @@
   muc: "2.3"
   nguon: { loai: luat }
   can_cu:
+    - { van_ban: pctn, dieu: 2, khoan: 1, trich: "Các hành vi tham nhũng trong khu vực nhà nước do người có chức vụ, quyền hạn trong cơ quan, tổ chức, đơn vị khu vực nhà nước thực hiện bao gồm: a) Tham ô tài sản; b) Nhận hối lộ;" }
     - { van_ban: pctn, dieu: 2, khoan: 1, diem: k, trich: "Nhũng nhiễu vì vụ lợi" }
-    - { van_ban: pctn, dieu: 2, khoan: 2, diem: c, trich: "Đưa hối lộ, môi giới hối lộ để giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi" }
   de: Hành vi nào sau đây chỉ được coi là hành vi tham nhũng khi do người có chức vụ, quyền hạn trong khu vực nhà nước thực hiện?
   dap_an: Nhũng nhiễu vì vụ lợi
   sai:

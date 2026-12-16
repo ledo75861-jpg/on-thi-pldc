@@ -1,22 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" font-family="sans-serif" font-size="14">
-  <rect x="0" y="0" width="600" height="270" fill="#ffffff"/>
-  <!-- Tội cũ: 1 năm = 20 px, gốc x = 20 -->
-  <text x="20" y="22" fill="#1e293b" font-weight="bold">Tội cũ: hình phạt chung 10 + 6 = 16 năm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="600" height="290" font-family="sans-serif" font-size="14">
+  <rect x="0" y="0" width="600" height="290" fill="#ffffff"/>
+  <!-- 1 năm = 12 px, gốc x = 20; trần 30 năm ở x = 380 -->
+  <text x="20" y="22" fill="#1e293b" font-weight="bold">Tội cũ: 20 + 15 = 35 năm, hạ xuống trần 30 năm</text>
   <rect x="20" y="34" width="60" height="38" fill="#e2e8f0" stroke="#1e293b"/>
-  <rect x="80" y="34" width="140" height="38" fill="#dbeafe" stroke="#1e293b"/>
-  <rect x="220" y="34" width="120" height="38" fill="#fde68a" stroke="#1e293b"/>
-  <text x="50" y="58" fill="#1e293b" text-anchor="middle">3</text>
-  <text x="150" y="58" fill="#1e293b" text-anchor="middle">7</text>
-  <text x="280" y="58" fill="#1e293b" text-anchor="middle">6</text>
-  <text x="20" y="92" fill="#1e293b">Trừ 3 năm đã chấp hành, còn phải chấp hành 13 năm</text>
+  <rect x="80" y="34" width="180" height="38" fill="#dbeafe" stroke="#1e293b"/>
+  <rect x="260" y="34" width="180" height="38" fill="#fde68a" stroke="#1e293b"/>
+  <text x="50" y="58" fill="#1e293b" text-anchor="middle">5</text>
+  <text x="170" y="58" fill="#1e293b" text-anchor="middle">15</text>
+  <text x="350" y="58" fill="#1e293b" text-anchor="middle">15</text>
+  <line x1="380" y1="28" x2="380" y2="80" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="386" y="92" fill="#1d4ed8">trần 30 năm</text>
+  <text x="20" y="108" fill="#1e293b">Hình phạt chung 30 năm, trừ 5 năm đã chấp hành, còn 25 năm</text>
   <!-- Tội mới -->
-  <text x="20" y="140" fill="#1e293b" font-weight="bold">Tội mới: (10 − 3) + 6 = 13 năm</text>
-  <rect x="20" y="152" width="60" height="38" fill="#e2e8f0" stroke="#1e293b" stroke-dasharray="4 3"/>
-  <rect x="80" y="152" width="140" height="38" fill="#dbeafe" stroke="#1e293b"/>
-  <rect x="220" y="152" width="120" height="38" fill="#fde68a" stroke="#1e293b"/>
-  <text x="50" y="176" fill="#1e293b" text-anchor="middle">3</text>
-  <text x="150" y="176" fill="#1e293b" text-anchor="middle">7</text>
-  <text x="280" y="176" fill="#1e293b" text-anchor="middle">6</text>
-  <text x="20" y="210" fill="#1e293b">Ô nét đứt (3 năm) không tính vào hình phạt chung 13 năm</text>
-  <text x="20" y="252" fill="#1e293b">Ô xám: 3 năm đã chấp hành. Ô xanh: 7 năm còn lại. Ô vàng: bản án 6 năm.</text>
+  <text x="20" y="160" fill="#1e293b" font-weight="bold">Tội mới: (20 − 5) + 15 = 30 năm</text>
+  <rect x="20" y="172" width="60" height="38" fill="#e2e8f0" stroke="#1e293b" stroke-dasharray="4 3"/>
+  <rect x="80" y="172" width="180" height="38" fill="#dbeafe" stroke="#1e293b"/>
+  <rect x="260" y="172" width="180" height="38" fill="#fde68a" stroke="#1e293b"/>
+  <text x="50" y="196" fill="#1e293b" text-anchor="middle">5</text>
+  <text x="170" y="196" fill="#1e293b" text-anchor="middle">15</text>
+  <text x="350" y="196" fill="#1e293b" text-anchor="middle">15</text>
+  <text x="20" y="232" fill="#1e293b">Ô nét đứt (5 năm) không tính vào hình phạt chung 30 năm</text>
+  <text x="20" y="272" fill="#1e293b">Ô xám: 5 năm đã chấp hành. Ô xanh: 15 năm còn lại. Ô vàng: bản án 15 năm.</text>
 </svg>
