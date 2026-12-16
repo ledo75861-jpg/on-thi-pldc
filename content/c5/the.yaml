@@ -1,0 +1,78 @@
+# C5 Sở hữu trí tuệ. Chưa đối chiếu slide: soạn theo đề cương và Luật Sở hữu trí tuệ (bản hợp nhất 160/2026/VBHN-LQ-VPQH).
+# Chuyện chung của các thẻ: anh Minh (kỹ sư, nhà sáng chế), chị Lan (họa sĩ, nhà thiết kế), xưởng Hoa Mai (nhà sản xuất).
+# Không trích Điều 199, 200, 216, 218 (có hiệu lực sau ngày thi).
+
+- id: c5-ba-nhom-quyen-shtt
+  muc: "5.1"
+  tieu_de: Ba nhóm quyền sở hữu trí tuệ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một bài hát, một chiếc máy mới và một giống lúa mới đều là "sản phẩm của trí tuệ", vậy luật chia chúng thành mấy nhóm quyền?
+
+        **Quyền sở hữu trí tuệ** là quyền của tổ chức, cá nhân đối với các đối tượng thuộc **ba nhóm**: (1) **quyền tác giả** và quyền liên quan; (2) **quyền sở hữu công nghiệp**; (3) **quyền đối với giống cây trồng**.
+
+        Chị Lan viết một bài hát: thuộc nhóm (1). Anh Minh chế ra máy xay mới (**sáng chế**) và xưởng Hoa Mai đặt tên hiệu cho sản phẩm (**nhãn hiệu**): cả hai thuộc nhóm (2). Bác Tư lai tạo ra một giống lúa mới: thuộc nhóm (3).
+
+        Nhóm (2) là nhóm đông nhất, gồm sáng chế, kiểu dáng công nghiệp, thiết kế bố trí mạch tích hợp bán dẫn, nhãn hiệu, tên thương mại, chỉ dẫn địa lý, bí mật kinh doanh và quyền chống cạnh tranh không lành mạnh. Phần lớn chương này học nhóm (2).
+    - luat: { van_ban: shtt, dieu: 4, khoan: 1, trich: "Quyền sở hữu trí tuệ là quyền của tổ chức, cá nhân đối với các đối tượng quyền tác giả và quyền liên quan đến quyền tác giả, quyền sở hữu công nghiệp và quyền đối với giống cây trồng." }
+    - luat: { van_ban: shtt, dieu: 4, khoan: 4, trich: "Quyền sở hữu công nghiệp là quyền của tổ chức, cá nhân đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí mạch tích hợp bán dẫn, nhãn hiệu, tên thương mại, chỉ dẫn địa lý, bí mật kinh doanh do mình sáng tạo ra hoặc sở hữu và quyền chống cạnh tranh không lành mạnh." }
+
+- id: c5-quyen-tac-gia-phat-sinh
+  muc: "5.1"
+  tieu_de: Quyền tác giả phát sinh từ lúc sáng tạo
+  loai: khai-niem
+  khoi:
+    - md: |
+        Viết xong một truyện ngắn mà chưa gửi đi đâu, chưa đăng ký ở đâu, truyện đã được pháp luật bảo vệ chưa?
+
+        Rồi. **Quyền tác giả** là quyền của tổ chức, cá nhân đối với **tác phẩm** (sản phẩm sáng tạo trong lĩnh vực văn học, nghệ thuật, khoa học) do mình sáng tạo ra hoặc sở hữu. Quyền này **phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới một hình thức vật chất nhất định**, không cần công bố, không cần đăng ký.
+
+        Vì sao không cần Nhà nước "cấp"? Vì tác phẩm là thành quả sáng tạo riêng của người viết, có ngay khi được tạo ra.
+
+        Chị Lan vẽ xong một bức tranh trên giấy và cất trong phòng, chưa cho ai xem, chưa đăng ký: chị đã có quyền tác giả với bức tranh đó.
+    - luat: { van_ban: shtt, dieu: 6, khoan: 1, trich: "Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký." }
+
+- id: c5-bay-dang-ky-tac-gia
+  muc: "5.1"
+  tieu_de: Đăng ký quyền tác giả không phải là lúc quyền phát sinh
+  loai: bay
+  khoi:
+    - md: |
+        Chị Lan vẽ bức tranh năm 2023, đến năm 2025 mới nộp hồ sơ đăng ký quyền tác giả. Vậy quyền tác giả của chị bắt đầu từ năm nào?
+    - luat: { van_ban: shtt, dieu: 6, khoan: 1, trich: "Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký." }
+    - bay: Đừng lẫn "có quyền" với "có giấy đăng ký"
+      md: |
+        Quyền của chị Lan phát sinh từ **2023**, lúc bức tranh được vẽ xong, không phải 2025. Đăng ký chỉ là cách để có giấy tờ chứng minh dễ hơn, không tạo ra quyền. Điều này khác hẳn **sáng chế** và **nhãn hiệu**, nơi quyền chỉ có sau khi được cấp văn bằng (xem thẻ kế tiếp).
+
+- id: c5-quyen-cong-nghiep-xac-lap
+  muc: "5.1"
+  tieu_de: Quyền với sáng chế, kiểu dáng, nhãn hiệu có sau khi được cấp văn bằng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Minh chế ra máy xay mới, nhưng chưa nộp đơn ở đâu. Anh đã có "quyền sở hữu công nghiệp" với chiếc máy chưa?
+
+        Chưa. Quyền sở hữu công nghiệp đối với **sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu** được xác lập dựa trên **quyết định cấp văn bằng bảo hộ** của cơ quan nhà nước có thẩm quyền, sau khi người sáng tạo **nộp đơn đăng ký**. Văn bằng bảo hộ là văn bản do cơ quan nhà nước cấp để xác lập quyền này (sáng chế thì là Bằng độc quyền sáng chế).
+
+        Vì sao phải qua đăng ký? Vì nhiều người có thể tự nghĩ ra cùng một giải pháp hay cùng một dấu hiệu, nên cần một cơ quan xác định ai nộp đơn hợp lệ trước và cấp văn bằng làm căn cứ.
+
+        Anh Minh nộp đơn và được cấp Bằng độc quyền sáng chế: lúc đó mới có quyền. Trước đó anh chỉ là người nghĩ ra giải pháp.
+    - luat: { van_ban: shtt, dieu: 6, khoan: 3, diem: a, trich: "Quyền sở hữu công nghiệp đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu được xác lập trên cơ sở quyết định cấp văn bằng bảo hộ của cơ quan nhà nước có thẩm quyền theo thủ tục đăng ký quy định tại Luật này hoặc công nhận đăng ký quốc tế theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên." }
+    - luat: { van_ban: shtt, dieu: 4, khoan: 25, trich: "Văn bằng bảo hộ là văn bản do cơ quan nhà nước có thẩm quyền cấp cho tổ chức, cá nhân nhằm xác lập quyền sở hữu công nghiệp đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu, chỉ dẫn địa lý; quyền đối với giống cây trồng." }
+
+- id: c5-xac-lap-theo-su-dung
+  muc: "5.1"
+  tieu_de: Tên thương mại và bí mật kinh doanh không cần văn bằng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Quán phở của bác Sáu có tên riêng và một công thức nước dùng gia truyền, bác có phải đi đăng ký mới được bảo vệ hai thứ đó không?
+
+        Không. Hai đối tượng này xác lập theo cách khác sáng chế và nhãn hiệu:
+        - **Tên thương mại**: xác lập trên cơ sở **sử dụng hợp pháp** tên đó.
+        - **Bí mật kinh doanh**: xác lập trên cơ sở **có được hợp pháp** bí mật đó **và bảo mật** nó.
+
+        Bác Sáu mở quán dưới tên "Phở Đồng Xanh" một cách hợp pháp: có quyền với tên thương mại, dù không có giấy đăng ký nhãn hiệu nào. Công thức nước dùng bác giữ kín, chỉ người trong nhà biết: đó là bí mật kinh doanh của bác. Nếu bác in công thức lên thực đơn cho mọi người đọc thì không còn "bảo mật" nữa.
+    - luat: { van_ban: shtt, dieu: 6, trich: "Quyền sở hữu công nghiệp đối với tên thương mại được xác lập trên cơ sở sử dụng hợp pháp tên thương mại đó;" }
+    - luat: { van_ban: shtt, dieu: 6, trich: "Quyền sở hữu công nghiệp đối với bí mật kinh doanh được xác lập trên cơ sở có được một cách hợp pháp bí mật kinh doanh và thực hiện việc bảo mật bí mật kinh doanh đó;" }
