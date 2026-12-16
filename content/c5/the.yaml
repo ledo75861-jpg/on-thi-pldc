@@ -1,0 +1,858 @@
+# C5 Sở hữu trí tuệ. Chưa đối chiếu slide: soạn theo đề cương và Luật Sở hữu trí tuệ (bản hợp nhất 160/2026/VBHN-LQ-VPQH).
+# Chuyện chung của các thẻ: anh Minh (kỹ sư, nhà sáng chế), chị Lan (họa sĩ, nhà thiết kế), xưởng Hoa Mai (nhà sản xuất).
+# Không trích Điều 199, 200, 216, 218 (có hiệu lực sau ngày thi).
+
+- id: c5-ba-nhom-quyen-shtt
+  muc: "5.1"
+  tieu_de: Ba nhóm quyền sở hữu trí tuệ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một bài hát, một chiếc máy mới và một giống lúa mới đều là "sản phẩm của trí tuệ", vậy luật chia chúng thành mấy nhóm quyền?
+
+        **Quyền sở hữu trí tuệ** là quyền của tổ chức, cá nhân đối với các đối tượng thuộc **ba nhóm**: (1) **quyền tác giả** và quyền liên quan; (2) **quyền sở hữu công nghiệp**; (3) **quyền đối với giống cây trồng**.
+
+        Chị Lan viết một bài hát: thuộc nhóm (1). Anh Minh chế ra máy xay mới (**sáng chế**) và xưởng Hoa Mai đặt tên hiệu cho sản phẩm (**nhãn hiệu**): cả hai thuộc nhóm (2). Bác Tư lai tạo ra một giống lúa mới: thuộc nhóm (3).
+
+        Nhóm (2) là nhóm đông nhất, gồm sáng chế, kiểu dáng công nghiệp, thiết kế bố trí mạch tích hợp bán dẫn, nhãn hiệu, tên thương mại, chỉ dẫn địa lý, bí mật kinh doanh và quyền chống cạnh tranh không lành mạnh. Phần lớn chương này học nhóm (2).
+    - luat: { van_ban: shtt, dieu: 4, khoan: 1, trich: "Quyền sở hữu trí tuệ là quyền của tổ chức, cá nhân đối với các đối tượng quyền tác giả và quyền liên quan đến quyền tác giả, quyền sở hữu công nghiệp và quyền đối với giống cây trồng." }
+    - luat: { van_ban: shtt, dieu: 4, khoan: 4, trich: "Quyền sở hữu công nghiệp là quyền của tổ chức, cá nhân đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí mạch tích hợp bán dẫn, nhãn hiệu, tên thương mại, chỉ dẫn địa lý, bí mật kinh doanh do mình sáng tạo ra hoặc sở hữu và quyền chống cạnh tranh không lành mạnh." }
+
+- id: c5-quyen-tac-gia-phat-sinh
+  muc: "5.1"
+  tieu_de: Quyền tác giả phát sinh từ lúc sáng tạo
+  loai: khai-niem
+  khoi:
+    - md: |
+        Viết xong một truyện ngắn mà chưa gửi đi đâu, chưa đăng ký ở đâu, truyện đã được pháp luật bảo vệ chưa?
+
+        Rồi. **Quyền tác giả** là quyền của tổ chức, cá nhân đối với **tác phẩm** (sản phẩm sáng tạo trong lĩnh vực văn học, nghệ thuật, khoa học) do mình sáng tạo ra hoặc sở hữu. Quyền này **phát sinh kể từ khi tác phẩm được sáng tạo và thể hiện dưới một hình thức vật chất nhất định**, không cần công bố, không cần đăng ký.
+
+        Vì sao không cần Nhà nước "cấp"? Vì tác phẩm là thành quả sáng tạo riêng của người viết, có ngay khi được tạo ra.
+
+        Chị Lan vẽ xong một bức tranh trên giấy và cất trong phòng, chưa cho ai xem, chưa đăng ký: chị đã có quyền tác giả với bức tranh đó.
+    - luat: { van_ban: shtt, dieu: 6, khoan: 1, trich: "Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký." }
+
+- id: c5-bay-dang-ky-tac-gia
+  muc: "5.1"
+  tieu_de: Đăng ký quyền tác giả không phải là lúc quyền phát sinh
+  loai: bay
+  khoi:
+    - md: |
+        Chị Lan vẽ bức tranh năm 2023, đến năm 2025 mới nộp hồ sơ đăng ký quyền tác giả. Vậy quyền tác giả của chị bắt đầu từ năm nào?
+    - luat: { van_ban: shtt, dieu: 6, khoan: 1, trich: "Quyền tác giả phát sinh kể từ khi tác phẩm được sáng tạo và được thể hiện dưới một hình thức vật chất nhất định, không phân biệt nội dung, chất lượng, hình thức, phương tiện, ngôn ngữ, đã công bố hay chưa công bố, đã đăng ký hay chưa đăng ký." }
+    - bay: Đừng lẫn "có quyền" với "có giấy đăng ký"
+      md: |
+        Quyền của chị Lan phát sinh từ **2023**, lúc bức tranh được vẽ xong, không phải 2025. Đăng ký chỉ là cách để có giấy tờ chứng minh dễ hơn, không tạo ra quyền. Điều này khác hẳn **sáng chế** và **nhãn hiệu**, nơi quyền chỉ có sau khi được cấp văn bằng (xem thẻ kế tiếp).
+
+- id: c5-quyen-cong-nghiep-xac-lap
+  muc: "5.1"
+  tieu_de: Quyền với sáng chế, kiểu dáng, nhãn hiệu có sau khi được cấp văn bằng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Minh chế ra máy xay mới, nhưng chưa nộp đơn ở đâu. Anh đã có "quyền sở hữu công nghiệp" với chiếc máy chưa?
+
+        Chưa. Quyền sở hữu công nghiệp đối với **sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu** được xác lập dựa trên **quyết định cấp văn bằng bảo hộ** của cơ quan nhà nước có thẩm quyền, sau khi người sáng tạo **nộp đơn đăng ký**. Văn bằng bảo hộ là văn bản do cơ quan nhà nước cấp để xác lập quyền này (sáng chế thì là Bằng độc quyền sáng chế).
+
+        Vì sao phải qua đăng ký? Vì nhiều người có thể tự nghĩ ra cùng một giải pháp hay cùng một dấu hiệu, nên cần một cơ quan xác định ai nộp đơn hợp lệ trước và cấp văn bằng làm căn cứ.
+
+        Anh Minh nộp đơn và được cấp Bằng độc quyền sáng chế: lúc đó mới có quyền. Trước đó anh chỉ là người nghĩ ra giải pháp.
+    - luat: { van_ban: shtt, dieu: 6, khoan: 3, diem: a, trich: "Quyền sở hữu công nghiệp đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu được xác lập trên cơ sở quyết định cấp văn bằng bảo hộ của cơ quan nhà nước có thẩm quyền theo thủ tục đăng ký quy định tại Luật này hoặc công nhận đăng ký quốc tế theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên." }
+    - luat: { van_ban: shtt, dieu: 4, khoan: 25, trich: "Văn bằng bảo hộ là văn bản do cơ quan nhà nước có thẩm quyền cấp cho tổ chức, cá nhân nhằm xác lập quyền sở hữu công nghiệp đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu, chỉ dẫn địa lý; quyền đối với giống cây trồng." }
+
+- id: c5-xac-lap-theo-su-dung
+  muc: "5.1"
+  tieu_de: Tên thương mại và bí mật kinh doanh không cần văn bằng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Quán phở của bác Sáu có tên riêng và một công thức nước dùng gia truyền, bác có phải đi đăng ký mới được bảo vệ hai thứ đó không?
+
+        Không. Hai đối tượng này xác lập theo cách khác sáng chế và nhãn hiệu:
+        - **Tên thương mại**: xác lập trên cơ sở **sử dụng hợp pháp** tên đó.
+        - **Bí mật kinh doanh**: xác lập trên cơ sở **có được hợp pháp** bí mật đó **và bảo mật** nó.
+
+        Bác Sáu mở quán dưới tên "Phở Đồng Xanh" một cách hợp pháp: có quyền với tên thương mại, dù không có giấy đăng ký nhãn hiệu nào. Công thức nước dùng bác giữ kín, chỉ người trong nhà biết: đó là bí mật kinh doanh của bác. Nếu bác in công thức lên thực đơn cho mọi người đọc thì không còn "bảo mật" nữa.
+    - luat: { van_ban: shtt, dieu: 6, trich: "Quyền sở hữu công nghiệp đối với tên thương mại được xác lập trên cơ sở sử dụng hợp pháp tên thương mại đó;" }
+    - luat: { van_ban: shtt, dieu: 6, trich: "Quyền sở hữu công nghiệp đối với bí mật kinh doanh được xác lập trên cơ sở có được một cách hợp pháp bí mật kinh doanh và thực hiện việc bảo mật bí mật kinh doanh đó;" }
+
+- id: c5-sang-che-la-gi
+  muc: "5.2"
+  tieu_de: Sáng chế là gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Minh thiết kế một cơ cấu lò xo giúp máy xay không bị kẹt, đó đã là "sáng chế" chưa, hay chỉ là một ý tưởng hay?
+
+        **Sáng chế** là **giải pháp kỹ thuật** dưới dạng **sản phẩm** hoặc **quy trình**, nhằm giải quyết một **vấn đề xác định** bằng việc ứng dụng các **quy luật tự nhiên**.
+
+        Cơ cấu lò xo của anh Minh là giải pháp kỹ thuật dạng sản phẩm, giải quyết đúng một vấn đề (máy bị kẹt) nhờ quy luật cơ học: đúng là sáng chế (ở mức khái niệm; còn được bảo hộ hay không thì phải đủ điều kiện ở các thẻ sau). Đổi một chi tiết: anh Minh nghĩ ra các bước ủ hạt cà phê ở nhiệt độ và thời gian xác định để giảm vị chua: đó là giải pháp dạng **quy trình**.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 12, trich: "Sáng chế là giải pháp kỹ thuật dưới dạng sản phẩm hoặc quy trình nhằm giải quyết một vấn đề xác định bằng việc ứng dụng các quy luật tự nhiên." }
+
+- id: c5-ba-dieu-kien-sang-che
+  muc: "5.2"
+  tieu_de: Ba điều kiện để được cấp Bằng độc quyền sáng chế
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Minh nộp đơn xin cấp bằng cho máy xay mới. Cơ quan nhà nước sẽ hỏi anh những câu gì trước khi cấp?
+
+        Sáng chế được cấp **Bằng độc quyền sáng chế** nếu có đủ **cả ba** điều kiện: (1) **có tính mới**; (2) **có trình độ sáng tạo**; (3) **có khả năng áp dụng công nghiệp**. Thiếu một điều kiện là không được cấp bằng sáng chế (nhưng có thể còn được cấp bằng giải pháp hữu ích, xem thẻ kế tiếp).
+
+        Máy xay của anh Minh: chưa ai công bố giải pháp này (mới); không ai trong nghề dễ dàng nghĩ ra (sáng tạo); làm được hàng loạt, chạy ổn định (áp dụng công nghiệp). Đủ ba điều kiện nên anh được cấp Bằng độc quyền sáng chế. Ba điều kiện được giải thích riêng trong các thẻ sau.
+    - luat: { van_ban: shtt, dieu: 58, khoan: 1, trich: "Sáng chế được bảo hộ dưới hình thức cấp Bằng độc quyền sáng chế nếu đáp ứng các điều kiện sau đây:" }
+    - luat: { van_ban: shtt, dieu: 58, khoan: 1, diem: a, trich: "Có tính mới;" }
+    - luat: { van_ban: shtt, dieu: 58, khoan: 1, diem: b, trich: "Có trình độ sáng tạo;" }
+    - luat: { van_ban: shtt, dieu: 58, khoan: 1, diem: c, trich: "Có khả năng áp dụng công nghiệp." }
+
+- id: c5-giai-phap-huu-ich
+  muc: "5.2"
+  tieu_de: Giải pháp hữu ích khác sáng chế ở chỗ nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Cải tiến nhỏ cho một sản phẩm cũ, không thật sự là "bước tiến", có được bảo hộ không?
+
+        Có thể, dưới hình thức **Bằng độc quyền giải pháp hữu ích**. Điều kiện nhẹ hơn: giải pháp **không phải hiểu biết thông thường**, **có tính mới** và **có khả năng áp dụng công nghiệp**. Điểm khác so với sáng chế: **không đòi hỏi trình độ sáng tạo**.
+
+        Anh Minh gắn thêm một nắp trượt lên chiếc máy xay đã có để đỡ bắn nước: giải pháp mới, làm được hàng loạt, nhưng ai trong nghề cũng làm được dễ dàng, nên **chưa có trình độ sáng tạo**. Anh không được Bằng độc quyền sáng chế, nhưng vẫn có thể được **Bằng độc quyền giải pháp hữu ích**.
+
+        Lý do dễ nhớ: giải pháp hữu ích đòi hỏi ít hơn nên luật cho bảo hộ ngắn hơn (10 năm, so với 20 năm của sáng chế, xem mục 5.6).
+    - luat: { van_ban: shtt, dieu: 58, khoan: 2, trich: "Sáng chế được bảo hộ dưới hình thức cấp Bằng độc quyền giải pháp hữu ích nếu không phải là hiểu biết thông thường và đáp ứng các điều kiện sau đây:" }
+    - luat: { van_ban: shtt, dieu: 58, khoan: 2, diem: a, trich: "Có tính mới;" }
+    - luat: { van_ban: shtt, dieu: 58, khoan: 2, diem: b, trich: "Có khả năng áp dụng công nghiệp." }
+
+- id: c5-tinh-moi-sang-che
+  muc: "5.2"
+  tieu_de: Tính mới của sáng chế
+  loai: khai-niem
+  khoi:
+    - md: |
+        Giải pháp của anh Minh đã được một tạp chí kỹ thuật đăng từ trước khi anh nộp đơn, giải pháp đó còn "mới" không?
+
+        Sáng chế **có tính mới** nếu **chưa bị bộc lộ công khai** (bằng sử dụng, mô tả bằng văn bản hay bất kỳ hình thức nào, trong nước hoặc nước ngoài) **trước ngày nộp đơn** (hoặc trước **ngày ưu tiên** nếu được hưởng quyền ưu tiên, xem mục 5.6). Mốc để so sánh là **ngày nộp đơn**: vì thế phải xem ai đã công bố gì trước ngày đó.
+
+        Một tạp chí đăng giải pháp đồng nhất ngày 1/3. Anh Minh (không phải người đăng) nộp đơn ngày 10/3. Giải pháp đã bị bộc lộ trước ngày nộp đơn: **mất tính mới**. Đổi một chi tiết: tạp chí đăng sau ngày 10/3: ở thời điểm nộp đơn giải pháp vẫn mới.
+    - luat: { van_ban: shtt, dieu: 60, khoan: 1, trich: "Sáng chế được coi là có tính mới nếu không thuộc một trong các trường hợp sau đây:" }
+    - luat: { van_ban: shtt, dieu: 60, khoan: 1, diem: a, trich: "Bị bộc lộ công khai dưới hình thức sử dụng, mô tả bằng văn bản hoặc bất kỳ hình thức nào khác ở trong nước hoặc ở nước ngoài trước ngày nộp đơn đăng ký sáng chế hoặc trước ngày ưu tiên trong trường hợp đơn đăng ký sáng chế được hưởng quyền ưu tiên;" }
+
+- id: c5-bay-bi-mat-co-nghia-vu
+  muc: "5.2"
+  tieu_de: Kể cho vài người có nghĩa vụ giữ bí mật thì chưa phải bộc lộ công khai
+  loai: bay
+  khoi:
+    - md: |
+        Trước khi nộp đơn, anh Minh cho hai kỹ sư của xưởng Hoa Mai xem bản vẽ, hai bên có ký cam kết giữ bí mật. Giải pháp có bị coi là đã công khai không?
+    - luat: { van_ban: shtt, dieu: 60, khoan: 2, trich: "Sáng chế được coi là chưa bị bộc lộ công khai nếu chỉ có một số người có hạn được biết và có nghĩa vụ giữ bí mật về sáng chế đó." }
+    - bay: Hạn chế người biết và có nghĩa vụ bảo mật
+      md: |
+        Chưa công khai, vì **chỉ một số người có hạn** biết **và** họ **có nghĩa vụ giữ bí mật**. Thiếu một trong hai thì không được: nếu anh Minh cho một nhóm đông người xem mà không ràng buộc ai phải giữ kín, giải pháp đã bị bộc lộ.
+
+- id: c5-bay-12-thang-sang-che
+  muc: "5.2"
+  tieu_de: Tự mình công bố sáng chế vẫn còn trong hạn 12 tháng
+  loai: bay
+  khoi:
+    - md: |
+        Anh Minh tự trình diễn máy xay tại hội chợ ngày 1/3/2026, rồi mới nộp đơn. Giải pháp có còn tính mới không, và nếu còn thì nộp trong bao lâu?
+    - luat: { van_ban: shtt, dieu: 60, khoan: 3, trich: "Sáng chế không bị coi là mất tính mới nếu được người có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người có được thông tin về sáng chế một cách trực tiếp hoặc gián tiếp từ người đó bộc lộ công khai với điều kiện đơn đăng ký sáng chế được nộp tại Việt Nam trong thời hạn mười hai tháng kể từ ngày bộc lộ." }
+    - bay: Người có quyền đăng ký tự bộc lộ thì còn 12 tháng
+      md: |
+        Vì anh Minh **là người có quyền đăng ký** tự bộc lộ, sáng chế **không mất tính mới** nếu đơn được nộp tại Việt Nam **trong 12 tháng** kể từ ngày bộc lộ. Nộp ngày 15/12/2026 (chưa đủ 12 tháng): còn mới. Nộp ngày 5/3/2027 (quá 12 tháng): mất tính mới. Lý do của hạn ân hạn này: để nhà sáng chế có thời gian thử phản ứng của thị trường rồi mới quyết định nộp đơn. Với kiểu dáng công nghiệp, hạn này ngắn hơn (xem mục 5.3).
+
+- id: c5-trinh-do-sang-tao
+  muc: "5.2"
+  tieu_de: Trình độ sáng tạo của sáng chế
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Minh gắn thêm cái nắp trượt lên máy xay đã có, ai trong nghề cũng làm được. Có "sáng tạo" không?
+
+        Sáng chế **có trình độ sáng tạo** nếu nó là **một bước tiến sáng tạo**, mà **người có hiểu biết trung bình** về lĩnh vực kỹ thuật đó **không thể tạo ra một cách dễ dàng**, căn cứ vào các giải pháp đã được bộc lộ công khai trước ngày nộp đơn.
+
+        Cái nắp trượt thì thợ trong nghề làm dễ dàng: **không có trình độ sáng tạo**, nên không được Bằng độc quyền sáng chế (có thể được giải pháp hữu ích, xem thẻ trước). Đổi một chi tiết: anh Minh đưa ra một cơ cấu truyền động mà người thợ trung bình có nghĩ cũng không ra: có bước tiến sáng tạo.
+    - luat: { van_ban: shtt, dieu: 61, khoan: 1, trich: "Sáng chế được coi là có trình độ sáng tạo nếu căn cứ vào các giải pháp kỹ thuật đã được bộc lộ công khai dưới hình thức sử dụng, mô tả bằng văn bản hoặc dưới bất kỳ hình thức nào khác ở trong nước hoặc ở nước ngoài trước ngày nộp đơn hoặc trước ngày ưu tiên của đơn đăng ký sáng chế trong trường hợp đơn đăng ký sáng chế được hưởng quyền ưu tiên, sáng chế đó là một bước tiến sáng tạo, không thể được tạo ra một cách dễ dàng đối với người có hiểu biết trung bình về lĩnh vực kỹ thuật tương ứng." }
+
+- id: c5-ap-dung-cong-nghiep
+  muc: "5.2"
+  tieu_de: Khả năng áp dụng công nghiệp của sáng chế
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một giải pháp chỉ làm được một lần đúng một chiếc, lần sau lại ra kết quả khác, có được cấp bằng không?
+
+        Không. Sáng chế **có khả năng áp dụng công nghiệp** nếu thực hiện được việc **chế tạo, sản xuất hàng loạt** sản phẩm, hoặc **áp dụng lặp đi lặp lại** quy trình, và **thu được kết quả ổn định**. Vì sao? Vì bằng sáng chế bảo hộ một giải pháp để dùng trong sản xuất, nên giải pháp phải làm lại được và cho kết quả như nhau.
+
+        Anh Minh chế một máy chỉ chạy được đúng một lần trong phòng thí nghiệm rồi hỏng: không có khả năng áp dụng công nghiệp. Máy sản xuất hàng loạt, chiếc nào cũng chạy ổn: có.
+    - luat: { van_ban: shtt, dieu: 62, trich: "Sáng chế được coi là có khả năng áp dụng công nghiệp nếu có thể thực hiện được việc chế tạo, sản xuất hàng loạt sản phẩm hoặc áp dụng lặp đi lặp lại quy trình là nội dung của sáng chế và thu được kết quả ổn định." }
+
+- id: c5-bay-phat-minh-khong-phai-sang-che
+  muc: "5.2"
+  tieu_de: Phát minh không phải là sáng chế
+  loai: bay
+  khoi:
+    - md: |
+        Chị Lan phát hiện một chất trong lá cây có khả năng hút ẩm. Chị có thể xin Bằng độc quyền sáng chế cho "phát hiện" này không?
+    - luat: { van_ban: shtt, dieu: 59, khoan: 1, trich: "Phát minh, lý thuyết khoa học, phương pháp toán học;" }
+    - bay: Phát hiện quy luật khác với giải pháp ứng dụng quy luật
+      md: |
+        Không. **Phát minh** (phát hiện ra thứ có sẵn trong tự nhiên) **không được bảo hộ với danh nghĩa sáng chế**. Sáng chế là **giải pháp kỹ thuật ứng dụng** quy luật tự nhiên (xem thẻ định nghĩa). Đổi một chi tiết: anh Minh dùng chất hút ẩm đó để chế một túi chống ẩm có cấu tạo và cách dùng cụ thể: đó là giải pháp kỹ thuật, có thể được xét cấp bằng.
+
+- id: c5-bay-phan-mem-tac-gia
+  muc: "5.2"
+  tieu_de: Chương trình máy tính không được cấp bằng sáng chế nhưng có quyền tác giả
+  loai: bay
+  khoi:
+    - md: |
+        Anh Minh viết một phần mềm điều khiển máy xay. Anh nộp đơn xin Bằng độc quyền sáng chế cho phần mềm đó, được không? Và phần mềm có được bảo vệ theo cách nào khác không?
+    - luat: { van_ban: shtt, dieu: 59, khoan: 2, trich: "Sơ đồ, kế hoạch, quy tắc và phương pháp để thực hiện các hoạt động trí óc, huấn luyện vật nuôi, thực hiện trò chơi, kinh doanh; chương trình máy tính;" }
+    - luat: { van_ban: shtt, dieu: 14, khoan: 1, diem: m, trich: "Chương trình máy tính, sưu tập dữ liệu." }
+    - bay: Hai câu hỏi, hai câu trả lời khác nhau
+      md: |
+        Với danh nghĩa **sáng chế**: không, chương trình máy tính nằm trong danh sách đối tượng không được bảo hộ. Nhưng chương trình máy tính **là loại hình tác phẩm được bảo hộ quyền tác giả**, nên anh Minh vẫn có quyền tác giả với phần mềm, ngay từ khi viết xong (xem thẻ quyền tác giả phát sinh).
+
+- id: c5-sang-che-khong-bao-ho-khac
+  muc: "5.2"
+  tieu_de: Phương pháp chữa bệnh và giống vật nuôi, cây trồng không được cấp bằng sáng chế
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một bác sĩ nghĩ ra cách chữa bệnh mới, có xin Bằng độc quyền sáng chế cho cách chữa đó được không?
+
+        Không. Luật liệt kê các đối tượng **không được bảo hộ với danh nghĩa sáng chế**, trong đó có **phương pháp phòng ngừa, chẩn đoán và chữa bệnh cho người và động vật**, và **giống thực vật, giống động vật**. Lý do dễ hiểu: cách chữa bệnh cần được mọi thầy thuốc tự do dùng để cứu người, và giống cây, giống vật nuôi có cách bảo hộ riêng (giống cây trồng có chế độ riêng, xem thẻ nhóm quyền).
+
+        Bác sĩ Hà nghĩ ra một phác đồ chẩn đoán mới: không được cấp bằng sáng chế. Đổi một chi tiết: xưởng Hoa Mai chế một thiết bị đo mới (một sản phẩm cụ thể): có thể được xét như một sáng chế bình thường nếu đủ điều kiện.
+    - luat: { van_ban: shtt, dieu: 59, trich: "Giống thực vật, giống động vật;" }
+    - luat: { van_ban: shtt, dieu: 59, trich: "Phương pháp phòng ngừa, chẩn đoán và chữa bệnh cho người và động vật." }
+
+- id: c5-kieu-dang-la-gi
+  muc: "5.3"
+  tieu_de: Kiểu dáng công nghiệp và điều kiện bảo hộ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai chiếc ghế cùng công dụng, nhưng một chiếc có đường cong và màu độc đáo. Pháp luật bảo hộ phần nào của chiếc ghế đó?
+
+        **Kiểu dáng công nghiệp** là **hình dáng bên ngoài** của toàn bộ hoặc một phần sản phẩm, thể hiện bằng **hình khối, đường nét, màu sắc** (hoặc kết hợp), và **nhìn thấy được** trong quá trình khai thác công dụng của sản phẩm. Được bảo hộ nếu có đủ ba điều kiện: **tính mới, tính sáng tạo, khả năng áp dụng công nghiệp**.
+
+        Cùng một cái máy xay của anh Minh, đổi một chi tiết để thấy khác nhau: **sáng chế** bảo hộ **cơ cấu lò xo bên trong** (giải pháp kỹ thuật). **Kiểu dáng** bảo hộ **vỏ máy cong, màu xanh** mà chị Lan thiết kế (vẻ ngoài). Hai thứ có thể thuộc về hai người khác nhau.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 13, trich: "Kiểu dáng công nghiệp là hình dáng bên ngoài của toàn bộ hoặc một phần của sản phẩm dưới dạng vật lý hoặc phi vật lý, được thể hiện bằng hình khối, đường nét, màu sắc hoặc sự kết hợp những yếu tố này và nhìn thấy được trong quá trình khai thác công dụng của sản phẩm." }
+    - luat: { van_ban: shtt, dieu: 63, trich: "Kiểu dáng công nghiệp được bảo hộ nếu đáp ứng các điều kiện sau đây:" }
+
+- id: c5-kieu-dang-tinh-moi
+  muc: "5.3"
+  tieu_de: Tính mới của kiểu dáng công nghiệp
+  loai: khai-niem
+  khoi:
+    - md: |
+        Chị Lan đổi nhẹ màu viền của một mẫu ghế đã bán đầy thị trường rồi nộp đơn. Kiểu dáng đó có "mới" không?
+
+        Kiểu dáng **có tính mới** nếu **khác biệt đáng kể** với các kiểu dáng đã bị bộc lộ công khai trước ngày nộp đơn (hoặc ngày ưu tiên). Hai kiểu dáng **không** được coi là khác biệt đáng kể nếu chỉ khác ở những đặc điểm tạo dáng **không dễ dàng nhận biết, ghi nhớ** và không dùng để phân biệt **tổng thể** hai kiểu dáng.
+
+        Mẫu ghế của chị Lan chỉ khác ở sắc viền mà người nhìn khó nhận ra: **không khác biệt đáng kể**, mất tính mới. Đổi một chi tiết: chị đổi cả dáng lưng ghế, nhìn thoáng đã thấy khác tổng thể: khác biệt đáng kể.
+    - luat: { van_ban: shtt, dieu: 65, khoan: 1, trich: "Kiểu dáng công nghiệp được coi là có tính mới nếu kiểu dáng công nghiệp đó khác biệt đáng kể với những kiểu dáng công nghiệp đã bị bộc lộ công khai dưới hình thức sử dụng, mô tả bằng văn bản hoặc bất kỳ hình thức nào khác ở trong nước hoặc ở nước ngoài trước ngày nộp đơn hoặc trước ngày ưu tiên nếu đơn đăng ký kiểu dáng công nghiệp được hưởng quyền ưu tiên." }
+    - luat: { van_ban: shtt, dieu: 65, khoan: 2, trich: "Hai kiểu dáng công nghiệp không được coi là khác biệt đáng kể với nhau nếu chỉ khác biệt về những đặc điểm tạo dáng không dễ dàng nhận biết, ghi nhớ và không thể dùng để phân biệt tổng thể hai kiểu dáng công nghiệp đó." }
+
+- id: c5-kieu-dang-khong-bao-ho
+  muc: "5.3"
+  tieu_de: Hình dáng không được bảo hộ làm kiểu dáng công nghiệp
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hình dáng chiếc vỏ chai có phải là kiểu dáng công nghiệp, còn hình dáng bên trong động cơ thì sao?
+
+        Ba loại hình dáng **không được bảo hộ với danh nghĩa kiểu dáng công nghiệp**: (1) hình dáng do **đặc tính kỹ thuật của sản phẩm bắt buộc** phải có; (2) hình dáng **công trình xây dựng** dân dụng hoặc công nghiệp; (3) hình dáng của sản phẩm **không nhìn thấy được** trong quá trình sử dụng.
+
+        Lý do: (1) hình dáng chỉ có một cách làm do chức năng thì không phải "sáng tạo tạo dáng"; (3) kiểu dáng bảo hộ vẻ ngoài mà người ta **nhìn thấy khi dùng**, mà hình dạng bên trong động cơ thì người dùng không thấy.
+
+        Chị Lan thiết kế vỏ chai nước hoa có hình giọt sương: bảo hộ được. Hình dạng các chi tiết kín bên trong máy, người dùng không thể nhìn thấy khi dùng: không được.
+    - luat: { van_ban: shtt, dieu: 64, khoan: 1, trich: "Hình dáng bên ngoài của sản phẩm do đặc tính kỹ thuật của sản phẩm bắt buộc phải có;" }
+    - luat: { van_ban: shtt, dieu: 64, khoan: 3, trich: "Hình dáng của sản phẩm không nhìn thấy được trong quá trình sử dụng sản phẩm." }
+
+- id: c5-bay-6-thang-kieu-dang
+  muc: "5.3"
+  tieu_de: Kiểu dáng được 6 tháng, sáng chế được 12 tháng
+  loai: bay
+  khoi:
+    - md: |
+        Chị Lan tự trưng bày mẫu ghế tại triển lãm ngày 1/3/2026. Đến ngày 15/10/2026 chị mới nộp đơn đăng ký kiểu dáng. Kiểu dáng còn tính mới không?
+    - luat: { van_ban: shtt, dieu: 65, khoan: 4, trich: "Kiểu dáng công nghiệp không bị coi là mất tính mới nếu được người có quyền đăng ký quy định tại Điều 86 của Luật này hoặc người có được thông tin về kiểu dáng công nghiệp một cách trực tiếp hoặc gián tiếp từ người đó bộc lộ công khai với điều kiện đơn đăng ký kiểu dáng công nghiệp được nộp trong thời hạn sáu tháng kể từ ngày bộc lộ." }
+    - bay: Cùng một quy tắc, hạn khác nhau
+      md: |
+        Từ 1/3/2026 đến 15/10/2026 là hơn **6 tháng**: kiểu dáng **mất tính mới**. Nếu đó là **sáng chế** thì hạn là 12 tháng và vẫn còn mới (xem thẻ sáng chế). Cách nhớ: sáng chế cần thời gian thử nghiệm kỹ thuật nên được hạn dài hơn (12 tháng), còn kiểu dáng chỉ là vẻ ngoài, nhìn là thấy ngay nên hạn ngắn hơn (6 tháng).
+
+- id: c5-nhan-hieu-la-gi
+  muc: "5.4"
+  tieu_de: Nhãn hiệu là gì và điều kiện bảo hộ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhìn logo hình chiếc lá trên chai nước, ta biết ngay chai của hãng nào. Đó có phải là "nhãn hiệu" không, và điều kiện để được bảo hộ là gì?
+
+        **Nhãn hiệu** là **dấu hiệu dùng để phân biệt hàng hóa, dịch vụ** của các tổ chức, cá nhân khác nhau. Được bảo hộ nếu đủ **hai** điều kiện: (1) là dấu hiệu **nhìn thấy được** (chữ, từ ngữ, hình vẽ, hình ảnh, hình ba chiều hoặc kết hợp, có màu hoặc dấu hiệu âm thanh thể hiện được dưới dạng đồ họa); (2) có **khả năng phân biệt** hàng hóa, dịch vụ của chủ nhãn hiệu với của chủ thể khác.
+
+        Xưởng Hoa Mai dùng logo chiếc lá xanh cho nước ép: nhìn thấy được và khiến người mua phân biệt được với nước ép của hãng khác: đủ điều kiện. Nhớ: nhãn hiệu **dùng cho hàng hóa, dịch vụ**, khác với tên thương mại là **tên của chủ thể kinh doanh**.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 16, trich: "Nhãn hiệu là dấu hiệu dùng để phân biệt hàng hóa, dịch vụ của các tổ chức, cá nhân khác nhau." }
+    - luat: { van_ban: shtt, dieu: 72, khoan: 1, trich: "Là dấu hiệu nhìn thấy được dưới dạng chữ cái, từ ngữ, hình vẽ, hình ảnh, hình ba chiều hoặc sự kết hợp các yếu tố đó, được thể hiện bằng một hoặc nhiều màu sắc hoặc dấu hiệu âm thanh thể hiện được dưới dạng đồ họa;" }
+    - luat: { van_ban: shtt, dieu: 72, khoan: 2, trich: "Có khả năng phân biệt hàng hóa, dịch vụ của chủ sở hữu nhãn hiệu với hàng hóa, dịch vụ của chủ thể khác." }
+
+- id: c5-nhan-hieu-khong-phan-biet
+  muc: "5.4"
+  tieu_de: Dấu hiệu bị coi là không có khả năng phân biệt
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một cửa hàng bán gạo đăng ký nhãn hiệu là chữ "Gạo". Có được không?
+
+        Không. Nhãn hiệu bị coi là **không có khả năng phân biệt** nếu là, chẳng hạn: hình và hình hình học **đơn giản**, chữ số, chữ cái; **tên gọi thông thường** của hàng hóa, dịch vụ; dấu hiệu **mô tả** thời gian, địa điểm, phương pháp sản xuất, chủng loại, số lượng, chất lượng, công dụng... của hàng hóa. Vì sao? Vì những dấu hiệu này ai bán loại hàng đó cũng cần dùng, nếu cho một người độc quyền thì người khác không còn từ để gọi hàng của mình.
+
+        Cửa hàng bán gạo đặt nhãn hiệu "Gạo": đó là tên gọi thông thường của hàng hóa, không phân biệt được. Đổi một chi tiết: đặt nhãn hiệu "Sao Mai" cho gạo: không mô tả hàng hóa, dễ nhớ: có khả năng phân biệt.
+    - luat: { van_ban: shtt, dieu: 74, khoan: 2, diem: b, trich: "Dấu hiệu, biểu tượng quy ước, hình vẽ, tên gọi thông thường của hàng hóa, dịch vụ bằng bất kỳ ngôn ngữ nào, hình dạng thông thường của hàng hóa hoặc một phần của hàng hóa, hình dạng thông thường của bao bì hoặc vật chứa hàng hóa đã được sử dụng thường xuyên và thừa nhận rộng rãi trước ngày nộp đơn;" }
+    - luat: { van_ban: shtt, dieu: 74, khoan: 2, diem: c, trich: "Dấu hiệu chỉ thời gian, địa điểm, phương pháp sản xuất, chủng loại, số lượng, chất lượng, tính chất, thành phần, công dụng, giá trị hoặc các đặc tính khác mang tính mô tả hàng hóa, dịch vụ hoặc dấu hiệu làm gia tăng giá trị đáng kể cho hàng hóa, trừ trường hợp dấu hiệu đó đã đạt được khả năng phân biệt thông qua quá trình sử dụng trước ngày nộp đơn;" }
+
+- id: c5-bay-mo-ta-da-quen
+  muc: "5.4"
+  tieu_de: Dấu hiệu mô tả vẫn đăng ký được nếu đã quen thuộc nhờ sử dụng
+  loai: bay
+  khoi:
+    - md: |
+        Hãng nước mắm dùng cụm "Nước mắm chất lượng cao" suốt 10 năm, người mua đều nhận ra đó là hãng này. Cụm từ mô tả này có đăng ký được không?
+    - luat: { van_ban: shtt, dieu: 74, khoan: 2, diem: c, trich: "Dấu hiệu chỉ thời gian, địa điểm, phương pháp sản xuất, chủng loại, số lượng, chất lượng, tính chất, thành phần, công dụng, giá trị hoặc các đặc tính khác mang tính mô tả hàng hóa, dịch vụ hoặc dấu hiệu làm gia tăng giá trị đáng kể cho hàng hóa, trừ trường hợp dấu hiệu đó đã đạt được khả năng phân biệt thông qua quá trình sử dụng trước ngày nộp đơn;" }
+    - bay: Có ngoại lệ "đã đạt được khả năng phân biệt qua sử dụng"
+      md: |
+        Dấu hiệu mô tả thường bị loại, **nhưng không tuyệt đối**: nếu nhờ **quá trình sử dụng trước ngày nộp đơn** mà nó **đã đạt được khả năng phân biệt** thì vẫn được. Hãng trên dùng 10 năm và người mua đã nhận ra: có thể đăng ký. Hãng khác vừa nghĩ ra cụm đó hôm qua rồi nộp đơn ngay: chưa qua sử dụng, vẫn bị loại.
+
+- id: c5-dau-hieu-khong-duoc-lam-nhan-hieu
+  muc: "5.4"
+  tieu_de: Dấu hiệu không được bảo hộ làm nhãn hiệu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng Hoa Mai muốn lấy hình quốc huy làm nhãn hiệu cho đồ lưu niệm, hoặc ghi "chữa khỏi mọi bệnh" lên nhãn trà. Được không?
+
+        Không. Một số dấu hiệu **không được bảo hộ làm nhãn hiệu** vì liên quan lợi ích chung. Ví dụ: dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với **Quốc kỳ, Quốc huy, Quốc ca**; với tên, hình ảnh của **lãnh tụ, anh hùng dân tộc, danh nhân**; dấu hiệu **làm hiểu sai lệch hoặc có tính chất lừa dối** người tiêu dùng về nguồn gốc, tính năng, công dụng, chất lượng...; dấu hiệu là **hình dạng vốn có** của hàng hóa hoặc do đặc tính kỹ thuật bắt buộc phải có.
+
+        Quốc huy: bị loại (khoản 1). Nhãn trà "chữa khỏi mọi bệnh" mà trà không có công dụng đó: dấu hiệu lừa dối người tiêu dùng (khoản 5), bị loại.
+    - luat: { van_ban: shtt, dieu: 73, khoan: 1, trich: "Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với Quốc kỳ, Quốc huy, Quốc ca nước Cộng hòa xã hội chủ nghĩa Việt Nam và của các nước, quốc tế ca;" }
+    - luat: { van_ban: shtt, dieu: 73, khoan: 5, trich: "Dấu hiệu làm hiểu sai lệch, gây nhầm lẫn hoặc có tính chất lừa dối người tiêu dùng về nguồn gốc xuất xứ, tính năng, công dụng, chất lượng, giá trị hoặc các đặc tính khác của hàng hóa, dịch vụ;" }
+
+- id: c5-trung-tuong-tu-nhan-hieu
+  muc: "5.4"
+  tieu_de: Nhãn hiệu trùng hoặc tương tự đến mức gây nhầm lẫn
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hãng A đã có nhãn hiệu "SaoMai" cho bánh. Hãng B muốn đăng ký "Sao Mai" cũng cho bánh. B có được không?
+
+        Không. Nhãn hiệu **không có khả năng phân biệt** nếu **trùng hoặc tương tự đến mức gây nhầm lẫn** với nhãn hiệu của người khác đã nộp đơn **sớm hơn** (hoặc có ngày ưu tiên sớm hơn), được bảo hộ cho hàng hóa, dịch vụ **trùng hoặc tương tự**. Vì sao? Vì nhãn hiệu để người mua phân biệt nguồn gốc hàng, nếu cho hai bên cùng dùng thì người mua nhầm.
+
+        Đổi một chi tiết để thấy hai kết quả: B đăng ký "Sao Mai" cho **xe máy** (hàng hóa không tương tự bánh): thường không bị coi là gây nhầm lẫn theo tiêu chí này (trừ khi nhãn hiệu của A là nhãn hiệu nổi tiếng, xem thẻ sau). B đăng ký cho **bánh**: bị từ chối.
+    - luat: { van_ban: shtt, dieu: 74, khoan: 2, diem: e, trich: "Dấu hiệu trùng hoặc tương tự đến mức gây nhầm lẫn với nhãn hiệu của tổ chức, cá nhân khác được bảo hộ cho hàng hóa, dịch vụ trùng hoặc tương tự trên cơ sở đơn đăng ký có ngày nộp đơn hoặc ngày ưu tiên sớm hơn trong trường hợp đơn đăng ký được hưởng quyền ưu tiên, kể cả đơn đăng ký nhãn hiệu được nộp theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên," }
+
+- id: c5-nhan-hieu-tap-the-chung-nhan
+  muc: "5.4"
+  tieu_de: Nhãn hiệu tập thể và nhãn hiệu chứng nhận
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một hội làm nón và một viện kiểm định đều muốn có "dấu riêng" trên hàng hóa. Hai loại nhãn hiệu đó khác nhau thế nào?
+
+        **Nhãn hiệu tập thể** dùng để phân biệt hàng hóa, dịch vụ của **các thành viên của tổ chức** là chủ nhãn hiệu với hàng hóa của người **không phải thành viên**. **Nhãn hiệu chứng nhận** là nhãn hiệu mà chủ **cho phép người khác** dùng trên hàng hóa, dịch vụ của họ để **chứng nhận đặc tính** như xuất xứ, nguyên liệu, cách sản xuất, chất lượng, độ an toàn...
+
+        Hội làm nón Ba Cầu đăng ký nhãn hiệu cho các nón do **hội viên** làm: **nhãn hiệu tập thể** (dấu của "nhóm ta"). Viện Kiểm định Hóa lương thực cho phép nhiều hãng bánh gắn dấu "đạt an toàn" sau khi kiểm tra: **nhãn hiệu chứng nhận** (dấu của "người kiểm tra"). Chỉ đổi người dùng dấu: hội viên của hội thì tập thể; hãng bất kỳ đạt tiêu chuẩn thì chứng nhận.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 17, trich: "Nhãn hiệu tập thể là nhãn hiệu dùng để phân biệt hàng hóa, dịch vụ của các thành viên của tổ chức là chủ sở hữu nhãn hiệu đó với hàng hóa, dịch vụ của tổ chức, cá nhân không phải là thành viên của tổ chức đó." }
+    - luat: { van_ban: shtt, dieu: 4, khoan: 18, trich: "Nhãn hiệu chứng nhận là nhãn hiệu mà chủ sở hữu nhãn hiệu cho phép tổ chức, cá nhân khác sử dụng trên hàng hóa, dịch vụ của tổ chức, cá nhân đó để chứng nhận các đặc tính về xuất xứ, nguyên liệu, vật liệu, cách thức sản xuất hàng hóa, cách thức cung cấp dịch vụ, chất lượng, độ chính xác, độ an toàn hoặc các đặc tính khác của hàng hóa, dịch vụ mang nhãn hiệu." }
+
+- id: c5-bay-chung-nhan-khong-san-xuat
+  muc: "5.4"
+  tieu_de: Chủ nhãn hiệu chứng nhận không được kinh doanh hàng hóa đó
+  loai: bay
+  khoi:
+    - md: |
+        Công ty Nam Việt vừa bán trà vừa muốn đăng ký nhãn hiệu chứng nhận "Trà đạt chuẩn" cho chính các loại trà. Được không?
+    - luat: { van_ban: shtt, dieu: 87, khoan: 4, trich: "Tổ chức có chức năng kiểm soát, chứng nhận chất lượng, đặc tính, nguồn gốc hoặc tiêu chí khác liên quan đến hàng hóa, dịch vụ có quyền đăng ký nhãn hiệu chứng nhận với điều kiện không tiến hành sản xuất, kinh doanh hàng hóa, dịch vụ đó;" }
+    - bay: Người chứng nhận phải đứng ngoài cuộc
+      md: |
+        Không. Tổ chức đăng ký nhãn hiệu chứng nhận phải có **chức năng kiểm soát, chứng nhận** và **không sản xuất, kinh doanh hàng hóa, dịch vụ đó**. Lý do: người vừa kinh doanh vừa tự chứng nhận thì khó khách quan. Khác với nhãn hiệu tập thể: tổ chức tập thể được thành lập hợp pháp có quyền đăng ký để các thành viên dùng.
+
+- id: c5-nhan-hieu-noi-tieng
+  muc: "5.4"
+  tieu_de: Nhãn hiệu nổi tiếng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Cả nước đều biết một thương hiệu nước ngọt. Nhãn hiệu "nổi tiếng" được hiểu thế nào, và xét dựa vào đâu?
+
+        **Nhãn hiệu nổi tiếng** là nhãn hiệu được **bộ phận công chúng có liên quan** biết đến **rộng rãi trên lãnh thổ Việt Nam**. Khi đánh giá, cơ quan có thể chọn **một số hoặc tất cả** các tiêu chí, như: số người tiêu dùng liên quan biết đến; phạm vi lãnh thổ lưu hành hàng hóa; doanh số; thời gian sử dụng liên tục; uy tín rộng rãi; số quốc gia bảo hộ, công nhận là nổi tiếng; giá chuyển nhượng.
+
+        Một nhãn hiệu nước ngọt bán khắp cả nước suốt 30 năm, doanh số lớn: đáp ứng nhiều tiêu chí, có thể được coi là nổi tiếng. Một nhãn hiệu quán cà phê chỉ nổi trong một phường: chưa đạt.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 20, trich: "Nhãn hiệu nổi tiếng là nhãn hiệu được bộ phận công chúng có liên quan biết đến rộng rãi trên lãnh thổ Việt Nam." }
+    - luat: { van_ban: shtt, dieu: 75, trich: "Việc xem xét, đánh giá một nhãn hiệu là nổi tiếng được lựa chọn từ một số hoặc tất cả các tiêu chí sau đây:" }
+
+- id: c5-bay-noi-tieng-khong-can-dang-ky
+  muc: "5.4"
+  tieu_de: Nhãn hiệu nổi tiếng không cần đăng ký mới có quyền
+  loai: bay
+  khoi:
+    - md: |
+        Nhãn hiệu nước ngọt rất nổi tiếng nhưng hãng chưa từng nộp đơn đăng ký ở Việt Nam. Hãng có quyền sở hữu công nghiệp đối với nhãn hiệu đó không?
+    - luat: { van_ban: shtt, dieu: 6, trich: "Quyền sở hữu công nghiệp đối với nhãn hiệu nổi tiếng được xác lập trên cơ sở sử dụng, không phụ thuộc vào thủ tục đăng ký." }
+    - bay: Ngoại lệ so với nhãn hiệu thường
+      md: |
+        Có. Nhãn hiệu **thường** phải được cấp văn bằng (thẻ "quyền với sáng chế, kiểu dáng, nhãn hiệu"), còn nhãn hiệu **nổi tiếng** xác lập **trên cơ sở sử dụng**, không phụ thuộc đăng ký. Lý do: danh tiếng có được nhờ sử dụng rộng rãi, luật bảo vệ luôn cả khi chưa đăng ký để người khác không lợi dụng.
+
+- id: c5-ten-thuong-mai
+  muc: "5.5"
+  tieu_de: Tên thương mại
+  loai: khai-niem
+  khoi:
+    - md: |
+        "Công ty TNHH Bánh Hoa Mai" là tên của công ty, còn "Hoa Mai" in trên gói bánh là nhãn hiệu. Hai thứ này khác nhau thế nào?
+
+        **Tên thương mại** là **tên gọi của tổ chức, cá nhân** dùng trong hoạt động kinh doanh để phân biệt **chủ thể kinh doanh** đó với chủ thể kinh doanh khác trong cùng lĩnh vực và khu vực kinh doanh. Nó được xác lập nhờ **sử dụng hợp pháp**. Muốn có khả năng phân biệt, tên thương mại phải **chứa thành phần tên riêng** (trừ trường hợp đã được biết đến rộng rãi do sử dụng), và không trùng hoặc tương tự gây nhầm lẫn với tên thương mại người khác đã dùng trước trong cùng lĩnh vực, khu vực.
+
+        Nhãn hiệu phân biệt **hàng hóa, dịch vụ**; tên thương mại phân biệt **người kinh doanh**. Công ty Hoa Mai là tên thương mại, "Hoa Mai" in trên gói bánh là nhãn hiệu.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 21, trich: "Tên thương mại là tên gọi của tổ chức, cá nhân dùng trong hoạt động kinh doanh để phân biệt chủ thể kinh doanh mang tên gọi đó với chủ thể kinh doanh khác trong cùng lĩnh vực và khu vực kinh doanh." }
+    - luat: { van_ban: shtt, dieu: 78, khoan: 1, trich: "Chứa thành phần tên riêng, trừ trường hợp đã được biết đến rộng rãi do sử dụng;" }
+
+- id: c5-chi-dan-dia-ly
+  muc: "5.5"
+  tieu_de: Chỉ dẫn địa lý
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nước mắm ghi tên một vùng nổi tiếng và trà ghi tên một vùng đồi. Khi nào tên vùng đó trở thành "chỉ dẫn địa lý" được bảo hộ, và ai là chủ sở hữu?
+
+        **Chỉ dẫn địa lý** là dấu hiệu dùng để chỉ **nguồn gốc địa lý** của sản phẩm từ một khu vực, địa phương, vùng lãnh thổ hoặc quốc gia cụ thể. Được bảo hộ nếu (a) sản phẩm **có nguồn gốc** từ khu vực đó, và (b) **danh tiếng, chất lượng, đặc tính chủ yếu** của sản phẩm **do điều kiện địa lý** của khu vực đó quyết định. Chủ sở hữu chỉ dẫn địa lý của Việt Nam là **Nhà nước**; Nhà nước trao quyền sử dụng cho người sản xuất tại địa phương.
+
+        Trà trồng trên vùng đồi có thổ nhưỡng và khí hậu tạo vị đặc biệt: đủ hai điều kiện. Cùng loại trà nhưng chỉ đóng gói ở vùng đó, nguyên liệu mua nơi khác, chất lượng không do điều kiện địa lý vùng đó: không đủ.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 22, trich: "Chỉ dẫn địa lý là dấu hiệu dùng để chỉ nguồn gốc địa lý của sản phẩm từ khu vực, địa phương, vùng lãnh thổ hoặc quốc gia cụ thể." }
+    - luat: { van_ban: shtt, dieu: 79, khoan: 1, trich: "Chỉ dẫn địa lý được bảo hộ nếu đáp ứng các điều kiện sau đây:" }
+    - luat: { van_ban: shtt, dieu: 121, khoan: 4, trich: "Chủ sở hữu chỉ dẫn địa lý của Việt Nam là Nhà nước." }
+
+- id: c5-bi-mat-kinh-doanh
+  muc: "5.5"
+  tieu_de: Bí mật kinh doanh
+  loai: khai-niem
+  khoi:
+    - md: |
+        Công thức nước sốt gia truyền, danh sách khách hàng, quy trình pha chế: khi nào được coi là "bí mật kinh doanh"?
+
+        **Bí mật kinh doanh** là **thông tin** thu được từ hoạt động đầu tư tài chính, trí tuệ, **chưa được bộc lộ** và **có khả năng sử dụng trong kinh doanh**. Được bảo hộ nếu đủ **ba** điều kiện: (1) **không phải hiểu biết thông thường** và không dễ dàng có được; (2) khi dùng trong kinh doanh tạo **lợi thế** so với người không có; (3) chủ sở hữu **bảo mật bằng biện pháp cần thiết** để không bị bộc lộ.
+
+        Xưởng Hoa Mai giữ công thức sốt trong két, chỉ ba người biết và ký cam kết: đủ điều kiện (3). Đổi một chi tiết: xưởng in công thức lên bao bì: không còn "chưa bộc lộ", mất bảo hộ.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 23, trich: "Bí mật kinh doanh là thông tin thu được từ hoạt động đầu tư tài chính, trí tuệ, chưa được bộc lộ và có khả năng sử dụng trong kinh doanh." }
+    - luat: { van_ban: shtt, dieu: 84, trich: "Bí mật kinh doanh được bảo hộ nếu đáp ứng các điều kiện sau đây:" }
+    - luat: { van_ban: shtt, dieu: 84, khoan: 3, trich: "Được chủ sở hữu bảo mật bằng các biện pháp cần thiết để bí mật kinh doanh đó không bị bộc lộ và không dễ dàng tiếp cận được." }
+
+- id: c5-bay-bi-mat-tu-tao-ra
+  muc: "5.5"
+  tieu_de: Người tự phát hiện cùng bí mật không bị coi là xâm phạm
+  loai: bay
+  khoi:
+    - md: |
+        Xưởng Hoa Mai giữ bí mật công thức sốt. Xưởng đối thủ tự thử nghiệm và tự tìm ra công thức giống hệt. Xưởng Hoa Mai có quyền cấm không?
+    - luat: { van_ban: shtt, dieu: 125, khoan: 3, diem: d, trich: "Bộc lộ, sử dụng bí mật kinh doanh được tạo ra một cách độc lập;" }
+    - bay: Bí mật kinh doanh khác sáng chế
+      md: |
+        Không cấm được. Chủ bí mật kinh doanh **không có quyền cấm** người khác **bộc lộ, sử dụng bí mật được tạo ra một cách độc lập** (hoặc do phân tích sản phẩm được phân phối hợp pháp). Lý do: bí mật kinh doanh chỉ bảo vệ khỏi việc **lấy trái phép**, không như sáng chế cho độc quyền với người nộp đơn trước.
+
+- id: c5-tac-pham-bao-ho
+  muc: "5.5"
+  tieu_de: Tác phẩm được bảo hộ quyền tác giả
+  loai: khai-niem
+  khoi:
+    - md: |
+        Chép lại nguyên cuốn truyện của người khác rồi đề tên mình có được bảo hộ quyền tác giả không?
+
+        **Tác phẩm** là sản phẩm sáng tạo trong lĩnh vực văn học, nghệ thuật, khoa học, thể hiện bằng bất kỳ phương tiện hay hình thức nào. Luật bảo hộ nhiều loại hình: tác phẩm viết, bài giảng, báo chí, âm nhạc, sân khấu, điện ảnh, mỹ thuật, nhiếp ảnh, kiến trúc, bản đồ, chương trình máy tính... Nhưng tác phẩm phải do **tác giả trực tiếp sáng tạo bằng lao động trí tuệ** của mình, **không sao chép** từ tác phẩm của người khác.
+
+        Chị Lan chụp một loạt ảnh phố cổ: nhiếp ảnh, bảo hộ. Bạn của chị chép nguyên bộ ảnh rồi ký tên mình: không có quyền tác giả với bộ ảnh đó vì là sao chép.
+    - luat: { van_ban: shtt, dieu: 4, khoan: 7, trich: "Tác phẩm là sản phẩm sáng tạo trong lĩnh vực văn học, nghệ thuật và khoa học thể hiện bằng bất kỳ phương tiện hay hình thức nào." }
+    - luat: { van_ban: shtt, dieu: 14, khoan: 3, trich: "Tác phẩm được bảo hộ quy định tại khoản 1 và khoản 2 Điều này phải do tác giả trực tiếp sáng tạo bằng lao động trí tuệ của mình mà không sao chép từ tác phẩm của người khác." }
+
+- id: c5-quyen-nhan-than-tai-san
+  muc: "5.5"
+  tieu_de: Quyền nhân thân và quyền tài sản của tác giả
+  loai: khai-niem
+  khoi:
+    - md: |
+        Chị Lan bán bản quyền khai thác bức tranh cho một công ty. Công ty có được cắt bớt tranh hay xóa tên chị không?
+
+        Quyền tác giả gồm **quyền nhân thân** và **quyền tài sản**. Quyền nhân thân là quyền gắn với **danh dự, uy tín và tên tuổi** của tác giả: đặt tên cho tác phẩm, đứng tên thật hoặc bút danh, công bố tác phẩm, bảo vệ sự toàn vẹn của tác phẩm (không cho xuyên tạc, sửa đổi, cắt xén gây phương hại danh dự, uy tín). Quyền tài sản là quyền **khai thác để thu lợi**: làm tác phẩm phái sinh, biểu diễn, sao chép, phân phối, phát sóng, truyền đạt đến công chúng, cho thuê...
+
+        Chị Lan chuyển quyền sao chép tranh cho công ty (quyền tài sản): công ty được in tranh. Nhưng công ty vẫn không được xóa tên chị hay cắt xén bức tranh gây hại uy tín chị (quyền nhân thân bảo vệ sự toàn vẹn).
+    - luat: { van_ban: shtt, dieu: 18, trich: "Quyền tác giả đối với tác phẩm quy định tại Luật này bao gồm quyền nhân thân và quyền tài sản." }
+    - luat: { van_ban: shtt, dieu: 19, khoan: 4, trich: "Bảo vệ sự toàn vẹn của tác phẩm không cho người khác xuyên tạc; không cho người khác sửa đổi, cắt xén tác phẩm dưới bất kỳ hình thức nào gây phương hại đến danh dự và uy tín của tác giả." }
+    - luat: { van_ban: shtt, dieu: 20, khoan: 1, diem: c, trich: "Sao chép trực tiếp hoặc gián tiếp toàn bộ hoặc một phần tác phẩm bằng bất kỳ phương tiện hay hình thức nào, trừ trường hợp quy định tại điểm a khoản 3 Điều này;" }
+
+- id: c5-thoi-han-tac-gia
+  muc: "5.5"
+  tieu_de: Thời hạn bảo hộ quyền tác giả
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bao lâu thì một cuốn tiểu thuyết và một bức ảnh "hết bản quyền"?
+
+        Thời hạn khác nhau tùy loại tác phẩm. Với **tác phẩm điện ảnh, nhiếp ảnh, mỹ thuật ứng dụng và tác phẩm khuyết danh**: **75 năm** kể từ khi công bố lần đầu. Với **tác phẩm khác** (ví dụ văn học): **suốt cuộc đời tác giả và 50 năm tiếp theo năm tác giả chết**. Một số quyền nhân thân (đặt tên, đứng tên, bảo vệ toàn vẹn) được bảo hộ **vô thời hạn**. Vì sao khác nhau? Tác phẩm điện ảnh, ảnh... khó gắn với một đời người nên tính từ lúc công bố; tác phẩm khác tính theo đời tác giả.
+
+        Chị Lan chụp ảnh và công bố năm 2020: bảo hộ đến hết năm 2095. Anh Minh viết cuốn sách khoa học, mất năm 2030: bảo hộ đến hết năm 2080. Chỉ đổi loại tác phẩm, cách tính đổi theo.
+    - luat: { van_ban: shtt, dieu: 27, khoan: 1, trich: "Quyền nhân thân quy định tại các khoản 1, 2 và 4 Điều 19 của Luật này được bảo hộ vô thời hạn." }
+    - luat: { van_ban: shtt, dieu: 27, khoan: 2, diem: b, trich: "Tác phẩm không thuộc loại hình quy định tại điểm a khoản này có thời hạn bảo hộ là suốt cuộc đời tác giả và năm mươi năm tiếp theo năm tác giả chết;" }
+
+- id: c5-quyen-dang-ky-sang-che
+  muc: "5.6"
+  tieu_de: Ai có quyền đăng ký sáng chế, kiểu dáng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Minh là kỹ sư của xưởng Hoa Mai, được xưởng giao việc và trả lương để nghiên cứu máy mới. Anh chế ra máy, vậy ai được nộp đơn xin bằng, anh hay xưởng?
+
+        Có quyền đăng ký sáng chế, kiểu dáng công nghiệp, thiết kế bố trí: (a) **tác giả** tạo ra bằng **công sức và chi phí của mình**; (b) **tổ chức, cá nhân đầu tư kinh phí, phương tiện vật chất** cho tác giả dưới hình thức **giao việc, thuê việc**, **trừ khi các bên có thỏa thuận khác**. Vì sao? Vì người bỏ tiền, bỏ máy móc ra cho việc nghiên cứu thì được hưởng thành quả, còn tác giả được ghi tên và nhận thù lao (xem mục 5.7).
+
+        Anh Minh làm trong giờ, bằng phòng thí nghiệm và kinh phí của xưởng, không có thỏa thuận riêng: xưởng có quyền đăng ký. Đổi một chi tiết: anh tự nghiên cứu ở nhà bằng tiền và công sức của mình: anh có quyền đăng ký.
+    - luat: { van_ban: shtt, dieu: 86, khoan: 1, diem: a, trich: "Tác giả tạo ra sáng chế, kiểu dáng công nghiệp, thiết kế bố trí bằng công sức và chi phí của mình;" }
+    - luat: { van_ban: shtt, dieu: 86, khoan: 1, diem: b, trich: "Tổ chức, cá nhân đầu tư kinh phí, phương tiện vật chất cho tác giả dưới hình thức giao việc, thuê việc," }
+
+- id: c5-nop-don-dau-tien
+  muc: "5.6"
+  tieu_de: Nguyên tắc nộp đơn đầu tiên
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai người độc lập nghĩ ra cùng một giải pháp và đều nộp đơn. Ai được cấp bằng?
+
+        Người có đơn **hợp lệ** với **ngày nộp đơn (hoặc ngày ưu tiên) sớm nhất** trong các đơn đủ điều kiện được cấp văn bằng. Đây là nguyên tắc **nộp đơn đầu tiên**: luật không xét ai nghĩ ra trước mà xét ai **nộp đơn trước**. Nếu các đơn cùng có ngày sớm nhất thì văn bằng chỉ cấp cho **một** đơn theo **thỏa thuận** của những người nộp đơn; không thỏa thuận được thì tất cả bị từ chối.
+
+        Anh Minh nghĩ ra giải pháp tháng 1 nhưng nộp đơn ngày 20/6. Chị Hạnh nghĩ ra tháng 3 và nộp đơn ngày 5/6 (giải pháp đồng nhất): văn bằng cấp cho chị Hạnh vì nộp trước. Đổi một chi tiết: nếu hai người nộp đơn cùng ngày 5/6 thì phải thỏa thuận ai được cấp, không thỏa thuận được thì cả hai bị từ chối.
+    - luat: { van_ban: shtt, dieu: 90, khoan: 1, trich: "Trong trường hợp có nhiều đơn đăng ký các sáng chế trùng hoặc tương đương với nhau, các kiểu dáng công nghiệp trùng hoặc không khác biệt đáng kể với nhau thì văn bằng bảo hộ chỉ được cấp cho sáng chế hoặc kiểu dáng công nghiệp trong đơn hợp lệ có ngày ưu tiên hoặc ngày nộp đơn sớm nhất trong số những đơn đáp ứng các điều kiện để được cấp văn bằng bảo hộ." }
+    - luat: { van_ban: shtt, dieu: 90, khoan: 3, trich: "Trong trường hợp có nhiều đơn đăng ký quy định tại khoản 1 và khoản 2 Điều này cùng đáp ứng các điều kiện để được cấp văn bằng bảo hộ và cùng có ngày ưu tiên hoặc ngày nộp đơn sớm nhất thì văn bằng bảo hộ chỉ được cấp cho đối tượng của một đơn duy nhất trong số các đơn đó theo thoả thuận của tất cả những người nộp đơn; nếu không thoả thuận được thì các đối tượng tương ứng của các đơn đó bị từ chối cấp văn bằng bảo hộ." }
+
+- id: c5-quyen-uu-tien
+  muc: "5.6"
+  tieu_de: Quyền ưu tiên
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Minh nộp đơn ở một nước khác trước, rồi mới nộp ở Việt Nam. Ngày nào được tính là "ngày nộp đơn" để so sánh với người khác?
+
+        Người nộp đơn có thể **yêu cầu hưởng quyền ưu tiên** trên cơ sở **đơn đầu tiên** đăng ký cùng một đối tượng, nếu đơn đầu tiên nộp tại Việt Nam hoặc tại nước thành viên điều ước quốc tế có quy định về quyền ưu tiên, đơn sau **nộp trong thời hạn** ấn định tại điều ước đó, và trong đơn có yêu cầu kèm bản sao đơn đầu tiên. Khi đó **ngày ưu tiên là ngày nộp đơn của đơn đầu tiên**. Mục đích: người nộp đơn ở nước ngoài trước không bị thiệt khi nộp tiếp ở nước khác.
+
+        Anh Minh nộp đơn đầu tiên ở nước X ngày 10/2, rồi nộp ở Việt Nam ngày 20/5 trong thời hạn cho phép và có yêu cầu ưu tiên: ngày ưu tiên là **10/2**, không phải 20/5. Nếu không yêu cầu ưu tiên thì ngày nộp đơn là 20/5.
+    - luat: { van_ban: shtt, dieu: 91, khoan: 3, trich: "Đơn đăng ký sở hữu công nghiệp được hưởng quyền ưu tiên có ngày ưu tiên là ngày nộp đơn của đơn đầu tiên." }
+
+- id: c5-thoi-han-sang-che
+  muc: "5.6"
+  tieu_de: Thời hạn Bằng độc quyền sáng chế và giải pháp hữu ích
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bằng độc quyền sáng chế có hiệu lực bao lâu, và "bao lâu" được tính từ ngày nào?
+
+        **Bằng độc quyền sáng chế** có hiệu lực **từ ngày cấp** và kéo dài đến hết **20 năm kể từ ngày nộp đơn**. **Bằng độc quyền giải pháp hữu ích**: từ ngày cấp đến hết **10 năm kể từ ngày nộp đơn**. Cả hai đều không gia hạn; để duy trì hiệu lực chủ bằng phải **nộp phí, lệ phí duy trì**. Giải pháp hữu ích đòi hỏi ít hơn (không cần trình độ sáng tạo) nên thời hạn ngắn hơn.
+
+        Anh Minh nộp đơn sáng chế ngày 10/6/2026, được cấp bằng ngày 15/3/2029. Hiệu lực chạy từ 15/3/2029 và hết vào **hết ngày 10/6/2046** (20 năm kể từ ngày nộp đơn), không phải 20 năm kể từ ngày cấp. Hình 5.1 so sánh thời hạn của bốn loại văn bằng.
+    - hinh: hinh/thoi-han-bao-ho.svg
+      chu_thich: Hình 5.1. Thời hạn bảo hộ tính từ ngày nộp đơn, 20 năm với sáng chế, 10 năm với giải pháp hữu ích, 5 năm cộng hai lần gia hạn thành tối đa 15 năm với kiểu dáng, 10 năm gia hạn nhiều lần với nhãn hiệu.
+    - luat: { van_ban: shtt, dieu: 93, khoan: 2, trich: "Bằng độc quyền sáng chế có hiệu lực từ ngày cấp và kéo dài đến hết hai mươi năm kể từ ngày nộp đơn." }
+    - luat: { van_ban: shtt, dieu: 93, khoan: 3, trich: "Bằng độc quyền giải pháp hữu ích có hiệu lực từ ngày cấp và kéo dài đến hết mười năm kể từ ngày nộp đơn." }
+
+- id: c5-bay-tinh-tu-ngay-nop-don
+  muc: "5.6"
+  tieu_de: Thời hạn tính từ ngày nộp đơn, không phải ngày cấp
+  loai: bay
+  khoi:
+    - md: |
+        Chị Hạnh nộp đơn sáng chế ngày 1/4/2024 và được cấp bằng ngày 1/4/2027. Bằng hết hiệu lực vào năm nào?
+    - luat: { van_ban: shtt, dieu: 93, khoan: 2, trich: "Bằng độc quyền sáng chế có hiệu lực từ ngày cấp và kéo dài đến hết hai mươi năm kể từ ngày nộp đơn." }
+    - bay: Hiệu lực bắt đầu từ ngày cấp nhưng mốc kết thúc tính từ ngày nộp đơn
+      md: |
+        Bằng hết hiệu lực vào năm **2044** (20 năm kể từ 1/4/2024), không phải 2047. Thời gian chờ xét đơn (3 năm) vẫn **bị tính vào** 20 năm, nên chủ bằng thực sự được bảo hộ khoảng 17 năm. Nhớ: "bắt đầu từ ngày cấp, đếm từ ngày nộp đơn".
+
+- id: c5-thoi-han-kieu-dang
+  muc: "5.6"
+  tieu_de: Thời hạn Bằng độc quyền kiểu dáng công nghiệp
+  loai: khai-niem
+  khoi:
+    - md: |
+        Kiểu dáng công nghiệp được bảo hộ bao lâu, và có kéo dài mãi được không?
+
+        Bằng độc quyền kiểu dáng công nghiệp có hiệu lực từ ngày cấp đến hết **5 năm** kể từ ngày nộp đơn, **gia hạn hai lần liên tiếp, mỗi lần 5 năm**. Tổng tối đa: 5 + 5 + 5 = **15 năm**. Muốn gia hạn, chủ bằng phải **nộp phí, lệ phí gia hạn**. Vì sao có trần? Kiểu dáng phụ thuộc thị hiếu, nên luật chỉ cho giữ độc quyền một thời gian có giới hạn rồi để mọi người cùng dùng.
+
+        Chị Lan nộp đơn kiểu dáng ghế ngày 1/3/2026, được cấp bằng. Hết 5 năm đầu (1/3/2031) chị nộp phí gia hạn lần 1, hết 10 năm (1/3/2036) gia hạn lần 2. Sau 1/3/2041 (đủ 15 năm) không thể gia hạn thêm (xem Hình 5.1).
+    - luat: { van_ban: shtt, dieu: 93, khoan: 4, trich: "Bằng độc quyền kiểu dáng công nghiệp có hiệu lực từ ngày cấp và kéo dài đến hết năm năm kể từ ngày nộp đơn, có thể gia hạn hai lần liên tiếp, mỗi lần năm năm." }
+
+- id: c5-thoi-han-nhan-hieu
+  muc: "5.6"
+  tieu_de: Thời hạn Giấy chứng nhận đăng ký nhãn hiệu và chỉ dẫn địa lý
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhãn hiệu của xưởng Hoa Mai có thể dùng độc quyền suốt 100 năm được không?
+
+        Giấy chứng nhận đăng ký **nhãn hiệu** có hiệu lực từ ngày cấp đến hết **10 năm** kể từ ngày nộp đơn, **gia hạn nhiều lần liên tiếp, mỗi lần 10 năm** (không có trần số lần). Vì sao khác kiểu dáng? Nhãn hiệu càng dùng lâu càng gắn với uy tín hàng hóa, nên cho gia hạn mãi nếu chủ còn dùng và nộp phí. Còn **chỉ dẫn địa lý** có hiệu lực **vô thời hạn** kể từ ngày cấp.
+
+        Xưởng Hoa Mai nộp đơn nhãn hiệu năm 2020: hiệu lực đến hết 2030, gia hạn đến hết 2040, 2050... nhiều lần. Chỉ dẫn địa lý của một vùng trà: không hết hạn.
+    - luat: { van_ban: shtt, dieu: 93, khoan: 6, trich: "Giấy chứng nhận đăng ký nhãn hiệu có hiệu lực từ ngày cấp đến hết mười năm kể từ ngày nộp đơn, có thể gia hạn nhiều lần liên tiếp, mỗi lần mười năm." }
+    - luat: { van_ban: shtt, dieu: 93, khoan: 7, trich: "Giấy chứng nhận đăng ký chỉ dẫn địa lý có hiệu lực vô thời hạn kể từ ngày cấp." }
+
+- id: c5-cham-dut-hieu-luc
+  muc: "5.6"
+  tieu_de: Chấm dứt hiệu lực văn bằng bảo hộ
+  loai: khai-niem
+  khoi:
+    - md: |
+        Chủ nhãn hiệu cất nhãn hiệu vào ngăn kéo và không dùng suốt nhiều năm, nhãn hiệu đó còn nguyên hiệu lực không?
+
+        Văn bằng bị **chấm dứt hiệu lực** (từ thời điểm đó trở đi) trong các trường hợp luật liệt kê, ví dụ: chủ văn bằng **không nộp phí duy trì hoặc gia hạn**; **tuyên bố từ bỏ** quyền; nhãn hiệu **không được sử dụng trong 5 năm liên tục** trước ngày có yêu cầu chấm dứt mà không có lý do chính đáng. Có ngoại lệ: nếu việc sử dụng được bắt đầu hoặc bắt đầu lại **ít nhất 3 tháng** trước ngày có yêu cầu thì không bị chấm dứt vì lý do này. Lý do 5 năm: nhãn hiệu để phân biệt hàng đang bán, để lâu không dùng thì chiếm chỗ vô ích của người khác.
+
+        Xưởng Hoa Mai không dùng nhãn hiệu từ 2020 đến 2026 (6 năm), có người yêu cầu chấm dứt: nhãn hiệu có thể bị chấm dứt. Nếu xưởng đã dùng lại từ 4 tháng trước ngày có yêu cầu: không bị chấm dứt vì lý do này.
+    - luat: { van_ban: shtt, dieu: 95, khoan: 1, diem: a, trich: "Chủ văn bằng bảo hộ không nộp phí, lệ phí để duy trì hiệu lực hoặc gia hạn hiệu lực theo quy định;" }
+    - luat: { van_ban: shtt, dieu: 95, khoan: 1, diem: d, trich: "Nhãn hiệu không được chủ sở hữu hoặc người được chủ sở hữu cho phép sử dụng trong thời hạn năm năm liên tục trước ngày có yêu cầu chấm dứt hiệu lực mà không có lý do chính đáng, trừ trường hợp việc sử dụng được bắt đầu hoặc bắt đầu lại trước ít nhất ba tháng tính đến ngày có yêu cầu chấm dứt hiệu lực;" }
+
+- id: c5-bay-huy-bo-khac-cham-dut
+  muc: "5.6"
+  tieu_de: Hủy bỏ hiệu lực khác chấm dứt hiệu lực
+  loai: bay
+  khoi:
+    - md: |
+        Hai văn bằng cùng "mất hiệu lực": văn bằng A vì chủ không nộp phí duy trì; văn bằng B vì cơ quan nhà nước xác định người nộp đơn không có quyền đăng ký. Hai trường hợp đó có giống nhau không?
+    - luat: { van_ban: shtt, dieu: 96, khoan: 2, diem: a, trich: "Người nộp đơn đăng ký không có quyền đăng ký và không được người có quyền đăng ký chuyển nhượng quyền đăng ký đối với sáng chế, kiểu dáng công nghiệp, thiết kế bố trí, nhãn hiệu;" }
+    - luat: { van_ban: shtt, dieu: 96, khoan: 3, trich: "Văn bằng bảo hộ bị hủy bỏ toàn bộ hoặc một phần hiệu lực quy định tại khoản 1 và khoản 2 Điều này thì toàn bộ hoặc một phần bị hủy bỏ của văn bằng bảo hộ đó không phát sinh hiệu lực kể từ thời điểm cấp văn bằng." }
+    - bay: Hủy bỏ làm văn bằng như chưa từng có hiệu lực
+      md: |
+        Không giống. **Chấm dứt** (văn bằng A): văn bằng từng có hiệu lực, **đến một thời điểm thì hết**. **Hủy bỏ** (văn bằng B): lỗi nằm ngay từ lúc cấp (người nộp đơn không có quyền, đối tượng không đủ điều kiện bảo hộ...), nên phần bị hủy **không phát sinh hiệu lực kể từ thời điểm cấp văn bằng**, coi như chưa từng có.
+
+- id: c5-tac-gia-khac-chu-so-huu
+  muc: "5.7"
+  tieu_de: Tác giả sáng chế và chủ sở hữu sáng chế có thể là hai người
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Minh chế ra máy xay nhưng văn bằng đứng tên xưởng Hoa Mai. Anh có mất hết quyền không?
+
+        **Tác giả** sáng chế, kiểu dáng, thiết kế bố trí là **người trực tiếp sáng tạo** ra đối tượng (hai người cùng sáng tạo thì là đồng tác giả). **Chủ sở hữu** là tổ chức, cá nhân **được cấp văn bằng bảo hộ**. Hai vai trò có thể thuộc hai người. Tác giả luôn giữ **quyền nhân thân**: được **ghi tên là tác giả** trong bằng độc quyền và được nêu tên trong các tài liệu công bố, giới thiệu. Quyền tài sản của tác giả là quyền **nhận thù lao** (xem thẻ sau).
+
+        Xưởng Hoa Mai đứng tên văn bằng (chủ sở hữu); anh Minh được ghi tên tác giả trong bằng và nhận thù lao. Nếu anh tự đăng ký, anh vừa là tác giả vừa là chủ sở hữu.
+    - luat: { van_ban: shtt, dieu: 122, khoan: 1, trich: "Tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là người trực tiếp sáng tạo ra đối tượng sở hữu công nghiệp; trong trường hợp có hai người trở lên cùng nhau trực tiếp sáng tạo ra đối tượng sở hữu công nghiệp thì họ là đồng tác giả." }
+    - luat: { van_ban: shtt, dieu: 121, khoan: 1, trich: "Chủ sở hữu sáng chế, thiết kế bố trí là tổ chức, cá nhân được cơ quan có thẩm quyền cấp văn bằng bảo hộ các đối tượng sở hữu công nghiệp tương ứng." }
+
+- id: c5-thu-lao-tac-gia
+  muc: "5.7"
+  tieu_de: Thù lao trả cho tác giả sáng chế
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng Hoa Mai đứng tên sáng chế của anh Minh. Xưởng phải trả cho anh bao nhiêu nếu hai bên chưa thỏa thuận?
+
+        Chủ sở hữu có nghĩa vụ **trả thù lao** cho tác giả theo thỏa thuận. Nếu **không có thỏa thuận**, mức thù lao là: (a) chủ sở hữu **tự sử dụng** trong sản xuất, kinh doanh: **10% lợi nhuận trước thuế** tương ứng với giá trị sáng chế đóng góp vào sản phẩm, dịch vụ; (b) chủ sở hữu **chuyển giao quyền sử dụng**: **15% tổng số tiền** chủ sở hữu nhận được trong **mỗi lần** nhận thanh toán, trước khi nộp thuế. Nghĩa vụ này tồn tại **suốt thời hạn bảo hộ**. Vì sao chuyển giao lại 15%? Khoản tiền nhận được là doanh thu rõ ràng, tính trực tiếp, nên tỷ lệ cao hơn khi phải ước tính phần lợi nhuận.
+
+        Xưởng tự dùng sáng chế và phần lợi nhuận trước thuế đóng góp bởi sáng chế là 400 triệu đồng: thù lao 10% = 40 triệu đồng. Nếu xưởng cho một công ty khác thuê quyền dùng và nhận 400 triệu đồng một lần thanh toán: 15% = 60 triệu đồng.
+    - luat: { van_ban: shtt, dieu: 135, khoan: 1, trich: "Chủ sở hữu sáng chế, kiểu dáng công nghiệp, thiết kế bố trí có nghĩa vụ trả thù lao cho tác giả theo thỏa thuận; trường hợp không có thỏa thuận thì mức thù lao trả cho tác giả quy định như sau:" }
+    - luat: { van_ban: shtt, dieu: 135, khoan: 1, diem: a, trich: "Trường hợp chủ sở hữu tự mình sử dụng đối tượng này trong hoạt động sản xuất, kinh doanh, 10% lợi nhuận trước thuế thu được tương ứng với giá trị mà sáng chế, kiểu dáng công nghiệp, thiết kế bố trí đóng góp vào sản phẩm, dịch vụ hoặc hoạt động sản xuất, kinh doanh sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí đó;" }
+    - luat: { van_ban: shtt, dieu: 135, khoan: 1, diem: b, trich: "Trường hợp chủ sở hữu chuyển giao quyền sử dụng các đối tượng này, 15% tổng số tiền mà chủ sở hữu nhận được trong mỗi lần nhận tiền thanh toán từ việc chuyển giao trước khi nộp thuế theo quy định." }
+
+- id: c5-quyen-chu-so-huu
+  muc: "5.7"
+  tieu_de: Ba quyền tài sản của chủ sở hữu công nghiệp
+  loai: khai-niem
+  khoi:
+    - md: |
+        Có bằng độc quyền sáng chế trong tay thì chủ sở hữu làm được những gì?
+
+        Chủ sở hữu đối tượng sở hữu công nghiệp có **ba quyền tài sản**: (1) **sử dụng**, cho phép người khác sử dụng; (2) **ngăn cấm** người khác sử dụng; (3) **định đoạt** (chuyển nhượng, chuyển quyền sử dụng...). "Sử dụng sáng chế" gồm: sản xuất sản phẩm được bảo hộ; áp dụng quy trình được bảo hộ; khai thác công dụng, lưu thông, quảng cáo, chào hàng, tàng trữ để lưu thông, nhập khẩu sản phẩm đó.
+
+        Xưởng Hoa Mai có bằng độc quyền cho máy xay: tự sản xuất máy (quyền sử dụng), cấm xưởng khác sản xuất máy giống (quyền ngăn cấm), bán quyền sáng chế cho một công ty (quyền định đoạt).
+    - luat: { van_ban: shtt, dieu: 123, khoan: 1, trich: "Chủ sở hữu đối tượng sở hữu công nghiệp có các quyền tài sản sau đây:" }
+    - luat: { van_ban: shtt, dieu: 124, khoan: 1, diem: a, trich: "Sản xuất sản phẩm được bảo hộ;" }
+
+- id: c5-chuyen-nhuong-va-chuyen-quyen-su-dung
+  muc: "5.7"
+  tieu_de: Chuyển nhượng và chuyển quyền sử dụng khác nhau thế nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng Hoa Mai bán đứt sáng chế cho công ty khác, so với chỉ cho công ty khác thuê dùng sáng chế trong 3 năm, hai việc đó khác nhau ở chỗ nào?
+
+        **Chuyển nhượng quyền sở hữu công nghiệp**: chủ sở hữu **chuyển giao quyền sở hữu** của mình cho người khác (người nhận trở thành chủ sở hữu mới). **Chuyển quyền sử dụng**: chủ sở hữu **cho phép người khác sử dụng** đối tượng thuộc phạm vi quyền của mình, nhưng **vẫn là chủ sở hữu**. Cả hai đều phải làm bằng **hợp đồng bằng văn bản**.
+
+        Cùng một sáng chế: xưởng Hoa Mai bán đứt cho công ty Bắc Việt: Bắc Việt thành chủ sở hữu. Đổi một chi tiết: xưởng cho Bắc Việt dùng 3 năm: sau 3 năm quyền dùng chấm dứt, xưởng vẫn là chủ sở hữu.
+    - luat: { van_ban: shtt, dieu: 138, khoan: 1, trich: "Chuyển nhượng quyền sở hữu công nghiệp là việc chủ sở hữu quyền sở hữu công nghiệp chuyển giao quyền sở hữu của mình cho tổ chức, cá nhân khác." }
+    - luat: { van_ban: shtt, dieu: 141, khoan: 1, trich: "Chuyển quyền sử dụng đối tượng sở hữu công nghiệp là việc chủ sở hữu đối tượng sở hữu công nghiệp cho phép tổ chức, cá nhân khác sử dụng đối tượng sở hữu công nghiệp thuộc phạm vi quyền sử dụng của mình." }
+    - luat: { van_ban: shtt, dieu: 138, khoan: 2, trich: "Việc chuyển nhượng quyền sở hữu công nghiệp phải được thực hiện dưới hình thức hợp đồng bằng văn bản (sau đây gọi là hợp đồng chuyển nhượng quyền sở hữu công nghiệp)." }
+
+- id: c5-hieu-luc-hop-dong-chuyen-nhuong
+  muc: "5.7"
+  tieu_de: Hợp đồng chuyển nhượng chỉ có hiệu lực khi đã đăng ký
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng Hoa Mai và công ty Bắc Việt ký xong hợp đồng chuyển nhượng sáng chế, chưa đăng ký ở cơ quan nhà nước. Hợp đồng đã có hiệu lực chưa?
+
+        Với quyền xác lập theo thủ tục đăng ký (sáng chế, kiểu dáng, thiết kế bố trí, nhãn hiệu, chỉ dẫn địa lý), **hợp đồng chuyển nhượng chỉ có hiệu lực khi đã được đăng ký** tại cơ quan quản lý nhà nước về quyền sở hữu công nghiệp. Lý do: quyền này gắn với văn bằng ghi trong sổ đăng ký, nên việc đổi chủ phải được ghi nhận vào sổ.
+
+        Hai bên mới ký: chưa có hiệu lực. Đăng ký xong mới có hiệu lực. Khác với hợp đồng **sử dụng** (thẻ kế tiếp).
+    - luat: { van_ban: shtt, dieu: 148, khoan: 1, trich: "Đối với các loại quyền sở hữu công nghiệp được xác lập trên cơ sở đăng ký theo quy định tại điểm a khoản 3 Điều 6 của Luật này, hợp đồng chuyển nhượng quyền sở hữu công nghiệp chỉ có hiệu lực khi đã được đăng ký tại cơ quan quản lý nhà nước về quyền sở hữu công nghiệp." }
+
+- id: c5-bay-hop-dong-su-dung-hieu-luc
+  muc: "5.7"
+  tieu_de: Hợp đồng sử dụng có hiệu lực theo thỏa thuận, đăng ký để đối kháng bên thứ ba
+  loai: bay
+  khoi:
+    - md: |
+        Xưởng Hoa Mai cho công ty Bắc Việt thuê dùng sáng chế bằng hợp đồng đã ký nhưng chưa đăng ký. Hợp đồng có hiệu lực giữa hai bên không, và có dùng được để chống lại bên thứ ba không?
+    - luat: { van_ban: shtt, dieu: 148, khoan: 2, trich: "Đối với các loại quyền sở hữu công nghiệp được xác lập trên cơ sở đăng ký theo quy định tại điểm a khoản 3 Điều 6 của Luật này, hợp đồng sử dụng đối tượng sở hữu công nghiệp có hiệu lực theo thỏa thuận giữa các bên." }
+    - luat: { van_ban: shtt, dieu: 148, khoan: 3, trich: "Hợp đồng sử dụng đối tượng sở hữu công nghiệp tại khoản 2 Điều này, trừ hợp đồng sử dụng nhãn hiệu, phải đăng ký tại cơ quan nhà nước có thẩm quyền mới có giá trị pháp lý đối với bên thứ ba." }
+    - bay: Chuyển nhượng và sử dụng có quy tắc hiệu lực khác nhau
+      md: |
+        Có hiệu lực giữa hai bên **theo thỏa thuận** (không cần đăng ký mới có hiệu lực). Nhưng muốn có **giá trị pháp lý với bên thứ ba** thì phải đăng ký, **trừ hợp đồng sử dụng nhãn hiệu** (không bắt buộc đăng ký để có giá trị với bên thứ ba). Đừng áp quy tắc "đăng ký mới có hiệu lực" của hợp đồng chuyển nhượng cho hợp đồng sử dụng.
+
+- id: c5-hop-dong-doc-quyen
+  muc: "5.7"
+  tieu_de: Hợp đồng độc quyền và không độc quyền
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng Hoa Mai cho công ty Bắc Việt dùng sáng chế. Xưởng còn được tự dùng hoặc cho công ty khác dùng nữa không?
+
+        Còn tùy dạng hợp đồng. **Hợp đồng độc quyền**: trong phạm vi và thời hạn chuyển giao, bên được chuyển quyền **được độc quyền** sử dụng; bên chuyển quyền **không được ký hợp đồng sử dụng với bất kỳ bên thứ ba nào** và chỉ được tự dùng nếu được bên nhận cho phép. **Hợp đồng không độc quyền**: bên chuyển quyền **vẫn có quyền tự sử dụng** và **ký thêm hợp đồng không độc quyền với người khác**. Ngoài ra còn **hợp đồng thứ cấp**: bên chuyển quyền là người đã được chuyển giao quyền theo một hợp đồng khác.
+
+        Cùng chuyện trên: hợp đồng độc quyền với Bắc Việt thì xưởng không được cho công ty khác dùng và muốn tự dùng phải được Bắc Việt cho phép. Hợp đồng không độc quyền thì xưởng cho thêm công ty khác dùng cũng được.
+    - luat: { van_ban: shtt, dieu: 143, khoan: 1, trich: "Hợp đồng độc quyền là hợp đồng mà theo đó trong phạm vi và thời hạn chuyển giao, bên được chuyển quyền được độc quyền sử dụng đối tượng sở hữu công nghiệp, bên chuyển quyền không được ký kết hợp đồng sử dụng đối tượng sở hữu công nghiệp với bất kỳ bên thứ ba nào và chỉ được sử dụng đối tượng sở hữu công nghiệp đó nếu được phép của bên được chuyển quyền;" }
+
+- id: c5-han-che-chuyen-nhuong
+  muc: "5.7"
+  tieu_de: Quyền không được chuyển nhượng hoặc chuyển giao
+  loai: khai-niem
+  khoi:
+    - md: |
+        Tên quán, tên vùng sản xuất trà, nhãn hiệu: bán đi được không?
+
+        Luật hạn chế chuyển nhượng một số quyền: **chỉ dẫn địa lý không được chuyển nhượng** (vì chủ sở hữu là Nhà nước, thuộc về cả vùng); **tên thương mại chỉ được chuyển nhượng cùng với toàn bộ cơ sở kinh doanh và hoạt động kinh doanh dưới tên đó** (vì tên gắn với người kinh doanh); **quyền sử dụng chỉ dẫn địa lý, tên thương mại không được chuyển giao**; nhãn hiệu chỉ được chuyển nhượng cho người **đủ điều kiện đăng ký** nhãn hiệu đó và việc chuyển nhượng **không gây nhầm lẫn** về đặc tính, nguồn gốc hàng hóa.
+
+        Quán Phở Đồng Xanh bán tên thương mại riêng, giữ lại quán: không được. Bán cả quán và hoạt động kinh doanh kèm tên: được. Bán chỉ dẫn địa lý của một vùng trà cho một công ty: không được.
+    - luat: { van_ban: shtt, dieu: 139, khoan: 2, trich: "Quyền đối với chỉ dẫn địa lý không được chuyển nhượng." }
+    - luat: { van_ban: shtt, dieu: 139, khoan: 3, trich: "Quyền đối với tên thương mại chỉ được chuyển nhượng cùng với việc chuyển nhượng toàn bộ cơ sở kinh doanh và hoạt động kinh doanh dưới tên thương mại đó." }
+    - luat: { van_ban: shtt, dieu: 142, khoan: 1, trich: "Quyền sử dụng chỉ dẫn địa lý, tên thương mại không được chuyển giao." }
+
+- id: c5-bat-buoc-chuyen-giao
+  muc: "5.7"
+  tieu_de: Bắt buộc chuyển giao quyền sử dụng sáng chế
+  loai: khai-niem
+  khoi:
+    - md: |
+        Chủ sáng chế thuốc cấp cứu không chịu bán, cũng không tự sản xuất đủ. Nhà nước có thể làm gì?
+
+        Cơ quan nhà nước có thẩm quyền có thể quyết định **chuyển giao quyền sử dụng sáng chế cho người khác mà không cần chủ sáng chế đồng ý** trong các trường hợp luật quy định, ví dụ: (a) dùng cho mục đích công cộng, phi thương mại, quốc phòng, an ninh, phòng bệnh, chữa bệnh, dinh dưỡng cho Nhân dân hoặc nhu cầu cấp thiết của xã hội; (b) người nắm độc quyền **không sử dụng** sáng chế theo nghĩa vụ **sau 4 năm kể từ ngày nộp đơn và 3 năm kể từ ngày cấp bằng** (cả hai mốc đều phải qua); (c) người cần dùng đã **cố gắng thương lượng** hợp lý nhưng không thỏa thuận được; (d) chủ sáng chế bị coi là hạn chế cạnh tranh bị cấm; (đ) cung cấp dược phẩm cho nước khác theo điều ước. Lý do mốc (b): cho chủ bằng thời gian chuẩn bị sản xuất trước khi bị coi là "bỏ không".
+
+        Nộp đơn năm 2022, cấp bằng 2024: đến cuối 2026 (4 năm từ nộp đơn) nhưng mới 2 năm từ ngày cấp: **chưa đủ** mốc (b). Đến 2027 (đủ 3 năm kể từ cấp) mới đủ cả hai mốc.
+    - luat: { van_ban: shtt, dieu: 145, khoan: 1, diem: a, trich: "Việc sử dụng sáng chế nhằm mục đích công cộng, phi thương mại, phục vụ quốc phòng, an ninh, phòng bệnh, chữa bệnh, dinh dưỡng cho Nhân dân hoặc đáp ứng các nhu cầu cấp thiết của xã hội;" }
+    - luat: { van_ban: shtt, dieu: 145, khoan: 1, diem: b, trich: "Người nắm độc quyền sử dụng sáng chế không thực hiện nghĩa vụ sử dụng sáng chế quy định tại khoản 1 Điều 136 và khoản 5 Điều 142 của Luật này sau khi kết thúc bốn năm kể từ ngày nộp đơn đăng ký sáng chế và kết thúc ba năm kể từ ngày cấp Bằng độc quyền sáng chế;" }
+
+- id: c5-quyen-su-dung-truoc
+  muc: "5.7"
+  tieu_de: Quyền sử dụng trước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng Tân Phát tự nghĩ ra và đã sản xuất máy giống hệt máy của anh Minh từ trước khi anh nộp đơn. Sau khi anh được cấp bằng, xưởng Tân Phát có bị cấm không?
+
+        Không bị cấm. Người đã **sử dụng hoặc chuẩn bị các điều kiện cần thiết để sử dụng** sáng chế (hay kiểu dáng) đồng nhất **trước ngày nộp đơn hoặc ngày ưu tiên**, mà tạo ra **một cách độc lập**, là **người có quyền sử dụng trước**. Sau khi văn bằng được cấp, người đó được **tiếp tục sử dụng trong phạm vi và khối lượng đã sử dụng hoặc đã chuẩn bị**, không phải xin phép hay trả tiền. Nhưng không được mở rộng phạm vi, khối lượng nếu chủ bằng không cho phép, và không được chuyển giao quyền đó cho người khác (trừ khi chuyển cùng cơ sở sản xuất, kinh doanh).
+
+        Xưởng Tân Phát đang làm 100 máy mỗi tháng: được tiếp tục 100 máy. Tăng lên 500 máy mỗi tháng khi chưa được chủ bằng đồng ý: vượt phạm vi, có thể bị coi là xâm phạm.
+    - luat: { van_ban: shtt, dieu: 134, khoan: 2, trich: "Người có quyền sử dụng trước sáng chế, kiểu dáng công nghiệp không được phép chuyển giao quyền đó cho người khác, trừ trường hợp chuyển giao quyền đó kèm theo việc chuyển giao cơ sở sản xuất, kinh doanh nơi sử dụng hoặc chuẩn bị sử dụng sáng chế, kiểu dáng công nghiệp. Người có quyền sử dụng trước không được mở rộng phạm vi, khối lượng sử dụng nếu không được chủ sở hữu sáng chế, kiểu dáng công nghiệp cho phép." }
+
+- id: c5-hanh-vi-xam-pham-sang-che
+  muc: "5.8"
+  tieu_de: Hành vi xâm phạm quyền với sáng chế, kiểu dáng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng Tân Phát (không có giấy phép) sản xuất hàng loạt máy xay giống hệt máy đã có bằng độc quyền của anh Minh để bán. Đó có phải là xâm phạm quyền không?
+
+        Có. Xâm phạm quyền của chủ sở hữu sáng chế, kiểu dáng công nghiệp, thiết kế bố trí là **sử dụng** sáng chế được bảo hộ, kiểu dáng được bảo hộ **hoặc kiểu dáng không khác biệt đáng kể** với kiểu dáng đó, **trong thời hạn hiệu lực của văn bằng** mà **không được phép** của chủ sở hữu. "Sử dụng" gồm sản xuất sản phẩm được bảo hộ, khai thác, lưu thông, quảng cáo, nhập khẩu...
+
+        Phải đủ cả hai chi tiết: (1) hành vi sử dụng và (2) đang trong thời hạn hiệu lực của văn bằng. Nếu bằng của anh Minh đã hết hạn, ai cũng được dùng tự do, không còn xâm phạm.
+    - luat: { van_ban: shtt, dieu: 126, khoan: 1, trich: "Sử dụng sáng chế được bảo hộ, kiểu dáng công nghiệp được bảo hộ hoặc kiểu dáng công nghiệp không khác biệt đáng kể với kiểu dáng đó, thiết kế bố trí được bảo hộ hoặc bất kỳ phần nào có tính nguyên gốc của thiết kế bố trí đó trong thời hạn hiệu lực của văn bằng bảo hộ mà không được phép của chủ sở hữu;" }
+
+- id: c5-bay-su-dung-phi-thuong-mai
+  muc: "5.8"
+  tieu_de: Dùng sáng chế để nghiên cứu, giảng dạy không bị cấm
+  loai: bay
+  khoi:
+    - md: |
+        Một giảng viên đại học mua máy xay của anh Minh về tháo ra nghiên cứu và dạy sinh viên. Anh Minh có quyền cấm không?
+    - luat: { van_ban: shtt, dieu: 125, khoan: 2, diem: a, trich: "Sử dụng sáng chế, kiểu dáng công nghiệp, thiết kế bố trí nhằm phục vụ nhu cầu cá nhân hoặc mục đích phi thương mại hoặc nhằm mục đích đánh giá, phân tích, nghiên cứu, giảng dạy, thử nghiệm, sản xuất thử hoặc thu thập thông tin để thực hiện thủ tục xin phép sản xuất, nhập khẩu, lưu hành sản phẩm;" }
+    - bay: Không phải mọi việc dùng sáng chế đều bị cấm
+      md: |
+        Không cấm được. Việc dùng cho **nhu cầu cá nhân, mục đích phi thương mại, nghiên cứu, giảng dạy, thử nghiệm** là ngoại lệ, **không bị coi là xâm phạm**. Nếu giảng viên đó mở xưởng sản xuất hàng loạt để bán thì là sử dụng thương mại, không còn thuộc ngoại lệ.
+
+- id: c5-xam-pham-nhan-hieu
+  muc: "5.8"
+  tieu_de: Hành vi xâm phạm quyền với nhãn hiệu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Xưởng B bán bánh gắn dấu hiệu na ná nhãn hiệu bánh của xưởng A đang được bảo hộ. Khi nào bị coi là xâm phạm?
+
+        Dùng **mà không được phép** của chủ nhãn hiệu thì xâm phạm nếu: (a) dấu hiệu **trùng** nhãn hiệu cho hàng hóa, dịch vụ **trùng** với danh mục đăng ký; (b) dấu hiệu **trùng** nhãn hiệu cho hàng hóa, dịch vụ **tương tự hoặc liên quan**, nếu **có khả năng gây nhầm lẫn** về nguồn gốc; (c) dấu hiệu **tương tự** nhãn hiệu cho hàng hóa, dịch vụ trùng, tương tự hoặc liên quan, nếu **có khả năng gây nhầm lẫn**. Còn với **nhãn hiệu nổi tiếng**, bảo hộ rộng hơn: dùng dấu hiệu trùng, tương tự cho hàng hóa bất kỳ, kể cả không tương tự, nếu có khả năng gây nhầm lẫn hoặc làm ảnh hưởng khả năng phân biệt, hoặc lợi dụng uy tín của nhãn hiệu.
+
+        Dấu hiệu trùng + hàng hóa trùng thì xâm phạm ngay (a) không cần chứng minh nhầm lẫn. Các trường hợp còn lại cần có khả năng gây nhầm lẫn.
+    - luat: { van_ban: shtt, dieu: 129, khoan: 1, diem: a, trich: "Sử dụng dấu hiệu trùng với nhãn hiệu được bảo hộ cho hàng hóa, dịch vụ trùng với hàng hóa, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó;" }
+    - luat: { van_ban: shtt, dieu: 129, khoan: 1, diem: c, trich: "Sử dụng dấu hiệu tương tự với nhãn hiệu được bảo hộ cho hàng hóa, dịch vụ trùng, tương tự hoặc liên quan tới hàng hóa, dịch vụ thuộc danh mục đăng ký kèm theo nhãn hiệu đó, nếu việc sử dụng có khả năng gây nhầm lẫn về nguồn gốc hàng hóa, dịch vụ;" }
+
+- id: c5-ten-mien-canh-tranh
+  muc: "5.8"
+  tieu_de: Đăng ký tên miền trùng nhãn hiệu của người khác với dụng ý xấu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Một người đăng ký tên miền giống hệt nhãn hiệu nổi tiếng của xưởng Hoa Mai rồi đòi xưởng trả tiền mới nhường lại. Đó là hành vi gì?
+
+        Đó là **hành vi cạnh tranh không lành mạnh**: **chiếm hữu, sử dụng tên miền** trùng hoặc tương tự gây nhầm lẫn với nhãn hiệu, tên thương mại được bảo hộ của người khác (hoặc chỉ dẫn địa lý mà mình không có quyền dùng) **với dụng ý xấu**, lợi dụng uy tín, danh tiếng để **thu lợi bất chính**. Điểm then chốt là **dụng ý xấu** và **thu lợi bất chính**: có tên miền giống thôi chưa đủ.
+
+        Người đó đăng ký rồi đòi tiền: dụng ý xấu, thu lợi bất chính: cạnh tranh không lành mạnh. Đổi một chi tiết: một người tên Hoa Mai đăng ký tên miền theo tên thật của mình để làm blog cá nhân, không đòi ai tiền: chưa thấy dụng ý xấu.
+    - luat: { van_ban: shtt, dieu: 130, khoan: 1, diem: d, trich: "Chiếm hữu, sử dụng tên miền trùng hoặc tương tự gây nhầm lẫn với nhãn hiệu, tên thương mại được bảo hộ của người khác hoặc chỉ dẫn địa lý mà mình không có quyền sử dụng với dụng ý xấu, lợi dụng uy tín, danh tiếng của nhãn hiệu, tên thương mại, chỉ dẫn địa lý tương ứng nhằm thu lợi bất chính." }
+
+- id: c5-quyen-tu-bao-ve
+  muc: "5.8"
+  tieu_de: Chủ sở hữu có thể tự bảo vệ quyền bằng những cách nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Phát hiện có người bán hàng nhái nhãn hiệu của mình, xưởng Hoa Mai có thể làm gì mà không nhất thiết phải kiện ngay?
+
+        Chủ thể quyền có **quyền tự bảo vệ**: (a) áp dụng **biện pháp công nghệ**, đưa thông tin quản lý quyền để ngăn ngừa xâm phạm; (b) **yêu cầu người xâm phạm** chấm dứt hành vi, gỡ bỏ nội dung vi phạm trên không gian mạng, xin lỗi, cải chính công khai, bồi thường; (c) **yêu cầu cơ quan nhà nước có thẩm quyền** xử lý; (d) **khởi kiện ra Tòa án hoặc trọng tài**. Vì sao có nhiều cấp? Để chủ quyền chọn cách nhanh, nhẹ trước (yêu cầu chấm dứt), rồi đến cách mạnh (kiện).
+
+        Xưởng Hoa Mai gửi thư yêu cầu chấm dứt: dùng quyền (b). Người kia không dừng, xưởng khởi kiện ra Tòa án: dùng quyền (d).
+    - luat: { van_ban: shtt, dieu: 198, khoan: 1, diem: b, trich: "Yêu cầu tổ chức, cá nhân có hành vi xâm phạm quyền sở hữu trí tuệ phải chấm dứt hành vi xâm phạm, gỡ bỏ và xóa nội dung vi phạm trên không gian mạng, xin lỗi, cải chính công khai, bồi thường thiệt hại;" }
+    - luat: { van_ban: shtt, dieu: 198, khoan: 1, diem: d, trich: "Khởi kiện ra tòa án hoặc trọng tài để bảo vệ quyền, lợi ích hợp pháp của mình." }
+
+- id: c5-bien-phap-dan-su
+  muc: "5.8"
+  tieu_de: Biện pháp dân sự Tòa án áp dụng
+  loai: khai-niem
+  khoi:
+    - md: |
+        Thắng kiện về xâm phạm nhãn hiệu, xưởng Hoa Mai có thể đề nghị Tòa án buộc bên kia làm những gì?
+
+        **Tòa án** áp dụng các **biện pháp dân sự** sau với người xâm phạm: (1) buộc **chấm dứt** hành vi xâm phạm; (2) buộc **xin lỗi, cải chính công khai**; (3) buộc thực hiện nghĩa vụ dân sự; (4) buộc **bồi thường thiệt hại**; (5) buộc **tiêu hủy hoặc phân phối/đưa vào sử dụng không nhằm mục đích thương mại** hàng hóa, nguyên liệu, phương tiện chủ yếu dùng để sản xuất hàng xâm phạm (với điều kiện không ảnh hưởng khả năng khai thác quyền của chủ sở hữu); (6) buộc **tiêu hủy hàng giả mạo nhãn hiệu** và hàng sao chép lậu, trừ trường hợp đặc biệt do Chính phủ quy định; (7) buộc gỡ bỏ, ẩn hoặc vô hiệu hóa truy cập nội dung, tài khoản vi phạm trên mạng.
+
+        Xưởng Tân Phát bán bánh giả mạo nhãn hiệu: Tòa buộc ngừng bán (1), xin lỗi công khai (2), bồi thường (4), tiêu hủy số bánh giả (6).
+    - luat: { van_ban: shtt, dieu: 202, khoan: 1, trich: "Buộc chấm dứt hành vi xâm phạm;" }
+    - luat: { van_ban: shtt, dieu: 202, khoan: 4, trich: "Buộc bồi thường thiệt hại;" }
+
+- id: c5-boi-thuong-thiet-hai
+  muc: "5.8"
+  tieu_de: Mức bồi thường thiệt hại do xâm phạm quyền
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bồi thường thiệt hại vật chất thì căn cứ vào đâu, và thiệt hại tinh thần thì bồi thường tối đa bao nhiêu?
+
+        **Thiệt hại vật chất**: nguyên đơn có thể chọn một căn cứ: (a) tổng thiệt hại vật chất cộng với **lợi nhuận bị đơn thu được** do xâm phạm (nếu chưa tính trong thiệt hại); (b) **giá chuyển giao quyền sử dụng** như thể bị đơn được chuyển giao quyền; (c) cách tính khác phù hợp pháp luật; (d) nếu không xác định được theo (a), (b), (c) thì **Tòa án quyết định, không quá 01 tỷ đồng**. **Thiệt hại tinh thần**: trong giới hạn **từ 10 lần đến 100 lần mức lương cơ sở**, tùy mức độ. Ngoài ra, chủ quyền được yêu cầu bị đơn thanh toán **chi phí hợp lý thuê luật sư**.
+
+        Xưởng Hoa Mai không chứng minh được số thiệt hại cụ thể: Tòa quyết định mức bồi thường vật chất tối đa 01 tỷ đồng. Thiệt hại tinh thần (uy tín bị tổn hại) thì từ 10 đến 100 lần mức lương cơ sở.
+    - luat: { van_ban: shtt, dieu: 205, khoan: 1, diem: d, trich: "Trong trường hợp không thể xác định được mức bồi thường thiệt hại về vật chất theo các căn cứ quy định tại các điểm a, b và c khoản này thì mức bồi thường thiệt hại về vật chất do Tòa án quyết định, tùy thuộc vào mức độ thiệt hại, nhưng không quá một tỷ đồng." }
+    - luat: { van_ban: shtt, dieu: 205, khoan: 2, trich: "Trong trường hợp nguyên đơn chứng minh được hành vi xâm phạm quyền sở hữu trí tuệ đã gây thiệt hại về tinh thần cho mình thì có quyền yêu cầu Tòa án quyết định mức bồi thường trong giới hạn từ mười lần đến một trăm lần mức lương cơ sở do Nhà nước quy định, tùy thuộc vào mức độ thiệt hại." }
