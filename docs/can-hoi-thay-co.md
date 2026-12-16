@@ -22,3 +22,8 @@ Những chỗ chưa ra câu hỏi vì luật đang chuyển tiếp, hoặc slide
 3. **Tố tụng dân sự.** Slide chương 3 (P1, P2, quyền đòi lại tài sản) không có phần tố tụng dân sự. Thẻ mục 3.6 và câu liên quan soạn từ Bộ luật Tố tụng dân sự (đã gồm Tòa án nhân dân khu vực, cấp tỉnh theo luật hiện hành), chưa đối chiếu slide. Cần hỏi thầy cô có ra phần này và đến mức nào.
 4. **Câu "vật rời khỏi chủ ngoài ý chí".** Slide (tr. 67 của file P1) liệt kê "mất cắp, lấy trộm", bản PowerPoint về quyền đòi lại tài sản thêm "cướp, lừa đảo". Chưa ra câu về trường hợp bị lừa đảo vì chưa rõ thầy xếp là ngoài hay theo ý chí.
 5. **Bồi thường thiệt hại ngoài hợp đồng, nghĩa vụ, hợp đồng, bảo đảm nghĩa vụ.** Slide có nội dung này (Điều 581 và các điều ngoài chương 1-14 và 21-24) nhưng các điều đó chưa nằm trong `van-ban` nên chưa ra câu.
+
+## C6 Quyền con người (16/12)
+1. **Chưa có slide C6.** Thẻ và câu soạn theo đề cương (mục 6.1 và 6.2 chỉ có tiêu đề, không có nội dung chi tiết) và Hiến pháp. Chương ghi "chưa đối chiếu slide". Các định nghĩa như "đặc điểm quyền con người" (phổ biến, không thể chuyển nhượng...) chưa soạn vì không có văn bản trong `van-ban`.
+2. **Pháp luật quốc tế về quyền con người.** Không có văn kiện quốc tế (Tuyên ngôn thế giới, các Công ước...) trong `van-ban`; chỉ có thẻ và câu về Điều 12 Hiến pháp. Cần slide hoặc văn bản để soạn thêm, và cần hỏi thầy ra đến mức nào.
+3. **Cách xếp quyền vào năm nhóm** (Điều 14 khoản 1) tùy giáo trình; câu hỏi chỉ hỏi tên năm nhóm, không hỏi xếp từng quyền.
