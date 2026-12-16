@@ -30,3 +30,7 @@ Những chỗ chưa ra câu hỏi vì luật đang chuyển tiếp, hoặc slide
 4. **Sơ đồ bộ máy nhà nước của slide (253, tr. 39 đến 40) và các điều Hiến pháp cũ.** Slide vẽ ba cấp (tỉnh, huyện, xã), nhắc Hội đồng nhân dân ở "cấp ..." theo Hiến pháp trước sửa đổi 2025 và ghi bằng "Tòa án nhân dân khu vực". Theo Hiến pháp hợp nhất 52/VBHN-VPQH chỉ còn hai cấp. Thẻ và câu theo Hiến pháp hợp nhất; số ba cấp dùng làm phương án sai.
 5. **Chỗ trống trong slide** (Hội đồng nhân dân: nhiệm kỳ, chế độ làm việc; Ủy ban nhân dân: chế độ làm việc) không điền được từ slide. Chưa ra câu về nhiệm kỳ Hội đồng nhân dân và chế độ làm việc của hai cơ quan; cần hỏi thầy cô.
 6. **Bên ngoài văn bản dùng:** slide nêu Điều 19 Luật Hôn nhân và gia đình 2014 làm ví dụ phần "quy định", không dùng; ví dụ thay bằng Điều 33 Hiến pháp và Điều 33 Bộ luật Dân sự.
+## C6 Quyền con người (16/12)
+1. **Chưa có slide C6.** Thẻ và câu soạn theo đề cương (mục 6.1 và 6.2 chỉ có tiêu đề, không có nội dung chi tiết) và Hiến pháp. Chương ghi "chưa đối chiếu slide". Các định nghĩa như "đặc điểm quyền con người" (phổ biến, không thể chuyển nhượng...) chưa soạn vì không có văn bản trong `van-ban`.
+2. **Pháp luật quốc tế về quyền con người.** Không có văn kiện quốc tế (Tuyên ngôn thế giới, các Công ước...) trong `van-ban`; chỉ có thẻ và câu về Điều 12 Hiến pháp. Cần slide hoặc văn bản để soạn thêm, và cần hỏi thầy ra đến mức nào.
+3. **Cách xếp quyền vào năm nhóm** (Điều 14 khoản 1) tùy giáo trình; câu hỏi chỉ hỏi tên năm nhóm, không hỏi xếp từng quyền.

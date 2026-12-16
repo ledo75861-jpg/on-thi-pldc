@@ -1,4 +1,4 @@
-# C6 Quyền con người: câu luyện tập. Nhân vật: An, Bảo, Chi, Dũng, Hà, Khánh, Linh, Phong, Quyên, Sơn, Trinh, Yến, Maria.
+# C6 Quyền con người: câu luyện tập và câu để riêng cho thi thử (nhom: thi-thu).
 # Chưa có slide: nguồn theo Hiến pháp (van-ban/hien-phap).
 
 - id: c6-q-chu-the-cong-dan
@@ -1261,3 +1261,429 @@
     vi_sao: Đây là nhiệm vụ của Quốc hội ở Điều 70.
   giai_thich: |
     Khoản 6 Điều 96 giao Chính phủ nhiệm vụ này.
+- id: c6-t-an-sinh
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-an-sinh-va-lam-viec
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 34
+    trich: Công dân có quyền được bảo đảm an sinh xã hội.
+  de: Theo Điều 34 Hiến pháp, quyền được bảo đảm an sinh xã hội là quyền của
+  dap_an: công dân
+  sai:
+  - chon: mọi người, kể cả người nước ngoài chưa cư trú ở Việt Nam
+    vi_sao: Điều 34 ghi chủ thể là công dân.
+  - chon: chỉ công dân đang làm công ăn lương
+    vi_sao: Điều 34 không giới hạn ở người làm công ăn lương.
+  - chon: chỉ người cao tuổi
+    vi_sao: Điều 34 không giới hạn theo độ tuổi.
+  giai_thich: |
+    Điều 34: "Công dân có quyền được bảo đảm an sinh xã hội."
+- id: c6-t-muc-tieu-nha-nuoc
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-cong-nhan-ton-trong-bao-ve-bao-dam
+  muc: '6.1'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 3
+    trich: thực hiện mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh
+  de: 'Điều 3 Hiến pháp: bên cạnh việc công nhận, tôn trọng, bảo vệ và bảo đảm quyền con người, quyền công dân, Nhà nước thực hiện mục tiêu'
+  dap_an: dân giàu, nước mạnh, dân chủ, công bằng, văn minh
+  sai:
+  - chon: dân giàu, nước mạnh, kỷ cương, trật tự, văn minh
+    vi_sao: Mục tiêu ghi dân chủ, công bằng, không phải kỷ cương, trật tự.
+  - chon: nước giàu, dân mạnh, dân chủ, công bằng, văn minh
+    vi_sao: Thứ tự là dân giàu, nước mạnh.
+  - chon: dân giàu, nước mạnh, tập trung, công bằng, văn minh
+    vi_sao: Mục tiêu ghi dân chủ.
+  giai_thich: |
+    Điều 3 nêu mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh.
+- id: c6-t-nghia-vu-ton-trong
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c6-quyen-va-nghia-vu
+  muc: '6.4'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 15
+    khoan: 2
+    trich: Mọi người có nghĩa vụ tôn trọng quyền của người khác.
+  de: Chi là người nước ngoài làm việc ở Việt Nam. Theo Điều 15 khoản 2 Hiến pháp, nghĩa vụ tôn trọng quyền của người khác
+  dap_an: cũng áp dụng với Chi, vì chủ thể của nghĩa vụ này là mọi người
+  sai:
+  - chon: không áp dụng với Chi vì đây là nghĩa vụ riêng của công dân
+    vi_sao: Khoản 2 ghi chủ thể "mọi người".
+  - chon: chỉ áp dụng với Chi sau khi có quốc tịch Việt Nam
+    vi_sao: Khoản 2 không đòi quốc tịch.
+  - chon: chỉ áp dụng khi Chi giữ chức vụ nhà nước
+    vi_sao: Khoản 2 không đòi chức vụ.
+  giai_thich: |
+    Khoản 2 Điều 15 ghi chủ thể là ai? Mọi người. Chi là người nước ngoài có nằm trong "mọi người" không? Có. Vậy nghĩa vụ áp dụng với Chi.
+- id: c6-t-tu-choi-thue-nha
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c6-binh-dang
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 16
+    khoan: 2
+    trich: Không ai bị phân biệt đối xử trong đời sống chính trị, dân sự, kinh tế, văn hóa, xã hội.
+  de: Một chủ nhà từ chối cho anh Lâm thuê phòng chỉ vì anh thuộc một dân tộc thiểu số, dù anh đủ điều kiện. Theo Điều 16 khoản 2 Hiến pháp, cách làm này
+  dap_an: trái nguyên tắc không ai bị phân biệt đối xử trong đời sống dân sự
+  sai:
+  - chon: không trái vì chủ nhà có quyền chọn người thuê tùy ý
+    vi_sao: Khoản 2 Điều 16 cấm phân biệt đối xử trong đời sống dân sự.
+  - chon: chỉ trái nếu anh Lâm là công chức
+    vi_sao: Khoản 2 áp dụng cho mọi người, không phụ thuộc nghề nghiệp.
+  - chon: chỉ trái nếu có văn bản từ chối
+    vi_sao: Khoản 2 không đòi hình thức văn bản.
+  giai_thich: |
+    Việc từ chối vì dân tộc có phải phân biệt đối xử không? Có. Việc thuê phòng thuộc đời sống nào trong khoản 2 Điều 16? Đời sống dân sự. Vậy trái khoản 2.
+- id: c6-t-viet-kieu
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-nguoi-viet-dinh-cu
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 18
+    khoan: 1
+    trich: Người Việt Nam định cư ở nước ngoài là bộ phận không tách rời của cộng đồng dân tộc Việt Nam.
+  de: Theo Điều 18 khoản 1 Hiến pháp, người Việt Nam định cư ở nước ngoài là
+  dap_an: bộ phận không tách rời của cộng đồng dân tộc Việt Nam
+  sai:
+  - chon: công dân nước sở tại, không còn liên hệ với cộng đồng dân tộc Việt Nam
+    vi_sao: Điều 18 ghi họ là bộ phận không tách rời của cộng đồng dân tộc Việt Nam.
+  - chon: người nước ngoài gốc Việt
+    vi_sao: Điều 18 xếp họ vào cộng đồng dân tộc Việt Nam.
+  - chon: đối tượng chỉ được bảo hộ khi về nước
+    vi_sao: Khoản 1 không đặt điều kiện này.
+  giai_thich: |
+    Khoản 1 Điều 18 nêu họ là bộ phận không tách rời của cộng đồng dân tộc Việt Nam.
+- id: c6-t-livestream-nhuc-ma
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c6-bat-kha-xam-pham-than-the
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 20
+    khoan: 1
+    trich: Mọi người có quyền bất khả xâm phạm về thân thể, được pháp luật bảo hộ về sức khoẻ, danh dự và nhân phẩm; không bị tra tấn, bạo lực, truy bức, nhục hình hay bất kỳ hình thức đối xử nào khác xâm phạm thân thể, sức khỏe, xúc phạm danh dự, nhân phẩm.
+  de: Phương livestream chửi bới, lăng mạ một người bạn cũ trước hàng nghìn người xem, không đụng chạm thân thể. Việc này
+  dap_an: vẫn xâm phạm Điều 20 khoản 1 vì xúc phạm danh dự, nhân phẩm
+  sai:
+  - chon: không xâm phạm gì vì không đụng chạm thân thể
+    vi_sao: Khoản 1 Điều 20 cấm cả hình thức xúc phạm danh dự, nhân phẩm.
+  - chon: chỉ xâm phạm nếu người bị chửi có thương tích
+    vi_sao: Khoản 1 không đòi thương tích.
+  - chon: chỉ xâm phạm nếu việc livestream có thu tiền
+    vi_sao: Khoản 1 không liên quan đến thu tiền.
+  giai_thich: |
+    Việc lăng mạ có làm tổn hại danh dự, nhân phẩm không? Có. Khoản 1 Điều 20 có cấm hình thức đối xử xúc phạm danh dự, nhân phẩm không? Có.
+- id: c6-t-chup-len-phong-ngu
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c6-doi-song-rieng-tu
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 21
+    khoan: 1
+    trich: Mọi người có quyền bất khả xâm phạm về đời sống riêng tư, bí mật cá nhân và bí mật gia đình; có quyền bảo vệ danh dự, uy tín của mình.
+  de: An chụp lén cảnh sinh hoạt trong nhà của Bình rồi đăng lên mạng. Việc này
+  dap_an: xâm phạm quyền bất khả xâm phạm về đời sống riêng tư của Bình
+  sai:
+  - chon: không xâm phạm vì ảnh được chụp từ bên ngoài
+    vi_sao: Điều 21 khoản 1 bảo vệ đời sống riêng tư, không phụ thuộc vị trí người chụp.
+  - chon: chỉ xâm phạm nếu Bình là công chức
+    vi_sao: Điều 21 ghi chủ thể "mọi người".
+  - chon: chỉ xâm phạm nếu bức ảnh có nội dung phản cảm
+    vi_sao: Khoản 1 không đòi nội dung phản cảm.
+  giai_thich: |
+    Sinh hoạt trong nhà có thuộc đời sống riêng tư không? Có. Điều 21 khoản 1 cho phép người khác đưa ra công chúng không? Không, đây là quyền bất khả xâm phạm.
+- id: c6-t-ra-nuoc-ngoai
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-di-lai-cu-tru
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 23
+    trich: Công dân có quyền tự do đi lại và cư trú ở trong nước, có quyền ra nước ngoài và từ nước ngoài về nước. Việc thực hiện các quyền này do pháp luật quy định.
+  de: Theo Điều 23 Hiến pháp, quyền ra nước ngoài và từ nước ngoài về nước là quyền của
+  dap_an: công dân, việc thực hiện do pháp luật quy định
+  sai:
+  - chon: mọi người, tự thực hiện không cần pháp luật quy định
+    vi_sao: Điều 23 ghi chủ thể "công dân" và việc thực hiện do pháp luật quy định.
+  - chon: chỉ công dân đủ 21 tuổi
+    vi_sao: Điều 23 không đặt mốc tuổi.
+  - chon: chỉ người có hộ chiếu ngoại giao
+    vi_sao: Điều 23 không giới hạn theo loại hộ chiếu.
+  giai_thich: |
+    Điều 23: công dân có quyền ra nước ngoài, từ nước ngoài về nước; việc thực hiện do pháp luật quy định.
+- id: c6-t-ung-cu-co-quan
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-ba-quyen-chinh-tri
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 27
+    trich: Công dân đủ mười tám tuổi trở lên có quyền bầu cử và đủ hai mươi mốt tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân. Việc thực hiện các quyền này do luật định.
+  de: Công dân đủ 21 tuổi trở lên có quyền ứng cử vào
+  dap_an: Quốc hội và Hội đồng nhân dân
+  sai:
+  - chon: Chỉ Quốc hội
+    vi_sao: Điều 27 còn nêu Hội đồng nhân dân.
+  - chon: Quốc hội và Ủy ban nhân dân
+    vi_sao: Điều 27 nêu Hội đồng nhân dân, không nêu Ủy ban nhân dân.
+  - chon: Chính phủ và Quốc hội
+    vi_sao: Điều 27 không nêu Chính phủ.
+  giai_thich: |
+    Điều 27: công dân đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân.
+- id: c6-t-tu-choi-nhan-don
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c6-khieu-nai-to-cao
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 30
+    khoan: 2
+    trich: Cơ quan, tổ chức, cá nhân có thẩm quyền phải tiếp nhận, giải quyết khiếu nại, tố cáo. Người bị thiệt hại có quyền được bồi thường về vật chất, tinh thần và phục hồi danh dự theo quy định của pháp luật.
+  de: Chị Hà gửi đơn tố cáo một việc làm trái pháp luật, nhưng cơ quan có thẩm quyền từ chối nhận đơn mà không nêu lý do chính đáng. Theo Điều 30 khoản 2 Hiến pháp, cơ quan đó
+  dap_an: phải tiếp nhận, giải quyết tố cáo
+  sai:
+  - chon: được từ chối vì cơ quan tự quyết có nhận hay không
+    vi_sao: Khoản 2 ghi cơ quan có thẩm quyền "phải" tiếp nhận, giải quyết.
+  - chon: chỉ phải nhận nếu chị Hà gửi đủ ba lần
+    vi_sao: Khoản 2 không đặt điều kiện số lần.
+  - chon: chỉ phải nhận nếu chị Hà là công chức
+    vi_sao: Điều 30 ghi chủ thể "mọi người".
+  giai_thich: |
+    Cơ quan có thẩm quyền? Có. Khoản 2 Điều 30 dùng chữ "phải" hay "có thể"? Phải tiếp nhận, giải quyết khiếu nại, tố cáo.
+- id: c6-t-xu-ly-nguoi-bat-trai-luat
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c6-quyen-bao-chua-boi-thuong
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 31
+    khoan: 5
+    trich: Người bị bắt, tạm giữ, tạm giam, khởi tố, điều tra, truy tố, xét xử, thi hành án trái pháp luật có quyền được bồi thường thiệt hại về vật chất, tinh thần và phục hồi danh dự. Người vi phạm pháp luật trong việc bắt, giam, giữ, khởi tố, điều tra, truy tố, xét xử, thi hành án gây thiệt hại cho người khác phải bị xử lý theo pháp luật.
+  de: Một cán bộ bắt giữ người trái pháp luật và gây thiệt hại cho người đó. Theo Điều 31 khoản 5 Hiến pháp, ngoài việc người bị thiệt hại được bồi thường, cán bộ này
+  dap_an: phải bị xử lý theo pháp luật
+  sai:
+  - chon: không bị xử lý vì đang thi hành công vụ
+    vi_sao: Khoản 5 ghi người vi phạm gây thiệt hại phải bị xử lý theo pháp luật.
+  - chon: chỉ bị nhắc nhở nội bộ
+    vi_sao: Khoản 5 ghi xử lý theo pháp luật, không giới hạn ở nhắc nhở.
+  - chon: chỉ bị xử lý nếu người bị hại yêu cầu
+    vi_sao: Khoản 5 không đặt điều kiện này.
+  giai_thich: |
+    Việc bắt giữ có trái pháp luật và gây thiệt hại không? Có. Người vi phạm bị xử lý ra sao theo khoản 5 Điều 31? Phải bị xử lý theo pháp luật.
+- id: c6-t-bao-ho-me-tre-em
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-hon-nhan-gia-dinh
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 36
+    khoan: 2
+    trich: Nhà nước bảo hộ hôn nhân và gia đình, bảo hộ quyền lợi của người mẹ và trẻ em.
+  de: Theo Điều 36 khoản 2 Hiến pháp, Nhà nước bảo hộ
+  dap_an: hôn nhân và gia đình, quyền lợi của người mẹ và trẻ em
+  sai:
+  - chon: chỉ hôn nhân, không bảo hộ quyền lợi của trẻ em
+    vi_sao: Khoản 2 còn bảo hộ quyền lợi của người mẹ và trẻ em.
+  - chon: chỉ quyền lợi của người cha
+    vi_sao: Khoản 2 ghi người mẹ và trẻ em.
+  - chon: chỉ gia đình có thu nhập thấp
+    vi_sao: Khoản 2 không giới hạn như vậy.
+  giai_thich: |
+    Khoản 2 Điều 36 ghi Nhà nước bảo hộ hôn nhân và gia đình, bảo hộ quyền lợi của người mẹ và trẻ em.
+- id: c6-t-nguoi-cao-tuoi
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-tre-em-thanh-nien-cao-tuoi
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 37
+    khoan: 3
+    trich: Người cao tuổi được Nhà nước, gia đình và xã hội tôn trọng, chăm sóc và phát huy vai trò trong sự nghiệp xây dựng và bảo vệ Tổ quốc.
+  de: Theo Điều 37 khoản 3 Hiến pháp, người cao tuổi được
+  dap_an: Nhà nước, gia đình và xã hội tôn trọng, chăm sóc và phát huy vai trò
+  sai:
+  - chon: chỉ gia đình chăm sóc, Nhà nước không có trách nhiệm
+    vi_sao: Khoản 3 ghi Nhà nước, gia đình và xã hội.
+  - chon: miễn mọi nghĩa vụ công dân
+    vi_sao: Khoản 3 không nêu miễn nghĩa vụ.
+  - chon: Nhà nước bố trí nơi ở riêng
+    vi_sao: Khoản 3 không nêu việc bố trí nơi ở.
+  giai_thich: |
+    Khoản 3 Điều 37: người cao tuổi được Nhà nước, gia đình và xã hội tôn trọng, chăm sóc và phát huy vai trò trong sự nghiệp xây dựng và bảo vệ Tổ quốc.
+- id: c6-t-sang-tac-nghe-thuat
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c6-khoa-hoc-van-hoa
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 40
+    trich: Mọi người có quyền nghiên cứu khoa học và công nghệ, sáng tạo văn học, nghệ thuật và thụ hưởng lợi ích từ các hoạt động đó.
+  de: Nhà văn Quân viết một tiểu thuyết và muốn hưởng lợi ích từ tác phẩm. Theo Điều 40 Hiến pháp, quyền sáng tạo văn học, nghệ thuật và thụ hưởng lợi ích từ hoạt động đó
+  dap_an: là quyền của mọi người
+  sai:
+  - chon: chỉ là quyền của công dân
+    vi_sao: Điều 40 ghi chủ thể "mọi người".
+  - chon: chỉ là quyền của hội viên hội nhà văn
+    vi_sao: Điều 40 không đòi tư cách hội viên.
+  - chon: chỉ gồm quyền sáng tạo, không gồm quyền thụ hưởng lợi ích
+    vi_sao: Điều 40 gồm cả thụ hưởng lợi ích.
+  giai_thich: |
+    Quân sáng tác tiểu thuyết có thuộc sáng tạo văn học không? Có. Điều 40 gồm cả thụ hưởng lợi ích không? Có, và chủ thể là mọi người.
+- id: c6-t-ngon-ngu-me-de
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-dan-toc-ngon-ngu
+  muc: '6.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 42
+    trich: Công dân có quyền xác định dân tộc của mình, sử dụng ngôn ngữ mẹ đẻ, lựa chọn ngôn ngữ giao tiếp.
+  de: Theo Điều 42 Hiến pháp, công dân có quyền
+  dap_an: xác định dân tộc của mình, sử dụng ngôn ngữ mẹ đẻ, lựa chọn ngôn ngữ giao tiếp
+  sai:
+  - chon: chỉ sử dụng ngôn ngữ do cơ quan nhà nước quy định
+    vi_sao: Điều 42 cho quyền lựa chọn ngôn ngữ giao tiếp.
+  - chon: chỉ được thay đổi dân tộc theo quyết định của cơ quan
+    vi_sao: Điều 42 cho công dân quyền xác định dân tộc của mình.
+  - chon: chỉ dùng ngôn ngữ mẹ đẻ trong gia đình
+    vi_sao: Điều 42 không giới hạn ở gia đình.
+  giai_thich: |
+    Điều 42: công dân có quyền xác định dân tộc của mình, sử dụng ngôn ngữ mẹ đẻ, lựa chọn ngôn ngữ giao tiếp.
+- id: c6-t-bao-ve-to-quoc
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-nghia-vu-co-ban
+  muc: '6.4'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 45
+    khoan: 1
+    trich: Bảo vệ Tổ quốc là nghĩa vụ thiêng liêng và quyền cao quý của công dân.
+  de: Theo Điều 45 khoản 1 Hiến pháp, bảo vệ Tổ quốc là
+  dap_an: nghĩa vụ thiêng liêng và quyền cao quý của công dân
+  sai:
+  - chon: chỉ là nghĩa vụ của lực lượng vũ trang
+    vi_sao: Khoản 1 ghi của công dân.
+  - chon: chỉ là quyền, không phải nghĩa vụ
+    vi_sao: Khoản 1 ghi nghĩa vụ thiêng liêng và quyền cao quý.
+  - chon: nghĩa vụ của mọi người, kể cả người nước ngoài
+    vi_sao: Khoản 1 ghi chủ thể công dân.
+  giai_thich: |
+    Khoản 1 Điều 45: "Bảo vệ Tổ quốc là nghĩa vụ thiêng liêng và quyền cao quý của công dân."
+- id: c6-t-ai-bao-ve-hien-phap
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c6-bao-ve-hien-phap
+  muc: '6.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 119
+    khoan: 2
+    trich: Quốc hội, các cơ quan của Quốc hội, Chủ tịch nước, Chính phủ, Tòa án nhân dân, Viện kiểm sát nhân dân, các cơ quan khác của Nhà nước và toàn thể Nhân dân có trách nhiệm bảo vệ Hiến pháp.
+  de: Theo Điều 119 khoản 2 Hiến pháp, ai có trách nhiệm bảo vệ Hiến pháp?
+  dap_an: Quốc hội, các cơ quan nhà nước và toàn thể Nhân dân
+  sai:
+  - chon: Chỉ Tòa án nhân dân tối cao
+    vi_sao: Khoản 2 nêu nhiều cơ quan và toàn thể Nhân dân.
+  - chon: Chỉ các cơ quan nhà nước, không gồm Nhân dân
+    vi_sao: Khoản 2 ghi cả toàn thể Nhân dân.
+  - chon: Chỉ Quốc hội
+    vi_sao: Khoản 2 nêu thêm Chủ tịch nước, Chính phủ, Tòa án, Viện kiểm sát, các cơ quan khác và Nhân dân.
+  giai_thich: |
+    Khoản 2 Điều 119 kể Quốc hội, các cơ quan của Quốc hội, Chủ tịch nước, Chính phủ, Tòa án, Viện kiểm sát, cơ quan khác và toàn thể Nhân dân đều có trách nhiệm bảo vệ Hiến pháp.
+- id: c6-t-tranh-tung-toa
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c6-nguyen-tac-xet-xu
+  muc: '6.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 103
+    khoan: 5
+    trich: Nguyên tắc tranh tụng trong xét xử được bảo đảm.
+  de: Trong phiên tòa, hai bên tranh luận, đưa chứng cứ và ý kiến để Hội đồng xét xử cân nhắc. Theo Điều 103 Hiến pháp, nguyên tắc này gọi là
+  dap_an: nguyên tắc tranh tụng trong xét xử
+  sai:
+  - chon: nguyên tắc xét xử kín
+    vi_sao: Xét xử kín là cách tổ chức phiên tòa, không phải việc hai bên tranh luận.
+  - chon: nguyên tắc xét xử tập thể
+    vi_sao: Xét xử tập thể nói về Hội đồng quyết định theo đa số.
+  - chon: nguyên tắc hai cấp xét xử
+    vi_sao: Chế độ xét xử sơ thẩm, phúc thẩm là việc có hai cấp xét xử.
+  giai_thich: |
+    Hai bên có đưa chứng cứ, ý kiến để Tòa xem xét không? Có. Điều 103 khoản 5 gọi đó là gì? Nguyên tắc tranh tụng, được bảo đảm.
