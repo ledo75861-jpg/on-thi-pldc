@@ -80,7 +80,7 @@ function kiemCacCanCu(ds, noi, loi, ctx) {
   ds.forEach((cc, i) => {
     const n = `${noi} > can_cu[${i}]`;
     if (!kiemTruong(cc, ['van_ban', 'dieu', 'trich'], ['khoan', 'diem'], n, loi)) return;
-    for (const e of kiemCanCu(cc, ctx.vanBan)) loi.them(n, e);
+    for (const e of kiemCanCu(cc, ctx.vanBan, ctx.cfg.dieu_da_sua ?? [])) loi.them(n, e);
   });
 }
 
@@ -291,9 +291,13 @@ export function docNoiDung(goc, ctx) {
     const ch = { ma, dir };
     const info = existsSync(join(dir, 'chuong.yaml')) ? docYaml(join(dir, 'chuong.yaml'), loi) : loi.them(dir, 'thiếu chuong.yaml');
     if (!info) continue;
-    kiemTruong(info, ['ma', 'so', 'ten', 'muc'], ['gioi_thieu', 'doi_chieu_slide'], join(dir, 'chuong.yaml'), loi);
+    kiemTruong(info, ['ma', 'so', 'ten', 'muc'], ['gioi_thieu', 'doi_chieu_slide', 'doc_them'], join(dir, 'chuong.yaml'), loi);
     if (info.ma !== ma) loi.them(join(dir, 'chuong.yaml'), `ma phải là "${ma}" (trùng tên thư mục)`);
     const muc = info.muc && typeof info.muc === 'object' ? info.muc : {};
+    // doc_them: true (cả chương) hoặc danh sách mục "Đọc thêm" (ngoài trọng tâm thi, xếp cuối, không vào thi thử).
+    if (info.doc_them !== undefined && info.doc_them !== true && !(Array.isArray(info.doc_them) && info.doc_them.every((m) => String(m) in muc)))
+      loi.them(join(dir, 'chuong.yaml'), 'doc_them phải là true hoặc danh sách mục có trong "muc"');
+    const mucDocThem = (m) => info.doc_them === true || (Array.isArray(info.doc_them) && info.doc_them.map(String).includes(String(m)));
     const the = existsSync(join(dir, 'the.yaml')) ? docYaml(join(dir, 'the.yaml'), loi) ?? [] : [];
     const cauHoi = existsSync(join(dir, 'cau-hoi.yaml')) ? docYaml(join(dir, 'cau-hoi.yaml'), loi) ?? [] : [];
     if (!Array.isArray(the)) loi.them(join(dir, 'the.yaml'), 'phải là danh sách thẻ');
@@ -307,6 +311,7 @@ export function docNoiDung(goc, ctx) {
         if (idDaCo.has(x.id)) loi.them(noi, `mã trùng với ${idDaCo.get(x.id)}`);
         idDaCo.set(x.id, noi);
       }
+      if (kieu === 'cau' && x?.nhom === 'thi-thu' && mucDocThem(x.muc)) loi.them(noi, `câu để riêng cho thi thử nằm trong mục Đọc thêm (${x.muc}); không đưa phần Đọc thêm vào thi thử`);
       if (x?.muc !== undefined && !(String(x.muc) in muc)) loi.them(noi, `muc "${x.muc}" không có trong chuong.yaml`);
       if (kieu === 'the') kiemThe(x, noi, ch, loi, ctx);
       else {

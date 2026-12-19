@@ -988,10 +988,9 @@
   giai_thich: |
     Điều 202 liệt kê các biện pháp dân sự nào? Buộc chấm dứt hành vi xâm phạm, xin lỗi cải chính công khai, bồi thường, tiêu hủy hàng giả, gỡ bỏ nội dung trên mạng... Phạt tù thuộc nhóm nào? Hình sự, không phải dân sự. Vậy đáp án đúng là buộc chấm dứt và buộc bồi thường (khoản 1 và khoản 4 Điều 202).
 
-# Câu để riêng cho đề thi thử (nhom: thi-thu)
+# Câu từng soạn để riêng cho thi thử; nay chương là Đọc thêm nên thành câu luyện tập
 
 - id: c5-t-tac-gia-van-ban
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-quyen-tac-gia-phat-sinh
@@ -1009,7 +1008,6 @@
     Bài thơ đã được sáng tạo và viết vào vở chưa? Rồi, ngày 8/3. Đã thể hiện dưới hình thức vật chất chưa? Rồi (viết trong vở). Công bố hay đăng ký có phải điều kiện không? Không. Vậy em Linh có quyền tác giả ngay (khoản 1 Điều 6).
 
 - id: c5-t-nhom-quyen-khong-thuoc
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c5-ba-nhom-quyen-shtt
@@ -1027,7 +1025,6 @@
     Điều 4 khoản 4 liệt kê sáng chế, kiểu dáng, thiết kế bố trí, nhãn hiệu, tên thương mại, chỉ dẫn địa lý, bí mật kinh doanh và quyền chống cạnh tranh không lành mạnh là quyền sở hữu công nghiệp. Quyền đối với giống cây trồng là nhóm riêng.
 
 - id: c5-t-sang-che-thieu-dk
-  nhom: thi-thu
   dang: tach-qppl
   tinh_huong: true
   the: c5-ba-dieu-kien-sang-che
@@ -1046,7 +1043,6 @@
     Giải pháp có đủ ba điều kiện của sáng chế không? Thiếu trình độ sáng tạo vì người trong nghề dễ nghĩ ra. Giải pháp hữu ích có cần điều kiện đó không? Không, chỉ cần mới, áp dụng công nghiệp và không phải hiểu biết thông thường (khoản 1, khoản 2 Điều 58).
 
 - id: c5-t-mat-tinh-moi-trien-lam
-  nhom: thi-thu
   dang: moc-thoi-han
   tinh_huong: true
   the: c5-bay-12-thang-sang-che
@@ -1064,7 +1060,6 @@
     Người bộc lộ là ai? Chính kỹ sư Bách, người có quyền đăng ký. Đối tượng là sáng chế hay kiểu dáng? Sáng chế. Hạn luật cho là bao lâu? Mười hai tháng kể từ ngày bộc lộ, nên đến 10/1/2026 (khoản 3 Điều 60).
 
 - id: c5-t-bao-mat-nghia-vu
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-bay-bi-mat-co-nghia-vu
@@ -1082,7 +1077,6 @@
     Số người biết có hạn không? Có, ba người. Họ có nghĩa vụ giữ bí mật không? Có, đã ký cam kết. Vậy giải pháp được coi là chưa bị bộc lộ công khai (khoản 2 Điều 60).
 
 - id: c5-t-kd-khong-nhin-thay
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-kieu-dang-khong-bao-ho
@@ -1100,7 +1094,6 @@
     Người dùng có nhìn thấy lõi lọc trong quá trình sử dụng không? Không. Luật có bảo hộ làm kiểu dáng loại hình dáng này không? Không (khoản 3 Điều 64).
 
 - id: c5-t-tap-the-thanh-vien
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-nhan-hieu-tap-the-chung-nhan
@@ -1118,7 +1111,6 @@
     Trung tâm có sản xuất gạo không? Không. Họ cho người khác dùng dấu hiệu để chứng nhận đặc tính gì? Chất lượng. Vậy đó là nhãn hiệu chứng nhận (khoản 18 Điều 4).
 
 - id: c5-t-trung-sau-nop
-  nhom: thi-thu
   dang: tach-qppl
   tinh_huong: true
   the: c5-trung-tuong-tu-nhan-hieu
@@ -1136,7 +1128,6 @@
     Nhãn hiệu của M đã được bảo hộ từ khi nào? Từ 2020, sớm hơn đơn của N. Hàng hóa có trùng không? Có, đều là gạo. Dấu hiệu có trùng không? Có. Vậy dấu hiệu của N không có khả năng phân biệt (điểm e khoản 2 Điều 74).
 
 - id: c5-t-mo-ta-thong-tin
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-nhan-hieu-khong-phan-biet
@@ -1154,7 +1145,6 @@
     Dấu hiệu "Siêu Rẻ Hôm Nay" mô tả gì? Giá và thời điểm, đặc tính mô tả. Người mua đã nhận ra nó là nhãn hiệu qua sử dụng chưa? Chưa. Vậy không có khả năng phân biệt (điểm c khoản 2 Điều 74).
 
 - id: c5-t-bi-mat-ky-nang
-  nhom: thi-thu
   dang: tach-qppl
   tinh_huong: true
   the: c5-bi-mat-kinh-doanh
@@ -1172,7 +1162,6 @@
     Công thức có tạo lợi thế kinh doanh không? Có. Có bị bộc lộ không? Chưa. Có biện pháp bảo mật không? Có, chỉ hai bếp trưởng biết và có cam kết. Vậy công thức đủ điều kiện (Điều 84).
 
 - id: c5-t-chuyen-nhuong-cdl
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-han-che-chuyen-nhuong
@@ -1190,7 +1179,6 @@
     Hợp tác xã là chủ sở hữu hay chỉ được trao quyền sử dụng? Chỉ được trao quyền, chủ sở hữu là Nhà nước. Luật có cho chuyển nhượng quyền đối với chỉ dẫn địa lý không? Không (khoản 2 Điều 139).
 
 - id: c5-t-het-han-nhan-hieu-n
-  nhom: thi-thu
   dang: moc-thoi-han
   tinh_huong: true
   the: c5-thoi-han-nhan-hieu
@@ -1213,7 +1201,6 @@
     - { n: 2030, k: 3, dung: "2070", s1: "2060", s2: "2080", s3: "2065" }
 
 - id: c5-t-sang-che-bat-buoc-4-3
-  nhom: thi-thu
   dang: moc-thoi-han
   tinh_huong: true
   the: c5-bat-buoc-chuyen-giao
@@ -1231,7 +1218,6 @@
     Mốc bốn năm kể từ ngày nộp đơn (1/3/2020) kết thúc khi nào? 1/3/2024. Mốc ba năm kể từ ngày cấp (1/3/2023) kết thúc khi nào? 1/3/2026. Cả hai mốc đều phải kết thúc, nên sớm nhất là 1/3/2026 (điểm b khoản 1 Điều 145).
 
 - id: c5-t-hop-dong-su-dung-nhan-hieu
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-bay-hop-dong-su-dung-hieu-luc
@@ -1249,7 +1235,6 @@
     Hợp đồng sử dụng đối tượng sở hữu công nghiệp nói chung phải đăng ký để có giá trị với bên thứ ba không? Có. Hợp đồng sử dụng nhãn hiệu có bị loại trừ không? Có, đó là ngoại lệ (khoản 3 Điều 148).
 
 - id: c5-t-xam-pham-tuong-tu
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-xam-pham-nhan-hieu
@@ -1267,7 +1252,6 @@
     Dấu hiệu của Y trùng hay tương tự? Tương tự. Hàng hóa có tương tự hoặc liên quan không? Có, đều là đồ uống. Luật còn đòi điều kiện gì khi dấu hiệu chỉ tương tự? Khả năng gây nhầm lẫn về nguồn gốc (điểm c khoản 1 Điều 129).
 
 - id: c5-t-boi-thuong-van-dung
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-boi-thuong-thiet-hai
@@ -1286,7 +1270,6 @@
     Thiệt hại vật chất không xác định được theo a, b, c thì ai quyết định, tối đa bao nhiêu? Tòa án, không quá một tỷ đồng (điểm d khoản 1). Thiệt hại tinh thần thì trong giới hạn nào? Từ mười đến một trăm lần mức lương cơ sở (khoản 2 Điều 205).
 
 - id: c5-t-chuyen-nhuong-va-su-dung
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-chuyen-nhuong-va-chuyen-quyen-su-dung
@@ -1305,7 +1288,6 @@
     P có chuyển quyền sở hữu cho R không? Không, P vẫn đứng tên chủ bằng. P cho phép R làm gì? Sử dụng trong ba năm. Đó là chuyển quyền sử dụng (khoản 1 Điều 141), không phải chuyển nhượng (khoản 1 Điều 138).
 
 - id: c5-t-tac-gia-khac-chu
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c5-tac-gia-khac-chu-so-huu

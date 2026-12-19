@@ -1268,7 +1268,6 @@
     Hành vi "đi dép lê" có được quy định trong nội quy, hợp đồng hay pháp luật không? Không. Khoản 3 Điều 127 có cho xử lý kỷ luật hành vi như vậy không? Không, đó là hành vi bị nghiêm cấm. Vậy việc xử lý trái luật.
 
 - id: c4-t-tru-luong-hai-truong-hop
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c4-bay-phat-tien-hay-boi-thuong
@@ -1287,7 +1286,6 @@
     Khoản (1) trừ lương để làm gì? Để phạt việc đi trễ thay cho kỷ luật, có bị cấm không? Có (khoản 2 Điều 127). Khoản (2) trừ để làm gì? Bù thiệt hại tài sản, có hợp pháp không? Có, đó là trách nhiệm vật chất (khoản 1 Điều 129).
 
 - id: c4-t-mat-tien-ket-hop-dong-trach-nhiem
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c4-boi-thuong-mat-tai-san
@@ -1303,3 +1301,103 @@
     - { chon: "Luôn theo thời giá thị trường, bỏ qua hợp đồng trách nhiệm", vi_sao: "Khi có hợp đồng trách nhiệm thì bồi thường theo hợp đồng trách nhiệm." }
   giai_thich: |
     Anh Tâm làm mất tài sản công ty giao, có thuộc khoản 2 Điều 129 không? Có. Có thiên tai hay sự kiện khách quan để miễn không? Không. Có hợp đồng trách nhiệm không? Có. Vậy bồi thường theo hợp đồng trách nhiệm.
+
+# 4.0 Người lao động, người sử dụng lao động, người làm việc không có quan hệ lao động (trọng tâm 19/12)
+- id: c4-q-nld-dinh-nghia-nhan-dinh
+  dang: khai-niem
+  the: c4-nld-khai-niem
+  muc: "4.0"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 3, khoan: 1, trich: "Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động." }
+  de: Nhận định nào sau đây đúng khi nói về người lao động theo Bộ luật Lao động 2019?
+  dap_an: Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.
+  sai:
+    - { chon: "Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và không chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.", vi_sao: 'Sai ở cụm "không chịu". Luật đòi hỏi người lao động chịu sự quản lý, điều hành, giám sát; thiếu dấu hiệu này thì chưa phải người lao động.' }
+    - { chon: "Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, không nhất thiết được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.", vi_sao: 'Sai ở cụm "không nhất thiết". Luật ghi "được trả lương" là một dấu hiệu bắt buộc.' }
+    - { chon: "Người lao động là người làm việc cho người sử dụng lao động theo quyết định đơn phương của người sử dụng lao động, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.", vi_sao: 'Sai ở cụm "quyết định đơn phương". Luật ghi làm việc "theo thỏa thuận".' }
+  giai_thich: |
+    Đối chiếu từng nhận định với khoản 1 Điều 3. Ba dấu hiệu luật ghi là: làm việc theo thỏa thuận, được trả lương, chịu sự quản lý, điều hành, giám sát. Nhận định đúng giữ nguyên cả ba. Ba nhận định còn lại mỗi nhận định đổi đúng một cụm: "không chịu", "không nhất thiết được trả lương", "quyết định đơn phương".
+
+- id: c4-q-nsdld-ca-nhan-nhan-dinh
+  dang: khai-niem
+  the: c4-nsdld-khai-niem
+  muc: "4.0"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 3, khoan: 2, trich: "Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ." }
+  de: Nhận định nào sau đây sai khi nói về người sử dụng lao động?
+  dap_an: Người sử dụng lao động là cá nhân thì phải đủ 15 tuổi.
+  sai:
+    - { chon: "Người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ.", vi_sao: 'Đây là nhận định đúng theo khoản 2 Điều 3, nên không phải nhận định sai cần chọn.' }
+    - { chon: "Hộ gia đình có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận là người sử dụng lao động.", vi_sao: 'Đây là nhận định đúng: hộ gia đình nằm trong danh sách luật liệt kê.' }
+    - { chon: "Hợp tác xã có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận là người sử dụng lao động.", vi_sao: 'Đây là nhận định đúng: hợp tác xã nằm trong danh sách luật liệt kê.' }
+  giai_thich: |
+    Điều kiện luật đặt cho người sử dụng lao động là cá nhân là gì? Là "năng lực hành vi dân sự đầy đủ", không phải một con số tuổi. Chữ "đủ 15 tuổi" là độ tuổi lao động tối thiểu của người lao động (khoản 1 Điều 3), người ta hay lẫn sang người sử dụng lao động. Ba nhận định kia khớp khoản 2 Điều 3.
+
+- id: c4-q-khong-quan-he-lao-dong-nhan-dinh
+  dang: khai-niem
+  the: c4-khong-quan-he-lao-dong
+  muc: "4.0"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 3, khoan: 6, trich: "Người làm việc không có quan hệ lao động là người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động." }
+  de: Nhận định nào sau đây đúng khi nói về người làm việc không có quan hệ lao động?
+  dap_an: Là người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động.
+  sai:
+    - { chon: "Là người làm việc không được trả bất kỳ khoản tiền nào.", vi_sao: 'Sai ở cụm "không được trả bất kỳ khoản tiền nào". Luật định nghĩa theo việc không có thuê mướn bằng hợp đồng lao động, không theo việc có hay không có tiền.' }
+    - { chon: "Là người làm việc cho cơ quan nhà nước.", vi_sao: 'Sai ở cụm "cho cơ quan nhà nước". Luật không định nghĩa theo nơi làm việc.' }
+    - { chon: "Là người làm việc dưới 15 tuổi.", vi_sao: 'Sai ở cụm "dưới 15 tuổi". Tuổi không phải tiêu chí; người dưới 15 tuổi làm việc theo hợp đồng lao động vẫn là người lao động.' }
+  giai_thich: |
+    Luật định nghĩa người làm việc không có quan hệ lao động dựa vào tiêu chí nào? Dựa vào việc làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động (khoản 6 Điều 3). Có hay không có tiền, làm cho ai, bao nhiêu tuổi đều không phải tiêu chí định nghĩa.
+
+- id: c4-q-lao-dong-nghe-thuat-duoi-13
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-nld-do-tuoi
+  muc: "4.0"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 145, khoan: 3, trich: "Người sử dụng lao động không được tuyển dụng và sử dụng người chưa đủ 13 tuổi làm việc, trừ các công việc nghệ thuật, thể dục, thể thao nhưng không làm tổn hại đến sự phát triển thể lực, trí lực, nhân cách của người chưa đủ 13 tuổi và phải có sự đồng ý của cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh." }
+  de: Công ty Cầu Vồng muốn mời bé Ngân 11 tuổi biểu diễn ca múa trong một chương trình, công việc không làm tổn hại sự phát triển của bé. Điều kiện nào bắt buộc?
+  dap_an: Phải có sự đồng ý của cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh
+  sai:
+    - { chon: "Chỉ cần cha mẹ của bé đồng ý", vi_sao: 'Với người chưa đủ 13 tuổi, luật đòi sự đồng ý của cơ quan chuyên môn về lao động cấp tỉnh, không chỉ của gia đình.' }
+    - { chon: "Công việc phải nằm trong danh mục công việc nhẹ do Bộ trưởng ban hành", vi_sao: 'Danh mục công việc nhẹ áp dụng cho người từ đủ 13 đến chưa đủ 15 tuổi. Bé Ngân 11 tuổi thuộc nhóm chưa đủ 13 tuổi.' }
+    - { chon: "Không được sử dụng trong mọi trường hợp", vi_sao: 'Luật có ngoại lệ cho công việc nghệ thuật, thể dục, thể thao.' }
+  giai_thich: |
+    Bé Ngân bao nhiêu tuổi? 11, chưa đủ 13. Nhóm này có được làm việc không? Về nguyên tắc không, nhưng luật mở ngoại lệ cho công việc nghệ thuật, thể dục, thể thao. Công việc ca múa có thuộc ngoại lệ không? Có, nếu không làm tổn hại sự phát triển và có sự đồng ý của cơ quan chuyên môn về lao động thuộc UBND cấp tỉnh (khoản 3 Điều 145).
+
+- id: c4-q-nsdld-ho-gia-dinh-thue-nguoi
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-nsdld-khai-niem
+  muc: "4.0"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 3, khoan: 2, trich: "Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ." }
+  de: Ông Thành, 52 tuổi, năng lực hành vi dân sự đầy đủ, không lập công ty, nuôi cá bè và thuê anh Đạt cho cá ăn, trả lương tháng theo thỏa thuận. Ông Thành là gì?
+  dap_an: Người sử dụng lao động, vì là cá nhân thuê mướn người lao động theo thỏa thuận
+  sai:
+    - { chon: "Không phải người sử dụng lao động, vì chưa đăng ký doanh nghiệp", vi_sao: 'Luật không đòi đăng ký doanh nghiệp. Cá nhân cũng là người sử dụng lao động.' }
+    - { chon: "Không phải người sử dụng lao động, vì chỉ doanh nghiệp, cơ quan, tổ chức mới thuê được người lao động", vi_sao: 'Danh sách trong luật có cả hộ gia đình và cá nhân.' }
+    - { chon: "Chỉ là người sử dụng lao động khi anh Đạt đủ 18 tuổi", vi_sao: 'Điều kiện luật đặt cho cá nhân là năng lực hành vi dân sự đầy đủ của người thuê (ông Thành), không phải tuổi của người được thuê.' }
+  giai_thich: |
+    Ông Thành có thuê mướn, sử dụng người làm việc cho mình theo thỏa thuận và trả lương không? Có, anh Đạt được thuê và hưởng lương tháng. Ông Thành là loại chủ thể nào? Là cá nhân, và luật cho phép cá nhân làm người sử dụng lao động. Điều kiện riêng cho cá nhân đã đủ chưa? Rồi, ông có năng lực hành vi dân sự đầy đủ. Vậy ông là người sử dụng lao động (khoản 2 Điều 3).
+
+- id: c4-q-tinh-nguyen-vien-khong-luong
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-khong-quan-he-lao-dong
+  muc: "4.0"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blld, dieu: 3, khoan: 6, trich: "Người làm việc không có quan hệ lao động là người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động." }
+  de: Chị Nhàn tình nguyện dạy tiếng Anh miễn phí hai buổi tối mỗi tuần cho một câu lạc bộ thiếu nhi. Chị không ký hợp đồng lao động và không nhận lương. Chị Nhàn là gì?
+  dap_an: Người làm việc không có quan hệ lao động
+  sai:
+    - { chon: "Người lao động", vi_sao: 'Người lao động phải được trả lương và chịu sự quản lý, giám sát theo thỏa thuận thuê mướn. Chị Nhàn không nhận lương.' }
+    - { chon: "Người sử dụng lao động", vi_sao: 'Người sử dụng lao động là bên thuê mướn, sử dụng người lao động. Chị Nhàn không thuê ai.' }
+    - { chon: "Người học nghề", vi_sao: 'Người học nghề được tuyển vào để đào tạo nghề nghiệp. Chị Nhàn đi dạy chứ không đi học nghề.' }
+  giai_thich: |
+    Chị Nhàn có được thuê mướn bằng hợp đồng lao động không? Không, chị không ký hợp đồng. Chị có được trả lương không? Không. Vậy chị có đủ dấu hiệu người lao động không? Không, thiếu cả lương lẫn thuê mướn. Chị làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động nên là người làm việc không có quan hệ lao động (khoản 6 Điều 3).

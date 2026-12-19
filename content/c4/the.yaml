@@ -1,6 +1,87 @@
 # C4 Lao động. Chuyện chung của chương: Công ty Hoa Sen (người sử dụng lao động) và các bạn Linh, Lan, Tuấn.
 # Dùng Bộ luật Lao động 2019 (bản hợp nhất 18/VBHN-VPQH). Không dùng Luật 52/2026/QH16.
 
+- id: c4-nld-khai-niem
+  muc: "4.0"
+  tieu_de: Người lao động là ai
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bạn đi làm thêm ở một quán cà phê thì có chắc là "người lao động" theo luật không?
+
+        **Người lao động** (NLĐ) là người thỏa đủ **ba dấu hiệu cùng lúc**: (1) **làm việc cho người sử dụng lao động** (NSDLĐ, tức bên thuê người làm, xem thẻ sau) **theo thỏa thuận**; (2) **được trả lương**; (3) **chịu sự quản lý, điều hành, giám sát** của NSDLĐ. Thiếu một dấu hiệu thì chưa phải NLĐ. Vì sao cần cả ba? Vì "được thuê và được trả công dưới sự điều hành của chủ" chính là điểm làm lao động khác với việc tự làm tự nhận tiền.
+
+        Chị Lan làm thu ngân cho Công ty Hoa Sen theo thỏa thuận, nhận lương hằng tháng, đi làm đúng ca do quản lý xếp và bị quản lý kiểm tra cuối ca: đủ ba dấu hiệu, chị Lan là **NLĐ**. Đổi một chi tiết: chị Lan chỉ ghé giúp cô chủ Hoa Sen ba hôm, không ai trả lương: thiếu dấu hiệu (2), chị **không** là NLĐ.
+    - luat: { van_ban: blld, dieu: 3, khoan: 1, trich: "Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động." }
+
+- id: c4-nld-do-tuoi
+  muc: "4.0"
+  tieu_de: Tuổi tối thiểu để làm người lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Em 14 tuổi xin phụ việc ở công ty thì có được nhận không?
+
+        Luật lấy **đủ 15 tuổi** làm độ tuổi lao động tối thiểu, nhưng cho **ngoại lệ** với người nhỏ hơn. Tuổi càng nhỏ, công việc càng bị giới hạn chặt, vì còn phải học và phát triển thể chất. Ba nấc:
+        - **Từ đủ 15 đến chưa đủ 18 tuổi**: làm được, trừ những công việc, nơi làm việc nguy hiểm ở Điều 147.
+        - **Từ đủ 13 đến chưa đủ 15 tuổi**: **chỉ** làm **công việc nhẹ** trong danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành.
+        - **Chưa đủ 13 tuổi**: chỉ làm **nghệ thuật, thể dục, thể thao**, và phải có sự đồng ý của **cơ quan chuyên môn về lao động thuộc UBND cấp tỉnh**.
+
+        Công ty Hoa Sen xét ba bạn: Khoa 16 tuổi phục vụ bàn (được); Mai 14 tuổi làm lập trình phần mềm thuộc danh mục việc nhẹ (được); bé Su 12 tuổi bán hàng (không được). Đổi một chi tiết: Su được mời biểu diễn nghệ thuật và cơ quan chuyên môn cấp tỉnh đồng ý thì được.
+    - luat: { van_ban: blld, dieu: 3, trich: "Độ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi, trừ trường hợp quy định tại Mục 1 Chương XI của Bộ luật này." }
+    - luat: { van_ban: blld, dieu: 145, khoan: 3, trich: "Người sử dụng lao động không được tuyển dụng và sử dụng người chưa đủ 13 tuổi làm việc, trừ các công việc nghệ thuật, thể dục, thể thao nhưng không làm tổn hại đến sự phát triển thể lực, trí lực, nhân cách của người chưa đủ 13 tuổi và phải có sự đồng ý của cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh." }
+
+- id: c4-nsdld-khai-niem
+  muc: "4.0"
+  tieu_de: Người sử dụng lao động là ai
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ai là người "thuê" người lao động: chỉ công ty hay cả cô bán tạp hóa đầu hẻm?
+
+        **Người sử dụng lao động** (NSDLĐ) là **doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình hoặc cá nhân** có **thuê mướn, sử dụng NLĐ làm việc cho mình theo thỏa thuận**. Nếu NSDLĐ là **cá nhân** thì phải có **năng lực hành vi dân sự đầy đủ**, tức là tự mình hiểu và chịu trách nhiệm về giao dịch của mình (người thành niên, đủ 18 tuổi, thường có năng lực này, trừ khi bị Tòa tuyên bố mất hoặc hạn chế).
+
+        Công ty Hoa Sen thuê Tuấn làm kho theo thỏa thuận: công ty là NSDLĐ. Đổi một chi tiết: cô Tư (45 tuổi) mở tiệm tạp hóa và thuê Linh trông quầy, trả lương tháng: cô Tư là **cá nhân** thuê người, cô cũng là NSDLĐ vì đủ điều kiện năng lực hành vi dân sự.
+    - luat: { van_ban: blld, dieu: 3, khoan: 2, trich: "Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ." }
+
+- id: c4-bay-nsdld-khong-chi-cong-ty
+  muc: "4.0"
+  tieu_de: Người sử dụng lao động không chỉ là công ty
+  loai: bay
+  khoi:
+    - bay: Tưởng chỉ doanh nghiệp mới thuê được người lao động
+      md: |
+        Nhiều bạn nghĩ NSDLĐ phải là công ty có đăng ký kinh doanh. Sai: luật liệt kê cả **hộ gia đình** và **cá nhân**. Điều kiện duy nhất thêm vào là: cá nhân phải có **năng lực hành vi dân sự đầy đủ**.
+
+        Ông Bảy (50 tuổi, không lập công ty) thuê chị Hạnh trông kho vật liệu, trả lương tháng và ông trực tiếp giao việc: ông Bảy là NSDLĐ. Nhận lao động mà không đăng ký doanh nghiệp không làm mất tư cách NSDLĐ. Đừng nhầm "tư cách NSDLĐ" (có thuê mướn, sử dụng NLĐ) với "có đăng ký kinh doanh".
+    - luat: { van_ban: blld, dieu: 3, khoan: 2, trich: "Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ." }
+
+- id: c4-khong-quan-he-lao-dong
+  muc: "4.0"
+  tieu_de: Người làm việc không có quan hệ lao động
+  loai: khai-niem
+  khoi:
+    - md: |
+        Sinh viên đi phát tờ rơi tình nguyện cho một tổ chức thì có phải "người lao động" không?
+
+        **Người làm việc không có quan hệ lao động** là người **làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động**. Họ vẫn làm việc thật, nhưng không có quan hệ thuê mướn kiểu NSDLĐ - NLĐ. Điểm cần nhớ: Bộ luật Lao động vẫn **bảo đảm quyền, lợi ích hợp pháp** của họ và **áp dụng một số quy định** của Bộ luật này cho họ, nhưng không áp dụng trọn như với NLĐ.
+
+        Khải đi phát tờ rơi một buổi cho Hội Thanh niên, không ký hợp đồng lao động, không nhận lương: Khải là **người làm việc không có quan hệ lao động**. Đổi một chi tiết: Khải ký hợp đồng lao động với Hội, nhận lương hằng tháng và chịu sự phân công của trưởng nhóm: Khải trở thành **NLĐ**.
+    - luat: { van_ban: blld, dieu: 3, khoan: 6, trich: "Người làm việc không có quan hệ lao động là người làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động." }
+    - luat: { van_ban: blld, dieu: 4, khoan: 3, trich: "Tạo điều kiện thuận lợi đối với hoạt động tạo việc làm, tự tạo việc làm, dạy nghề và học nghề để có việc làm; hoạt động sản xuất, kinh doanh thu hút nhiều lao động; áp dụng một số quy định của Bộ luật này đối với người làm việc không có quan hệ lao động." }
+
+- id: c4-bay-co-tien-van-khong-phai-nld
+  muc: "4.0"
+  tieu_de: Nhận tiền công chưa chắc là người lao động
+  loai: bay
+  khoi:
+    - bay: Có làm việc, có được trả tiền là thành người lao động
+      md: |
+        Có trả tiền chưa đủ. Luật xét **nội dung**: việc làm có trả công, tiền lương **và** có **sự quản lý, điều hành, giám sát của một bên**. Thiếu sự quản lý, giám sát thì dù có nhận tiền, thỏa thuận đó **không** được coi là hợp đồng lao động, và người làm là **người làm việc không có quan hệ lao động**.
+
+        Chị Hương được Công ty Hoa Sen trả 5 triệu đồng một lần để thiết kế logo, tự làm ở nhà, tự chọn giờ giấc, công ty chỉ nhận sản phẩm cuối: có tiền nhưng không có sự quản lý, giám sát. Đổi một chi tiết: chị Hương được trả lương hằng tháng, làm tại văn phòng công ty và hằng ngày chịu sự giao việc, kiểm tra của trưởng phòng: dù hai bên ghi tên khác là "hợp đồng cộng tác", vẫn được coi là hợp đồng lao động và chị là NLĐ.
+    - luat: { van_ban: blld, dieu: 13, trich: "Trường hợp hai bên thỏa thuận bằng tên gọi khác nhưng có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên thì được coi là hợp đồng lao động." }
+
 - id: c4-hoc-nghe-tap-nghe
   muc: "4.1"
   tieu_de: Học nghề và tập nghề để làm việc cho công ty

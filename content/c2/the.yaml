@@ -900,3 +900,62 @@
         Ông Quang bị khởi tố bị can về một tội rất nghiêm trọng: có thể bị tạm giam. Đổi một chi tiết: bà Nguyệt là bị can về một tội ít nghiêm trọng, điều luật quy định phạt tù đến 2 năm, có nơi cư trú rõ ràng, chưa bỏ trốn: **không** thuộc trường hợp tạm giam.
     - luat: { van_ban: bltths, dieu: 119, khoan: 1, trich: "Tạm giam có thể áp dụng đối với bị can, bị cáo về tội đặc biệt nghiêm trọng, tội rất nghiêm trọng." }
     - luat: { van_ban: bltths, dieu: 119, khoan: 3, trich: "Tạm giam có thể áp dụng đối với bị can, bị cáo về tội ít nghiêm trọng mà Bộ luật Hình sự quy định hình phạt tù đến 02 năm nếu họ tiếp tục phạm tội hoặc bỏ trốn và bị bắt theo quyết định truy nã." }
+
+# ===== Trọng tâm 19/12: bốn dấu hiệu của tội phạm =====
+- id: c2-dau-hieu-co-loi
+  muc: "2.1"
+  tieu_de: Dấu hiệu có lỗi
+  loai: khai-niem
+  khoi:
+    - md: |
+        Người làm cho người khác bị thương nặng có luôn bị coi là phạm tội không?
+
+        Nhắc lại thẻ "Tội phạm là gì": tội phạm có bốn dấu hiệu. Thẻ này nói về dấu hiệu thứ hai, **có lỗi**. Lỗi là thái độ của người làm đối với hành vi và hậu quả của mình, gồm hai dạng: **cố ý** (biết nguy hiểm, thấy trước hậu quả và mong muốn hoặc mặc kệ) và **vô ý** (thấy trước nhưng tin là không xảy ra, hoặc không thấy trước dù phải thấy trước và có thể thấy trước). Luật chỉ phạt người có lỗi, vì chỉ người đã nhận thức được mới có thể chọn làm khác.
+
+        Bác Quý nấu cơm bằng nồi áp suất mới mua, đúng hướng dẫn. Nồi nổ do lỗi ngầm trong van mà nhà sản xuất cũng không biết, hàng xóm bị bỏng nặng. Bác không thể thấy trước và không buộc phải thấy trước nên **không có lỗi**, không phải tội phạm.
+        - Đổi một chi tiết: bác Quý đã thấy van rít bất thường nhiều lần, vẫn dùng vì nghĩ "chắc không sao". Bác thấy trước hậu quả có thể xảy ra nhưng cho rằng sẽ không xảy ra, đó là lỗi **vô ý**, nên dấu hiệu có lỗi **đã có**.
+    - luat: { van_ban: blhs, dieu: 10, trich: "Cố ý phạm tội là phạm tội trong những trường hợp sau đây" }
+    - luat: { van_ban: blhs, dieu: 11, trich: "Vô ý phạm tội là phạm tội trong những trường hợp sau đây" }
+    - luat: { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
+
+- id: c2-dau-hieu-trai-phap-luat-hinh-su
+  muc: "2.1"
+  tieu_de: Dấu hiệu trái pháp luật hình sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Mượn tiền không trả làm người cho vay khốn đốn thì có bị đi tù không?
+
+        Dấu hiệu thứ ba, **trái pháp luật hình sự**, nghĩa là hành vi đó đã được **Bộ luật Hình sự** ghi thành tội. Luật đặt ra quy tắc này để người dân biết trước hành vi nào bị phạt tù, không bị bắt tội tùy tiện. Hành vi chỉ trái luật dân sự, lao động hay hành chính thì chưa đủ.
+
+        Ông Bảy vay 200 triệu đồng của chị Dung để mở quán, quán thua lỗ nên không trả được. Chị Dung thiệt hại thật, nhưng việc không trả nợ vì thua lỗ chỉ là vi phạm nghĩa vụ **dân sự**, Bộ luật Hình sự không có tội này, nên **không phải tội phạm**.
+        - Đổi một chi tiết: ông Bảy đưa sổ đỏ giả để vay, ngay từ đầu đã định không trả. Dùng thủ đoạn gian dối chiếm đoạt tài sản là hành vi Bộ luật Hình sự đã quy định thành tội, nên dấu hiệu **trái pháp luật hình sự có đủ**.
+    - luat: { van_ban: blhs, dieu: 2, khoan: 1, trich: "Chỉ người nào phạm một tội đã được Bộ luật Hình sự quy định mới phải chịu trách nhiệm hình sự." }
+    - luat: { van_ban: blhs, dieu: 174, khoan: 1, trich: "Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác" }
+
+- id: c2-bay-mien-trach-nhiem-van-la-toi-pham
+  muc: "2.1"
+  tieu_de: Bẫy được miễn trách nhiệm hình sự thì không phải tội phạm
+  loai: bay
+  khoi:
+    - md: |
+        Dấu hiệu thứ tư là hành vi **phải bị xử lý hình sự** theo quy định của luật. Bà Cẩm biết rõ việc mình làm là phạm tội, nhưng đang điều tra thì bà mắc bệnh hiểm nghèo, không còn khả năng gây nguy hiểm cho xã hội.
+    - bay: Được miễn không có nghĩa là chưa từng phạm tội
+      md: >-
+        Cơ quan có thể **miễn trách nhiệm hình sự** cho bà Cẩm, nghĩa là không đưa bà ra chịu hình phạt. Nhưng việc miễn chỉ nói về **cách xử lý** sau khi hành vi đã xảy ra, còn hành vi lúc làm vẫn đủ bốn dấu hiệu và vẫn là tội phạm. Đừng suy ngược "không bị phạt nên không phải tội phạm".
+    - luat: { van_ban: blhs, dieu: 29, khoan: 2, diem: b, trich: "Khi tiến hành điều tra, truy tố, xét xử, người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội nữa" }
+
+- id: c2-tom-tat-bon-dau-hieu
+  muc: "2.1"
+  tieu_de: Tóm tắt bốn dấu hiệu bằng một câu chuyện
+  loai: tom-tat
+  khoi:
+    - md: |
+        Bốn dấu hiệu đều phải có thì mới là tội phạm. Một câu chuyện, mỗi lần đổi một chi tiết:
+        - Gốc: anh Khải, 30 tuổi, tỉnh táo, cố ý lấy trộm chiếc máy ảnh 25 triệu đồng của chị Nhi. Đủ cả bốn: **nguy hiểm đáng kể** (25 triệu), **có lỗi** (cố ý), **trái pháp luật hình sự** (trộm cắp có trong Bộ luật Hình sự), **phải chịu hình phạt** (luật quy định xử lý hình sự). Là tội phạm.
+        - Đổi giá trị: món bị lấy chỉ là cuộn băng keo 5 nghìn đồng. Thiếu **nguy hiểm đáng kể**.
+        - Đổi suy nghĩ: Khải tưởng máy ảnh là của mình. Thiếu **có lỗi** vì không có ý chiếm đoạt của người khác.
+        - Đổi hành vi: Khải mượn máy ảnh rồi quên trả. Chỉ là vi phạm dân sự, thiếu **trái pháp luật hình sự**.
+        - Thiếu một dấu hiệu thì không phải tội phạm.
+    - luat: { van_ban: blhs, dieu: 8, khoan: 1, trich: "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự, do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý" }
+    - luat: { van_ban: blhs, dieu: 8, khoan: 1, trich: "mà theo quy định của Bộ luật này phải bị xử lý hình sự" }

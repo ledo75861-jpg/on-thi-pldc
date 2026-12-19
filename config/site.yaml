@@ -16,7 +16,8 @@ luyen_tap:
 thi_thu:
   thoi_gian_phut: 50
   thang_diem: 10
-  so_de_toi_da: 3
-  theo_chuong: { c1: 7, c2: 7, c3: 7, c4: 7, c5: 6, c6: 6 }
+  so_de_toi_da: 2
+  # Theo trọng tâm thầy cô (19/12): bỏ C5, C6; 12 + 9 + 11 + 8 = 40 câu mỗi đề. Phần "Đọc thêm" không vào thi thử.
+  theo_chuong: { c1: 12, c2: 9, c3: 11, c4: 8 }
   # Trong số câu của C1, số câu kiến thức chung (mã c1-kc-...)
   kien_thuc_chung: 1

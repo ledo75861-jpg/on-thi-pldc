@@ -12,12 +12,13 @@ van_ban_cam:
 # Số câu mỗi chương (hướng dẫn project, mục 4). Script nhắc khi chưa đủ, không chặn PR,
 # vì mỗi chương nộp hai PR (luyện tập trước, câu để riêng sau).
 so_cau:
-  c1: { luyen_tap: 65, thi_thu: 21, kien_thuc_chung_luyen_tap: 15, kien_thuc_chung_thi_thu: 3 }
-  c2: { luyen_tap: 50, thi_thu: 21 }
-  c3: { luyen_tap: 50, thi_thu: 21 }
-  c4: { luyen_tap: 50, thi_thu: 21 }
-  c5: { luyen_tap: 50, thi_thu: 18 }
-  c6: { luyen_tap: 50, thi_thu: 18 }
+  # Trọng tâm 19/12: luyện tập thêm C1 +12, C2 +8, C3 +11, C4 +6; câu để riêng thêm C1 +4, C2 +4, C3 +7 (2 đề x số câu mỗi chương).
+  c1: { luyen_tap: 77, thi_thu: 25, kien_thuc_chung_luyen_tap: 15, kien_thuc_chung_thi_thu: 3 }
+  c2: { luyen_tap: 58, thi_thu: 25 }
+  c3: { luyen_tap: 61, thi_thu: 28 }
+  c4: { luyen_tap: 56, thi_thu: 21 }
+  c5: { luyen_tap: 50, thi_thu: 0 }   # Đọc thêm, không vào thi thử
+  c6: { luyen_tap: 50, thi_thu: 0 }
 # C2, C3, C4: ít nhất một nửa câu luyện tập là tình huống.
 ti_le_tinh_huong_toi_thieu: { c2: 0.5, c3: 0.5, c4: 0.5 }
 
@@ -39,3 +40,33 @@ nguon_kien_thuc_chung:
     - tapchicongsan.org.vn
   # "còn mới": ngày kiểm tra không quá số ngày này trước ngày thi
   toi_da_ngay_truoc_ngay_thi: 60
+
+# Điều của Luật 64/2025/QH15 (vbqppl) đã bị Luật 87/2025/QH15 (vbqppl-sua, hiệu lực 01/7/2025) sửa đổi, thay thế.
+# Không trích bản cũ trong vbqppl; trích đoạn mới trong vbqppl-sua (Điều 1, các khoản 1 đến 25).
+# Có `khoan`: chỉ chặn trích đúng các khoản đó; không có: chặn cả điều. Điều sửa nhiều điểm, khoản thì chặn cả điều.
+dieu_da_sua:
+  - { van_ban: vbqppl, dieu: 4, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 9, khoan: [3], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 21, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 22, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 23, khoan: [1], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 24, khoan: [1], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 26, khoan: [2], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 29, khoan: [2], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 31, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 33, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 34, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 37, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 44, khoan: [4], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 46, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 47, khoan: [3], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 48, khoan: [2], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 49, khoan: [2], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 50, khoan: [2], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 51, thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 54, khoan: [2], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 55, khoan: [3], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 57, khoan: [2], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 60, khoan: [3], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 63, khoan: [1], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
+  - { van_ban: vbqppl, dieu: 64, khoan: [8], thay_bang: "vbqppl-sua Điều 1", ghi_chu: "đã bị Luật 87/2025/QH15 sửa đổi." }
