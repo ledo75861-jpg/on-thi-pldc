@@ -849,11 +849,11 @@
   - van_ban: hien-phap
     dieu: 33
     trich: Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm.
-  de: 'Điều 33 Hiến pháp: "Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm." Điều luật này nêu rõ bộ phận nào của quy phạm?'
+  de: 'Điều 33 Hiến pháp: "Mọi người có quyền tự do kinh doanh trong những ngành nghề mà pháp luật không cấm." Điều luật này chủ yếu nêu bộ phận nào của quy phạm?'
   dap_an: Quy định
   sai:
   - chon: Giả định
-    vi_sao: Điều luật không nêu hoàn cảnh, điều kiện cụ thể nào; nó nêu thẳng cách xử sự được phép.
+    vi_sao: Chữ "mọi người" chỉ nêu chủ thể chung, không nêu hoàn cảnh, điều kiện cụ thể nào; nội dung chính của điều luật là cách xử sự được phép.
   - chon: Chế tài
     vi_sao: Điều luật không nêu hậu quả bất lợi nào.
   - chon: Biện pháp khen thưởng
