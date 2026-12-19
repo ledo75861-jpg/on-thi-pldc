@@ -862,7 +862,7 @@
 
 - id: c4-boi-thuong-hu-hong
   muc: "4.6"
-  tieu_de: Bồi thường khi làm hư hỏng tài sản của công ty (Đọc thêm)
+  tieu_de: Bồi thường khi làm hư hỏng tài sản của công ty
   loai: khai-niem
   khoi:
     - md: |
@@ -876,7 +876,7 @@
 
 - id: c4-boi-thuong-mat-tai-san
   muc: "4.6"
-  tieu_de: Bồi thường khi làm mất tài sản hoặc tiêu hao vật tư quá định mức (Đọc thêm)
+  tieu_de: Bồi thường khi làm mất tài sản hoặc tiêu hao vật tư quá định mức
   loai: khai-niem
   khoi:
     - md: |
@@ -889,7 +889,7 @@
 
 - id: c4-xu-ly-boi-thuong
   muc: "4.6"
-  tieu_de: Căn cứ quyết định mức bồi thường và quyền khiếu nại (Đọc thêm)
+  tieu_de: Căn cứ quyết định mức bồi thường và quyền khiếu nại
   loai: khai-niem
   khoi:
     - md: |
@@ -903,7 +903,7 @@
 
 - id: c4-bay-phat-tien-hay-boi-thuong
   muc: "4.6"
-  tieu_de: Trừ tiền thay kỷ luật (cấm) khác trừ tiền bồi thường thiệt hại (được phép) (Đọc thêm)
+  tieu_de: Trừ tiền thay kỷ luật (cấm) khác trừ tiền bồi thường thiệt hại (được phép)
   loai: bay
   khoi:
     - md: |
