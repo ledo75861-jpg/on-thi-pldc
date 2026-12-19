@@ -2,6 +2,7 @@
 
 Chạy:  python3 tools/van-ban/tao.py            (tải nếu chưa có trong .cache/van-ban-goc/)
        python3 tools/van-ban/tao.py --khong-tai (chỉ dùng file đã tải)
+       python3 tools/van-ban/tao.py --chi=ma1,ma2 (chỉ tạo các văn bản này, giữ nguyên thư mục khác)
 
 Cần: python3 (pyyaml, pdfplumber), curl, libreoffice (đổi .doc sang .docx), pdftotext (đếm đối chiếu).
 """
@@ -125,7 +126,10 @@ def main():
     cfg = yaml.safe_load(open(os.path.join(os.path.dirname(__file__), 'nguon.yaml'), encoding='utf-8'))
     ngay_thi = cfg['ngay_thi']
     bao_cao = []
+    chi = next((a.split('=',1)[1].split(',') for a in sys.argv if a.startswith('--chi=')), None)
     for vb in cfg['van_ban']:
+        if chi and vb['ma'] not in chi:
+            continue
         paras, fns = [], {}
         nguon_tep = []
         for i, t in enumerate(vb['tep']):
@@ -193,7 +197,7 @@ def main():
             lines.append(f"so_dieu: {len(nums)}")
             lines.append(f"dieu: [{', '.join(nums)}]")
             lines += ['---', '']
-            tieu_de = f"Chương {c['la_ma']}. {c['ten']}" if c['la_ma'] else f"{c['phan']['ten']}. {c['ten']}"
+            tieu_de = f"Chương {c['la_ma']}. {c['ten']}" if c['la_ma'] else f"{c['phan']['ten']}. {c['ten']}" if c['phan'] else 'Toàn văn (luật không chia chương)'
             lines += [f"# {tieu_de}", '']
             muc_cu = None
             for d in c['dieu']:

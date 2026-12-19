@@ -80,7 +80,7 @@ function kiemCacCanCu(ds, noi, loi, ctx) {
   ds.forEach((cc, i) => {
     const n = `${noi} > can_cu[${i}]`;
     if (!kiemTruong(cc, ['van_ban', 'dieu', 'trich'], ['khoan', 'diem'], n, loi)) return;
-    for (const e of kiemCanCu(cc, ctx.vanBan)) loi.them(n, e);
+    for (const e of kiemCanCu(cc, ctx.vanBan, ctx.cfg.dieu_da_sua ?? [])) loi.them(n, e);
   });
 }
 
