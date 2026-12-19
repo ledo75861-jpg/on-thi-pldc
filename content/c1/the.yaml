@@ -449,6 +449,34 @@
 
         Nguồn: Slide C1-2, tr. 5 và tr. 6.
 
+- id: c1-nguon-goc-phap-luat
+  muc: "1.4"
+  tieu_de: Pháp luật ra đời từ hai mặt nào
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hội làng Đồng Xanh có quy ước chung, vậy pháp luật xuất hiện nhờ điều kiện nào của xã hội và nhờ việc làm nào của Nhà nước?
+
+        Theo slide, **nguồn gốc của pháp luật** có **hai mặt**:
+        - **Mặt khách quan**: **tiền đề kinh tế và xã hội** (điều kiện của xã hội, không do ai muốn mà có).
+        - **Mặt chủ quan**: Nhà nước **ban hành hoặc thừa nhận** các quy tắc xử sự (việc làm có ý thức của Nhà nước).
+
+        Khi làng Đồng Xanh còn chung ruộng, mọi người theo tục lệ, chưa cần luật. Khi nhà ông Tư giữ ruộng riêng, thuê người làm và hai bên mâu thuẫn thường xuyên, xã hội đã có điều kiện cho pháp luật: đó là **mặt khách quan**. Rồi Nhà nước tự đặt ra quy tắc về ruộng đất và xử phạt người lấn ruộng: đó là **mặt chủ quan** (ban hành).
+
+        Đổi một chi tiết: nếu Nhà nước không đặt quy tắc nào mà chỉ có người giàu kẻ nghèo, thì mới có điều kiện, chưa có pháp luật; thiếu mặt chủ quan.
+
+        Nguồn: Slide C1-2, tr. 5. Slide chỉ nêu hai mặt này, không giải thích thêm; nội dung tiền đề xem thẻ về nhà nước (tư hữu, giai cấp).
+
+- id: c1-bay-ban-hanh-hay-thua-nhan
+  muc: "1.4"
+  tieu_de: Ban hành khác thừa nhận
+  loai: bay
+  khoi:
+    - md: |
+        Quy tắc do Nhà nước tự đặt ra và quy tắc có sẵn trong dân gian rồi được Nhà nước công nhận, có phải cùng một cách hình thành pháp luật không?
+    - bay: Hai cách khác nhau của mặt chủ quan
+      md: "**Ban hành** là Nhà nước tự đặt ra quy tắc mới (ví dụ Quốc hội ban hành luật). **Thừa nhận** là Nhà nước công nhận quy tắc có sẵn, như tập quán được nâng thành **tập quán pháp** (nhắc lại: tập quán pháp là tập quán được Nhà nước thừa nhận và bảo đảm thực hiện). Đề nói \"có sẵn trong đời sống rồi được công nhận\" thì chọn thừa nhận; đề nói \"cơ quan nhà nước đặt ra\" thì chọn ban hành. Nguồn: Slide C1-2, tr. 5 và tr. 14."
+
 - id: c1-thuoc-tinh-quy-pham-pho-bien
   muc: "1.4"
   tieu_de: Tính quy phạm phổ biến
@@ -643,6 +671,191 @@
         Nếu một điều luật chỉ ghi "cấm vượt đèn đỏ", thiếu phần chế tài thì có còn là quy phạm không?
     - bay: Điều luật khác với quy phạm
       md: "Slide lưu ý: **một điều luật không nhất thiết có đủ cả ba bộ phận** của quy phạm pháp luật (ví dụ \"cấm vượt đèn đỏ\"). Một quy phạm có thể được diễn đạt rải rác trong nhiều điều luật; chế tài có thể nằm ở văn bản khác. Đề cho điều luật nào đó rồi hỏi \"điều luật này có đủ ba bộ phận\" thì phải đọc kỹ chứ không mặc định là có. Nguồn: Slide C1-2, tr. 38."
+
+- id: c1-van-ban-qppl-khai-niem
+  muc: "1.5"
+  tieu_de: Văn bản quy phạm pháp luật là gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Giấy khen của tổ trưởng và một đạo luật đều là giấy tờ do cơ quan ban hành, vậy cái nào là văn bản quy phạm pháp luật?
+
+        **Văn bản quy phạm pháp luật** là văn bản **có chứa quy phạm pháp luật** (quy tắc xử sự chung, nhắc lại từ thẻ trước) và được ban hành **đúng thẩm quyền, hình thức, trình tự, thủ tục** theo Luật Ban hành văn bản quy phạm pháp luật. Thiếu một trong hai điều kiện thì không phải.
+    - luat:
+        van_ban: vbqppl
+        dieu: 2
+        trich: "Văn bản quy phạm pháp luật là văn bản có chứa quy phạm pháp luật, được ban hành đúng thẩm quyền, hình thức, trình tự, thủ tục theo quy định của Luật này."
+    - md: |
+        Giấy khen tổ trưởng ghi tên Nam vì giúp dọn kênh: chỉ áp dụng cho một người, không chứa quy tắc chung nên không phải văn bản quy phạm. Đổi một chi tiết: Chính phủ ban hành nghị định quy định chi tiết một luật, áp dụng cho mọi người thuộc phạm vi đó: đủ cả hai điều kiện, là văn bản quy phạm pháp luật.
+
+        Nguồn: Slide C1-2, tr. 20 và tr. 40 (slide dẫn Luật Ban hành văn bản quy phạm pháp luật 2025).
+
+- id: c1-van-ban-luat-duoi-luat
+  muc: "1.5"
+  tieu_de: Văn bản luật và văn bản dưới luật
+  loai: khai-niem
+  khoi:
+    - md: |
+        Văn bản nào "lớn nhất" trong hệ thống văn bản quy phạm pháp luật, và những văn bản còn lại gọi là gì?
+
+        **Văn bản luật** là văn bản do **Quốc hội** ban hành, giữ vai trò **cao nhất** trong hệ thống, gồm **Hiến pháp, bộ luật, luật và nghị quyết của Quốc hội**. **Văn bản dưới luật** là văn bản do **các cơ quan nhà nước khác** ban hành, hiệu lực pháp lý **thấp hơn** văn bản luật; hiệu lực của từng loại tùy thẩm quyền của chủ thể ban hành.
+
+        Ở Đồng Xanh, Nam đọc được ba văn bản: Luật Phòng cháy do Quốc hội ban hành, Nghị định hướng dẫn do Chính phủ ban hành, Thông tư hướng dẫn do một Bộ trưởng ban hành. Luật Phòng cháy là văn bản luật. Đổi một chi tiết: Nghị định và Thông tư cùng là văn bản dưới luật vì không do Quốc hội ban hành.
+
+        Nguồn: Slide C1-2, tr. 48 và tr. 49.
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Bộ luật, luật (sau đây gọi chung là luật), nghị quyết của Quốc hội."
+
+- id: c1-bay-nghi-quyet-cua-ai
+  muc: "1.5"
+  tieu_de: Nghị quyết của ai mới là văn bản luật
+  loai: bay
+  khoi:
+    - md: |
+        Cả Quốc hội, Ủy ban Thường vụ Quốc hội và Chính phủ đều ban hành "nghị quyết", vậy nghị quyết nào là văn bản luật?
+    - bay: Chỉ nghị quyết của Quốc hội là văn bản luật
+      md: "Văn bản luật do **Quốc hội** ban hành, nên chỉ **nghị quyết của Quốc hội** là văn bản luật. **Nghị quyết của Ủy ban Thường vụ Quốc hội** và **nghị quyết của Chính phủ** là văn bản dưới luật vì do cơ quan khác ban hành. Slide đánh dấu * ở chữ \"Nghị quyết\" trong danh sách văn bản luật để nhắc điều này. Nguồn: Slide C1-2, tr. 48 và tr. 50."
+
+- id: c1-ban-hanh-quoc-hoi-ubtvqh-chu-tich-nuoc
+  muc: "1.5"
+  tieu_de: Quốc hội, Ủy ban Thường vụ Quốc hội, Chủ tịch nước ban hành gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Ba cơ quan ở trung ương này, mỗi nơi ban hành loại văn bản nào?
+
+        - **Quốc hội**: Hiến pháp, bộ luật, luật, **nghị quyết**.
+        - **Ủy ban Thường vụ Quốc hội**: **pháp lệnh**, **nghị quyết**, nghị quyết liên tịch (ban hành chung với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, hoặc cùng Chính phủ và Đoàn Chủ tịch đó).
+        - **Chủ tịch nước**: **lệnh**, **quyết định**.
+
+        Cách nhớ: "pháp lệnh" chỉ có ở Ủy ban Thường vụ Quốc hội; "lệnh" chỉ có ở Chủ tịch nước. Hòa thấy tờ "Lệnh công bố luật" ở bảng tin: do Chủ tịch nước ban hành. Đổi một chi tiết: tờ "Pháp lệnh" thì do Ủy ban Thường vụ Quốc hội ban hành, không phải Chủ tịch nước.
+
+        Nguồn: Slide C1-2, tr. 51.
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội; nghị quyết liên tịch giữa Ủy ban Thường vụ Quốc hội với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; nghị quyết liên tịch giữa Ủy ban Thường vụ Quốc hội, Chính phủ với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam."
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Lệnh, quyết định của Chủ tịch nước."
+
+- id: c1-ban-hanh-chinh-phu-thu-tuong
+  muc: "1.5"
+  tieu_de: Chính phủ và Thủ tướng Chính phủ ban hành gì
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nghị định và quyết định, văn bản nào của Chính phủ, văn bản nào của Thủ tướng?
+
+        **Chính phủ** (cả tập thể) ban hành **nghị định** và **nghị quyết**. **Thủ tướng Chính phủ** (một người đứng đầu) ban hành **quyết định**. Nghị định của Chính phủ thường dùng để quy định chi tiết điều, khoản của luật.
+
+        Nam thấy tờ "Nghị định" hướng dẫn thi hành một luật: do Chính phủ ban hành. Đổi một chi tiết: tờ "Quyết định" giao nhiệm vụ cho các Bộ, do Thủ tướng ban hành, không gọi là nghị định.
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Nghị định, nghị quyết của Chính phủ; nghị quyết liên tịch giữa Chính phủ với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam."
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Quyết định của Thủ tướng Chính phủ."
+    - md: "Nguồn: Slide C1-2, tr. 52."
+
+- id: c1-ban-hanh-thong-tu
+  muc: "1.5"
+  tieu_de: Thông tư do ai ban hành
+  loai: khai-niem
+  khoi:
+    - md: |
+        Thông tư của Bộ trưởng và thông tư của Chánh án Tòa án nhân dân tối cao có cùng loại không?
+
+        **Thông tư** là loại văn bản của những người đứng đầu cơ quan trung ương chuyên ngành: **Chánh án Tòa án nhân dân tối cao**, **Viện trưởng Viện kiểm sát nhân dân tối cao**, **Bộ trưởng, Thủ trưởng cơ quan ngang Bộ** và **Tổng Kiểm toán nhà nước**. Bốn chức danh này cùng ban hành loại văn bản tên là thông tư. **Thông tư liên tịch** là thông tư các chức danh đó ban hành **chung** với nhau.
+
+        Mai làm hồ sơ xin cấp giấy phép và đọc một thông tư của Bộ trưởng một Bộ: văn bản dưới luật, do Bộ trưởng ban hành. Đổi một chi tiết: văn bản do Thủ tướng ban hành thì tên là quyết định, không phải thông tư.
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Thông tư của Chánh án Tòa án nhân dân tối cao; thông tư của Viện trưởng Viện kiểm sát nhân dân tối cao; thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang Bộ; thông tư của Tổng Kiểm toán nhà nước."
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Thông tư liên tịch giữa Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Tổng Kiểm toán nhà nước, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ."
+    - md: "Nguồn: Slide C1-2, tr. 53."
+
+- id: c1-bay-tong-kiem-toan-thong-tu
+  muc: "1.5"
+  tieu_de: Tổng Kiểm toán nhà nước ban hành thông tư
+  loai: bay
+  so_cu: "Slide ghi Tổng Kiểm toán nhà nước ban hành quyết định, nay là thông tư"
+  khoi:
+    - md: |
+        Văn bản quy phạm pháp luật của Tổng Kiểm toán nhà nước tên là quyết định hay thông tư?
+    - bay: Slide ghi quyết định, luật ghi thông tư
+      md: "Bảng của slide ghi Tổng Kiểm toán nhà nước ban hành \"Quyết định\". Theo luật hiện hành, Tổng Kiểm toán nhà nước ban hành **thông tư** (và thông tư liên tịch). Đề dùng luật hiện hành nên chọn **thông tư**; \"quyết định\" dùng làm phương án sai. Nguồn: Slide C1-2, tr. 53 (giáo trình ghi quyết định, nay là thông tư)."
+    - luat:
+        van_ban: vbqppl
+        dieu: 19
+        trich: "Tổng Kiểm toán nhà nước ban hành thông tư để quy định chuẩn mực kiểm toán nhà nước, quy trình kiểm toán, hồ sơ kiểm toán, những vấn đề thuộc thẩm quyền hoặc được giao tại Luật Kiểm toán nhà nước và văn bản quy phạm pháp luật khác của Quốc hội, Ủy ban Thường vụ Quốc hội."
+
+- id: c1-bay-thong-tu-lien-tich-hai-bo
+  muc: "1.5"
+  tieu_de: Hai Bộ trưởng không ban hành thông tư liên tịch
+  loai: bay
+  so_cu: "Slide ghi Bộ trưởng ban hành thông tư liên tịch, luật hiện hành không cho hai Bộ trưởng ban hành chung"
+  khoi:
+    - md: |
+        Hai Bộ trưởng muốn cùng hướng dẫn một việc thì có được ra một thông tư liên tịch không?
+    - bay: Thông tư liên tịch không có giữa hai Bộ trưởng
+      md: "Thông tư liên tịch là thông tư ban hành chung giữa **Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Tổng Kiểm toán nhà nước, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ**, nhưng luật nói rõ **không** ban hành thông tư liên tịch giữa Bộ trưởng với Bộ trưởng (Thủ trưởng cơ quan ngang Bộ với nhau). Slide ghi \"Bộ trưởng: Thông tư; Thông tư liên tịch\" nên dễ hiểu nhầm. Nguồn: Slide C1-2, tr. 53."
+    - luat:
+        van_ban: vbqppl
+        dieu: 20
+        khoan: 2
+        trich: "Không ban hành thông tư liên tịch giữa Bộ trưởng, Thủ trưởng cơ quan ngang Bộ."
+
+- id: c1-ban-hanh-dia-phuong
+  muc: "1.5"
+  tieu_de: Hội đồng nhân dân và Ủy ban nhân dân ban hành gì
+  loai: khai-niem
+  so_cu: "Slide chỉ ghi cấp tỉnh; luật hiện hành thêm Chủ tịch Ủy ban nhân dân cấp tỉnh và cấp xã, không còn cấp huyện"
+  khoi:
+    - md: |
+        Ở địa phương, nghị quyết và quyết định là của cơ quan nào?
+
+        - **Hội đồng nhân dân** cấp tỉnh (và cấp xã): ban hành **nghị quyết**.
+        - **Ủy ban nhân dân** cấp tỉnh (và cấp xã): ban hành **quyết định**.
+        - **Chủ tịch Ủy ban nhân dân cấp tỉnh**: cũng ban hành **quyết định** (slide chưa ghi dòng này).
+
+        Vì sao có cấp xã mà không có cấp huyện? Vì chính quyền địa phương nay chỉ còn hai cấp (nhắc lại thẻ về đơn vị hành chính hiện hành). Hòa đọc "Nghị quyết" của Hội đồng nhân dân tỉnh về ngân sách địa phương: đó là cơ quan quyền lực địa phương. Đổi một chi tiết: văn bản do Ủy ban nhân dân tỉnh ban hành để thi hành nghị quyết đó có tên là quyết định, không phải nghị quyết.
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Nghị quyết của Hội đồng nhân dân tỉnh, thành phố (sau đây gọi chung là cấp tỉnh)."
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Quyết định của Ủy ban nhân dân cấp tỉnh."
+    - luat:
+        van_ban: vbqppl-sua
+        dieu: 1
+        trich: "Quyết định của Chủ tịch Ủy ban nhân dân cấp tỉnh."
+    - md: "Nguồn: Slide C1-2, tr. 53 (hàng 10 và 11)."
+
+- id: c1-bang-chu-the-ban-hanh
+  muc: "1.5"
+  tieu_de: Bảng chủ thể ban hành văn bản quy phạm pháp luật
+  loai: tom-tat
+  so_cu: "Slide ghi 12 hàng: Tổng Kiểm toán nhà nước ban hành quyết định, nay là thông tư; Bộ trưởng liên tịch chỉ với các chức danh khác; thêm hàng Chủ tịch Ủy ban nhân dân cấp tỉnh và cấp xã"
+  khoi:
+    - md: |
+        Nhìn cả bảng một lượt: cơ quan nào ban hành văn bản nào, và chỗ nào luật hiện hành khác slide?
+
+        Hình 1.1 gồm 15 hàng. Hàng đầu (Quốc hội) là **văn bản luật**; 14 hàng còn lại là **văn bản dưới luật**. Ba chỗ khác slide, tô vàng trong hình: **Bộ trưởng** không ban hành thông tư liên tịch giữa hai Bộ trưởng; **Tổng Kiểm toán nhà nước** ban hành **thông tư** (slide ghi quyết định); luật hiện hành có thêm hàng **Chủ tịch Ủy ban nhân dân cấp tỉnh** và hai hàng **cấp xã**, và không còn cấp huyện.
+    - hinh: hinh/chu-the-ban-hanh.svg
+      chu_thich: Hình 1.1. Mười lăm hàng chủ thể ban hành và loại văn bản của từng chủ thể; hàng đầu là văn bản luật, các ô vàng là chỗ khác bảng của slide.
+    - md: "Nguồn: Slide C1-2, tr. 51 đến 53, đối chiếu Luật Ban hành văn bản quy phạm pháp luật 64/2025/QH15 (Điều 4 do Luật 87/2025/QH15 sửa đổi)."
 
 - id: c1-vi-pham-phap-luat-toi-pham
   muc: "1.6"

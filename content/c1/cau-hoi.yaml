@@ -1569,7 +1569,7 @@
     vi_sao: Điều khoản không nêu xử phạt.
   giai_thich: Điều khoản nêu nhà nước công nhận, bảo đảm điều gì? Các quyền con người, quyền công dân. Có nêu hậu quả bất lợi không? Không. Vậy là quy định.
 - id: c1-tt-phap-nhan-thuong-mai
-  nhom: thi-thu
+  nhom: luyen-tap
   dang: khai-niem
   the: c1-vi-pham-phap-luat-toi-pham
   muc: '1.6'
@@ -1650,3 +1650,365 @@
   - chon: Hiến pháp năm 2013
     vi_sao: Hiến pháp 2013 được thông qua ngày 28/11/2013.
   giai_thich: Ngày 9/11/1946 Quốc hội khóa I thông qua bản Hiến pháp đầu tiên, và ngày này được chọn làm Ngày Pháp luật.
+- id: c1-q-nguon-goc-pl-nhan-dinh
+  nhom: luyen-tap
+  dang: khai-niem
+  the: c1-nguon-goc-phap-luat
+  muc: '1.4'
+  nguon:
+    loai: slide
+    chi_tiet: Slide C1-2, tr. 5
+  de: Nhận định nào sau đây đúng khi nói về nguồn gốc của pháp luật?
+  dap_an: Mặt khách quan là tiền đề kinh tế và xã hội; mặt chủ quan là việc Nhà nước ban hành hoặc thừa nhận quy tắc xử sự.
+  sai:
+  - chon: Mặt khách quan là việc Nhà nước ban hành hoặc thừa nhận quy tắc xử sự; mặt chủ quan là tiền đề kinh tế và xã hội.
+    vi_sao: 'Hai mặt bị đảo: tiền đề kinh tế và xã hội là mặt khách quan, việc làm của Nhà nước là mặt chủ quan.'
+  - chon: Mặt khách quan là tiền đề kinh tế và xã hội; mặt chủ quan là việc Nhà nước chỉ ban hành quy tắc xử sự.
+    vi_sao: 'Sai ở chữ "chỉ ban hành": mặt chủ quan gồm ban hành hoặc thừa nhận.'
+  - chon: Mặt khách quan chỉ là tiền đề kinh tế; mặt chủ quan là việc Nhà nước ban hành hoặc thừa nhận quy tắc xử sự.
+    vi_sao: 'Sai ở chữ "chỉ là tiền đề kinh tế": mặt khách quan gồm cả tiền đề kinh tế và xã hội.'
+  giai_thich: 'Mặt khách quan là điều kiện của xã hội hay việc làm của Nhà nước? Là điều kiện của xã hội: tiền đề kinh tế và xã hội. Mặt chủ quan là việc làm của Nhà nước: ban hành hoặc thừa nhận. Chỉ phương án đầu giữ đủ cả hai vế đúng chỗ; ba phương án còn lại đảo mặt, bỏ "thừa nhận" hoặc bỏ "xã hội".'
+- id: c1-q-nguon-goc-pl-thua-nhan
+  nhom: luyen-tap
+  dang: khai-niem
+  tinh_huong: true
+  the: c1-bay-ban-hanh-hay-thua-nhan
+  muc: '1.4'
+  nguon:
+    loai: slide
+    chi_tiet: Slide C1-2, tr. 5 và tr. 14
+  de: Từ lâu người dân xóm Cồn có tục chia nước tưới theo phiên. Khi có tranh chấp, Tòa án công nhận tục này và dùng nó để xử. Việc Nhà nước làm ở đây thuộc mặt nào của nguồn gốc pháp luật?
+  dap_an: Mặt chủ quan, Nhà nước thừa nhận quy tắc có sẵn
+  sai:
+  - chon: Mặt chủ quan, Nhà nước ban hành quy tắc mới
+    vi_sao: Tục chia nước đã có sẵn, Nhà nước không tự đặt ra mà công nhận nó.
+  - chon: Mặt khách quan, tiền đề kinh tế
+    vi_sao: Tiền đề kinh tế là điều kiện của xã hội; việc Tòa án công nhận là hành động của Nhà nước.
+  - chon: Mặt khách quan, tiền đề xã hội
+    vi_sao: Tiền đề xã hội là điều kiện của xã hội; việc công nhận tục lệ là hành động của Nhà nước.
+  giai_thich: Tục chia nước do ai đặt ra? Người dân, có từ trước. Nhà nước làm gì với nó? Công nhận và dùng để xử. Công nhận quy tắc có sẵn là thừa nhận, thuộc mặt chủ quan (việc làm của Nhà nước). Vậy chọn "Mặt chủ quan, Nhà nước thừa nhận quy tắc có sẵn".
+- id: c1-q-vb-luat-nhan-dinh
+  nhom: luyen-tap
+  dang: khai-niem
+  the: c1-van-ban-luat-duoi-luat
+  muc: '1.5'
+  nguon:
+    loai: slide
+    chi_tiet: Slide C1-2, tr. 48
+  de: Nhận định nào sau đây đúng khi nói về văn bản luật?
+  dap_an: Văn bản luật do Quốc hội ban hành, gồm Hiến pháp, bộ luật, luật và nghị quyết của Quốc hội, giữ vai trò cao nhất trong hệ thống văn bản quy phạm pháp luật.
+  sai:
+  - chon: Văn bản luật do Quốc hội ban hành, gồm Hiến pháp, bộ luật, luật và pháp lệnh, giữ vai trò cao nhất trong hệ thống văn bản quy phạm pháp luật.
+    vi_sao: 'Sai ở chữ "pháp lệnh": pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành, là văn bản dưới luật.'
+  - chon: Văn bản luật do Chính phủ ban hành, gồm Hiến pháp, bộ luật, luật và nghị quyết của Quốc hội, giữ vai trò cao nhất trong hệ thống văn bản quy phạm pháp luật.
+    vi_sao: 'Sai ở chữ "Chính phủ": văn bản luật do Quốc hội ban hành.'
+  - chon: Văn bản luật do Quốc hội ban hành, gồm Hiến pháp, bộ luật, luật và nghị quyết của Quốc hội, có hiệu lực pháp lý thấp hơn văn bản dưới luật.
+    vi_sao: 'Sai ở cụm "thấp hơn văn bản dưới luật": văn bản luật giữ vai trò cao nhất.'
+  giai_thich: Ai ban hành văn bản luật? Quốc hội. Hiến pháp, bộ luật, luật, nghị quyết của Quốc hội đều do Quốc hội ban hành. Vai trò thế nào? Cao nhất. Các phương án sai đổi chủ thể, thêm pháp lệnh hoặc đảo vai trò.
+- id: c1-q-ubtvqh-chu-tich-nuoc
+  nhom: luyen-tap
+  dang: khai-niem
+  the: c1-ban-hanh-quoc-hoi-ubtvqh-chu-tich-nuoc
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội; nghị quyết liên tịch giữa Ủy ban Thường vụ Quốc hội với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; nghị quyết liên tịch giữa Ủy ban Thường vụ Quốc hội, Chính phủ với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Lệnh, quyết định của Chủ tịch nước.
+  de: Nhận định nào sau đây đúng khi nói về văn bản quy phạm pháp luật của Ủy ban Thường vụ Quốc hội và Chủ tịch nước?
+  dap_an: Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành, lệnh do Chủ tịch nước ban hành.
+  sai:
+  - chon: Pháp lệnh do Chủ tịch nước ban hành, lệnh do Ủy ban Thường vụ Quốc hội ban hành.
+    vi_sao: 'Hai chủ thể bị đảo: pháp lệnh là của Ủy ban Thường vụ Quốc hội, lệnh là của Chủ tịch nước.'
+  - chon: Pháp lệnh do Quốc hội ban hành, lệnh do Chủ tịch nước ban hành.
+    vi_sao: 'Sai ở chữ "Quốc hội": pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành.'
+  - chon: Pháp lệnh do Ủy ban Thường vụ Quốc hội ban hành, lệnh do Chính phủ ban hành.
+    vi_sao: 'Sai ở chữ "Chính phủ": lệnh do Chủ tịch nước ban hành.'
+  giai_thich: 'Pháp lệnh thuộc về cơ quan nào? Ủy ban Thường vụ Quốc hội. Lệnh thuộc về ai? Chủ tịch nước. Mỗi phương án sai đổi một chủ thể: đảo hai bên, đổi thành Quốc hội, hoặc đổi thành Chính phủ.'
+- id: c1-q-chinh-phu-thu-tuong
+  nhom: luyen-tap
+  dang: khai-niem
+  the: c1-ban-hanh-chinh-phu-thu-tuong
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Nghị định, nghị quyết của Chính phủ; nghị quyết liên tịch giữa Chính phủ với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Quyết định của Thủ tướng Chính phủ.
+  de: Nhận định nào sau đây đúng khi nói về văn bản quy phạm pháp luật của Chính phủ và Thủ tướng Chính phủ?
+  dap_an: Chính phủ ban hành nghị định, Thủ tướng Chính phủ ban hành quyết định.
+  sai:
+  - chon: Chính phủ ban hành quyết định, Thủ tướng Chính phủ ban hành nghị định.
+    vi_sao: 'Hai loại văn bản bị đảo: nghị định là của Chính phủ, quyết định là của Thủ tướng.'
+  - chon: Chính phủ ban hành nghị định, Thủ tướng Chính phủ ban hành thông tư.
+    vi_sao: 'Sai ở chữ "thông tư": Thủ tướng ban hành quyết định; thông tư là của Bộ trưởng và các chức danh khác.'
+  - chon: Chính phủ ban hành pháp lệnh, Thủ tướng Chính phủ ban hành quyết định.
+    vi_sao: 'Sai ở chữ "pháp lệnh": pháp lệnh là của Ủy ban Thường vụ Quốc hội; Chính phủ ban hành nghị định.'
+  giai_thich: Văn bản của cả tập thể Chính phủ tên là gì? Nghị định (và nghị quyết). Văn bản của một mình Thủ tướng tên là gì? Quyết định. Các phương án sai đảo hai loại, đổi quyết định thành thông tư hoặc thêm pháp lệnh.
+- id: c1-q-thong-tu-chu-the
+  nhom: luyen-tap
+  dang: khai-niem
+  the: c1-ban-hanh-thong-tu
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Thông tư của Chánh án Tòa án nhân dân tối cao; thông tư của Viện trưởng Viện kiểm sát nhân dân tối cao; thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang Bộ; thông tư của Tổng Kiểm toán nhà nước.
+  de: Nhận định nào sau đây đúng khi nói về thông tư?
+  dap_an: Chánh án Tòa án nhân dân tối cao có thẩm quyền ban hành thông tư.
+  sai:
+  - chon: Thủ tướng Chính phủ có thẩm quyền ban hành thông tư.
+    vi_sao: 'Sai ở chữ "Thủ tướng Chính phủ": Thủ tướng ban hành quyết định.'
+  - chon: Chủ tịch nước có thẩm quyền ban hành thông tư.
+    vi_sao: 'Sai ở chữ "Chủ tịch nước": Chủ tịch nước ban hành lệnh, quyết định.'
+  - chon: Hội đồng nhân dân cấp tỉnh có thẩm quyền ban hành thông tư.
+    vi_sao: 'Sai ở cụm "Hội đồng nhân dân cấp tỉnh": cơ quan này ban hành nghị quyết.'
+  giai_thich: Những ai ban hành thông tư? Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Bộ trưởng và Thủ trưởng cơ quan ngang Bộ, Tổng Kiểm toán nhà nước. Thủ tướng, Chủ tịch nước, Hội đồng nhân dân tỉnh đều có loại văn bản khác.
+- id: c1-q-thong-tu-lien-tich
+  nhom: luyen-tap
+  dang: khai-niem
+  the: c1-bay-thong-tu-lien-tich-hai-bo
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl
+    dieu: 20
+    khoan: 1
+    trich: Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Tổng Kiểm toán nhà nước, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ ban hành thông tư liên tịch
+  - van_ban: vbqppl
+    dieu: 20
+    khoan: 2
+    trich: Không ban hành thông tư liên tịch giữa Bộ trưởng, Thủ trưởng cơ quan ngang Bộ.
+  de: Nhận định nào sau đây đúng khi nói về thông tư liên tịch?
+  dap_an: Viện trưởng Viện kiểm sát nhân dân tối cao có thể ban hành thông tư liên tịch cùng Bộ trưởng.
+  sai:
+  - chon: Hai Bộ trưởng có thể ban hành thông tư liên tịch với nhau.
+    vi_sao: 'Sai ở cụm "hai Bộ trưởng": luật nói rõ không ban hành thông tư liên tịch giữa Bộ trưởng với Bộ trưởng.'
+  - chon: Thủ tướng Chính phủ có thể ban hành thông tư liên tịch cùng Bộ trưởng.
+    vi_sao: 'Sai ở chữ "Thủ tướng Chính phủ": thông tư liên tịch không có chủ thể này; Thủ tướng ban hành quyết định.'
+  - chon: Chủ tịch nước có thể ban hành thông tư liên tịch cùng Chánh án Tòa án nhân dân tối cao.
+    vi_sao: 'Sai ở chữ "Chủ tịch nước": Chủ tịch nước ban hành lệnh, quyết định.'
+  giai_thich: Thông tư liên tịch do những chức danh nào ban hành chung? Chánh án, Viện trưởng, Tổng Kiểm toán nhà nước, Bộ trưởng và Thủ trưởng cơ quan ngang Bộ. Có được ban hành giữa hai Bộ trưởng không? Không, theo khoản 2 Điều 20. Vậy chỉ phương án có Viện trưởng cùng Bộ trưởng là đúng.
+- id: c1-q-hdnd-ubnd-van-ban
+  nhom: luyen-tap
+  dang: khai-niem
+  the: c1-ban-hanh-dia-phuong
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Nghị quyết của Hội đồng nhân dân tỉnh, thành phố (sau đây gọi chung là cấp tỉnh).
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Quyết định của Ủy ban nhân dân cấp tỉnh.
+  de: Nhận định nào sau đây đúng khi nói về văn bản quy phạm pháp luật của chính quyền cấp tỉnh?
+  dap_an: Hội đồng nhân dân cấp tỉnh ban hành nghị quyết, Ủy ban nhân dân cấp tỉnh ban hành quyết định.
+  sai:
+  - chon: Hội đồng nhân dân cấp tỉnh ban hành quyết định, Ủy ban nhân dân cấp tỉnh ban hành nghị quyết.
+    vi_sao: 'Hai loại văn bản bị đảo: nghị quyết là của Hội đồng nhân dân, quyết định là của Ủy ban nhân dân.'
+  - chon: Hội đồng nhân dân cấp tỉnh ban hành nghị quyết, Ủy ban nhân dân cấp tỉnh ban hành nghị định.
+    vi_sao: 'Sai ở chữ "nghị định": nghị định là của Chính phủ; Ủy ban nhân dân ban hành quyết định.'
+  - chon: Hội đồng nhân dân cấp tỉnh ban hành nghị quyết, Ủy ban nhân dân cấp tỉnh ban hành thông tư.
+    vi_sao: 'Sai ở chữ "thông tư": thông tư là của Bộ trưởng và các chức danh trung ương, không phải của Ủy ban nhân dân.'
+  giai_thich: Cơ quan quyền lực ở tỉnh ban hành văn bản gì? Nghị quyết (Hội đồng nhân dân). Cơ quan hành chính ở tỉnh ban hành văn bản gì? Quyết định (Ủy ban nhân dân). Ba phương án sai đảo hai loại hoặc đổi sang nghị định, thông tư.
+- id: c1-q-nghi-dinh-duoi-luat
+  nhom: luyen-tap
+  dang: khai-niem
+  tinh_huong: true
+  the: c1-van-ban-luat-duoi-luat
+  muc: '1.5'
+  nguon:
+    loai: slide
+    chi_tiet: Slide C1-2, tr. 48 và tr. 49
+  de: Chị Hòa đọc Nghị định hướng dẫn một luật, do Chính phủ ban hành. Nghị định này thuộc loại nào?
+  dap_an: Văn bản dưới luật, vì không do Quốc hội ban hành
+  sai:
+  - chon: Văn bản luật, vì do cơ quan hành chính cao nhất ban hành
+    vi_sao: Văn bản luật chỉ do Quốc hội ban hành; Chính phủ ban hành văn bản dưới luật.
+  - chon: Văn bản luật, vì quy định chi tiết một luật
+    vi_sao: Việc hướng dẫn luật không làm nghị định thành văn bản luật; chủ thể ban hành quyết định loại văn bản.
+  - chon: Không phải văn bản quy phạm pháp luật, vì chỉ hướng dẫn thi hành
+    vi_sao: Nghị định chứa quy tắc xử sự chung và do cơ quan có thẩm quyền ban hành nên vẫn là văn bản quy phạm pháp luật.
+  giai_thich: Nghị định do ai ban hành? Chính phủ, không phải Quốc hội. Văn bản luật có do Quốc hội ban hành không? Có, nên nghị định không phải văn bản luật. Nghị định có chứa quy tắc chung không? Có, nên vẫn là văn bản quy phạm pháp luật, thuộc nhóm văn bản dưới luật.
+- id: c1-q-tong-kiem-toan-van-ban
+  nhom: luyen-tap
+  dang: khai-niem
+  tinh_huong: true
+  the: c1-bay-tong-kiem-toan-thong-tu
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl
+    dieu: 19
+    trich: Tổng Kiểm toán nhà nước ban hành thông tư để quy định chuẩn mực kiểm toán nhà nước, quy trình kiểm toán, hồ sơ kiểm toán
+  de: Tổng Kiểm toán nhà nước muốn quy định quy trình kiểm toán cho các đoàn kiểm toán. Văn bản quy phạm pháp luật được dùng có tên gì?
+  dap_an: Thông tư
+  sai:
+  - chon: Quyết định
+    vi_sao: Đây là cách ghi trong bảng của slide; luật hiện hành cho Tổng Kiểm toán nhà nước ban hành thông tư.
+  - chon: Nghị định
+    vi_sao: Nghị định là văn bản của Chính phủ.
+  - chon: Pháp lệnh
+    vi_sao: Pháp lệnh là văn bản của Ủy ban Thường vụ Quốc hội.
+  giai_thich: Ai ban hành văn bản? Tổng Kiểm toán nhà nước. Luật hiện hành cho chức danh này loại văn bản nào? Thông tư, kể cả để quy định quy trình kiểm toán (Điều 19). Slide ghi quyết định, nay là thông tư.
+- id: c1-q-giay-moi-khong-phai-vbqppl
+  nhom: luyen-tap
+  dang: khai-niem
+  tinh_huong: true
+  the: c1-van-ban-qppl-khai-niem
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl
+    dieu: 2
+    trich: Văn bản quy phạm pháp luật là văn bản có chứa quy phạm pháp luật, được ban hành đúng thẩm quyền, hình thức, trình tự, thủ tục theo quy định của Luật này.
+  de: Ủy ban nhân dân xã gửi giấy mời ông Tâm họp vào 8 giờ sáng ngày 5/1 để giải quyết tranh chấp đất. Giấy mời này có phải văn bản quy phạm pháp luật không, vì sao?
+  dap_an: Không, vì giấy mời không chứa quy phạm pháp luật (quy tắc xử sự chung)
+  sai:
+  - chon: Không, vì Ủy ban nhân dân xã không có thẩm quyền ban hành văn bản
+    vi_sao: Ủy ban nhân dân xã có thẩm quyền ban hành quyết định; giấy mời không phải văn bản quy phạm vì lý do khác (không chứa quy tắc chung).
+  - chon: Có, vì do cơ quan nhà nước ban hành
+    vi_sao: Chỉ do cơ quan nhà nước ban hành chưa đủ; văn bản còn phải chứa quy phạm pháp luật.
+  - chon: Có, vì có ghi ngày giờ và nội dung cụ thể
+    vi_sao: Ngày giờ cụ thể cho thấy giấy mời chỉ áp dụng một lần cho một người, không phải quy tắc chung.
+  giai_thich: Giấy mời gửi cho ai? Một người, ông Tâm. Có chứa quy tắc xử sự chung áp dụng nhiều người, nhiều lần không? Không. Theo Điều 2, văn bản quy phạm pháp luật phải có chứa quy phạm pháp luật nên giấy mời không phải.
+- id: c1-q-van-ban-luat-nao
+  nhom: luyen-tap
+  dang: khai-niem
+  the: c1-bay-nghi-quyet-cua-ai
+  muc: '1.5'
+  nguon:
+    loai: slide
+    chi_tiet: Slide C1-2, tr. 48
+  de: Văn bản nào sau đây là văn bản luật?
+  dap_an: Nghị quyết của Quốc hội
+  sai:
+  - chon: Nghị quyết của Ủy ban Thường vụ Quốc hội
+    vi_sao: Cùng tên "nghị quyết" nhưng do Ủy ban Thường vụ Quốc hội ban hành nên là văn bản dưới luật.
+  - chon: Nghị quyết của Chính phủ
+    vi_sao: Do Chính phủ ban hành nên là văn bản dưới luật.
+  - chon: Pháp lệnh của Ủy ban Thường vụ Quốc hội
+    vi_sao: Do Ủy ban Thường vụ Quốc hội ban hành, là văn bản dưới luật.
+  giai_thich: Văn bản luật do ai ban hành? Quốc hội. Trong bốn phương án, chỉ nghị quyết của Quốc hội do Quốc hội ban hành. Ba phương án còn lại do cơ quan khác ban hành nên là văn bản dưới luật.
+- id: c1-tt-vbqppl-nhan-dinh
+  nhom: thi-thu
+  dang: khai-niem
+  the: c1-van-ban-qppl-khai-niem
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl
+    dieu: 2
+    trich: Văn bản quy phạm pháp luật là văn bản có chứa quy phạm pháp luật, được ban hành đúng thẩm quyền, hình thức, trình tự, thủ tục theo quy định của Luật này.
+  de: Nhận định nào sau đây đúng khi nói về văn bản quy phạm pháp luật?
+  dap_an: Là văn bản có chứa quy phạm pháp luật, được ban hành đúng thẩm quyền, hình thức, trình tự, thủ tục theo Luật Ban hành văn bản quy phạm pháp luật.
+  sai:
+  - chon: Là văn bản có chứa quy phạm pháp luật, được ban hành đúng thẩm quyền và hình thức, không cần đúng trình tự, thủ tục.
+    vi_sao: 'Sai ở cụm "không cần đúng trình tự, thủ tục": luật đòi hỏi cả trình tự, thủ tục.'
+  - chon: Là văn bản có chứa quyết định áp dụng pháp luật cho từng người, được ban hành đúng thẩm quyền, hình thức, trình tự, thủ tục.
+    vi_sao: 'Sai ở cụm "quyết định áp dụng pháp luật cho từng người": văn bản phải chứa quy phạm pháp luật, tức quy tắc xử sự chung.'
+  - chon: Là văn bản có chứa quy phạm pháp luật, do bất kỳ tổ chức nào ban hành miễn là đúng hình thức.
+    vi_sao: 'Sai ở cụm "bất kỳ tổ chức nào": phải do cơ quan, người có thẩm quyền ban hành.'
+  giai_thich: Văn bản quy phạm pháp luật phải chứa gì? Quy phạm pháp luật. Phải ban hành đúng những gì? Thẩm quyền, hình thức, trình tự, thủ tục. Ba phương án sai bỏ trình tự, thay bằng quyết định áp dụng cho từng người, hoặc cho phép tổ chức bất kỳ ban hành.
+- id: c1-tt-nghi-quyet-lien-tich
+  nhom: thi-thu
+  dang: khai-niem
+  the: c1-ban-hanh-quoc-hoi-ubtvqh-chu-tich-nuoc
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl
+    dieu: 13
+    trich: Ủy ban Thường vụ Quốc hội, Chính phủ, Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam ban hành nghị quyết liên tịch để quy định chi tiết những vấn đề được luật giao
+  de: Nhận định nào sau đây đúng khi nói về nghị quyết liên tịch?
+  dap_an: Ủy ban Thường vụ Quốc hội có thể ban hành nghị quyết liên tịch với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.
+  sai:
+  - chon: Chủ tịch nước có thể ban hành nghị quyết liên tịch với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.
+    vi_sao: 'Sai ở cụm "Chủ tịch nước": chủ thể là Ủy ban Thường vụ Quốc hội hoặc Chính phủ; Chủ tịch nước ban hành lệnh, quyết định.'
+  - chon: Thủ tướng Chính phủ có thể ban hành nghị quyết liên tịch với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.
+    vi_sao: 'Sai ở cụm "Thủ tướng Chính phủ": chủ thể là Chính phủ, không phải Thủ tướng; Thủ tướng ban hành quyết định.'
+  - chon: Ủy ban Thường vụ Quốc hội có thể ban hành nghị quyết liên tịch với Chánh án Tòa án nhân dân tối cao.
+    vi_sao: 'Sai ở cụm "Chánh án Tòa án nhân dân tối cao": đối tác là Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; Chánh án ban hành thông tư.'
+  giai_thich: Nghị quyết liên tịch có Mặt trận Tổ quốc tham gia không? Có, qua Đoàn Chủ tịch Ủy ban Trung ương. Phía kia là Ủy ban Thường vụ Quốc hội hoặc Chính phủ (cả tập thể, không phải riêng Thủ tướng). Ba phương án sai thay chủ thể bằng Chủ tịch nước, Thủ tướng hoặc Chánh án.
+- id: c1-tt-ubtvqh-thanh-vien-chinh-phu
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c1-quoc-hoi
+  muc: '1.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 73
+    khoan: 3
+    trich: Thành viên Ủy ban thường vụ Quốc hội không thể đồng thời là thành viên Chính phủ.
+  de: Ông Khánh đang là Ủy viên Ủy ban thường vụ Quốc hội và được đề nghị giữ thêm chức Bộ trưởng, tức thành viên Chính phủ. Theo Hiến pháp, việc này thế nào?
+  dap_an: Không được, vì thành viên Ủy ban thường vụ Quốc hội không thể đồng thời là thành viên Chính phủ
+  sai:
+  - chon: Được, vì Ủy ban thường vụ Quốc hội do Quốc hội bầu nên có thể kiêm nhiệm
+    vi_sao: Hiến pháp cấm kiêm nhiệm này, không phụ thuộc việc ai bầu.
+  - chon: Được, nếu Chủ tịch nước đồng ý
+    vi_sao: Hiến pháp không có ngoại lệ do Chủ tịch nước đồng ý.
+  - chon: Được, vì Ủy ban thường vụ Quốc hội là cơ quan thường trực của Quốc hội
+    vi_sao: Là cơ quan thường trực không làm mất điều cấm kiêm nhiệm với thành viên Chính phủ.
+  giai_thich: Ông Khánh là thành viên cơ quan nào? Ủy ban thường vụ Quốc hội. Chức Bộ trưởng thuộc cơ quan nào? Chính phủ. Hiến pháp có cho giữ đồng thời hai chức này không? Không, theo khoản 3 Điều 73.
+- id: c1-tt-hoi-dong-tham-phan
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c1-ban-hanh-thong-tu
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl
+    dieu: 16
+    khoan: 1
+    trich: Hội đồng Thẩm phán Tòa án nhân dân tối cao ban hành nghị quyết hướng dẫn áp dụng thống nhất pháp luật trong xét xử.
+  de: Hội đồng Thẩm phán Tòa án nhân dân tối cao muốn ban hành văn bản hướng dẫn các Tòa án áp dụng thống nhất pháp luật khi xét xử. Văn bản đó có tên gì?
+  dap_an: Nghị quyết
+  sai:
+  - chon: Thông tư
+    vi_sao: Thông tư là của Chánh án Tòa án nhân dân tối cao (về quản lý các Tòa án), không phải của Hội đồng Thẩm phán.
+  - chon: Nghị định
+    vi_sao: Nghị định là văn bản của Chính phủ.
+  - chon: Pháp lệnh
+    vi_sao: Pháp lệnh là văn bản của Ủy ban Thường vụ Quốc hội.
+  giai_thich: Cơ quan ban hành là Hội đồng Thẩm phán hay Chánh án? Hội đồng Thẩm phán. Loại văn bản của Hội đồng Thẩm phán là gì? Nghị quyết, nhằm hướng dẫn áp dụng thống nhất pháp luật trong xét xử (khoản 1 Điều 16). Thông tư mới là của Chánh án.
+- id: c1-tt-luat-ban-hanh-chu-quan
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c1-bay-ban-hanh-hay-thua-nhan
+  muc: '1.4'
+  nguon:
+    loai: slide
+    chi_tiet: Slide C1-2, tr. 5
+  de: Quốc hội thông qua một đạo luật mới quy định về việc đăng ký xe. Việc Nhà nước làm ở đây thuộc mặt nào của nguồn gốc pháp luật?
+  dap_an: Mặt chủ quan, Nhà nước ban hành quy tắc xử sự mới
+  sai:
+  - chon: Mặt chủ quan, Nhà nước thừa nhận quy tắc có sẵn
+    vi_sao: Đạo luật là quy tắc mới do Quốc hội đặt ra, không phải công nhận quy tắc có sẵn.
+  - chon: Mặt khách quan, tiền đề kinh tế
+    vi_sao: Tiền đề kinh tế là điều kiện của xã hội, không phải việc làm của Quốc hội.
+  - chon: Mặt khách quan, tiền đề xã hội
+    vi_sao: Tiền đề xã hội là điều kiện của xã hội, không phải việc làm của Quốc hội.
+  giai_thich: Quốc hội đặt ra quy tắc mới hay công nhận quy tắc có sẵn? Đặt ra quy tắc mới. Đó là điều kiện của xã hội hay hành động của Nhà nước? Hành động của Nhà nước, thuộc mặt chủ quan, hình thức ban hành.
