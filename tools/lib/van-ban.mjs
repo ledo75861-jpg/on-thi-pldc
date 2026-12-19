@@ -76,13 +76,19 @@ function doanCuaKhoan(d, khoan) {
  * Kiểm một căn cứ { van_ban, dieu, khoan?, diem?, trich }.
  * Trả về danh sách lỗi (chuỗi). ngayThi: 'YYYY-MM-DD'.
  */
-export function kiemCanCu(cc, vbs) {
+export function kiemCanCu(cc, vbs, dieuDaSua = []) {
   const loi = [];
   const v = vbs.get(String(cc?.van_ban));
   if (!v) return [`văn bản "${cc?.van_ban}" không có trong van-ban/ (có: ${[...vbs.keys()].join(', ')})`];
   const so = String(cc.dieu ?? '');
   const d = v.dieu.get(so);
   if (!d) return [`${v.ma}: không có Điều ${so} trong các chương đã tách (xem van-ban/${v.ma}/thong-tin.yaml)`];
+  // Điều đã bị luật sửa đổi thay thế: trích từ văn bản sửa đổi, không trích bản gốc.
+  for (const x of dieuDaSua) {
+    if (x.van_ban !== v.ma || String(x.dieu) !== so) continue;
+    if (x.khoan != null && cc.khoan != null && !x.khoan.map(String).includes(String(cc.khoan))) continue;
+    return [`${v.ma} Điều ${so}${x.khoan ? ` (khoản ${x.khoan.join(', ')})` : ''}: ${x.ghi_chu} Trích từ ${x.thay_bang}.`];
+  }
   let pham = d.doan;
   if (cc.khoan != null) {
     pham = doanCuaKhoan(d, cc.khoan);
