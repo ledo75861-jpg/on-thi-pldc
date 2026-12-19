@@ -3,7 +3,7 @@
 - id: c3-nlpl-tu-khi-sinh
   dang: khai-niem
   the: c3-nlpl-nlhv
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 16, khoan: 3, trich: Năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết.}
@@ -20,7 +20,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tuoi-giao-dich
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 21, khoan: 3, trich: 'Người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý, trừ giao dịch dân sự phục vụ nhu cầu sinh hoạt hàng ngày phù hợp với lứa tuổi.'}
@@ -37,7 +37,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tuoi-giao-dich
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 21, khoan: 4, trich: 'Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý.'}
@@ -54,7 +54,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tuyen-bo-nang-luc
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 22, khoan: 2, trich: 'Giao dịch dân sự của người mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện.'}
@@ -71,7 +71,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tuyen-bo-nang-luc
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 24, khoan: 2, trich: 'Việc xác lập, thực hiện giao dịch dân sự liên quan đến tài sản của người bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự phải có sự đồng ý của người đại diện theo pháp luật, trừ giao dịch nhằm phục vụ nhu cầu sinh hoạt hàng ngày hoặc luật liên quan có quy định khác.'}
@@ -88,7 +88,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-phap-nhan
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 74, khoan: 1, diem: c, trich: 'Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình;'}
@@ -105,7 +105,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-chi-nhanh
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 84, khoan: 6, trich: 'Pháp nhân có quyền, nghĩa vụ dân sự phát sinh từ giao dịch dân sự do chi nhánh, văn phòng đại diện xác lập, thực hiện.'}
@@ -122,7 +122,7 @@
   dang: moc-thoi-han
   tinh_huong: true
   the: c3-mat-tich-chet
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 71, khoan: 1, diem: c, trich: 'Bị tai nạn hoặc thảm họa, thiên tai mà sau 02 năm, kể từ ngày tai nạn hoặc thảm hoạ, thiên tai đó chấm dứt vẫn không có tin tức xác thực là còn sống'}
@@ -139,7 +139,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-mat-tich-chet
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 71, khoan: 1, diem: d, trich: Biệt tích 05 năm liền trở lên và không có tin tức xác thực là còn sống}
@@ -156,7 +156,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-dong-san-bds
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 107, khoan: 1, diem: c, trich: 'Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;'}
@@ -174,7 +174,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-hoa-loi-loi-tuc
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 109, khoan: 1, trich: Hoa lợi là sản vật tự nhiên mà tài sản mang lại.}
@@ -191,7 +191,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-quyen-so-huu
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 192, trich: 'Quyền định đoạt là quyền chuyển giao quyền sở hữu tài sản, từ bỏ quyền sở hữu, tiêu dùng hoặc tiêu hủy tài sản.'}
@@ -208,7 +208,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-chiem-huu-ngay-tinh
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 180, trich: Chiếm hữu ngay tình là việc chiếm hữu mà người chiếm hữu có căn cứ để tin rằng mình có quyền đối với tài sản đang chiếm hữu.}
@@ -226,7 +226,7 @@
   dang: moc-thoi-han
   tinh_huong: true
   the: c3-xac-lap-thoi-hieu
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 236, trich: 'Người chiếm hữu, người được lợi về tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai trong thời hạn 10 năm đối với động sản, 30 năm đối với bất động sản thì trở thành chủ sở hữu tài sản đó'}
@@ -249,7 +249,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-giu-lau-thanh-chu
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 188, khoan: 3, trich: Người được giao tài sản không thể trở thành chủ sở hữu đối với tài sản được giao theo quy định tại Điều 236 của Bộ luật này.}
@@ -266,7 +266,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-quyen-khac
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 257, trich: 'Quyền hưởng dụng là quyền của chủ thể được khai thác công dụng và hưởng hoa lợi, lợi tức đối với tài sản thuộc quyền sở hữu của chủ thể khác trong một thời hạn nhất định.'}
@@ -284,7 +284,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-nguyen-tac
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 166, khoan: 1, trich: 'Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật.'}
@@ -301,7 +301,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-doi-lai-quyen-khac
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 166, khoan: 2, trich: Chủ sở hữu không có quyền đòi lại tài sản từ sự chiếm hữu của chủ thể đang có quyền khác đối với tài sản đó.}
@@ -318,7 +318,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-dong-san-khong-dk
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: Chủ sở hữu có quyền đòi lại động sản không phải đăng ký quyền sở hữu từ người chiếm hữu ngay tình trong trường hợp người chiếm hữu ngay tình có được động sản này thông qua hợp đồng không có đền bù với người không có quyền định đoạt tài sản}
@@ -335,7 +335,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-theo-y-chi
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: 'trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
@@ -353,7 +353,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-dong-san-khong-dk
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: 'chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
@@ -370,7 +370,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-bds
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 168, trich: 'Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này.'}
@@ -387,7 +387,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-ngoai-le-133
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 133, khoan: 2, trich: 'Trường hợp giao dịch dân sự vô hiệu nhưng tài sản đã được đăng ký tại cơ quan nhà nước có thẩm quyền, sau đó được chuyển giao bằng một giao dịch dân sự khác cho người thứ ba ngay tình và người này căn cứ vào việc đăng ký đó mà xác lập, thực hiện giao dịch thì giao dịch đó không bị vô hiệu.'}
@@ -404,7 +404,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-bds
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 168, trich: 'Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này.'}
@@ -420,7 +420,7 @@
 - id: c3-khi-nao-doi-co-den-bu
   dang: khai-niem
   the: c3-bay-theo-y-chi
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: 'trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
@@ -437,7 +437,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-giao-dich-hieu-luc
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 117, khoan: 1, diem: c, trich: 'Mục đích và nội dung của giao dịch dân sự không vi phạm điều cấm của luật, không trái đạo đức xã hội.'}
@@ -455,7 +455,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-chu-the
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 125, khoan: 1, trich: 'theo yêu cầu của người đại diện của người đó, Tòa án tuyên bố giao dịch đó vô hiệu nếu theo quy định của pháp luật giao dịch này phải do người đại diện của họ xác lập, thực hiện hoặc đồng ý'}
@@ -472,7 +472,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-lua-doi-de-doa
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 127, trich: 'Lừa dối trong giao dịch dân sự là hành vi cố ý của một bên hoặc của người thứ ba nhằm làm cho bên kia hiểu sai lệch về chủ thể, tính chất của đối tượng hoặc nội dung của giao dịch dân sự nên đã xác lập giao dịch đó.'}
@@ -489,7 +489,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-nham-lan
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 126, khoan: 1, trich: Trường hợp giao dịch dân sự được xác lập có sự nhầm lẫn làm cho một bên hoặc các bên không đạt được mục đích của việc xác lập giao dịch thì bên bị nhầm lẫn có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu}
@@ -506,7 +506,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-hinh-thuc
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 129, khoan: 2, trich: 'Giao dịch dân sự đã được xác lập bằng văn bản nhưng vi phạm quy định bắt buộc về công chứng, chứng thực mà một bên hoặc các bên đã thực hiện ít nhất hai phần ba nghĩa vụ trong giao dịch thì theo yêu cầu của một bên hoặc các bên, Tòa án ra quyết định công nhận hiệu lực của giao dịch đó.'}
@@ -529,7 +529,7 @@
   dang: moc-thoi-han
   tinh_huong: true
   the: c3-thoi-hieu-vo-hieu
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 132, khoan: 1, diem: b, trich: 'Người bị nhầm lẫn, bị lừa dối biết hoặc phải biết giao dịch được xác lập do bị nhầm lẫn, do bị lừa dối;'}
@@ -553,7 +553,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-vo-hieu-khong-han-che
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 132, khoan: 3, trich: Đối với giao dịch dân sự quy định tại Điều 123 và Điều 124 của Bộ luật này thì thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu không bị hạn chế.}
@@ -570,7 +570,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-gia-tao
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 124, khoan: 1, trich: 'Khi các bên xác lập giao dịch dân sự một cách giả tạo nhằm che giấu một giao dịch dân sự khác thì giao dịch dân sự giả tạo vô hiệu, còn giao dịch dân sự bị che giấu vẫn có hiệu lực, trừ trường hợp giao dịch đó cũng vô hiệu theo quy định của Bộ luật này hoặc luật khác có liên quan.'}
@@ -587,7 +587,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-dai-dien
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 134, khoan: 1, trich: 'Đại diện là việc cá nhân, pháp nhân (sau đây gọi chung là người đại diện) nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác (sau đây gọi chung là người được đại diện) xác lập, thực hiện giao dịch dân sự.'}
@@ -851,7 +851,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vu-an-viec-dan-su
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 27, khoan: 4, trich: Yêu cầu tuyên bố hoặc hủy bỏ quyết định tuyên bố một người là đã chết.}
@@ -869,7 +869,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tham-quyen-cap
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 35, trich: 'Tòa án nhân dân khu vực có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp quy định tại các điều 26, 28, 30 và 32 của Bộ luật này'}
@@ -887,7 +887,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tham-quyen-lanh-tho
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 39, khoan: 1, diem: a, trich: 'Tòa án nơi bị đơn cư trú, làm việc, nếu bị đơn là cá nhân hoặc nơi bị đơn có trụ sở, nếu bị đơn là cơ quan, tổ chức có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động quy định tại các điều 26, 28, 30 và 32 của Bộ luật này;'}
@@ -904,7 +904,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-tham-quyen-bds
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 39, khoan: 1, diem: c, trich: Đối tượng tranh chấp là bất động sản thì chỉ Tòa án nơi có bất động sản có thẩm quyền giải quyết.}
@@ -921,7 +921,7 @@
   dang: moc-thoi-han
   tinh_huong: true
   the: c3-khoi-kien-thu-ly
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 195, khoan: 3, trich: Thẩm phán thụ lý vụ án khi người khởi kiện nộp cho Tòa án biên lai thu tiền tạm ứng án phí.}
@@ -945,7 +945,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-nghia-vu-chung-minh
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 91, khoan: 2, trich: 'Đương sự phản đối yêu cầu của người khác đối với mình phải thể hiện bằng văn bản và phải thu thập, cung cấp, giao nộp cho Tòa án tài liệu, chứng cứ để chứng minh cho sự phản đối đó.'}
@@ -962,7 +962,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-phan-to
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 200, khoan: 2, diem: a, trich: 'Yêu cầu phản tố để bù trừ nghĩa vụ với yêu cầu của nguyên đơn, người có quyền lợi, nghĩa vụ liên quan có yêu cầu độc lập;'}
@@ -978,7 +978,7 @@
 - id: c3-tt-co-quan-tuyen-bo
   dang: khai-niem
   the: c3-tuyen-bo-nang-luc
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 22, khoan: 1, trich: 'Khi một người do bị bệnh tâm thần hoặc mắc bệnh khác mà không thể nhận thức, làm chủ được hành vi thì theo yêu cầu của người có quyền, lợi ích liên quan hoặc của cơ quan, tổ chức hữu quan, Tòa án ra quyết định tuyên bố người này là người mất năng lực hành vi dân sự trên cơ sở kết luận giám định pháp y tâm thần.'}
@@ -996,7 +996,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-phap-nhan-loai
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 76, khoan: 1, trich: Pháp nhân phi thương mại là pháp nhân không có mục tiêu chính là tìm kiếm lợi nhuận; nếu có lợi nhuận thì cũng không được phân chia cho các thành viên.}
@@ -1013,7 +1013,7 @@
 - id: c3-tt-quyen-tai-san
   dang: khai-niem
   the: c3-tai-san
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 115, trich: 'Quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng quyền sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác.'}
@@ -1031,7 +1031,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-hoa-loi-loi-tuc
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 109, khoan: 2, trich: Lợi tức là khoản lợi thu được từ việc khai thác tài sản.}
@@ -1049,7 +1049,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-chiem-huu-ngay-tinh
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 181, trich: Chiếm hữu không ngay tình là việc chiếm hữu mà người chiếm hữu biết hoặc phải biết rằng mình không có quyền đối với tài sản đang chiếm hữu.}
@@ -1067,7 +1067,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-xac-lap-thoi-hieu
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 236, trich: 'Người chiếm hữu, người được lợi về tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai trong thời hạn 10 năm đối với động sản, 30 năm đối với bất động sản thì trở thành chủ sở hữu tài sản đó'}
@@ -1084,7 +1084,7 @@
 - id: c3-tt-ai-doi-lai
   dang: khai-niem
   the: c3-doi-lai-nguyen-tac
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 166, khoan: 1, trich: 'Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật.'}
@@ -1102,7 +1102,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-dong-san-khong-dk
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: 'chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
@@ -1120,7 +1120,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-chiem-huu-can-cu
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 165, khoan: 1, diem: d, trich: 'Người phát hiện và giữ tài sản vô chủ, tài sản không xác định được ai là chủ sở hữu, tài sản bị đánh rơi, bị bỏ quên, bị chôn, giấu, bị vùi lấp, chìm đắm phù hợp với điều kiện theo quy định của Bộ luật này, quy định khác của pháp luật có liên quan;'}
@@ -1137,7 +1137,7 @@
 - id: c3-tt-vo-hieu-tu-luc-nao
   dang: khai-niem
   the: c3-hau-qua-vo-hieu
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 131, khoan: 1, trich: 'Giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm giao dịch được xác lập.'}
@@ -1149,13 +1149,13 @@
   - {chon: Kể từ khi hết thời hiệu yêu cầu tuyên bố vô hiệu, vi_sao: 'Hết thời hiệu thì giao dịch còn có thể có hiệu lực, không phải mốc phát sinh hậu quả vô hiệu.'}
   giai_thich: |
     Luật coi giao dịch vô hiệu như chưa từng có hiệu lực, nên hậu quả tính từ lúc giao dịch được xác lập (khoản 1 Điều 131), rồi các bên hoàn trả cho nhau những gì đã nhận.
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-14-tuoi-duoc-tang
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-chu-the
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 125, khoan: 2, diem: b, trich: 'Giao dịch dân sự chỉ làm phát sinh quyền hoặc chỉ miễn trừ nghĩa vụ cho người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi, người bị hạn chế năng lực hành vi dân sự với người đã xác lập, thực hiện giao dịch với họ;'}
@@ -1167,13 +1167,13 @@
   - {chon: 'Có, vì người tặng không xin phép cha mẹ em', vi_sao: Luật không đặt nghĩa vụ xin phép trong trường hợp chỉ làm phát sinh quyền cho người chưa thành niên.}
   giai_thich: |
     Em Na có phải gánh nghĩa vụ gì khi nhận xe không? Không, chỉ nhận quyền. Giao dịch chỉ làm phát sinh quyền cho người chưa thành niên có bị vô hiệu theo khoản 1 Điều 125 không? Không, thuộc ngoại lệ ở điểm b khoản 2 Điều 125.
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-mat-nhan-thuc-ky-giay
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-chua-co-quyet-dinh
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 128, trich: Người có năng lực hành vi dân sự nhưng đã xác lập giao dịch vào đúng thời điểm không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu.}
@@ -1185,7 +1185,7 @@
   - {chon: 'Bị đe dọa, cưỡng ép', vi_sao: Đề không nêu ai đe dọa hay cưỡng ép ông.}
   giai_thich: |
     Ông Sâm có bị Tòa tuyên bố mất năng lực hành vi chưa? Chưa. Lúc ký giấy ông có nhận thức, làm chủ được hành vi không? Không. Người có năng lực nhưng xác lập giao dịch vào đúng thời điểm không nhận thức được thì có quyền yêu cầu Tòa tuyên vô hiệu (Điều 128).
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-nghia-vu-trong-di-san
   dang: chia-thua-ke
@@ -1319,7 +1319,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-duong-su
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 68, khoan: 4, trich: 'Người có quyền lợi, nghĩa vụ liên quan trong vụ án dân sự là người tuy không khởi kiện, không bị kiện, nhưng việc giải quyết vụ án dân sự có liên quan đến quyền lợi, nghĩa vụ của họ'}
@@ -1331,13 +1331,13 @@
   - {chon: Người làm chứng, vi_sao: 'Anh Đan có quyền lợi bị ảnh hưởng bởi kết quả vụ án, không chỉ là người biết sự việc.'}
   giai_thich: |
     Anh Đan có khởi kiện không? Không. Anh có bị kiện không? Không. Kết quả vụ án có liên quan đến quyền lợi, nghĩa vụ của anh không? Có. Vậy anh là người có quyền lợi, nghĩa vụ liên quan (khoản 4 Điều 68).
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-toa-tu-buoc-them
   dang: khai-niem
   tinh_huong: true
   the: c3-nguyen-tac-tu-dinh-doat
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 5, khoan: 1, trich: 'Tòa án chỉ thụ lý giải quyết vụ việc dân sự khi có đơn khởi kiện, đơn yêu cầu của đương sự và chỉ giải quyết trong phạm vi đơn khởi kiện, đơn yêu cầu đó.'}
@@ -1349,12 +1349,12 @@
   - {chon: 'Sai, vì Tòa án chỉ được giải quyết vụ án khi Viện kiểm sát đề nghị', vi_sao: 'Tòa án thụ lý khi có đơn khởi kiện, yêu cầu của đương sự, không cần Viện kiểm sát đề nghị.'}
   giai_thich: |
     Anh Tuệ có yêu cầu 10 triệu đồng kia không? Không. Tòa án giải quyết trong phạm vi nào? Trong phạm vi đơn khởi kiện, đơn yêu cầu của đương sự. Vậy việc tự buộc trả thêm là sai (khoản 1 Điều 5).
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-thong-bao-thu-ly
   dang: moc-thoi-han
   the: c3-khoi-kien-thu-ly
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 196, khoan: 1, trich: 'Trong thời hạn 03 ngày làm việc, kể từ ngày thụ lý vụ án, Thẩm phán phải thông báo bằng văn bản cho nguyên đơn, bị đơn, cơ quan, tổ chức, cá nhân có quyền lợi, nghĩa vụ liên quan đến việc giải quyết vụ án, cho Viện kiểm sát cùng cấp về việc Tòa án đã thụ lý vụ án.'}
@@ -1366,4 +1366,459 @@
   - {chon: 15 ngày kể từ ngày thụ lý, vi_sao: Luật không quy định thời hạn 15 ngày cho việc thông báo này.}
   giai_thich: |
     Luật đặt thời hạn thông báo ngắn để bị đơn và những người liên quan sớm biết vụ án và chuẩn bị ý kiến. Thời hạn là 03 ngày làm việc kể từ ngày thụ lý vụ án (khoản 1 Điều 196).
+  nhom: luyen-tap
+
+# ===== 3.1 Đối tượng và phương pháp điều chỉnh (soạn theo trọng tâm 19/12) =====
+- id: c3-dt-nd-nhan-than
+  dang: khai-niem
+  the: c3-doi-tuong-dieu-chinh
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 25, khoan: 1, trich: "Quyền nhân thân được quy định trong Bộ luật này là quyền dân sự gắn liền với mỗi cá nhân, không thể chuyển giao cho người khác, trừ trường hợp luật khác có liên quan quy định khác." }
+  de: Nhận định nào sau đây đúng khi nói về quan hệ nhân thân trong Luật Dân sự?
+  dap_an: "Quan hệ nhân thân là quan hệ về lợi ích phi vật chất, gắn liền với cá nhân, tổ chức nhất định và không thể chuyển giao."
+  sai:
+    - { chon: "Quan hệ nhân thân là quan hệ về lợi ích vật chất, gắn liền với cá nhân, tổ chức nhất định và không thể chuyển giao.", vi_sao: "Sai ở chữ \"vật chất\". Lợi ích vật chất gắn với tài sản là quan hệ tài sản; quan hệ nhân thân là lợi ích phi vật chất." }
+    - { chon: "Quan hệ nhân thân là quan hệ về lợi ích phi vật chất, gắn liền với cá nhân, tổ chức nhất định và có thể chuyển giao cho người khác.", vi_sao: "Sai ở cụm \"có thể chuyển giao\". Quyền nhân thân gắn liền với từng người nên không chuyển giao được (khoản 1 Điều 25)." }
+    - { chon: "Quan hệ nhân thân là quan hệ về lợi ích phi vật chất, gắn liền với một tài sản nhất định và không thể chuyển giao.", vi_sao: "Sai ở cụm \"một tài sản nhất định\". Quan hệ nhân thân gắn với cá nhân, tổ chức; gắn với tài sản là quan hệ tài sản." }
+  giai_thich: |
+    Quan hệ nhân thân là quan hệ về lợi ích phi vật chất, gắn liền với một cá nhân hay tổ chức nhất định nên không chuyển giao được (khoản 1 Điều 25). Đối chiếu từng phương án: chữ "vật chất" sai (phải là phi vật chất); cụm "có thể chuyển giao" sai (không thể); cụm "gắn với một tài sản" sai (gắn với cá nhân, tổ chức). Chỉ phương án đầu không sai chữ nào.
+
+- id: c3-dt-nd-phuong-phap
+  dang: khai-niem
+  the: c3-bay-thoa-thuan-gioi-han
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 3, khoan: 2, trich: "Mọi cam kết, thỏa thuận không vi phạm điều cấm của luật, không trái đạo đức xã hội có hiệu lực thực hiện đối với các bên và phải được chủ thể khác tôn trọng." }
+  de: Nhận định nào sau đây sai khi nói về phương pháp điều chỉnh của Luật Dân sự?
+  dap_an: "Mọi cam kết, thỏa thuận không vi phạm điều cấm của luật, không trái đạo đức xã hội thì không có hiệu lực thực hiện đối với các bên."
+  sai:
+    - { chon: "Mọi cá nhân, pháp nhân đều bình đẳng, không được lấy bất kỳ lý do nào để phân biệt đối xử.", vi_sao: "Nhận định này đúng (khoản 1 Điều 3), nên không phải đáp án của câu hỏi tìm nhận định sai." }
+    - { chon: "Cá nhân, pháp nhân xác lập, thực hiện, chấm dứt quyền, nghĩa vụ dân sự của mình trên cơ sở tự do, tự nguyện cam kết, thỏa thuận.", vi_sao: "Nhận định này đúng (khoản 2 Điều 3), nên không phải đáp án." }
+    - { chon: "Cá nhân có quyền xác định lại giới tính, là việc thuộc quyền tự quyết của chính cá nhân đó.", vi_sao: "Nhận định này đúng (khoản 1 Điều 36, ví dụ phương pháp tự định đoạt trong slide), nên không phải đáp án." }
+  giai_thich: |
+    Đề hỏi nhận định SAI. Ba phương án còn lại lấy đúng ý khoản 1, khoản 2 Điều 3 và khoản 1 Điều 36. Phương án đáp án chỉ khác khoản 2 Điều 3 ở cụm "không có hiệu lực": luật nói cam kết, thỏa thuận không vi phạm điều cấm và không trái đạo đức xã hội thì CÓ hiệu lực thực hiện đối với các bên.
+
+- id: c3-dt-nd-bon-nen-tang
+  dang: khai-niem
+  the: c3-bon-dac-diem-quan-he
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 1, trich: "trong các quan hệ được hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm (sau đây gọi chung là quan hệ dân sự)" }
+  de: Nhận định nào sau đây đúng khi nói về các quan hệ do Bộ luật Dân sự điều chỉnh?
+  dap_an: "Các quan hệ này hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm."
+  sai:
+    - { chon: "Các quan hệ này hình thành trên cơ sở quyền lực và phục tùng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm.", vi_sao: "Sai ở cụm \"quyền lực và phục tùng\". Quan hệ dân sự dựa trên bình đẳng, không bên nào ra lệnh cho bên nào." }
+    - { chon: "Các quan hệ này hình thành trên cơ sở bình đẳng, tự do ý chí, chung về tài sản và tự chịu trách nhiệm.", vi_sao: "Sai ở cụm \"chung về tài sản\". Luật ghi độc lập về tài sản." }
+    - { chon: "Các quan hệ này hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và Nhà nước chịu trách nhiệm thay.", vi_sao: "Sai ở cụm \"Nhà nước chịu trách nhiệm thay\". Luật ghi tự chịu trách nhiệm: mỗi chủ thể tự gánh hậu quả hành vi của mình." }
+  giai_thich: |
+    Điều 1 liệt kê bốn nền tảng: bình đẳng, tự do ý chí, độc lập về tài sản, tự chịu trách nhiệm. Ba phương án sai đều thay đúng một cụm: "quyền lực và phục tùng" thay "bình đẳng", "chung" thay "độc lập", "Nhà nước chịu trách nhiệm thay" thay "tự chịu trách nhiệm".
+
+- id: c3-dt-quan-he-nhan-than
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-tuong-dieu-chinh
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 34, khoan: 1, trich: "Danh dự, nhân phẩm, uy tín của cá nhân là bất khả xâm phạm và được pháp luật bảo vệ." }
+  de: "Trong bốn quan hệ sau, quan hệ nào là quan hệ nhân thân? "
+  dap_an: "Chị Hà yêu cầu một tờ báo cải chính thông tin xúc phạm danh dự của chị."
+  sai:
+    - { chon: "Ông Kiên bán căn nhà của mình cho ông Lộc.", vi_sao: "Gắn với tài sản (căn nhà) và chuyển giao được, nên là quan hệ tài sản." }
+    - { chon: "Công ty M thuê văn phòng của công ty N và trả tiền thuê hằng tháng.", vi_sao: "Gắn với tài sản (văn phòng, tiền thuê), nên là quan hệ tài sản giữa hai tổ chức." }
+    - { chon: "Anh Long cho em trai mượn chiếc xe máy trong một tuần.", vi_sao: "Gắn với tài sản (xe máy), nên là quan hệ tài sản dù hai người là anh em." }
+  giai_thich: |
+    Quan hệ đó có gắn với tài sản nào không? Ba phương án sai đều có tài sản (nhà, văn phòng, xe) nên là quan hệ tài sản. Lợi ích đó đo bằng tiền được không, chuyển giao được không? Danh dự của chị Hà là lợi ích phi vật chất, gắn riêng với chị, được pháp luật bảo vệ (khoản 1 Điều 34). Vậy đó là quan hệ nhân thân.
+
+- id: c3-dt-pp-thoa-thuan-thue
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-phuong-phap-dieu-chinh
+  muc: "3.1"
+  nguon: { loai: slide, chi_tiet: "Slide chương 3 P1, tr. 11-12" }
+  de: Chị Quỳnh và anh Dũng ngồi lại bàn bạc, cùng đồng ý mức tiền thuê một gian hàng. Không bên nào ra lệnh cho bên nào. Việc này thể hiện phương pháp điều chỉnh nào của Luật Dân sự?
+  dap_an: Bình đẳng, thỏa thuận
+  sai:
+    - { chon: Tự định đoạt, vi_sao: "Tự định đoạt là một chủ thể tự quyết việc của chính mình. Ở đây có hai bên cùng thỏa thuận." }
+    - { chon: "Mệnh lệnh, phục tùng", vi_sao: "Luật Dân sự không dùng phương pháp này. Ở đây không bên nào ra lệnh." }
+    - { chon: Cưỡng chế của cơ quan nhà nước, vi_sao: "Không có cơ quan nhà nước áp đặt gì, hai bên tự nguyện thỏa thuận." }
+  giai_thich: |
+    Có mấy bên tham gia? Hai bên, ngang hàng nhau. Có ai ra lệnh không? Không, họ cùng bàn và cùng đồng ý. Vậy đây là phương pháp bình đẳng, thỏa thuận, dựa trên khoản 1, khoản 2 Điều 3 (bình đẳng, tự do cam kết thỏa thuận).
+
+# ===== Câu để riêng thêm (thi thử), soạn theo trọng tâm 19/12 =====
+- id: c3-tt-nd-quan-he-tai-san
   nhom: thi-thu
+  dang: khai-niem
+  the: c3-doi-tuong-dieu-chinh
+  muc: "3.1"
+  nguon: { loai: slide, chi_tiet: "Slide chương 3 P1, tr. 8" }
+  de: Nhận định nào sau đây đúng khi nói về quan hệ tài sản trong Luật Dân sự?
+  dap_an: "Quan hệ tài sản là quan hệ giữa các chủ thể gắn với tài sản, chủ thể có thể là cá nhân hoặc tổ chức."
+  sai:
+    - { chon: "Quan hệ tài sản là quan hệ giữa các chủ thể gắn với tài sản, chủ thể chỉ có thể là cá nhân.", vi_sao: "Sai ở cụm \"chỉ có thể là cá nhân\". Chủ thể có thể là cá nhân với cá nhân, cá nhân với tổ chức hoặc tổ chức với tổ chức." }
+    - { chon: "Quan hệ tài sản là quan hệ giữa các chủ thể gắn với tài sản, chủ thể chỉ có thể là tổ chức.", vi_sao: "Sai ở cụm \"chỉ có thể là tổ chức\". Cá nhân cũng là chủ thể (ví dụ hai cá nhân mua bán một chiếc xe)." }
+    - { chon: "Quan hệ tài sản là quan hệ giữa các chủ thể về lợi ích phi vật chất, chủ thể có thể là cá nhân hoặc tổ chức.", vi_sao: "Sai ở cụm \"lợi ích phi vật chất\". Đó là đặc điểm của quan hệ nhân thân; quan hệ tài sản gắn với tài sản." }
+  giai_thich: |
+    Slide nêu quan hệ tài sản là quan hệ giữa các chủ thể gắn với tài sản, và có ba cặp chủ thể: cá nhân với cá nhân, cá nhân với tổ chức, tổ chức với tổ chức. Hai phương án đầu sai ở chữ "chỉ" (bó hẹp chủ thể); phương án cuối sai ở cụm "phi vật chất".
+
+- id: c3-tt-nd-binh-dang
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-phuong-phap-dieu-chinh
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 3, khoan: 1, trich: "Mọi cá nhân, pháp nhân đều bình đẳng, không được lấy bất kỳ lý do nào để phân biệt đối xử; được pháp luật bảo hộ như nhau về các quyền nhân thân và tài sản." }
+  de: Nhận định nào sau đây đúng khi nói về nguyên tắc bình đẳng trong pháp luật dân sự?
+  dap_an: "Mọi cá nhân, pháp nhân đều bình đẳng, được pháp luật bảo hộ như nhau về các quyền nhân thân và tài sản."
+  sai:
+    - { chon: "Mọi cá nhân, pháp nhân đều bình đẳng, nhưng pháp nhân được bảo hộ nhiều hơn về quyền tài sản.", vi_sao: "Sai ở cụm \"nhiều hơn\". Luật ghi bảo hộ như nhau." }
+    - { chon: "Mọi cá nhân, pháp nhân đều bình đẳng, được pháp luật bảo hộ như nhau chỉ về quyền tài sản.", vi_sao: "Sai ở cụm \"chỉ về quyền tài sản\". Luật ghi cả quyền nhân thân và tài sản." }
+    - { chon: "Mọi cá nhân, pháp nhân đều bình đẳng, được lấy lý do về địa vị xã hội để phân biệt đối xử.", vi_sao: "Sai ở cụm \"được lấy lý do\". Luật cấm lấy bất kỳ lý do nào để phân biệt đối xử." }
+  giai_thich: |
+    Khoản 1 Điều 3: bình đẳng, không được lấy bất kỳ lý do nào để phân biệt đối xử, bảo hộ như nhau về quyền nhân thân và tài sản. Mỗi phương án sai đổi đúng một cụm: "nhiều hơn", "chỉ về quyền tài sản", "được lấy lý do".
+
+- id: c3-tt-nd-mat-nlhv-giao-dich
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-tuyen-bo-nang-luc
+  muc: "3.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 22, khoan: 2, trich: "Giao dịch dân sự của người mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện." }
+  de: Nhận định nào sau đây đúng về giao dịch dân sự của người mất năng lực hành vi dân sự?
+  dap_an: "Giao dịch dân sự của người mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện."
+  sai:
+    - { chon: "Giao dịch dân sự của người mất năng lực hành vi dân sự phải do người đại diện theo ủy quyền xác lập, thực hiện.", vi_sao: "Sai ở cụm \"theo ủy quyền\". Người mất năng lực hành vi không tự ủy quyền được; luật ghi đại diện theo pháp luật." }
+    - { chon: "Giao dịch dân sự của người mất năng lực hành vi dân sự do chính người đó xác lập, nếu được người đại diện đồng ý.", vi_sao: "Sai ở cụm \"do chính người đó xác lập\". Cách \"được đồng ý\" dành cho người bị hạn chế năng lực hành vi, không phải người mất năng lực hành vi." }
+    - { chon: "Giao dịch dân sự của người mất năng lực hành vi dân sự phải do Tòa án xác lập, thực hiện.", vi_sao: "Sai ở chữ \"Tòa án\". Tòa án chỉ ra quyết định tuyên bố mất năng lực hành vi, không xác lập giao dịch thay người đó." }
+  giai_thich: |
+    Khoản 2 Điều 22 nói giao dịch của người mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện. Ba phương án sai thay ba chỗ khác nhau: loại đại diện, người xác lập, chủ thể xác lập.
+
+- id: c3-tt-nd-phap-nhan-tai-san
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-phap-nhan
+  muc: "3.2"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 74, khoan: 1, diem: c, trich: "Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình" }
+  de: Nhận định nào sau đây đúng về điều kiện để một tổ chức được công nhận là pháp nhân?
+  dap_an: "Tổ chức có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình."
+  sai:
+    - { chon: "Tổ chức có tài sản độc lập với cá nhân, pháp nhân khác và các thành viên chịu trách nhiệm thay bằng tài sản của họ.", vi_sao: "Sai ở cụm \"các thành viên chịu trách nhiệm thay\". Pháp nhân tự chịu trách nhiệm bằng tài sản của mình." }
+    - { chon: "Tổ chức có tài sản chung với pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình.", vi_sao: "Sai ở cụm \"chung với pháp nhân khác\". Tài sản phải độc lập với cá nhân, pháp nhân khác." }
+    - { chon: "Tổ chức có tài sản độc lập với cá nhân, pháp nhân khác và nhân danh người sáng lập tham gia quan hệ pháp luật.", vi_sao: "Sai ở cụm \"nhân danh người sáng lập\". Pháp nhân nhân danh chính mình, tham gia quan hệ pháp luật một cách độc lập." }
+  giai_thich: |
+    Điểm c khoản 1 Điều 74 đòi tài sản độc lập và tự chịu trách nhiệm bằng tài sản của mình. Phương án 1 đổi chủ thể chịu trách nhiệm, phương án 2 đổi "độc lập" thành "chung", phương án 3 đổi "nhân danh mình" (điểm d) thành "nhân danh người sáng lập".
+
+- id: c3-tt-nd-khai-niem-tai-san
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-tai-san
+  muc: "3.3"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 105, khoan: 1, trich: "Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản." }
+  de: Nhận định nào sau đây đúng khi nói về tài sản theo Bộ luật Dân sự?
+  dap_an: "Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản."
+  sai:
+    - { chon: "Tài sản là vật, tiền, giấy tờ có giá và quyền nhân thân.", vi_sao: "Sai ở cụm \"quyền nhân thân\". Luật ghi quyền tài sản; quyền nhân thân không chuyển giao, không phải tài sản." }
+    - { chon: "Tài sản chỉ là vật và tiền.", vi_sao: "Sai ở chữ \"chỉ\": luật còn kể giấy tờ có giá và quyền tài sản." }
+    - { chon: "Tài sản là vật, tiền, quyền tài sản, không gồm giấy tờ có giá.", vi_sao: "Sai ở cụm \"không gồm giấy tờ có giá\". Giấy tờ có giá thuộc tài sản." }
+  giai_thich: |
+    Khoản 1 Điều 105 liệt kê bốn loại: vật, tiền, giấy tờ có giá, quyền tài sản. Phương án 1 thay "quyền tài sản" bằng "quyền nhân thân"; phương án 2 thêm chữ "chỉ" làm thiếu hai loại; phương án 3 loại giấy tờ có giá ra.
+
+- id: c3-tt-nd-cung-hang-bang-nhau
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-hang-thua-ke
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  de: Nhận định nào sau đây đúng khi nói về việc chia thừa kế theo pháp luật?
+  dap_an: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau."
+  sai:
+    - { chon: "Những người thừa kế cùng hàng được hưởng phần di sản theo tỷ lệ công sức chăm sóc người chết.", vi_sao: "Sai ở cụm \"theo tỷ lệ công sức\". Luật chia bằng nhau, không tính công sức." }
+    - { chon: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau, trừ con nuôi chỉ được một nửa.", vi_sao: "Sai ở cụm \"trừ con nuôi chỉ được một nửa\". Con nuôi cùng hàng thứ nhất, hưởng bằng con đẻ." }
+    - { chon: "Những người thừa kế ở các hàng khác nhau được hưởng phần di sản bằng nhau.", vi_sao: "Sai ở cụm \"ở các hàng khác nhau\". Hàng sau chỉ hưởng khi không còn ai ở hàng trước; chia bằng nhau chỉ áp dụng cho người cùng hàng." }
+  giai_thich: |
+    Khoản 2 Điều 651: những người thừa kế cùng hàng hưởng phần bằng nhau. Mỗi phương án sai đổi đúng một cụm: thêm "tỷ lệ công sức", thêm ngoại lệ "con nuôi một nửa", hoặc đổi "cùng hàng" thành "các hàng khác nhau".
+
+- id: c3-tt-nd-lap-di-chuc-15-tuoi
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-di-chuc-hop-phap
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 625, khoan: 2, trich: "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi được lập di chúc, nếu được cha, mẹ hoặc người giám hộ đồng ý về việc lập di chúc." }
+  de: Nhận định nào sau đây đúng về việc lập di chúc của người chưa thành niên?
+  dap_an: "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi được lập di chúc, nếu được cha, mẹ hoặc người giám hộ đồng ý."
+  sai:
+    - { chon: "Người từ đủ mười hai tuổi đến chưa đủ mười tám tuổi được lập di chúc, nếu được cha, mẹ hoặc người giám hộ đồng ý.", vi_sao: "Sai ở mốc \"mười hai tuổi\". Mốc luật ghi là mười lăm tuổi." }
+    - { chon: "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi được lập di chúc mà không cần ai đồng ý.", vi_sao: "Sai ở cụm \"không cần ai đồng ý\". Phải được cha, mẹ hoặc người giám hộ đồng ý." }
+    - { chon: "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi được lập di chúc, nếu được Tòa án đồng ý.", vi_sao: "Sai ở chữ \"Tòa án\". Người đồng ý là cha, mẹ hoặc người giám hộ." }
+  giai_thich: |
+    Khoản 2 Điều 625 có hai chi tiết: mốc từ đủ mười lăm tuổi (người này đã hiểu việc định đoạt tài sản hơn trẻ nhỏ nhưng chưa thành niên), và điều kiện cha, mẹ hoặc người giám hộ đồng ý. Ba phương án sai đổi từng chi tiết: mốc tuổi, điều kiện, người đồng ý.
+
+# ===== Thừa kế có tài sản chung vợ chồng (chia đôi trước rồi mới tính di sản) =====
+- id: c3-tsc-con-nhan
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Ông Quân chết không để lại di chúc. Vợ chồng ông có tài sản chung {{C}} triệu đồng, ông còn tài sản riêng {{R}} triệu đồng. Người thừa kế gồm vợ và hai con. Theo Luật Hôn nhân và gia đình và Bộ luật Dân sự, mỗi người con được nhận bao nhiêu triệu đồng?"
+  dap_an: "{{suat}} triệu đồng"
+  sai:
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia ba cả khối {{C}} + {{R}} mà chưa chia đôi tài sản chung. Nửa của vợ không phải di sản." }
+    - { chon: "{{hai}} triệu đồng", vi_sao: "Chia di sản cho hai con mà quên bà vợ. Vợ cùng hàng thứ nhất nên là người thứ ba." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Lấy cả nửa tài sản chung cho một người con. Nửa này phải cộng tài sản riêng rồi chia ba." }
+  giai_thich: |
+    Tài sản chung {{C}} triệu có toàn bộ là di sản của ông Quân không? Không, phải chia đôi trước: {{C}} : 2 = {{nua}} triệu (khoản 2 Điều 66). Tài sản riêng {{R}} triệu có chia đôi không? Không, toàn bộ thuộc di sản của ông. Di sản = {{nua}} + {{R}} = {{ds}} triệu. Có mấy người cùng hàng thứ nhất? Ba (vợ, hai con), mỗi người {{ds}} : 3 = {{suat}} triệu.
+  bien_the:
+    - { C: 3600, R: 300, n: 3, nua: 1800, ds: 2100, suat: 700, vo_tong: 2500, tong: 3900, ca: 1300, hai: 1050 }
+    - { C: 3000, R: 300, n: 3, nua: 1500, ds: 1800, suat: 600, vo_tong: 2100, tong: 3300, ca: 1100, hai: 900 }
+    - { C: 1800, R: 300, n: 3, nua: 900, ds: 1200, suat: 400, vo_tong: 1300, tong: 2100, ca: 700, hai: 600 }
+    - { C: 2400, R: 300, n: 3, nua: 1200, ds: 1500, suat: 500, vo_tong: 1700, tong: 2700, ca: 900, hai: 750 }
+
+- id: c3-tsc-di-san-ba-thao
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Bà Thảo chết, chồng bà và một người con còn sống. Hai vợ chồng có tài sản chung {{C}} triệu đồng; bà Thảo còn {{R}} triệu đồng tài sản riêng (được thừa kế riêng từ mẹ). Di sản của bà Thảo là bao nhiêu triệu đồng?"
+  dap_an: "{{ds}} triệu đồng"
+  sai:
+    - { chon: "{{tong}} triệu đồng", vi_sao: "Cộng cả khối tài sản chung vào di sản. Nửa của người chồng còn sống không phải di sản của bà." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Chỉ tính nửa tài sản chung, bỏ tài sản riêng. Theo Điều 612, di sản gồm cả tài sản riêng của người chết." }
+    - { chon: "{{R}} triệu đồng", vi_sao: "Chỉ tính tài sản riêng, bỏ phần của bà trong tài sản chung. Phần này cũng là di sản." }
+  giai_thich: |
+    Di sản gồm những gì? Tài sản riêng của bà và phần của bà trong tài sản chung (Điều 612). Phần của bà trong tài sản chung là bao nhiêu? Chia đôi: {{C}} : 2 = {{nua}} triệu (khoản 2 Điều 66). Vậy di sản = {{nua}} + {{R}} = {{ds}} triệu.
+  bien_the:
+    - { C: 3800, R: 400, n: 2, nua: 1900, ds: 2300, suat: 1150, vo_tong: 3050, tong: 4200, ca: 2100 }
+    - { C: 3400, R: 300, n: 2, nua: 1700, ds: 2000, suat: 1000, vo_tong: 2700, tong: 3700, ca: 1850 }
+    - { C: 2800, R: 800, n: 2, nua: 1400, ds: 2200, suat: 1100, vo_tong: 2500, tong: 3600, ca: 1800 }
+    - { C: 1200, R: 500, n: 2, nua: 600, ds: 1100, suat: 550, vo_tong: 1150, tong: 1700, ca: 850 }
+
+- id: c3-tsc-vo-tong-hoa
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-bay-chia-ca-khoi-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Anh Sơn chết, không để lại di chúc. Anh và vợ là chị Hoa có tài sản chung {{C}} triệu đồng; anh còn {{R}} triệu đồng tài sản riêng. Người thừa kế gồm chị Hoa, cha mẹ đẻ của anh và một người con. Sau khi chia xong, chị Hoa có tất cả bao nhiêu triệu đồng (gồm phần tài sản của chị trong khối chung và phần thừa kế)?"
+  dap_an: "{{vo_tong}} triệu đồng"
+  sai:
+    - { chon: "{{suat}} triệu đồng", vi_sao: "Chỉ tính phần thừa kế, quên nửa tài sản chung vốn của chị Hoa." }
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia cả khối {{C}} + {{R}} cho 4 người mà không chia đôi tài sản chung trước." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Chỉ tính nửa tài sản chung, quên phần thừa kế của chị." }
+  giai_thich: |
+    Chị Hoa có sẵn bao nhiêu trong khối chung? Chia đôi: {{C}} : 2 = {{nua}} triệu, đó là của chị, không phải di sản. Di sản của anh Sơn là bao nhiêu? {{nua}} + {{R}} = {{ds}} triệu. Có mấy người cùng hàng thứ nhất? Bốn (vợ, cha, mẹ, con), mỗi người {{ds}} : 4 = {{suat}} triệu. Tổng của chị Hoa: {{nua}} + {{suat}} = {{vo_tong}} triệu.
+  bien_the:
+    - { C: 2600, R: 300, n: 4, nua: 1300, ds: 1600, suat: 400, vo_tong: 1700, tong: 2900, ca: 725 }
+    - { C: 1200, R: 600, n: 4, nua: 600, ds: 1200, suat: 300, vo_tong: 900, tong: 1800, ca: 450, hai: 400 }
+    - { C: 3800, R: 700, n: 4, nua: 1900, ds: 2600, suat: 650, vo_tong: 2550, tong: 4500, ca: 1125 }
+    - { C: 1400, R: 1000, n: 4, nua: 700, ds: 1700, suat: 425, vo_tong: 1125, tong: 2400, ca: 600 }
+
+- id: c3-tsc-me-chet-con-nhan
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Bà Dung chết không để lại di chúc, bà không có tài sản riêng. Tài sản chung của vợ chồng bà là {{C}} triệu đồng. Người thừa kế gồm chồng và hai con. Mỗi người con được nhận bao nhiêu triệu đồng?"
+  dap_an: "{{suat}} triệu đồng"
+  sai:
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia ba cả khối tài sản chung. Nửa của người chồng còn sống không phải di sản của bà." }
+    - { chon: "{{hai}} triệu đồng", vi_sao: "Chia nửa tài sản chung cho hai con, quên ông chồng cũng là người thừa kế hàng thứ nhất." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Đây là cả phần của bà Dung, chưa chia cho ba người thừa kế." }
+  giai_thich: |
+    Tài sản chung có phải toàn bộ là di sản không? Không, chia đôi trước: {{C}} : 2 = {{nua}} triệu (khoản 2 Điều 66), đây là di sản vì bà không có tài sản riêng. Có mấy người thừa kế cùng hàng? Ba (chồng, hai con), mỗi người {{nua}} : 3 = {{suat}} triệu.
+  bien_the:
+    - { C: 1200, R: 0, n: 3, nua: 600, ds: 600, suat: 200, vo_tong: 800, tong: 1200, ca: 400, hai: 300 }
+    - { C: 2400, R: 0, n: 3, nua: 1200, ds: 1200, suat: 400, vo_tong: 1600, tong: 2400, ca: 800, hai: 600 }
+    - { C: 3000, R: 0, n: 3, nua: 1500, ds: 1500, suat: 500, vo_tong: 2000, tong: 3000, ca: 1000, hai: 750 }
+    - { C: 3600, R: 0, n: 3, nua: 1800, ds: 1800, suat: 600, vo_tong: 2400, tong: 3600, ca: 1200, hai: 900 }
+
+- id: c3-tsc-nd-chia-doi-ngoai-le
+  dang: khai-niem
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+  de: "Nhận định nào sau đây đúng khi nói về tài sản chung của vợ chồng trong trường hợp một bên chết và có yêu cầu chia di sản?"
+  dap_an: "Tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản."
+  sai:
+    - { chon: "Tài sản chung của vợ chồng được chia theo công sức đóng góp, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản.", vi_sao: "Sai ở cụm “theo công sức đóng góp”. Khoản 2 Điều 66 ghi chia đôi." }
+    - { chon: "Tài sản chung của vợ chồng được chia đôi, không có trường hợp ngoại lệ nào.", vi_sao: "Sai ở cụm “không có trường hợp ngoại lệ”. Luật chừa trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { chon: "Toàn bộ tài sản chung của vợ chồng là di sản của người chết.", vi_sao: "Sai ở chữ “toàn bộ”. Chỉ phần của người chết (sau khi chia đôi) mới là di sản." }
+  giai_thich: |
+    Khoản 2 Điều 66: tài sản chung được chia đôi, trừ khi vợ chồng có thỏa thuận về chế độ tài sản. Ba phương án sai đổi ba chỗ: "theo công sức", "không ngoại lệ", "toàn bộ là di sản".
+
+- id: c3-tsc-nd-tai-san-rieng
+  dang: khai-niem
+  the: c3-bay-tai-san-rieng-khong-chia-doi
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 43, khoan: 1, trich: "Tài sản riêng của vợ, chồng gồm tài sản mà mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, được tặng cho riêng trong thời kỳ hôn nhân;" }
+  de: "Nhận định nào sau đây sai khi nói về tài sản riêng của vợ, chồng?"
+  dap_an: "Tài sản được thừa kế riêng trong thời kỳ hôn nhân là tài sản chung của vợ chồng."
+  sai:
+    - { chon: "Tài sản mà mỗi người có trước khi kết hôn là tài sản riêng của người đó.", vi_sao: "Nhận định đúng (khoản 1 Điều 43), nên không phải đáp án của câu hỏi tìm nhận định sai." }
+    - { chon: "Tài sản được tặng cho riêng trong thời kỳ hôn nhân là tài sản riêng của người được tặng.", vi_sao: "Nhận định đúng (khoản 1 Điều 43), nên không phải đáp án." }
+    - { chon: "Tài sản được chia riêng cho vợ, chồng theo các Điều 38, 39 và 40 là tài sản riêng của người được chia.", vi_sao: "Nhận định đúng (khoản 1 Điều 43), nên không phải đáp án." }
+  giai_thich: |
+    Đề hỏi nhận định SAI. Khoản 1 Điều 43 xếp tài sản được thừa kế riêng là tài sản RIÊNG, không phải chung; nhận định đáp án sai ở chữ "chung". Ba nhận định còn lại đúng nguyên văn các ý của khoản 1 Điều 43.
+
+
+# ===== Câu để riêng: tài sản chung vợ chồng =====
+- id: c3-tt-tsc-con-nhan-lua
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Chị Lụa chết không để lại di chúc. Vợ chồng chị có tài sản chung {{C}} triệu đồng, chị còn tài sản riêng {{R}} triệu đồng. Người thừa kế gồm chồng và một người con. Người con được nhận bao nhiêu triệu đồng?"
+  dap_an: "{{suat}} triệu đồng"
+  sai:
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia đôi cả khối {{C}} + {{R}} mà chưa chia đôi tài sản chung trước." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Lấy nửa tài sản chung, bỏ tài sản riêng và chưa chia cho chồng." }
+    - { chon: "{{ds}} triệu đồng", vi_sao: "Đây là cả di sản của chị Lụa, chưa chia cho hai người thừa kế." }
+  giai_thich: |
+    Di sản của chị Lụa gồm những gì? Nửa tài sản chung {{C}} : 2 = {{nua}} triệu (khoản 2 Điều 66) và tài sản riêng {{R}} triệu, tổng {{ds}} triệu (Điều 612). Có mấy người cùng hàng? Hai (chồng, con), mỗi người {{ds}} : 2 = {{suat}} triệu.
+  bien_the:
+    - { C: 1800, R: 200, n: 2, nua: 900, ds: 1100, suat: 550, vo_tong: 1450, tong: 2000, ca: 1000 }
+    - { C: 3200, R: 300, n: 2, nua: 1600, ds: 1900, suat: 950, vo_tong: 2550, tong: 3500, ca: 1750 }
+    - { C: 1800, R: 400, n: 2, nua: 900, ds: 1300, suat: 650, vo_tong: 1550, tong: 2200, ca: 1100 }
+    - { C: 3400, R: 200, n: 2, nua: 1700, ds: 1900, suat: 950, vo_tong: 2650, tong: 3600, ca: 1800 }
+
+- id: c3-tt-tsc-chong-tong-minh
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-bay-chia-ca-khoi-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Bà Minh chết, không để lại di chúc. Bà và chồng là ông Tâm có tài sản chung {{C}} triệu đồng; bà còn {{R}} triệu đồng tài sản riêng. Người thừa kế gồm ông Tâm và hai người con. Sau khi chia xong, ông Tâm có tất cả bao nhiêu triệu đồng (gồm phần của ông trong khối chung và phần thừa kế)?"
+  dap_an: "{{vo_tong}} triệu đồng"
+  sai:
+    - { chon: "{{suat}} triệu đồng", vi_sao: "Chỉ tính phần thừa kế, quên nửa tài sản chung vốn của ông Tâm." }
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia cả khối {{C}} + {{R}} cho 3 người mà chưa chia đôi tài sản chung." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Chỉ tính nửa tài sản chung, quên phần thừa kế của ông." }
+  giai_thich: |
+    Ông Tâm có sẵn bao nhiêu trong khối chung? {{C}} : 2 = {{nua}} triệu, đó là của ông. Di sản của bà Minh: {{nua}} + {{R}} = {{ds}} triệu. Có mấy người cùng hàng? Ba (chồng, hai con), mỗi người {{ds}} : 3 = {{suat}} triệu. Tổng của ông Tâm: {{nua}} + {{suat}} = {{vo_tong}} triệu.
+  bien_the:
+    - { C: 3600, R: 600, n: 3, nua: 1800, ds: 2400, suat: 800, vo_tong: 2600, tong: 4200, ca: 1400, hai: 1200 }
+    - { C: 3000, R: 300, n: 3, nua: 1500, ds: 1800, suat: 600, vo_tong: 2100, tong: 3300, ca: 1100, hai: 900 }
+    - { C: 1800, R: 600, n: 3, nua: 900, ds: 1500, suat: 500, vo_tong: 1400, tong: 2400, ca: 800, hai: 750 }
+    - { C: 1800, R: 300, n: 3, nua: 900, ds: 1200, suat: 400, vo_tong: 1300, tong: 2100, ca: 700, hai: 600 }
+
+- id: c3-tt-nd-khong-chung-minh-rieng
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 33, khoan: 3, trich: "Trong trường hợp không có căn cứ để chứng minh tài sản mà vợ, chồng đang có tranh chấp là tài sản riêng của mỗi bên thì tài sản đó được coi là tài sản chung." }
+  de: "Nhận định nào sau đây đúng về tài sản vợ chồng đang tranh chấp mà không có căn cứ chứng minh là tài sản riêng?"
+  dap_an: "Tài sản đó được coi là tài sản chung của vợ chồng."
+  sai:
+    - { chon: "Tài sản đó được coi là tài sản riêng của người đứng tên.", vi_sao: "Sai ở cụm “tài sản riêng của người đứng tên”. Khi không chứng minh được là riêng thì coi là chung." }
+    - { chon: "Tài sản đó được coi là tài sản riêng của người đang giữ.", vi_sao: "Sai ở cụm “người đang giữ”. Việc ai giữ không quyết định tài sản riêng hay chung." }
+    - { chon: "Tài sản đó được coi là tài sản của người có thu nhập cao hơn.", vi_sao: "Sai ở cụm “người có thu nhập cao hơn”. Luật coi là tài sản chung, không xét ai kiếm nhiều hơn." }
+  giai_thich: |
+    Khoản 3 Điều 33: không có căn cứ chứng minh là tài sản riêng thì coi là tài sản chung. Ba phương án sai gắn tài sản cho một người (người đứng tên, người đang giữ, người thu nhập cao).
+
+- id: c3-tt-nd-di-san-gom-gi
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+  de: "Nhận định nào sau đây đúng khi nói về di sản?"
+  dap_an: "Di sản bao gồm tài sản riêng của người chết và phần tài sản của người chết trong tài sản chung với người khác."
+  sai:
+    - { chon: "Di sản bao gồm tài sản riêng của người chết và toàn bộ tài sản chung với người khác.", vi_sao: "Sai ở chữ “toàn bộ”. Chỉ phần của người chết trong khối chung mới là di sản." }
+    - { chon: "Di sản chỉ bao gồm tài sản riêng của người chết.", vi_sao: "Sai ở chữ “chỉ”. Phần của người chết trong tài sản chung cũng là di sản." }
+    - { chon: "Di sản bao gồm tài sản riêng của người chết và phần tài sản của người còn sống trong tài sản chung.", vi_sao: "Sai ở cụm “người còn sống”. Phần của người còn sống không phải di sản." }
+  giai_thich: |
+    Điều 612: di sản gồm tài sản riêng của người chết và phần tài sản CỦA NGƯỜI CHẾT trong tài sản chung. Ba phương án sai đổi: "toàn bộ", "chỉ", "người còn sống".
+
+- id: c3-tt-nd-quyen-su-dung-dat
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-bay-tai-san-rieng-khong-chia-doi
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 33, trich: "Quyền sử dụng đất mà vợ, chồng có được sau khi kết hôn là tài sản chung của vợ chồng, trừ trường hợp vợ hoặc chồng được thừa kế riêng, được tặng cho riêng hoặc có được thông qua giao dịch bằng tài sản riêng." }
+  de: "Nhận định nào sau đây đúng về quyền sử dụng đất mà vợ, chồng có được sau khi kết hôn?"
+  dap_an: "Quyền sử dụng đất đó là tài sản chung của vợ chồng, trừ trường hợp vợ hoặc chồng được thừa kế riêng, được tặng cho riêng hoặc có được thông qua giao dịch bằng tài sản riêng."
+  sai:
+    - { chon: "Quyền sử dụng đất đó là tài sản riêng của người đứng tên trên giấy chứng nhận.", vi_sao: "Sai ở cụm “tài sản riêng của người đứng tên”. Nguyên tắc là tài sản chung." }
+    - { chon: "Quyền sử dụng đất đó là tài sản chung của vợ chồng, kể cả khi vợ hoặc chồng được thừa kế riêng.", vi_sao: "Sai ở cụm “kể cả khi được thừa kế riêng”. Được thừa kế riêng thì là tài sản riêng." }
+    - { chon: "Quyền sử dụng đất đó là tài sản chung của vợ chồng, trừ trường hợp chỉ đứng tên một người.", vi_sao: "Sai ở cụm “chỉ đứng tên một người”. Việc đứng tên không phải là trường hợp loại trừ trong luật." }
+  giai_thich: |
+    Khoản 1 Điều 33 đoạn sau: quyền sử dụng đất có sau khi kết hôn là tài sản chung, trừ ba trường hợp riêng (thừa kế riêng, tặng cho riêng, giao dịch bằng tài sản riêng). Phương án sai đổi hoặc thêm: "người đứng tên", "kể cả thừa kế riêng", "đứng tên một người".
+
+- id: c3-tt-nd-lao-dong-gia-dinh
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 29, khoan: 1, trich: "Vợ, chồng bình đẳng với nhau về quyền, nghĩa vụ trong việc tạo lập, chiếm hữu, sử dụng, định đoạt tài sản chung; không phân biệt giữa lao động trong gia đình và lao động có thu nhập." }
+  de: "Nhận định nào sau đây đúng khi nói về vợ, chồng trong việc tạo lập, chiếm hữu, sử dụng, định đoạt tài sản chung?"
+  dap_an: "Vợ, chồng bình đẳng với nhau, không phân biệt giữa lao động trong gia đình và lao động có thu nhập."
+  sai:
+    - { chon: "Vợ, chồng bình đẳng với nhau, nhưng lao động có thu nhập được hưởng nhiều hơn lao động trong gia đình.", vi_sao: "Sai ở cụm “được hưởng nhiều hơn”. Luật không phân biệt hai loại lao động." }
+    - { chon: "Người có thu nhập cao hơn quyết định việc định đoạt tài sản chung.", vi_sao: "Sai ở cụm “người có thu nhập cao hơn quyết định”. Hai bên bình đẳng." }
+    - { chon: "Vợ, chồng bình đẳng với nhau, nhưng lao động trong gia đình không được tính là đóng góp.", vi_sao: "Sai ở cụm “không được tính là đóng góp”. Luật không phân biệt hai loại lao động." }
+  giai_thich: |
+    Khoản 1 Điều 29: vợ, chồng bình đẳng, không phân biệt lao động trong gia đình và lao động có thu nhập. Ba phương án sai thêm sự phân biệt giữa hai loại lao động hoặc giữa hai người.
+

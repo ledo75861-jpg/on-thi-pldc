@@ -1,9 +1,81 @@
 # C3: Dân sự và tố tụng dân sự. Luật dùng: Bộ luật Dân sự 91/2015/QH13 (blds), Bộ luật Tố tụng dân sự 21/VBHN-VPQH (bltds).
-# Slide chương 3 (P1, P2, quyền đòi lại tài sản) không có phần tố tụng dân sự: thẻ mục 3.6 soạn từ luật, chưa đối chiếu slide.
+# Slide chương 3 (P1, P2, quyền đòi lại tài sản) không có phần tố tụng dân sự: thẻ mục 3.7 soạn từ luật, chưa đối chiếu slide.
 
-# ===== 3.1 Chủ thể =====
-- id: c3-nlpl-nlhv
+# ===== 3.1 Đối tượng và phương pháp điều chỉnh (slide chương 3 P1, tr. 5-12) =====
+- id: c3-doi-tuong-dieu-chinh
   muc: "3.1"
+  tieu_de: Đối tượng điều chỉnh của Luật Dân sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Anh Bình bán chiếc xe máy cũ cho chị Chi, rồi hôm sau xin đổi cách ghi họ tên của mình. Hai việc này có cùng thuộc Luật Dân sự không?
+
+        **Đối tượng điều chỉnh** của một ngành luật là loại quan hệ xã hội mà ngành luật đó đặt quy tắc cho. Luật Dân sự điều chỉnh hai loại quan hệ: **quan hệ tài sản** và **quan hệ nhân thân**. Luật gọi chung hai loại này là *quan hệ dân sự*.
+
+        - **Quan hệ tài sản** là quan hệ giữa các chủ thể (cá nhân với cá nhân, cá nhân với tổ chức, tổ chức với tổ chức) gắn với một tài sản. Anh Bình bán xe cho chị Chi là quan hệ tài sản, vì xe là tài sản, nên có thể đổi chủ.
+        - **Quan hệ nhân thân** là quan hệ về lợi ích *phi vật chất* (không đo bằng tiền), gắn liền với một cá nhân hay tổ chức nhất định nên không thể chuyển giao. Việc anh Bình giữ họ tên của mình là quan hệ nhân thân, vì họ tên chỉ gắn với anh, không đem bán hay tặng cho người khác được.
+
+        Vậy hai việc đều thuộc Luật Dân sự, nhưng thuộc hai loại quan hệ khác nhau. Cách nhớ: có tài sản trong đó thì là quan hệ tài sản, còn lợi ích gắn riêng với một người thì là quan hệ nhân thân.
+    - luat: { van_ban: blds, dieu: 1, trich: "Bộ luật này quy định địa vị pháp lý, chuẩn mực pháp lý về cách ứng xử của cá nhân, pháp nhân; quyền, nghĩa vụ về nhân thân và tài sản của cá nhân, pháp nhân trong các quan hệ được hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm (sau đây gọi chung là quan hệ dân sự)." }
+
+- id: c3-bay-nhan-than-chuyen-giao
+  muc: "3.1"
+  tieu_de: Quyền nhân thân không chuyển giao được
+  loai: bay
+  khoi:
+    - bay: Có tiền thì nhượng lại được cả quyền nhân thân?
+      md: |
+        Bà Lan có chiếc nhẫn vàng và có quyền được bảo vệ danh dự. Bà bán chiếc nhẫn cho người khác được, vì đó là quan hệ tài sản. Nhưng bà không thể "bán" danh dự của mình cho ai, dù được trả bao nhiêu tiền, vì quyền nhân thân gắn liền với riêng bà. Đề hay gài "quyền nhân thân có thể chuyển giao cho người trả giá cao nhất". Luật chỉ mở ngoại lệ khi có luật khác quy định riêng.
+    - luat: { van_ban: blds, dieu: 25, khoan: 1, trich: "Quyền nhân thân được quy định trong Bộ luật này là quyền dân sự gắn liền với mỗi cá nhân, không thể chuyển giao cho người khác, trừ trường hợp luật khác có liên quan quy định khác." }
+
+- id: c3-bon-dac-diem-quan-he
+  muc: "3.1"
+  tieu_de: Bốn nền tảng của quan hệ dân sự
+  loai: khai-niem
+  khoi:
+    - md: |
+        Vì sao chủ một tiệm tạp hóa không được ép khách hàng mua hàng, và cũng không thể đổ lỗi cho người khác khi giao thiếu hàng?
+
+        Luật Dân sự (Điều 1) nói quan hệ dân sự hình thành trên bốn nền tảng, mỗi nền tảng giải thích một chi tiết của chuyện trên:
+
+        1. **Bình đẳng**: hai bên ngang hàng về mặt pháp lý, chủ tiệm không có quyền ra lệnh cho khách.
+        2. **Tự do ý chí**: mỗi bên tự quyết định có mua hay không, không bị ép.
+        3. **Độc lập về tài sản**: hàng trong tiệm thuộc tài sản của chủ tiệm, tách khỏi tài sản của khách.
+        4. **Tự chịu trách nhiệm**: giao thiếu hàng thì chủ tiệm tự chịu, không đẩy sang bên khác.
+
+        Bốn nền tảng này đi cùng với hai loại quan hệ (tài sản, nhân thân) ở thẻ trước: thẻ trước trả lời "điều chỉnh quan hệ gì", thẻ này trả lời "quan hệ đó dựa trên điều gì".
+    - luat: { van_ban: blds, dieu: 1, trich: "trong các quan hệ được hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm (sau đây gọi chung là quan hệ dân sự)" }
+
+- id: c3-phuong-phap-dieu-chinh
+  muc: "3.1"
+  tieu_de: Hai phương pháp điều chỉnh
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai người ký hợp đồng mua bán thì ai phải nghe lệnh ai? Còn việc riêng của một người, ai được quyết định thay?
+
+        **Phương pháp điều chỉnh** là cách pháp luật tác động lên một loại quan hệ. Theo slide, Luật Dân sự dùng hai phương pháp:
+
+        - **Bình đẳng, thỏa thuận**: các bên ngang hàng, cùng thỏa thuận quyền và nghĩa vụ, không bên nào ra lệnh cho bên nào. Ví dụ: ông Sơn và bà Tâm thỏa thuận giá bán một lô hàng, hai bên đồng ý thì hợp đồng có hiệu lực.
+        - **Tự định đoạt**: cá nhân tự quyết việc thuộc về chính mình, người khác không được áp đặt. Ví dụ theo slide là quyền xác định lại giới tính: anh Hưng tự quyết định chuyện của bản thân, không ai thay anh quyết.
+
+        Hai phương pháp khác nhau ở số bên: bình đẳng, thỏa thuận cần ít nhất hai bên cùng đồng ý; tự định đoạt chỉ có một chủ thể tự quyết.
+    - luat: { van_ban: blds, dieu: 3, khoan: 1, trich: "Mọi cá nhân, pháp nhân đều bình đẳng, không được lấy bất kỳ lý do nào để phân biệt đối xử; được pháp luật bảo hộ như nhau về các quyền nhân thân và tài sản." }
+    - luat: { van_ban: blds, dieu: 36, khoan: 1, trich: "Cá nhân có quyền xác định lại giới tính." }
+
+- id: c3-bay-thoa-thuan-gioi-han
+  muc: "3.1"
+  tieu_de: Tự do thỏa thuận vẫn có giới hạn
+  loai: bay
+  khoi:
+    - bay: Hai bên đồng ý là đủ?
+      md: |
+        Công ty A và công ty B thỏa thuận mua bán một chất cấm. Cả hai đều tự nguyện, nhưng thỏa thuận này không được luật công nhận. Chỉ cam kết **không vi phạm điều cấm của luật và không trái đạo đức xã hội** mới có hiệu lực với các bên. Đề gài "đã thỏa thuận thì luôn có hiệu lực".
+    - luat: { van_ban: blds, dieu: 3, khoan: 2, trich: "Cá nhân, pháp nhân xác lập, thực hiện, chấm dứt quyền, nghĩa vụ dân sự của mình trên cơ sở tự do, tự nguyện cam kết, thỏa thuận. Mọi cam kết, thỏa thuận không vi phạm điều cấm của luật, không trái đạo đức xã hội có hiệu lực thực hiện đối với các bên và phải được chủ thể khác tôn trọng." }
+
+# ===== 3.2 Chủ thể =====
+- id: c3-nlpl-nlhv
+  muc: "3.2"
   tieu_de: Năng lực pháp luật và năng lực hành vi
   loai: khai-niem
   khoi:
@@ -19,7 +91,7 @@
     - luat: { van_ban: blds, dieu: 19, trich: "Năng lực hành vi dân sự của cá nhân là khả năng của cá nhân bằng hành vi của mình xác lập, thực hiện quyền, nghĩa vụ dân sự." }
 
 - id: c3-bay-nlpl-nlhv
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Hai loại năng lực, đừng đảo chữ
   loai: bay
   khoi:
@@ -28,7 +100,7 @@
     - luat: { van_ban: blds, dieu: 16, khoan: 2, trich: "Mọi cá nhân đều có năng lực pháp luật dân sự như nhau." }
 
 - id: c3-tuoi-giao-dich
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Ba mốc tuổi 6, 15, 18
   loai: khai-niem
   khoi:
@@ -46,7 +118,7 @@
     - luat: { van_ban: blds, dieu: 21, khoan: 4, trich: "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý." }
 
 - id: c3-bay-tuoi-sinh-hoat
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Chưa đủ 15 tuổi vẫn tự mua đồ nhỏ
   loai: bay
   khoi:
@@ -56,7 +128,7 @@
     - luat: { van_ban: blds, dieu: 21, khoan: 2, trich: "Giao dịch dân sự của người chưa đủ sáu tuổi do người đại diện theo pháp luật của người đó xác lập, thực hiện." }
 
 - id: c3-tuyen-bo-nang-luc
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Mất năng lực, khó khăn nhận thức, hạn chế năng lực hành vi
   loai: khai-niem
   khoi:
@@ -74,7 +146,7 @@
     - luat: { van_ban: blds, dieu: 24, khoan: 1, trich: "Người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan hoặc của cơ quan, tổ chức hữu quan, Tòa án có thể ra quyết định tuyên bố người này là người bị hạn chế năng lực hành vi dân sự." }
 
 - id: c3-bay-chua-co-quyet-dinh
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Bệnh nặng nhưng chưa có quyết định của Tòa án
   loai: bay
   khoi:
@@ -85,7 +157,7 @@
     - luat: { van_ban: blds, dieu: 128, trich: "Người có năng lực hành vi dân sự nhưng đã xác lập giao dịch vào đúng thời điểm không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu." }
 
 - id: c3-phap-nhan
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Điều kiện để một tổ chức là pháp nhân
   loai: khai-niem
   khoi:
@@ -101,7 +173,7 @@
     - luat: { van_ban: blds, dieu: 74, khoan: 1, diem: d, trich: "Nhân danh mình tham gia quan hệ pháp luật một cách độc lập." }
 
 - id: c3-bay-chi-nhanh
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Chi nhánh có phải pháp nhân không?
   loai: bay
   khoi:
@@ -112,7 +184,7 @@
     - luat: { van_ban: blds, dieu: 84, khoan: 6, trich: "Pháp nhân có quyền, nghĩa vụ dân sự phát sinh từ giao dịch dân sự do chi nhánh, văn phòng đại diện xác lập, thực hiện." }
 
 - id: c3-phap-nhan-loai
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Pháp nhân thương mại và phi thương mại
   loai: khai-niem
   khoi:
@@ -126,7 +198,7 @@
     - luat: { van_ban: blds, dieu: 76, khoan: 1, trich: "Pháp nhân phi thương mại là pháp nhân không có mục tiêu chính là tìm kiếm lợi nhuận; nếu có lợi nhuận thì cũng không được phân chia cho các thành viên." }
 
 - id: c3-mat-tich-chet
-  muc: "3.1"
+  muc: "3.2"
   tieu_de: Tuyên bố mất tích và tuyên bố chết
   loai: khai-niem
   khoi:
@@ -144,9 +216,9 @@
     - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: c, trich: "Bị tai nạn hoặc thảm họa, thiên tai mà sau 02 năm, kể từ ngày tai nạn hoặc thảm hoạ, thiên tai đó chấm dứt vẫn không có tin tức xác thực là còn sống" }
     - luat: { van_ban: blds, dieu: 71, khoan: 1, diem: d, trich: "Biệt tích 05 năm liền trở lên và không có tin tức xác thực là còn sống" }
 
-# ===== 3.2 Tài sản và quyền sở hữu =====
+# ===== 3.3 Tài sản và quyền sở hữu =====
 - id: c3-tai-san
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Bốn loại tài sản
   loai: khai-niem
   khoi:
@@ -160,7 +232,7 @@
     - luat: { van_ban: blds, dieu: 115, trich: "Quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng quyền sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác." }
 
 - id: c3-dong-san-bds
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Bất động sản và động sản
   loai: khai-niem
   khoi:
@@ -175,7 +247,7 @@
     - luat: { van_ban: blds, dieu: 107, khoan: 2, trich: "Động sản là những tài sản không phải là bất động sản." }
 
 - id: c3-bay-dong-san-dang-ky
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Xe cộ phải đăng ký vẫn là động sản
   loai: bay
   khoi:
@@ -185,7 +257,7 @@
     - luat: { van_ban: blds, dieu: 107, khoan: 2, trich: "Động sản là những tài sản không phải là bất động sản." }
 
 - id: c3-hoa-loi-loi-tuc
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Hoa lợi và lợi tức
   loai: khai-niem
   khoi:
@@ -199,7 +271,7 @@
     - luat: { van_ban: blds, dieu: 109, khoan: 2, trich: "Lợi tức là khoản lợi thu được từ việc khai thác tài sản." }
 
 - id: c3-quyen-so-huu
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Ba quyền của chủ sở hữu
   loai: khai-niem
   khoi:
@@ -214,7 +286,7 @@
     - luat: { van_ban: blds, dieu: 192, trich: "Quyền định đoạt là quyền chuyển giao quyền sở hữu tài sản, từ bỏ quyền sở hữu, tiêu dùng hoặc tiêu hủy tài sản." }
 
 - id: c3-chiem-huu-can-cu
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Chiếm hữu có căn cứ pháp luật
   loai: khai-niem
   khoi:
@@ -232,7 +304,7 @@
     - luat: { van_ban: blds, dieu: 165, khoan: 2, trich: "Việc chiếm hữu tài sản không phù hợp với quy định tại khoản 1 Điều này là chiếm hữu không có căn cứ pháp luật." }
 
 - id: c3-chiem-huu-ngay-tinh
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Chiếm hữu ngay tình
   loai: khai-niem
   khoi:
@@ -249,7 +321,7 @@
     - luat: { van_ban: blds, dieu: 181, trich: "Chiếm hữu không ngay tình là việc chiếm hữu mà người chiếm hữu biết hoặc phải biết rằng mình không có quyền đối với tài sản đang chiếm hữu." }
 
 - id: c3-bay-giu-lau-thanh-chu
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Giữ lâu năm có thành chủ sở hữu không?
   loai: bay
   khoi:
@@ -260,7 +332,7 @@
     - luat: { van_ban: blds, dieu: 179, trich: "Việc chiếm hữu của người không phải là chủ sở hữu không thể là căn cứ xác lập quyền sở hữu, trừ trường hợp quy định tại các điều 228, 229, 230, 231, 232, 233 và 236 của Bộ luật này." }
 
 - id: c3-xac-lap-thoi-hieu
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Thành chủ sở hữu nhờ chiếm hữu lâu năm (10 và 30 năm)
   loai: khai-niem
   khoi:
@@ -273,7 +345,7 @@
     - luat: { van_ban: blds, dieu: 236, trich: "Người chiếm hữu, người được lợi về tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai trong thời hạn 10 năm đối với động sản, 30 năm đối với bất động sản thì trở thành chủ sở hữu tài sản đó, kể từ thời điểm bắt đầu chiếm hữu, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác." }
 
 - id: c3-quyen-khac
-  muc: "3.2"
+  muc: "3.3"
   tieu_de: Quyền khác đối với tài sản
   loai: khai-niem
   khoi:
@@ -287,9 +359,9 @@
     - luat: { van_ban: blds, dieu: 257, trich: "Quyền hưởng dụng là quyền của chủ thể được khai thác công dụng và hưởng hoa lợi, lợi tức đối với tài sản thuộc quyền sở hữu của chủ thể khác trong một thời hạn nhất định." }
     - luat: { van_ban: blds, dieu: 160, trich: "Quyền khác đối với tài sản vẫn có hiệu lực trong trường hợp quyền sở hữu được chuyển giao, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác." }
 
-# ===== 3.3 Quyền đòi lại tài sản =====
+# ===== 3.4 Quyền đòi lại tài sản =====
 - id: c3-doi-lai-nguyen-tac
-  muc: "3.3"
+  muc: "3.4"
   tieu_de: Khi nào chủ sở hữu đòi lại được tài sản
   loai: khai-niem
   khoi:
@@ -304,7 +376,7 @@
     - luat: { van_ban: blds, dieu: 166, khoan: 1, trich: "Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật." }
 
 - id: c3-bay-doi-lai-quyen-khac
-  muc: "3.3"
+  muc: "3.4"
   tieu_de: Đòi nhà từ người đang có quyền hưởng dụng
   loai: bay
   khoi:
@@ -314,7 +386,7 @@
     - luat: { van_ban: blds, dieu: 166, khoan: 2, trich: "Chủ sở hữu không có quyền đòi lại tài sản từ sự chiếm hữu của chủ thể đang có quyền khác đối với tài sản đó." }
 
 - id: c3-doi-lai-dong-san-khong-dk
-  muc: "3.3"
+  muc: "3.4"
   tieu_de: Đòi lại động sản không phải đăng ký từ người ngay tình
   loai: khai-niem
   khoi:
@@ -330,7 +402,7 @@
     - luat: { van_ban: blds, dieu: 167, trich: "Chủ sở hữu có quyền đòi lại động sản không phải đăng ký quyền sở hữu từ người chiếm hữu ngay tình trong trường hợp người chiếm hữu ngay tình có được động sản này thông qua hợp đồng không có đền bù với người không có quyền định đoạt tài sản; trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu." }
 
 - id: c3-bay-theo-y-chi
-  muc: "3.3"
+  muc: "3.4"
   tieu_de: Tự nguyện giao rồi bị bán thì chỉ đòi bồi thường
   loai: bay
   khoi:
@@ -340,7 +412,7 @@
     - luat: { van_ban: blds, dieu: 170, trich: "Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền yêu cầu người có hành vi xâm phạm quyền sở hữu, quyền khác đối với tài sản bồi thường thiệt hại." }
 
 - id: c3-doi-lai-bds
-  muc: "3.3"
+  muc: "3.4"
   tieu_de: Đòi lại bất động sản và động sản phải đăng ký
   loai: khai-niem
   khoi:
@@ -353,7 +425,7 @@
     - luat: { van_ban: blds, dieu: 168, trich: "Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này." }
 
 - id: c3-bay-ngoai-le-133
-  muc: "3.3"
+  muc: "3.4"
   tieu_de: "Ngoại lệ khoản 2 Điều 133: tin vào sổ đăng ký"
   loai: bay
   khoi:
@@ -364,7 +436,7 @@
     - luat: { van_ban: blds, dieu: 133, khoan: 3, trich: "Chủ sở hữu không có quyền đòi lại tài sản từ người thứ ba ngay tình, nếu giao dịch dân sự với người này không bị vô hiệu theo quy định tại khoản 2 Điều này" }
 
 - id: c3-so-do-doi-lai
-  muc: "3.3"
+  muc: "3.4"
   tieu_de: Năm câu hỏi để xét quyền đòi lại tài sản
   loai: tom-tat
   khoi:
@@ -376,173 +448,6 @@
         Ôn lại bộ loa của anh Hòa bị trộm rồi bán cho anh Đức: câu 1 không có căn cứ, câu 2 ngay tình, câu 3 là động sản không phải đăng ký, câu 4 có đền bù, câu 5 bị lấy cắp là ngoài ý chí. Kết luận: anh Hòa đòi lại được.
     - hinh: hinh/so-do-doi-lai.svg
       chu_thich: Hình 3.1. Sơ đồ năm câu hỏi xét quyền đòi lại tài sản (Điều 166, 167, 168, 170 và khoản 2 Điều 133).
-
-# ===== 3.4 Giao dịch dân sự =====
-- id: c3-giao-dich-hieu-luc
-  muc: "3.4"
-  tieu_de: Giao dịch dân sự và ba điều kiện có hiệu lực
-  loai: khai-niem
-  khoi:
-    - md: |
-        Hai người bắt tay mua bán rồi, có phải lúc nào cũng được luật bảo vệ?
-
-        Không. **Giao dịch dân sự** là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự. Nó chỉ có hiệu lực khi đủ ba điều kiện: (a) chủ thể có năng lực pháp luật, năng lực hành vi phù hợp; (b) chủ thể hoàn toàn tự nguyện; (c) mục đích, nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội. Ngoài ba điều kiện này, **hình thức** chỉ là điều kiện có hiệu lực khi luật có quy định.
-
-        Anh Khôi (25 tuổi, tỉnh táo) tự nguyện bán chiếc xe máy của mình cho chị Lan giá 30 triệu, mục đích mua bán hợp pháp. Đủ ba điều kiện nên giao dịch có hiệu lực. Các thẻ sau lần lượt đổi một chi tiết của câu chuyện này để xem giao dịch vô hiệu vì điều kiện nào.
-    - luat: { van_ban: blds, dieu: 116, trich: "Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự." }
-    - luat: { van_ban: blds, dieu: 117, khoan: 1, diem: b, trich: "Chủ thể tham gia giao dịch dân sự hoàn toàn tự nguyện;" }
-    - luat: { van_ban: blds, dieu: 117, khoan: 2, trich: "Hình thức của giao dịch dân sự là điều kiện có hiệu lực của giao dịch dân sự trong trường hợp luật có quy định." }
-
-- id: c3-vo-hieu-chu-the
-  muc: "3.4"
-  tieu_de: Vô hiệu vì chủ thể chưa đủ năng lực
-  loai: khai-niem
-  khoi:
-    - md: |
-        Học sinh 16 tuổi tự bán xe máy của mình thì giao dịch có bị vô hiệu không?
-
-        Có thể. Giao dịch do người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi hoặc người bị hạn chế năng lực hành vi dân sự xác lập thì **theo yêu cầu của người đại diện của họ**, Tòa án tuyên bố vô hiệu, **nếu** theo luật giao dịch đó phải do người đại diện xác lập hoặc đồng ý. Luật lập ra quy định này để bảo vệ người yếu thế.
-
-        Đổi chi tiết câu chuyện: Khôi lúc này 16 tuổi, tự bán chiếc xe máy (động sản phải đăng ký) cho chị Lan mà mẹ không đồng ý. Theo khoản 4 Điều 21, giao dịch đó phải có người đại diện đồng ý, nên mẹ Khôi có quyền yêu cầu Tòa án tuyên bố vô hiệu.
-
-        Giao dịch **không** bị vô hiệu nếu thuộc ngoại lệ, ví dụ chỉ làm phát sinh quyền cho người chưa thành niên (được tặng quà), hoặc người đó thừa nhận hiệu lực sau khi đã thành niên.
-    - luat: { van_ban: blds, dieu: 125, khoan: 1, trich: "Khi giao dịch dân sự do người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi hoặc người bị hạn chế năng lực hành vi dân sự xác lập, thực hiện thì theo yêu cầu của người đại diện của người đó, Tòa án tuyên bố giao dịch đó vô hiệu nếu theo quy định của pháp luật giao dịch này phải do người đại diện của họ xác lập, thực hiện hoặc đồng ý, trừ trường hợp quy định tại khoản 2 Điều này." }
-    - luat: { van_ban: blds, dieu: 125, khoan: 2, diem: b, trich: "Giao dịch dân sự chỉ làm phát sinh quyền hoặc chỉ miễn trừ nghĩa vụ cho người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi, người bị hạn chế năng lực hành vi dân sự với người đã xác lập, thực hiện giao dịch với họ;" }
-
-- id: c3-vo-hieu-lua-doi-de-doa
-  muc: "3.4"
-  tieu_de: Vô hiệu vì bị lừa dối, đe dọa, cưỡng ép
-  loai: khai-niem
-  khoi:
-    - md: |
-        Bị người ta nói dối để mình ký hợp đồng, với bị người ta dọa để mình ký, có khác nhau không?
-
-        Khác ở cách làm mất sự tự nguyện. **Lừa dối** là hành vi cố ý của một bên hoặc người thứ ba làm cho bên kia **hiểu sai lệch** về chủ thể, tính chất của đối tượng hoặc nội dung giao dịch nên đã ký. **Đe dọa, cưỡng ép** là hành vi cố ý làm cho bên kia **buộc phải** giao dịch để tránh thiệt hại về tính mạng, sức khỏe, danh dự, uy tín, nhân phẩm, tài sản của mình hoặc người thân. Cả hai đều cho bên bị hại quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu, vì giao dịch thiếu điều kiện tự nguyện.
-
-        Đổi chi tiết của câu chuyện xe máy (Khôi bán xe cho Lan):
-        - Phiên bản A: Lan nói xe này sắp bị thu hồi biển số, Khôi tin nên bán rẻ, sự thật là không có chuyện đó. Khôi bị **lừa dối**.
-        - Phiên bản B: Lan dọa sẽ đánh Khôi nếu không bán xe giá 30 triệu, Khôi sợ nên ký. Khôi bị **đe dọa, cưỡng ép**.
-        Cả hai phiên bản, Khôi đều có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu.
-    - luat: { van_ban: blds, dieu: 127, trich: "Khi một bên tham gia giao dịch dân sự do bị lừa dối hoặc bị đe dọa, cưỡng ép thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu." }
-    - luat: { van_ban: blds, dieu: 127, trich: "Lừa dối trong giao dịch dân sự là hành vi cố ý của một bên hoặc của người thứ ba nhằm làm cho bên kia hiểu sai lệch về chủ thể, tính chất của đối tượng hoặc nội dung của giao dịch dân sự nên đã xác lập giao dịch đó." }
-
-- id: c3-vo-hieu-nham-lan
-  muc: "3.4"
-  tieu_de: Vô hiệu vì nhầm lẫn
-  loai: khai-niem
-  khoi:
-    - md: |
-        Nhầm lẫn khi mua đồ thì có được hủy giao dịch không?
-
-        Có, nếu nhầm lẫn làm cho một bên hoặc các bên **không đạt được mục đích** của việc xác lập giao dịch. Khác lừa dối ở chỗ không ai cố ý làm cho bên kia hiểu sai: người ta tự hiểu nhầm. Bên bị nhầm lẫn có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu.
-
-        Chị Lan (người mua) đến xem hai chiếc xe giống hệt nhau và nhầm tưởng chiếc Khôi bán là chiếc đã đăng ký tên Khôi, nhưng thực tế là chiếc khác không có giấy tờ. Không ai cố ý nói sai, chị chỉ nhầm, và mục đích mua xe có giấy tờ không đạt được. Chị Lan có quyền yêu cầu Tòa án tuyên bố vô hiệu.
-    - luat: { van_ban: blds, dieu: 126, khoan: 1, trich: "Trường hợp giao dịch dân sự được xác lập có sự nhầm lẫn làm cho một bên hoặc các bên không đạt được mục đích của việc xác lập giao dịch thì bên bị nhầm lẫn có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu, trừ trường hợp quy định tại khoản 2 Điều này." }
-
-- id: c3-bay-nham-lan-khac-phuc
-  muc: "3.4"
-  tieu_de: Nhầm lẫn nhưng mục đích vẫn đạt được
-  loai: bay
-  khoi:
-    - bay: Nhầm lẫn mà mục đích vẫn đạt được hoặc sửa ngay được thì không vô hiệu
-      md: >-
-        Chị Lan nhầm tưởng xe Khôi bán màu đỏ, thực tế màu cam, nhưng chị chỉ cần xe chạy được và có đủ giấy tờ nên mục đích mua xe vẫn đạt được: giao dịch không vô hiệu. Tương tự, nếu hai bên khắc phục ngay được chỗ nhầm (đổi đúng chiếc xe cần mua) mà mục đích vẫn đạt được thì cũng không vô hiệu. So với thẻ nhầm lẫn: cùng là nhầm, nhưng chị Lan nhầm làm mất mục đích mua xe có giấy tờ thì vô hiệu, còn nhầm màu mà mục đích vẫn đạt thì không.
-    - luat: { van_ban: blds, dieu: 126, khoan: 2, trich: "Giao dịch dân sự được xác lập có sự nhầm lẫn không vô hiệu trong trường hợp mục đích xác lập giao dịch dân sự của các bên đã đạt được hoặc các bên có thể khắc phục ngay được sự nhầm lẫn làm cho mục đích của việc xác lập giao dịch dân sự vẫn đạt được." }
-
-- id: c3-vo-hieu-gia-tao
-  muc: "3.4"
-  tieu_de: Vô hiệu vì trái điều cấm, đạo đức xã hội hoặc giả tạo
-  loai: khai-niem
-  khoi:
-    - md: |
-        Hai người cùng thỏa thuận ký giả một hợp đồng để che một hợp đồng khác thì sao?
-
-        Có hai căn cứ vô hiệu khác loại, vì thiếu điều kiện về **mục đích, nội dung** (không vi phạm điều cấm, không trái đạo đức xã hội). **Điều cấm của luật** là quy định luật không cho phép làm hành vi nhất định; **đạo đức xã hội** là chuẩn mực ứng xử chung được cộng đồng thừa nhận. Giao dịch có mục đích, nội dung vi phạm điều cấm hoặc trái đạo đức xã hội thì vô hiệu. **Giao dịch giả tạo** là giao dịch xác lập giả để che giấu giao dịch khác: giao dịch giả tạo vô hiệu, còn giao dịch bị che giấu vẫn có hiệu lực (trừ khi nó cũng vô hiệu vì lý do khác).
-
-        Đổi chi tiết câu chuyện xe máy: Khôi và Lan thật ra tặng cho nhau chiếc xe nhưng ký hợp đồng "mua bán 30 triệu" cho tiện. Hợp đồng mua bán giả vô hiệu; giao dịch tặng cho bị che giấu vẫn có hiệu lực nếu hợp pháp.
-
-        Điểm đặc biệt: với hai loại vô hiệu này (trái điều cấm, giả tạo), thời hiệu yêu cầu Tòa án tuyên bố vô hiệu **không bị hạn chế** (xem thẻ thời hiệu 2 năm).
-    - luat: { van_ban: blds, dieu: 123, trich: "Giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật, trái đạo đức xã hội thì vô hiệu." }
-    - luat: { van_ban: blds, dieu: 124, khoan: 1, trich: "Khi các bên xác lập giao dịch dân sự một cách giả tạo nhằm che giấu một giao dịch dân sự khác thì giao dịch dân sự giả tạo vô hiệu, còn giao dịch dân sự bị che giấu vẫn có hiệu lực, trừ trường hợp giao dịch đó cũng vô hiệu theo quy định của Bộ luật này hoặc luật khác có liên quan." }
-
-- id: c3-vo-hieu-hinh-thuc
-  muc: "3.4"
-  tieu_de: Vô hiệu vì sai hình thức và ngưỡng hai phần ba
-  loai: khai-niem
-  khoi:
-    - md: |
-        Hợp đồng bán nhà viết tay, không công chứng, đã thực hiện gần hết rồi thì sao?
-
-        Giao dịch vi phạm quy định về **hình thức** (khi hình thức là điều kiện có hiệu lực) thì vô hiệu. Nhưng nếu đã **thực hiện ít nhất hai phần ba nghĩa vụ**, theo yêu cầu của một bên hoặc các bên, Tòa án có thể ra quyết định **công nhận hiệu lực**. Lý do của mốc này: khi phần lớn nghĩa vụ đã thực hiện, các bên đã tin tưởng và đã bỏ nhiều công sức, tiền của, nên tuyên vô hiệu rồi hoàn trả lại sẽ gây xáo trộn lớn hơn là công nhận.
-
-        Anh Dũng bán căn nhà cho ông Hòa bằng giấy viết tay (giả sử luật bắt buộc công chứng). Ông Hòa đã trả 70% giá nhà, anh Dũng đã giao nhà. Mức thực hiện vượt hai phần ba (khoảng 66,7%) nên Tòa có thể công nhận hiệu lực, và các bên không phải đi công chứng nữa. Nếu ông Hòa mới trả 40% giá thì chưa đủ ngưỡng, giao dịch vô hiệu.
-    - luat: { van_ban: blds, dieu: 129, khoan: 2, trich: "Giao dịch dân sự đã được xác lập bằng văn bản nhưng vi phạm quy định bắt buộc về công chứng, chứng thực mà một bên hoặc các bên đã thực hiện ít nhất hai phần ba nghĩa vụ trong giao dịch thì theo yêu cầu của một bên hoặc các bên, Tòa án ra quyết định công nhận hiệu lực của giao dịch đó. Trong trường hợp này, các bên không phải thực hiện việc công chứng, chứng thực." }
-
-- id: c3-hau-qua-vo-hieu
-  muc: "3.4"
-  tieu_de: Hậu quả khi giao dịch vô hiệu
-  loai: khai-niem
-  khoi:
-    - md: |
-        Giao dịch bị tuyên vô hiệu rồi, tiền và hàng đã trao đổi sẽ xử lý ra sao?
-
-        Giao dịch vô hiệu **không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ** của các bên **kể từ thời điểm xác lập**, tức là coi như chưa từng có hiệu lực. Các bên **khôi phục lại tình trạng ban đầu**, hoàn trả cho nhau những gì đã nhận; không trả được bằng hiện vật thì trả bằng tiền. Bên ngay tình thu hoa lợi, lợi tức không phải hoàn trả. Bên có lỗi gây thiệt hại phải bồi thường.
-
-        Hợp đồng bán xe của Khôi (16 tuổi) cho Lan bị Tòa tuyên vô hiệu: Lan trả lại xe cho Khôi, Khôi hoàn lại 30 triệu cho Lan. Nếu Lan đã làm hỏng xe và không trả được hiện vật, Lan phải trả giá trị xe thành tiền.
-    - luat: { van_ban: blds, dieu: 131, khoan: 1, trich: "Giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm giao dịch được xác lập." }
-    - luat: { van_ban: blds, dieu: 131, khoan: 2, trich: "Khi giao dịch dân sự vô hiệu thì các bên khôi phục lại tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận." }
-
-- id: c3-thoi-hieu-vo-hieu
-  muc: "3.4"
-  tieu_de: Thời hiệu 2 năm để yêu cầu tuyên bố vô hiệu
-  loai: khai-niem
-  khoi:
-    - md: |
-        Bị lừa mua xe rồi, bao lâu thì hết quyền xin Tòa tuyên bố hợp đồng vô hiệu?
-
-        **Hai năm** với năm loại vô hiệu: chủ thể chưa đủ năng lực (Điều 125), nhầm lẫn (126), lừa dối, đe dọa, cưỡng ép (127), không nhận thức được hành vi (128) và sai hình thức (129). Hết 2 năm mà không yêu cầu thì giao dịch **có hiệu lực**. Mốc 2 năm giúp giao dịch sớm ổn định, không treo lơ lửng mãi. Thời điểm bắt đầu tính tùy loại: với lừa dối là kể từ ngày người bị lừa biết hoặc phải biết mình bị lừa; với đe dọa, cưỡng ép là kể từ ngày hành vi đe dọa chấm dứt.
-
-        Khôi bị Lan lừa, đến 01/3/2025 mới phát hiện. Hạn chót để Khôi yêu cầu Tòa án là ngày 01/3/2027. Sau đó giao dịch có hiệu lực dù từng bị lừa.
-    - luat: { van_ban: blds, dieu: 132, khoan: 2, trich: "Hết thời hiệu quy định tại khoản 1 Điều này mà không có yêu cầu tuyên bố giao dịch dân sự vô hiệu thì giao dịch dân sự có hiệu lực." }
-    - luat: { van_ban: blds, dieu: 132, khoan: 1, diem: b, trich: "Người bị nhầm lẫn, bị lừa dối biết hoặc phải biết giao dịch được xác lập do bị nhầm lẫn, do bị lừa dối;" }
-
-- id: c3-bay-vo-hieu-khong-han-che
-  muc: "3.4"
-  tieu_de: Trái điều cấm và giả tạo không có thời hiệu 2 năm
-  loai: bay
-  khoi:
-    - bay: Hai loại vô hiệu không bị hạn chế thời hiệu
-      md: >-
-        Hợp đồng mua bán chất cấm (trái điều cấm) hay hợp đồng giả tạo che giấu việc khác có thể bị yêu cầu tuyên bố vô hiệu bất cứ lúc nào, không có mốc 2 năm. Lý do: loại này vi phạm điều luật cấm hoặc che giấu sự thật, lợi ích bảo vệ lớn hơn nhu cầu ổn định giao dịch. Người học hay áp thẳng "mọi vô hiệu đều 2 năm", dễ sai: Điều 132 nêu 2 năm cho các Điều 125 đến 129, còn Điều 123 và 124 thì không hạn chế.
-    - luat: { van_ban: blds, dieu: 132, khoan: 3, trich: "Đối với giao dịch dân sự quy định tại Điều 123 và Điều 124 của Bộ luật này thì thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu không bị hạn chế." }
-
-- id: c3-dai-dien
-  muc: "3.4"
-  tieu_de: Đại diện
-  loai: khai-niem
-  khoi:
-    - md: |
-        Người đại diện ký hợp đồng thay mình thì quyền, nghĩa vụ thuộc về ai?
-
-        **Đại diện** là việc cá nhân, pháp nhân (**người đại diện**) nhân danh và vì lợi ích của cá nhân, pháp nhân khác (**người được đại diện**) xác lập, thực hiện giao dịch dân sự. Chữ then chốt là "**nhân danh** và **vì lợi ích** của người được đại diện": người đại diện ký tên người được đại diện, nên hậu quả pháp lý thuộc về người được đại diện.
-
-        Bà Thu ủy quyền cho con trai là Hải thay bà ký hợp đồng cho thuê nhà. Hải ký "nhân danh bà Thu". Tiền thuê nhà thuộc về bà Thu, không thuộc Hải. Ngoại lệ: việc luật buộc phải tự mình làm (như tự lập di chúc) thì không nhờ người đại diện được.
-    - luat: { van_ban: blds, dieu: 134, khoan: 1, trich: "Đại diện là việc cá nhân, pháp nhân (sau đây gọi chung là người đại diện) nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác (sau đây gọi chung là người được đại diện) xác lập, thực hiện giao dịch dân sự." }
-    - luat: { van_ban: blds, dieu: 134, khoan: 2, trich: "Cá nhân không được để người khác đại diện cho mình nếu pháp luật quy định họ phải tự mình xác lập, thực hiện giao dịch đó." }
-
-- id: c3-thoi-hieu-ba-loai
-  muc: "3.4"
-  tieu_de: Thời hiệu khởi kiện và các loại thời hiệu
-  loai: khai-niem
-  khoi:
-    - md: |
-        Để lâu quá thì có còn kiện được không?
-
-        **Thời hiệu** là thời hạn do luật quy định mà khi kết thúc thì phát sinh hậu quả pháp lý. Luật chia bốn loại: **hưởng quyền dân sự** (hết thời hạn thì được hưởng quyền), **miễn trừ nghĩa vụ** (hết thời hạn thì được miễn nghĩa vụ), **khởi kiện vụ án dân sự** (hết thời hạn thì mất quyền khởi kiện) và **yêu cầu giải quyết việc dân sự** (hết thời hạn thì mất quyền yêu cầu). Thời hiệu khởi kiện tính từ ngày người có quyền **biết hoặc phải biết** quyền, lợi ích hợp pháp của mình bị xâm phạm. Tòa án chỉ áp dụng thời hiệu khi có yêu cầu của một bên, và yêu cầu phải đưa ra **trước khi Tòa án cấp sơ thẩm ra bản án**.
-
-        Ông Hòa hết thời hạn 10 năm chiếm hữu ngay tình chiếc xe nên thành chủ sở hữu: đây là thời hiệu **hưởng quyền** (xem thẻ 10 và 30 năm). Còn thời hiệu mà sau đó người khác mất quyền kiện đòi xe là thời hiệu **khởi kiện**.
-    - luat: { van_ban: blds, dieu: 150, khoan: 3, trich: "Thời hiệu khởi kiện là thời hạn mà chủ thể được quyền khởi kiện để yêu cầu Tòa án giải quyết vụ án dân sự bảo vệ quyền và lợi ích hợp pháp bị xâm phạm; nếu thời hạn đó kết thúc thì mất quyền khởi kiện." }
-    - luat: { van_ban: blds, dieu: 154, khoan: 1, trich: "Thời hiệu khởi kiện vụ án dân sự được tính từ ngày người có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm, trừ trường hợp pháp luật có quy định khác." }
 
 # ===== 3.5 Thừa kế =====
 - id: c3-mo-thua-ke-di-san
@@ -558,6 +463,42 @@
         Ông Thành chết ngày 05/3. Ngày 05/3 là thời điểm mở thừa kế. Ông có một chiếc xe riêng (tài sản riêng, tính trọn vào di sản) và cùng ông Tâm góp tiền mua một mảnh đất, mỗi người một nửa. Di sản gồm chiếc xe và nửa mảnh đất của ông Thành, không gồm nửa của ông Tâm.
     - luat: { van_ban: blds, dieu: 611, khoan: 1, trich: "Thời điểm mở thừa kế là thời điểm người có tài sản chết." }
     - luat: { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+
+- id: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  tieu_de: Chồng chết, tài sản chung phải chia đôi trước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Chồng mất, ngôi nhà vợ chồng cùng gây dựng có phải toàn bộ là di sản của người chồng không?
+
+        Không. **Di sản** là tài sản của người chết để lại. Khi hai vợ chồng có **tài sản chung** (tài sản tạo ra trong thời kỳ hôn nhân, mỗi người sở hữu như nhau), chỉ **phần của người chết** trong khối chung mới là di sản. Vì vậy phải làm hai bước: **bước 1** chia đôi tài sản chung, nửa của người còn sống không phải di sản; **bước 2** lấy nửa của người chết, cộng tài sản riêng của người đó (nếu có), ra di sản rồi mới chia thừa kế.
+
+        Ông Hiệp chết không để lại di chúc. Vợ chồng ông có tài sản chung 1.600 triệu, ông còn 400 triệu tài sản riêng (thừa kế riêng từ cha ông). Bà Mai (vợ) và hai con An, Bình là hàng thừa kế thứ nhất. Bước 1: 1.600 : 2 = 800 triệu, nửa của bà Mai thuộc về bà, không phải di sản. Bước 2: di sản = 800 + 400 = 1.200 triệu, chia cho 3 người cùng hàng: 1.200 : 3 = 400 triệu mỗi người. Bà Mai nhận tổng cộng 800 + 400 = 1.200 triệu (Hình 3.5).
+    - hinh: hinh/chia-doi-tai-san-chung.svg
+      chu_thich: "Hình 3.5. Ông Hiệp chết, chia đôi tài sản chung 1.600 triệu trước rồi mới tính di sản 1.200 triệu chia cho 3 người, mỗi người 400 triệu."
+    - luat: { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản. Phần tài sản của vợ, chồng chết hoặc bị Tòa án tuyên bố là đã chết được chia theo quy định của pháp luật về thừa kế." }
+    - luat: { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+
+- id: c3-bay-chia-ca-khoi-chung
+  muc: "3.5"
+  tieu_de: Lấy cả khối tài sản chung làm di sản
+  loai: bay
+  khoi:
+    - bay: Đem cả 1.600 triệu ra chia ba
+      md: |
+        Với ông Hiệp, nếu lấy cả 1.600 triệu chung rồi chia 3 thì mỗi người được hơn 533 triệu và bà Mai chỉ nhận một suất. Cách này sai vì quên rằng 800 triệu trong đó đã là của bà Mai từ đầu. Đúng: bà Mai có 800 triệu của mình và cộng thêm 400 triệu thừa kế. Gặp đề có tài sản chung vợ chồng, câu đầu tiên phải hỏi: đã chia đôi chưa?
+    - luat: { van_ban: hngd, dieu: 33, khoan: 2, trich: "Tài sản chung của vợ chồng thuộc sở hữu chung hợp nhất, được dùng để bảo đảm nhu cầu của gia đình, thực hiện nghĩa vụ chung của vợ chồng." }
+
+- id: c3-bay-tai-san-rieng-khong-chia-doi
+  muc: "3.5"
+  tieu_de: Tài sản riêng không chia đôi
+  loai: bay
+  khoi:
+    - bay: Cái gì cũng chia đôi?
+      md: |
+        Chỉ **tài sản chung** mới chia đôi. Tài sản mà người chồng có trước khi cưới, hoặc được thừa kế riêng, tặng cho riêng, là **tài sản riêng**: toàn bộ thuộc di sản của ông, không chia đôi với vợ. Chẳng hạn căn nhà bà Liên có trước khi kết hôn: khi bà chết, cả căn nhà là di sản của bà, chồng bà không được "lấy trước một nửa".
+    - luat: { van_ban: hngd, dieu: 43, khoan: 1, trich: "Tài sản riêng của vợ, chồng gồm tài sản mà mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, được tặng cho riêng trong thời kỳ hôn nhân;" }
 
 - id: c3-nguoi-thua-ke
   muc: "3.5"
@@ -775,9 +716,176 @@
     - luat: { van_ban: blds, dieu: 615, khoan: 1, trich: "Những người hưởng thừa kế có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại, trừ trường hợp có thỏa thuận khác." }
     - luat: { van_ban: blds, dieu: 615, khoan: 3, trich: "Trường hợp di sản đã được chia thì mỗi người thừa kế thực hiện nghĩa vụ tài sản do người chết để lại tương ứng nhưng không vượt quá phần tài sản mà mình đã nhận, trừ trường hợp có thỏa thuận khác." }
 
-# ===== 3.6 Tố tụng dân sự (soạn từ Bộ luật Tố tụng dân sự; slide chương 3 không có phần này) =====
-- id: c3-vu-an-viec-dan-su
+# ===== 3.6 Đọc thêm: Giao dịch dân sự (ngoài trọng tâm thi thử) =====
+- id: c3-giao-dich-hieu-luc
   muc: "3.6"
+  tieu_de: Giao dịch dân sự và ba điều kiện có hiệu lực
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai người bắt tay mua bán rồi, có phải lúc nào cũng được luật bảo vệ?
+
+        Không. **Giao dịch dân sự** là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự. Nó chỉ có hiệu lực khi đủ ba điều kiện: (a) chủ thể có năng lực pháp luật, năng lực hành vi phù hợp; (b) chủ thể hoàn toàn tự nguyện; (c) mục đích, nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội. Ngoài ba điều kiện này, **hình thức** chỉ là điều kiện có hiệu lực khi luật có quy định.
+
+        Anh Khôi (25 tuổi, tỉnh táo) tự nguyện bán chiếc xe máy của mình cho chị Lan giá 30 triệu, mục đích mua bán hợp pháp. Đủ ba điều kiện nên giao dịch có hiệu lực. Các thẻ sau lần lượt đổi một chi tiết của câu chuyện này để xem giao dịch vô hiệu vì điều kiện nào.
+    - luat: { van_ban: blds, dieu: 116, trich: "Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự." }
+    - luat: { van_ban: blds, dieu: 117, khoan: 1, diem: b, trich: "Chủ thể tham gia giao dịch dân sự hoàn toàn tự nguyện;" }
+    - luat: { van_ban: blds, dieu: 117, khoan: 2, trich: "Hình thức của giao dịch dân sự là điều kiện có hiệu lực của giao dịch dân sự trong trường hợp luật có quy định." }
+
+- id: c3-vo-hieu-chu-the
+  muc: "3.6"
+  tieu_de: Vô hiệu vì chủ thể chưa đủ năng lực
+  loai: khai-niem
+  khoi:
+    - md: |
+        Học sinh 16 tuổi tự bán xe máy của mình thì giao dịch có bị vô hiệu không?
+
+        Có thể. Giao dịch do người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi hoặc người bị hạn chế năng lực hành vi dân sự xác lập thì **theo yêu cầu của người đại diện của họ**, Tòa án tuyên bố vô hiệu, **nếu** theo luật giao dịch đó phải do người đại diện xác lập hoặc đồng ý. Luật lập ra quy định này để bảo vệ người yếu thế.
+
+        Đổi chi tiết câu chuyện: Khôi lúc này 16 tuổi, tự bán chiếc xe máy (động sản phải đăng ký) cho chị Lan mà mẹ không đồng ý. Theo khoản 4 Điều 21, giao dịch đó phải có người đại diện đồng ý, nên mẹ Khôi có quyền yêu cầu Tòa án tuyên bố vô hiệu.
+
+        Giao dịch **không** bị vô hiệu nếu thuộc ngoại lệ, ví dụ chỉ làm phát sinh quyền cho người chưa thành niên (được tặng quà), hoặc người đó thừa nhận hiệu lực sau khi đã thành niên.
+    - luat: { van_ban: blds, dieu: 125, khoan: 1, trich: "Khi giao dịch dân sự do người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi hoặc người bị hạn chế năng lực hành vi dân sự xác lập, thực hiện thì theo yêu cầu của người đại diện của người đó, Tòa án tuyên bố giao dịch đó vô hiệu nếu theo quy định của pháp luật giao dịch này phải do người đại diện của họ xác lập, thực hiện hoặc đồng ý, trừ trường hợp quy định tại khoản 2 Điều này." }
+    - luat: { van_ban: blds, dieu: 125, khoan: 2, diem: b, trich: "Giao dịch dân sự chỉ làm phát sinh quyền hoặc chỉ miễn trừ nghĩa vụ cho người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi, người bị hạn chế năng lực hành vi dân sự với người đã xác lập, thực hiện giao dịch với họ;" }
+
+- id: c3-vo-hieu-lua-doi-de-doa
+  muc: "3.6"
+  tieu_de: Vô hiệu vì bị lừa dối, đe dọa, cưỡng ép
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị người ta nói dối để mình ký hợp đồng, với bị người ta dọa để mình ký, có khác nhau không?
+
+        Khác ở cách làm mất sự tự nguyện. **Lừa dối** là hành vi cố ý của một bên hoặc người thứ ba làm cho bên kia **hiểu sai lệch** về chủ thể, tính chất của đối tượng hoặc nội dung giao dịch nên đã ký. **Đe dọa, cưỡng ép** là hành vi cố ý làm cho bên kia **buộc phải** giao dịch để tránh thiệt hại về tính mạng, sức khỏe, danh dự, uy tín, nhân phẩm, tài sản của mình hoặc người thân. Cả hai đều cho bên bị hại quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu, vì giao dịch thiếu điều kiện tự nguyện.
+
+        Đổi chi tiết của câu chuyện xe máy (Khôi bán xe cho Lan):
+        - Phiên bản A: Lan nói xe này sắp bị thu hồi biển số, Khôi tin nên bán rẻ, sự thật là không có chuyện đó. Khôi bị **lừa dối**.
+        - Phiên bản B: Lan dọa sẽ đánh Khôi nếu không bán xe giá 30 triệu, Khôi sợ nên ký. Khôi bị **đe dọa, cưỡng ép**.
+        Cả hai phiên bản, Khôi đều có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu.
+    - luat: { van_ban: blds, dieu: 127, trich: "Khi một bên tham gia giao dịch dân sự do bị lừa dối hoặc bị đe dọa, cưỡng ép thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu." }
+    - luat: { van_ban: blds, dieu: 127, trich: "Lừa dối trong giao dịch dân sự là hành vi cố ý của một bên hoặc của người thứ ba nhằm làm cho bên kia hiểu sai lệch về chủ thể, tính chất của đối tượng hoặc nội dung của giao dịch dân sự nên đã xác lập giao dịch đó." }
+
+- id: c3-vo-hieu-nham-lan
+  muc: "3.6"
+  tieu_de: Vô hiệu vì nhầm lẫn
+  loai: khai-niem
+  khoi:
+    - md: |
+        Nhầm lẫn khi mua đồ thì có được hủy giao dịch không?
+
+        Có, nếu nhầm lẫn làm cho một bên hoặc các bên **không đạt được mục đích** của việc xác lập giao dịch. Khác lừa dối ở chỗ không ai cố ý làm cho bên kia hiểu sai: người ta tự hiểu nhầm. Bên bị nhầm lẫn có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu.
+
+        Chị Lan (người mua) đến xem hai chiếc xe giống hệt nhau và nhầm tưởng chiếc Khôi bán là chiếc đã đăng ký tên Khôi, nhưng thực tế là chiếc khác không có giấy tờ. Không ai cố ý nói sai, chị chỉ nhầm, và mục đích mua xe có giấy tờ không đạt được. Chị Lan có quyền yêu cầu Tòa án tuyên bố vô hiệu.
+    - luat: { van_ban: blds, dieu: 126, khoan: 1, trich: "Trường hợp giao dịch dân sự được xác lập có sự nhầm lẫn làm cho một bên hoặc các bên không đạt được mục đích của việc xác lập giao dịch thì bên bị nhầm lẫn có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu, trừ trường hợp quy định tại khoản 2 Điều này." }
+
+- id: c3-bay-nham-lan-khac-phuc
+  muc: "3.6"
+  tieu_de: Nhầm lẫn nhưng mục đích vẫn đạt được
+  loai: bay
+  khoi:
+    - bay: Nhầm lẫn mà mục đích vẫn đạt được hoặc sửa ngay được thì không vô hiệu
+      md: >-
+        Chị Lan nhầm tưởng xe Khôi bán màu đỏ, thực tế màu cam, nhưng chị chỉ cần xe chạy được và có đủ giấy tờ nên mục đích mua xe vẫn đạt được: giao dịch không vô hiệu. Tương tự, nếu hai bên khắc phục ngay được chỗ nhầm (đổi đúng chiếc xe cần mua) mà mục đích vẫn đạt được thì cũng không vô hiệu. So với thẻ nhầm lẫn: cùng là nhầm, nhưng chị Lan nhầm làm mất mục đích mua xe có giấy tờ thì vô hiệu, còn nhầm màu mà mục đích vẫn đạt thì không.
+    - luat: { van_ban: blds, dieu: 126, khoan: 2, trich: "Giao dịch dân sự được xác lập có sự nhầm lẫn không vô hiệu trong trường hợp mục đích xác lập giao dịch dân sự của các bên đã đạt được hoặc các bên có thể khắc phục ngay được sự nhầm lẫn làm cho mục đích của việc xác lập giao dịch dân sự vẫn đạt được." }
+
+- id: c3-vo-hieu-gia-tao
+  muc: "3.6"
+  tieu_de: Vô hiệu vì trái điều cấm, đạo đức xã hội hoặc giả tạo
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hai người cùng thỏa thuận ký giả một hợp đồng để che một hợp đồng khác thì sao?
+
+        Có hai căn cứ vô hiệu khác loại, vì thiếu điều kiện về **mục đích, nội dung** (không vi phạm điều cấm, không trái đạo đức xã hội). **Điều cấm của luật** là quy định luật không cho phép làm hành vi nhất định; **đạo đức xã hội** là chuẩn mực ứng xử chung được cộng đồng thừa nhận. Giao dịch có mục đích, nội dung vi phạm điều cấm hoặc trái đạo đức xã hội thì vô hiệu. **Giao dịch giả tạo** là giao dịch xác lập giả để che giấu giao dịch khác: giao dịch giả tạo vô hiệu, còn giao dịch bị che giấu vẫn có hiệu lực (trừ khi nó cũng vô hiệu vì lý do khác).
+
+        Đổi chi tiết câu chuyện xe máy: Khôi và Lan thật ra tặng cho nhau chiếc xe nhưng ký hợp đồng "mua bán 30 triệu" cho tiện. Hợp đồng mua bán giả vô hiệu; giao dịch tặng cho bị che giấu vẫn có hiệu lực nếu hợp pháp.
+
+        Điểm đặc biệt: với hai loại vô hiệu này (trái điều cấm, giả tạo), thời hiệu yêu cầu Tòa án tuyên bố vô hiệu **không bị hạn chế** (xem thẻ thời hiệu 2 năm).
+    - luat: { van_ban: blds, dieu: 123, trich: "Giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật, trái đạo đức xã hội thì vô hiệu." }
+    - luat: { van_ban: blds, dieu: 124, khoan: 1, trich: "Khi các bên xác lập giao dịch dân sự một cách giả tạo nhằm che giấu một giao dịch dân sự khác thì giao dịch dân sự giả tạo vô hiệu, còn giao dịch dân sự bị che giấu vẫn có hiệu lực, trừ trường hợp giao dịch đó cũng vô hiệu theo quy định của Bộ luật này hoặc luật khác có liên quan." }
+
+- id: c3-vo-hieu-hinh-thuc
+  muc: "3.6"
+  tieu_de: Vô hiệu vì sai hình thức và ngưỡng hai phần ba
+  loai: khai-niem
+  khoi:
+    - md: |
+        Hợp đồng bán nhà viết tay, không công chứng, đã thực hiện gần hết rồi thì sao?
+
+        Giao dịch vi phạm quy định về **hình thức** (khi hình thức là điều kiện có hiệu lực) thì vô hiệu. Nhưng nếu đã **thực hiện ít nhất hai phần ba nghĩa vụ**, theo yêu cầu của một bên hoặc các bên, Tòa án có thể ra quyết định **công nhận hiệu lực**. Lý do của mốc này: khi phần lớn nghĩa vụ đã thực hiện, các bên đã tin tưởng và đã bỏ nhiều công sức, tiền của, nên tuyên vô hiệu rồi hoàn trả lại sẽ gây xáo trộn lớn hơn là công nhận.
+
+        Anh Dũng bán căn nhà cho ông Hòa bằng giấy viết tay (giả sử luật bắt buộc công chứng). Ông Hòa đã trả 70% giá nhà, anh Dũng đã giao nhà. Mức thực hiện vượt hai phần ba (khoảng 66,7%) nên Tòa có thể công nhận hiệu lực, và các bên không phải đi công chứng nữa. Nếu ông Hòa mới trả 40% giá thì chưa đủ ngưỡng, giao dịch vô hiệu.
+    - luat: { van_ban: blds, dieu: 129, khoan: 2, trich: "Giao dịch dân sự đã được xác lập bằng văn bản nhưng vi phạm quy định bắt buộc về công chứng, chứng thực mà một bên hoặc các bên đã thực hiện ít nhất hai phần ba nghĩa vụ trong giao dịch thì theo yêu cầu của một bên hoặc các bên, Tòa án ra quyết định công nhận hiệu lực của giao dịch đó. Trong trường hợp này, các bên không phải thực hiện việc công chứng, chứng thực." }
+
+- id: c3-hau-qua-vo-hieu
+  muc: "3.6"
+  tieu_de: Hậu quả khi giao dịch vô hiệu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Giao dịch bị tuyên vô hiệu rồi, tiền và hàng đã trao đổi sẽ xử lý ra sao?
+
+        Giao dịch vô hiệu **không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ** của các bên **kể từ thời điểm xác lập**, tức là coi như chưa từng có hiệu lực. Các bên **khôi phục lại tình trạng ban đầu**, hoàn trả cho nhau những gì đã nhận; không trả được bằng hiện vật thì trả bằng tiền. Bên ngay tình thu hoa lợi, lợi tức không phải hoàn trả. Bên có lỗi gây thiệt hại phải bồi thường.
+
+        Hợp đồng bán xe của Khôi (16 tuổi) cho Lan bị Tòa tuyên vô hiệu: Lan trả lại xe cho Khôi, Khôi hoàn lại 30 triệu cho Lan. Nếu Lan đã làm hỏng xe và không trả được hiện vật, Lan phải trả giá trị xe thành tiền.
+    - luat: { van_ban: blds, dieu: 131, khoan: 1, trich: "Giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm giao dịch được xác lập." }
+    - luat: { van_ban: blds, dieu: 131, khoan: 2, trich: "Khi giao dịch dân sự vô hiệu thì các bên khôi phục lại tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận." }
+
+- id: c3-thoi-hieu-vo-hieu
+  muc: "3.6"
+  tieu_de: Thời hiệu 2 năm để yêu cầu tuyên bố vô hiệu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Bị lừa mua xe rồi, bao lâu thì hết quyền xin Tòa tuyên bố hợp đồng vô hiệu?
+
+        **Hai năm** với năm loại vô hiệu: chủ thể chưa đủ năng lực (Điều 125), nhầm lẫn (126), lừa dối, đe dọa, cưỡng ép (127), không nhận thức được hành vi (128) và sai hình thức (129). Hết 2 năm mà không yêu cầu thì giao dịch **có hiệu lực**. Mốc 2 năm giúp giao dịch sớm ổn định, không treo lơ lửng mãi. Thời điểm bắt đầu tính tùy loại: với lừa dối là kể từ ngày người bị lừa biết hoặc phải biết mình bị lừa; với đe dọa, cưỡng ép là kể từ ngày hành vi đe dọa chấm dứt.
+
+        Khôi bị Lan lừa, đến 01/3/2025 mới phát hiện. Hạn chót để Khôi yêu cầu Tòa án là ngày 01/3/2027. Sau đó giao dịch có hiệu lực dù từng bị lừa.
+    - luat: { van_ban: blds, dieu: 132, khoan: 2, trich: "Hết thời hiệu quy định tại khoản 1 Điều này mà không có yêu cầu tuyên bố giao dịch dân sự vô hiệu thì giao dịch dân sự có hiệu lực." }
+    - luat: { van_ban: blds, dieu: 132, khoan: 1, diem: b, trich: "Người bị nhầm lẫn, bị lừa dối biết hoặc phải biết giao dịch được xác lập do bị nhầm lẫn, do bị lừa dối;" }
+
+- id: c3-bay-vo-hieu-khong-han-che
+  muc: "3.6"
+  tieu_de: Trái điều cấm và giả tạo không có thời hiệu 2 năm
+  loai: bay
+  khoi:
+    - bay: Hai loại vô hiệu không bị hạn chế thời hiệu
+      md: >-
+        Hợp đồng mua bán chất cấm (trái điều cấm) hay hợp đồng giả tạo che giấu việc khác có thể bị yêu cầu tuyên bố vô hiệu bất cứ lúc nào, không có mốc 2 năm. Lý do: loại này vi phạm điều luật cấm hoặc che giấu sự thật, lợi ích bảo vệ lớn hơn nhu cầu ổn định giao dịch. Người học hay áp thẳng "mọi vô hiệu đều 2 năm", dễ sai: Điều 132 nêu 2 năm cho các Điều 125 đến 129, còn Điều 123 và 124 thì không hạn chế.
+    - luat: { van_ban: blds, dieu: 132, khoan: 3, trich: "Đối với giao dịch dân sự quy định tại Điều 123 và Điều 124 của Bộ luật này thì thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu không bị hạn chế." }
+
+- id: c3-dai-dien
+  muc: "3.6"
+  tieu_de: Đại diện
+  loai: khai-niem
+  khoi:
+    - md: |
+        Người đại diện ký hợp đồng thay mình thì quyền, nghĩa vụ thuộc về ai?
+
+        **Đại diện** là việc cá nhân, pháp nhân (**người đại diện**) nhân danh và vì lợi ích của cá nhân, pháp nhân khác (**người được đại diện**) xác lập, thực hiện giao dịch dân sự. Chữ then chốt là "**nhân danh** và **vì lợi ích** của người được đại diện": người đại diện ký tên người được đại diện, nên hậu quả pháp lý thuộc về người được đại diện.
+
+        Bà Thu ủy quyền cho con trai là Hải thay bà ký hợp đồng cho thuê nhà. Hải ký "nhân danh bà Thu". Tiền thuê nhà thuộc về bà Thu, không thuộc Hải. Ngoại lệ: việc luật buộc phải tự mình làm (như tự lập di chúc) thì không nhờ người đại diện được.
+    - luat: { van_ban: blds, dieu: 134, khoan: 1, trich: "Đại diện là việc cá nhân, pháp nhân (sau đây gọi chung là người đại diện) nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác (sau đây gọi chung là người được đại diện) xác lập, thực hiện giao dịch dân sự." }
+    - luat: { van_ban: blds, dieu: 134, khoan: 2, trich: "Cá nhân không được để người khác đại diện cho mình nếu pháp luật quy định họ phải tự mình xác lập, thực hiện giao dịch đó." }
+
+- id: c3-thoi-hieu-ba-loai
+  muc: "3.6"
+  tieu_de: Thời hiệu khởi kiện và các loại thời hiệu
+  loai: khai-niem
+  khoi:
+    - md: |
+        Để lâu quá thì có còn kiện được không?
+
+        **Thời hiệu** là thời hạn do luật quy định mà khi kết thúc thì phát sinh hậu quả pháp lý. Luật chia bốn loại: **hưởng quyền dân sự** (hết thời hạn thì được hưởng quyền), **miễn trừ nghĩa vụ** (hết thời hạn thì được miễn nghĩa vụ), **khởi kiện vụ án dân sự** (hết thời hạn thì mất quyền khởi kiện) và **yêu cầu giải quyết việc dân sự** (hết thời hạn thì mất quyền yêu cầu). Thời hiệu khởi kiện tính từ ngày người có quyền **biết hoặc phải biết** quyền, lợi ích hợp pháp của mình bị xâm phạm. Tòa án chỉ áp dụng thời hiệu khi có yêu cầu của một bên, và yêu cầu phải đưa ra **trước khi Tòa án cấp sơ thẩm ra bản án**.
+
+        Ông Hòa hết thời hạn 10 năm chiếm hữu ngay tình chiếc xe nên thành chủ sở hữu: đây là thời hiệu **hưởng quyền** (xem thẻ 10 và 30 năm). Còn thời hiệu mà sau đó người khác mất quyền kiện đòi xe là thời hiệu **khởi kiện**.
+    - luat: { van_ban: blds, dieu: 150, khoan: 3, trich: "Thời hiệu khởi kiện là thời hạn mà chủ thể được quyền khởi kiện để yêu cầu Tòa án giải quyết vụ án dân sự bảo vệ quyền và lợi ích hợp pháp bị xâm phạm; nếu thời hạn đó kết thúc thì mất quyền khởi kiện." }
+    - luat: { van_ban: blds, dieu: 154, khoan: 1, trich: "Thời hiệu khởi kiện vụ án dân sự được tính từ ngày người có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm, trừ trường hợp pháp luật có quy định khác." }
+
+# ===== 3.7 Đọc thêm: Tố tụng dân sự (soạn từ Bộ luật Tố tụng dân sự; slide chương 3 không có phần này) =====
+- id: c3-vu-an-viec-dan-su
+  muc: "3.7"
   tieu_de: Vụ án dân sự và việc dân sự
   loai: khai-niem
   khoi:
@@ -792,7 +900,7 @@
     - luat: { van_ban: bltds, dieu: 68, khoan: 5, trich: "Người yêu cầu giải quyết việc dân sự là người yêu cầu Tòa án công nhận hoặc không công nhận một sự kiện pháp lý làm căn cứ phát sinh quyền, nghĩa vụ về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động của mình hoặc của cơ quan, tổ chức, cá nhân khác; yêu cầu Tòa án công nhận cho mình quyền về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động." }
 
 - id: c3-duong-su
-  muc: "3.6"
+  muc: "3.7"
   tieu_de: Nguyên đơn, bị đơn, người có quyền lợi, nghĩa vụ liên quan
   loai: khai-niem
   khoi:
@@ -807,7 +915,7 @@
     - luat: { van_ban: bltds, dieu: 68, khoan: 4, trich: "Người có quyền lợi, nghĩa vụ liên quan trong vụ án dân sự là người tuy không khởi kiện, không bị kiện, nhưng việc giải quyết vụ án dân sự có liên quan đến quyền lợi, nghĩa vụ của họ" }
 
 - id: c3-nguyen-tac-tu-dinh-doat
-  muc: "3.6"
+  muc: "3.7"
   tieu_de: Đương sự quyết định việc kiện
   loai: khai-niem
   khoi:
@@ -821,7 +929,7 @@
     - luat: { van_ban: bltds, dieu: 5, khoan: 2, trich: "Trong quá trình giải quyết vụ việc dân sự, đương sự có quyền chấm dứt, thay đổi yêu cầu của mình hoặc thoả thuận với nhau một cách tự nguyện, không vi phạm điều cấm của luật và không trái đạo đức xã hội." }
 
 - id: c3-tham-quyen-cap
-  muc: "3.6"
+  muc: "3.7"
   tieu_de: Tòa án cấp nào xử sơ thẩm, phúc thẩm
   loai: khai-niem
   khoi:
@@ -835,7 +943,7 @@
     - luat: { van_ban: bltds, dieu: 37, khoan: 1, trich: "Tòa án nhân dân cấp tỉnh có thẩm quyền giải quyết theo thủ tục phúc thẩm những vụ việc mà bản án, quyết định chưa có hiệu lực pháp luật của Tòa án nhân dân khu vực bị kháng cáo, kháng nghị" }
 
 - id: c3-tham-quyen-lanh-tho
-  muc: "3.6"
+  muc: "3.7"
   tieu_de: Nộp đơn ở Tòa án nơi nào
   loai: khai-niem
   khoi:
@@ -848,7 +956,7 @@
     - luat: { van_ban: bltds, dieu: 39, khoan: 1, diem: a, trich: "Tòa án nơi bị đơn cư trú, làm việc, nếu bị đơn là cá nhân hoặc nơi bị đơn có trụ sở, nếu bị đơn là cơ quan, tổ chức có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động quy định tại các điều 26, 28, 30 và 32 của Bộ luật này;" }
 
 - id: c3-bay-tham-quyen-bds
-  muc: "3.6"
+  muc: "3.7"
   tieu_de: Tranh chấp bất động sản chỉ Tòa nơi có bất động sản
   loai: bay
   khoi:
@@ -858,7 +966,7 @@
     - luat: { van_ban: bltds, dieu: 39, khoan: 1, diem: c, trich: "Đối tượng tranh chấp là bất động sản thì chỉ Tòa án nơi có bất động sản có thẩm quyền giải quyết." }
 
 - id: c3-khoi-kien-thu-ly
-  muc: "3.6"
+  muc: "3.7"
   tieu_de: Khởi kiện và thụ lý vụ án (7 ngày, 3 ngày làm việc)
   loai: khai-niem
   khoi:
@@ -873,7 +981,7 @@
     - luat: { van_ban: bltds, dieu: 196, khoan: 1, trich: "Trong thời hạn 03 ngày làm việc, kể từ ngày thụ lý vụ án, Thẩm phán phải thông báo bằng văn bản cho nguyên đơn, bị đơn, cơ quan, tổ chức, cá nhân có quyền lợi, nghĩa vụ liên quan đến việc giải quyết vụ án, cho Viện kiểm sát cùng cấp về việc Tòa án đã thụ lý vụ án." }
 
 - id: c3-nghia-vu-chung-minh
-  muc: "3.6"
+  muc: "3.7"
   tieu_de: Ai phải chứng minh
   loai: khai-niem
   khoi:
@@ -888,7 +996,7 @@
     - luat: { van_ban: bltds, dieu: 92, khoan: 2, trich: "Một bên đương sự thừa nhận hoặc không phản đối những tình tiết, sự kiện, tài liệu, văn bản, kết luận của cơ quan chuyên môn mà bên đương sự kia đưa ra thì bên đương sự đó không phải chứng minh." }
 
 - id: c3-phan-to
-  muc: "3.6"
+  muc: "3.7"
   tieu_de: Yêu cầu phản tố của bị đơn
   loai: khai-niem
   khoi:
