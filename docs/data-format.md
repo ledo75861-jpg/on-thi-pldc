@@ -25,8 +25,13 @@ ma: c2
 so: 2
 ten: Hình sự, tố tụng hình sự, phòng chống tham nhũng
 doi_chieu_slide: true      # false: trang ghi "chưa đối chiếu slide"
-muc: { "2.1": Tội phạm, "2.2": Hình phạt }
+muc: { "2.1": Tội phạm, "2.2": Hình phạt, "2.3": Phòng chống tham nhũng }
+doc_them: ["2.3"]          # tùy chọn: true (cả chương) hoặc danh sách mục "Đọc thêm"
 ```
+
+**Đọc thêm** (phần ngoài trọng tâm thi, theo thầy cô 19/12): khai báo `doc_them` trong `chuong.yaml`; không cần đánh dấu từng thẻ, từng câu.
+Thẻ và câu thuộc mục đó tự có nhãn "Đọc thêm", xếp cuối chương, vẫn học và luyện được. Không vào thi thử: câu `nhom: thi-thu` trong mục
+Đọc thêm là lỗi (chuyển thành câu luyện tập). Chương C5, C6 đặt `doc_them: true` và xếp cuối danh sách chương.
 
 ## 3. Thẻ (`the.yaml`)
 
@@ -102,12 +107,15 @@ từng giá trị trả về với biến thể. Lời giải và phương án d
 
 ## 5. Văn bản luật
 
+Mã văn bản bổ sung 19/12: `vbqppl` (Luật 64/2025/QH15), `vbqppl-sua` (Luật 87/2025/QH15, sửa 25 chỗ; trích Điều 4 mới ở đây với `dieu: 1`), `hngd` (Luật HN&GĐ 2014, Chương I, III, IV).
+Điều của `vbqppl` đã bị 87/2025 sửa liệt kê ở `dieu_da_sua` trong `config/kiem-tra.yaml`: trích bản cũ là lỗi.
+
 `van-ban/<mã>/thong-tin.yaml`: số hiệu, link nguồn, mã băm file gốc, các chương đã tách.
 `van-ban/<mã>/chu-thich.yaml`: chú thích cuối trang của bản hợp nhất, kèm ngày hiệu lực.
 Tạo lại: `python3 tools/van-ban/tao.py` (cần curl, libreoffice, pdftotext, python3-pdfplumber, pyyaml).
 
 ## Trang web
 - `npm run build` tạo `dist/` (danh sách chương tự lấy từ `content/`); `npm run dev` build rồi mở trang thử trên máy.
-- Cấu hình trang và đề thi thử (40 câu, 50 phút, số câu mỗi chương) ở `config/site.yaml`; sửa số ở đó, không sửa code. Câu `nhom: thi-thu` được ghép thành tối đa 3 đề không trùng nhau.
+- Cấu hình trang và đề thi thử (40 câu, 50 phút, số câu mỗi chương) ở `config/site.yaml`; sửa số ở đó, không sửa code. Từ 19/12: 2 đề, C1 12 (1 câu kiến thức chung), C2 9, C3 11, C4 8; C5, C6 và phần Đọc thêm không vào thi thử. Câu `nhom: thi-thu` được ghép thành tối đa 2 đề không trùng nhau.
 - Nút "Báo lỗi câu này": điền `bao_loi.form_url` (và `truong_ma_cau`) trong `config/site.yaml` để dùng Google Form; để trống thì mở issue GitHub có sẵn mã câu.
 - GitHub Pages: Settings → Pages → Source = GitHub Actions.
