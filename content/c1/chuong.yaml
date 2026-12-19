@@ -3,11 +3,12 @@ so: 1
 ten: Nhà nước và pháp luật
 gioi_thieu: Nguồn gốc, bản chất, đặc trưng của nhà nước; bộ máy nhà nước; thuộc tính, hình thức pháp luật; quy phạm pháp luật; vi phạm pháp luật và trách nhiệm pháp lý; kiến thức chung.
 doi_chieu_slide: true
+doc_them: ["1.6"]
 muc:
   "1.1": Nguồn gốc của nhà nước
   "1.2": Khái niệm, bản chất, đặc trưng của nhà nước
   "1.3": Bộ máy nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam
   "1.4": Khái niệm, thuộc tính, hình thức pháp luật
-  "1.5": Quy phạm pháp luật
+  "1.5": Quy phạm pháp luật, văn bản quy phạm pháp luật
   "1.6": Vi phạm pháp luật và trách nhiệm pháp lý
   "1.7": Kiến thức chung
