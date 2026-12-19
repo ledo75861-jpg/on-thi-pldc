@@ -1229,7 +1229,6 @@
     Anh Y có chịu trách nhiệm hình sự không? Không, vì mất khả năng nhận thức do bệnh. Vậy có áp dụng hình phạt được không? Không. Có biện pháp nào khác không? Có, Viện kiểm sát hoặc Tòa án căn cứ giám định có thể đưa anh vào cơ sở khám bệnh, chữa bệnh để bắt buộc chữa bệnh, thuộc nhóm biện pháp tư pháp (Điều 49).
 
 - id: c2-tt-pctn-dung-ngan-sach-lam-qua
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c2-pctn-qua-tang
@@ -1247,7 +1246,6 @@
     Kinh phí của sở là tài chính công không? Có. Điều 22 khoản 1 cho phép dùng tài chính công làm quà tặng trong trường hợp nào? Từ thiện, đối ngoại và trường hợp cần thiết khác do pháp luật quy định. Việc biếu lãnh đạo cấp trên dịp Tết có thuộc không? Không, nên sai quy định.
 
 - id: c2-tt-pctn-han-ke-khai-lan-dau
-  nhom: thi-thu
   dang: moc-thoi-han
   tinh_huong: true
   the: c2-pctn-thoi-diem-ke-khai
@@ -1265,7 +1263,6 @@
     Anh Phong có thuộc diện kê khai lần đầu không? Có, anh lần đầu giữ vị trí phải kê khai. Hạn là bao lâu kể từ ngày được bố trí? Chậm nhất 10 ngày. Vậy 03/6 cộng 10 ngày là ngày nào? Ngày 13/6.
 
 - id: c2-tt-pctn-xung-dot-anh-trai
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c2-pctn-xung-dot-loi-ich
@@ -1283,7 +1280,6 @@
     Công ty của anh ruột ông Hưng có lợi ích liên quan đến việc ông xét hồ sơ không? Có. Anh ruột có thuộc người thân thích không? Có. Khoản 8 Điều 3 gọi tình huống lợi ích của người thân thích có thể tác động không đúng đến công vụ là gì? Xung đột lợi ích.
 
 - id: c2-tt-nguoi-lam-chung-khong-tien-hanh-to-tung
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c2-tthh-nguoi-tien-hanh-tham-gia
@@ -1301,7 +1297,6 @@
     Thẩm phán, Hội thẩm, Thư ký Tòa án có thuộc nhóm người tiến hành tố tụng ở khoản 2 Điều 34 không? Có. Người làm chứng thì sao? Không, họ tham gia để làm rõ vụ án, thuộc người tham gia tố tụng. Vậy người không phải người tiến hành tố tụng là người làm chứng.
 
 - id: c2-tt-gia-han-tam-giu-ai-phe-chuan
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c2-tthh-tam-giu
@@ -1319,7 +1314,6 @@
     Ai là người ra quyết định gia hạn tạm giữ? Người ra quyết định tạm giữ. Việc gia hạn có cần ai phê chuẩn không? Có, mọi trường hợp gia hạn đều phải được Viện kiểm sát có thẩm quyền phê chuẩn (khoản 2 Điều 118). Vậy cơ quan phê chuẩn là Viện kiểm sát.
 
 - id: c2-tt-bi-cao-tu-ngay-nao
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c2-tthh-bi-can-bi-cao
@@ -1337,7 +1331,6 @@
     Bị cáo là người ở mốc nào? Người đã bị Tòa án quyết định đưa ra xét xử. Ngày nào Tòa án ra quyết định đó? 10/3. Vậy anh Tài là bị cáo từ ngày 10/3, không phải ngày truy tố hay ngày mở phiên tòa.
 
 - id: c2-tt-tu-thu-bi-tam-giu
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c2-tthh-tam-giu
