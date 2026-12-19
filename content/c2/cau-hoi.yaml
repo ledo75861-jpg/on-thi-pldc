@@ -1360,7 +1360,7 @@
   tinh_huong: false
   the: c2-dau-hieu-trai-phap-luat-hinh-su
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 20" }
   can_cu:
     - { van_ban: blhs, dieu: 2, khoan: 1, trich: "Chỉ người nào phạm một tội đã được Bộ luật Hình sự quy định mới phải chịu trách nhiệm hình sự." }
     - { van_ban: blhs, dieu: 8, khoan: 1, trich: "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự" }
@@ -1378,7 +1378,7 @@
   tinh_huong: false
   the: c2-tom-tat-bon-dau-hieu
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 6-8, 20-21" }
   can_cu:
     - { van_ban: blhs, dieu: 8, khoan: 1, trich: "do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý" }
   de: Nhận định nào sau đây SAI khi nói về tội phạm?
@@ -1395,7 +1395,7 @@
   tinh_huong: false
   the: c2-dau-hieu-co-loi
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 10-19" }
   can_cu:
     - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
   de: Nhận định nào sau đây đúng khi nói về người gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hậu quả?
@@ -1412,7 +1412,7 @@
   tinh_huong: false
   the: c2-bay-mien-trach-nhiem-van-la-toi-pham
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 21" }
   can_cu:
     - { van_ban: blhs, dieu: 29, khoan: 2, diem: b, trich: "Khi tiến hành điều tra, truy tố, xét xử, người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội nữa" }
   de: Nhận định nào sau đây đúng khi nói về người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội nữa trong lúc điều tra?
@@ -1429,7 +1429,7 @@
   tinh_huong: false
   the: c2-dau-hieu-toi-pham
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 8-9" }
   can_cu:
     - { van_ban: blhs, dieu: 8, khoan: 2, trich: "Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác." }
   de: Nhận định nào sau đây đúng khi nói về hành vi có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể?
@@ -1446,7 +1446,7 @@
   tinh_huong: true
   the: c2-tom-tat-bon-dau-hieu
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 6-8, 20-21" }
   can_cu:
     - { van_ban: blhs, dieu: 8, khoan: 2, trich: "Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác." }
   de: Anh Văn, 22 tuổi, tỉnh táo, lén lấy một chiếc thước kẻ giá 5 nghìn đồng của đồng nghiệp rồi mang về dùng. Vì sao hành vi của anh Văn không phải là tội phạm?
@@ -1463,7 +1463,7 @@
   tinh_huong: true
   the: c2-dau-hieu-co-loi
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 10-19" }
   can_cu:
     - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
   de: Chị Hà là y tá, tiêm thuốc đúng quy trình cho bệnh nhân. Bệnh nhân bị sốc phản vệ do một cơ địa hiếm chưa từng được ghi nhận và tử vong. Vì sao chị Hà không phải chịu trách nhiệm hình sự?
@@ -1480,7 +1480,7 @@
   tinh_huong: true
   the: c2-dau-hieu-trai-phap-luat-hinh-su
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 20" }
   can_cu:
     - { van_ban: blhs, dieu: 2, khoan: 1, trich: "Chỉ người nào phạm một tội đã được Bộ luật Hình sự quy định mới phải chịu trách nhiệm hình sự." }
     - { van_ban: blhs, dieu: 174, khoan: 1, trich: "Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác" }
@@ -1500,7 +1500,7 @@
   tinh_huong: false
   the: c2-dau-hieu-co-loi
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 10-19" }
   can_cu:
     - { van_ban: blhs, dieu: 8, khoan: 1, trich: "do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý" }
   de: Nhận định nào sau đây đúng khi nói về dấu hiệu lỗi trong khái niệm tội phạm?
@@ -1518,7 +1518,7 @@
   tinh_huong: false
   the: c2-dau-hieu-trai-phap-luat-hinh-su
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 20" }
   can_cu:
     - { van_ban: blhs, dieu: 2, khoan: 2, trich: "Chỉ pháp nhân thương mại nào phạm một tội đã được quy định tại Điều 76 của Bộ luật này mới phải chịu trách nhiệm hình sự." }
   de: Nhận định nào sau đây đúng khi nói về cơ sở trách nhiệm hình sự của pháp nhân thương mại?
@@ -1536,7 +1536,7 @@
   tinh_huong: true
   the: c2-dau-hieu-co-loi
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 10-19" }
   can_cu:
     - { van_ban: blhs, dieu: 11, khoan: 2, trich: "không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
     - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
@@ -1555,7 +1555,7 @@
   tinh_huong: true
   the: c2-bay-mien-trach-nhiem-van-la-toi-pham
   muc: "2.1"
-  nguon: { loai: luat }
+  nguon: { loai: luat, chi_tiet: "Đối chiếu slide chương 2, tr. 21" }
   can_cu:
     - { van_ban: blhs, dieu: 29, khoan: 2, diem: b, trich: "Khi tiến hành điều tra, truy tố, xét xử, người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội nữa" }
   de: Ông Đông cố ý gây thương tích cho người khác. Trong lúc xét xử, ông mắc bệnh hiểm nghèo nên không còn khả năng gây nguy hiểm cho xã hội, và Tòa án quyết định miễn trách nhiệm hình sự cho ông. Nhận định nào đúng về hành vi gây thương tích của ông Đông?
