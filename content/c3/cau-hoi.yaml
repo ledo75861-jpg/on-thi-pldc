@@ -1826,3 +1826,155 @@
   giai_thich: |
     Khoản 1 Điều 29: vợ, chồng bình đẳng, không phân biệt lao động trong gia đình và lao động có thu nhập. Phương án sai thêm sự phân biệt giữa hai loại lao động, hoặc trao quyền định đoạt cho một người (thu nhập cao hơn, người đứng tên).
 
+
+# Thêm 19/12 theo tỷ lệ dạng câu của đề thật HK232, HK243.
+- id: c3-tt-chet-cung-thoi-diem-the-vi
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-the-vi
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 619
+    trich: thì họ không được thừa kế di sản của nhau và di sản của mỗi người do người thừa kế của người đó hưởng, trừ trường hợp thừa kế thế vị theo quy định tại Điều 652 của Bộ luật này.
+  - van_ban: blds
+    dieu: 652
+    trich: Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống
+  tinh: tinh/tt-chet-cung-luc.py
+  de: Ông Phước và con trai là anh Toàn chết trong cùng một vụ tai nạn, không xác định được ai chết trước. Ông Phước không để lại di chúc, di sản {{D}} triệu đồng; vợ và cha mẹ ông đều đã mất. Ông có hai con là anh Toàn và chị Thơ. Anh Toàn có vợ là chị Mai và một con là bé Na. Bé Na được hưởng bao nhiêu từ di sản của ông Phước?
+  dap_an: '{{dung}} triệu đồng'
+  sai:
+  - chon: '{{s1}} triệu đồng'
+    vi_sao: Cho rằng anh Toàn chết cùng lúc nên cả nhánh mất quyền. Điều 619 vẫn cho cháu thừa kế thế vị.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Chia đều cho anh Toàn, chị Thơ và bé Na. Bé Na không phải hàng thứ nhất, chỉ thế vị phần của cha.
+  - chon: '{{s3}} triệu đồng'
+    vi_sao: Coi anh Toàn vẫn hưởng phần của mình rồi chia cho vợ và con. Người chết cùng thời điểm không thừa kế của nhau nên chị Mai không có phần.
+  giai_thich: 'Anh Toàn có được hưởng di sản của ông Phước không? Không, hai người coi là chết cùng thời điểm (Điều 619). Vậy phần của anh Toàn đi đâu? Bé Na thế vị nhận phần cha được hưởng nếu còn sống (Điều 652). Hàng thứ nhất còn hai suất (anh Toàn, chị Thơ), mỗi suất {{D}} : 2 = {{dung}} triệu đồng; bé Na nhận {{dung}} triệu đồng.'
+  bien_the:
+  - D: 600
+    dung: 300
+    s1: 0
+    s2: 200
+    s3: 150
+  - D: 840
+    dung: 420
+    s1: 0
+    s2: 280
+    s3: 210
+  - D: 1200
+    dung: 600
+    s1: 0
+    s2: 400
+    s3: 300
+  - D: 960
+    dung: 480
+    s1: 0
+    s2: 320
+    s3: 240
+- id: c3-tt-hai-phan-ba-con-chua-thanh-nien
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-khong-phu-thuoc-di-chuc
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 644
+    khoan: 1
+    diem: a
+    trich: Con chưa thành niên, cha, mẹ, vợ, chồng;
+  tinh: tinh/tt-hai-phan-ba-con-nho.py
+  de: Ông Hậu lập di chúc hợp pháp để lại toàn bộ di sản {{D}} triệu đồng cho cháu họ là anh Lâm. Khi ông chết, cha mẹ ông đã mất; ông còn vợ là bà Tư, con gái 15 tuổi là bé Hân và con trai 28 tuổi là anh Phát, khỏe mạnh, có việc làm. Bé Hân được hưởng bao nhiêu?
+  dap_an: '{{dung}} triệu đồng'
+  sai:
+  - chon: '{{s1}} triệu đồng'
+    vi_sao: Cho bé Hân trọn một suất theo pháp luật. Người không phụ thuộc di chúc chỉ được hai phần ba suất.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Làm theo di chúc. Con chưa thành niên vẫn được hai phần ba suất dù di chúc không cho.
+  - chon: '{{s3}} triệu đồng'
+    vi_sao: 'Tính suất cho bốn người, kể cả anh Lâm. Suất theo pháp luật chỉ chia cho hàng thứ nhất: vợ và hai con.'
+  giai_thich: 'Bé Hân có được di chúc cho hưởng không? Không. Bé có thuộc người thừa kế không phụ thuộc di chúc không? Có, bé là con chưa thành niên (điểm a khoản 1 Điều 644); anh Phát thành niên, có khả năng lao động nên không thuộc diện này. Một suất theo pháp luật là {{D}} : 3 = {{suat}} triệu đồng (vợ và hai con). Bé Hân được hai phần ba suất: {{dung}} triệu đồng.'
+  bien_the:
+  - D: 720
+    suat: 240
+    dung: 160
+    s1: 240
+    s2: 0
+    s3: 120
+  - D: 900
+    suat: 300
+    dung: 200
+    s1: 300
+    s2: 0
+    s3: 150
+  - D: 1080
+    suat: 360
+    dung: 240
+    s1: 360
+    s2: 0
+    s3: 180
+  - D: 540
+    suat: 180
+    dung: 120
+    s1: 180
+    s2: 0
+    s3: 90
+- id: c3-tt-tru-mai-tang-truoc-khi-chia
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-nghia-vu-thua-ke
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 658
+    khoan: 1
+    trich: Chi phí hợp lý theo tập quán cho việc mai táng.
+  tinh: tinh/tt-mai-tang.py
+  de: Ông Cường chết không để lại di chúc, di sản {{D}} triệu đồng; chi phí mai táng hợp lý hết {{m}} triệu đồng. Cha mẹ ông đã mất; ông còn vợ và hai con. Mỗi người thừa kế nhận được bao nhiêu?
+  dap_an: '{{dung}} triệu đồng'
+  sai:
+  - chon: '{{s1}} triệu đồng'
+    vi_sao: Quên trừ chi phí mai táng. Chi phí này được thanh toán trước tiên từ di sản.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Bắt mỗi người tự gánh toàn bộ chi phí mai táng. Chi phí chỉ trừ một lần vào di sản rồi mới chia.
+  - chon: '{{s3}} triệu đồng'
+    vi_sao: Bỏ sót vợ ông Cường. Vợ cũng thuộc hàng thừa kế thứ nhất.
+  giai_thich: Trước khi chia phải thanh toán khoản nào? Chi phí mai táng, đứng đầu thứ tự ưu tiên (khoản 1 Điều 658). Di sản còn lại bao nhiêu? {{D}} - {{m}} = {{con_lai}} triệu đồng. Hàng thứ nhất có mấy người? Vợ và hai con, nên mỗi người {{dung}} triệu đồng.
+  bien_the:
+  - D: 930
+    m: 30
+    con_lai: 900
+    dung: 300
+    s1: 310
+    s2: 280
+    s3: 450
+  - D: 1230
+    m: 30
+    con_lai: 1200
+    dung: 400
+    s1: 410
+    s2: 380
+    s3: 600
+  - D: 780
+    m: 60
+    con_lai: 720
+    dung: 240
+    s1: 260
+    s2: 200
+    s3: 360
+  - D: 960
+    m: 60
+    con_lai: 900
+    dung: 300
+    s1: 320
+    s2: 260
+    s3: 450

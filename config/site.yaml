@@ -21,3 +21,10 @@ thi_thu:
   theo_chuong: { c1: 12, c2: 9, c3: 11, c4: 8 }
   # Trong số câu của C1, số câu kiến thức chung (mã c1-kc-...)
   kien_thuc_chung: 1
+  # Số câu tối thiểu mỗi đề cho các dạng mà đề thật HK232, HK243 ra nhiều (đối chiếu 19/12):
+  # tổng hợp hình phạt ~3,5 câu/đề, chia thừa kế ~6, tách quy phạm ~2,5, thử việc ~3,5.
+  toi_thieu:
+    - { chuong: c1, dang: tach-qppl, so: 2 }
+    - { chuong: c2, dang: tong-hop-hinh-phat, so: 3 }
+    - { chuong: c3, dang: chia-thua-ke, so: 4 }
+    - { chuong: c4, muc: "4.2", so: 2 }

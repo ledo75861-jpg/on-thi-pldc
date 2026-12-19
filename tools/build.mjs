@@ -13,6 +13,7 @@ import * as yaml from 'js-yaml';
 import { docNoiDung, moRongCau, DAP_AN_KHAC } from './lib/noi-dung.mjs';
 import { docVanBan } from './lib/van-ban.mjs';
 import { ghepDe } from './lib/ghep-de.mjs';
+import { docDeCu, thuTuGoc } from './lib/de-cu.mjs';
 import { banSang, banToi, tenBanToi } from './lib/hinh.mjs';
 
 const args = process.argv.slice(2);
@@ -27,7 +28,9 @@ const cfgKiem = yaml.load(readFileSync('config/kiem-tra.yaml', 'utf8'));
 const cauHinh = yaml.load(readFileSync(lay('--cau-hinh') ?? 'config/site.yaml', 'utf8'));
 const vanBan = docVanBan('van-ban');
 const ctx = { cfg: cfgKiem, vanBan };
-const { chuong, loi } = docNoiDung(lay('--noi-dung') ?? 'content', ctx);
+const thuMucNoiDung = lay('--noi-dung') ?? 'content';
+const { chuong, loi } = docNoiDung(thuMucNoiDung, ctx);
+const deCu = docDeCu(thuMucNoiDung, chuong, loi, ctx);
 if (loi.loi.length) {
   for (const e of loi.loi) console.error(`✗ ${e.noi}: ${e.thongBao}`);
   console.error(`\nNội dung có ${loi.loi.length} lỗi. Chạy "npm run kiem-tra" để xem chi tiết.`);
@@ -140,12 +143,28 @@ const tt = cauHinh.thi_thu;
 const ghep = ghepDe(kho, tt);
 console.log(`Thi thử: ${ghep.de.length} đề.${ghep.gioiHan.length ? ' Phần giới hạn số đề: ' + ghep.gioiHan.join('; ') + '.' : ''}`);
 const dung = new Set(ghep.de.flatMap((d) => d.cau));
-writeFileSync(join(DIST, 'data', 'thi-thu.json'), JSON.stringify({ cau_hinh: tt, de: ghep.de, cau: Object.values(kho).flat().filter((c) => dung.has(c.id)) }));
+// Đề các năm trước: giữ thứ tự câu và thứ tự phương án của đề gốc.
+const cauDeCu = deCu.flatMap((d) =>
+  d.cau.map((c) => {
+    const x = xuatCau(c);
+    return { ...x, giu_thu_tu: true, sua_de: c.sua_de ?? null, bt: x.bt.map((b) => ({ ...b, pa: thuTuGoc(c, b.pa) })) };
+  }),
+);
+writeFileSync(
+  join(DIST, 'data', 'thi-thu.json'),
+  JSON.stringify({
+    cau_hinh: tt,
+    de: ghep.de,
+    de_cu: deCu.map((d) => ({ so: d.so, ten: d.ten, mo_ta: d.mo_ta, cau: d.cau.map((c) => c.id) })),
+    cau: [...Object.values(kho).flat().filter((c) => dung.has(c.id)), ...cauDeCu],
+  }),
+);
 writeFileSync(
   join(DIST, 'data', 'index.json'),
   JSON.stringify({
     chuong: index,
     so_de_thi: ghep.de.length,
+    de_cu: deCu.map((d) => ({ so: d.so, ten: d.ten })),
     luyen_tap: cauHinh.luyen_tap,
     bao_loi: cauHinh.bao_loi,
     ngay_thi: String(cfgKiem.ngay_thi instanceof Date ? cfgKiem.ngay_thi.toISOString().slice(0, 10) : cfgKiem.ngay_thi),
@@ -177,4 +196,4 @@ await esbuild.build({
 cpSync('site', DIST, { recursive: true });
 writeFileSync(join(DIST, '.nojekyll'), '');
 const tong = index.reduce((s, c) => ({ the: s.the + c.so_the, cau: s.cau + c.so_cau }), { the: 0, cau: 0 });
-console.log(`Build xong vào ${DIST}/: ${index.length} chương, ${tong.the} thẻ, ${tong.cau} câu luyện tập, ${ghep.de.length} đề thi thử.`);
+console.log(`Build xong vào ${DIST}/: ${index.length} chương, ${tong.the} thẻ, ${tong.cau} câu luyện tập, ${ghep.de.length} đề thi thử, ${deCu.length} đề các năm trước.`);

@@ -1,0 +1,816 @@
+# Đề thi cuối kỳ SP1007, học kỳ 3 năm học 2024-2025. Bản đề do sinh viên chép lại sau buổi thi, nhiều chỗ ghi
+# "không nhớ"; không kèm đáp án. Giữ thứ tự câu và thứ tự phương án như bản chép (vi_tri: chữ cái của đáp án đúng),
+# riêng "Đáp án khác" luôn để cuối. Chỗ bản chép thiếu, sai thì đã sửa, ghi ở sua_de.
+so: 243
+ten: Đề 243
+mo_ta: "Học kỳ 3 năm học 2024-2025. Sinh viên chép lại sau buổi thi, một số câu đã sửa cho đủ dữ kiện; đáp án theo luật hiện hành."
+cau:
+  - id: c2-dc243-01-trom-100-trieu
+    dang: khai-niem
+    tinh_huong: true
+    the: c2-phan-loai-toi-pham
+    muc: "2.1"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blhs, dieu: 173, khoan: 2, trich: "Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm:" }
+      - { van_ban: blhs, dieu: 9, khoan: 1, diem: b, trich: "mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 03 năm tù đến 07 năm tù" }
+    de: "Ông Vỹ trộm cắp tài sản của Bảo trị giá 100 triệu đồng. Viện kiểm sát quận X truy tố Vỹ về tội trộm cắp tài sản theo khoản 2 Điều 173 Bộ luật Hình sự năm 2015 (“Phạm tội thuộc một trong các trường hợp sau đây, thì bị phạt tù từ 02 năm đến 07 năm: a) Có tổ chức; b) Có tính chất chuyên nghiệp; c) Chiếm đoạt tài sản trị giá từ 50.000.000 đồng đến dưới 200.000.000 đồng…”), đề nghị mức án 5 năm tù; Tòa án tuyên phạt 3 năm tù. Căn cứ vào tính chất và mức độ nguy hiểm cho xã hội của hành vi, Vỹ thực hiện loại tội phạm nào?"
+    sua_de: Bản chép ghi điểm a (có tổ chức), nhưng tình tiết của Vỹ là trộm 100 triệu đồng (điểm c); thêm điểm c vào đoạn trích. Cùng khung 2 đến 7 năm nên đáp án không đổi.
+    vi_tri: B
+    dap_an: Tội phạm nghiêm trọng
+    sai:
+      - chon: "Tội phạm rất nghiêm trọng"
+        vi_sao: "Rất nghiêm trọng là khung cao nhất trên 7 năm đến 15 năm."
+      - chon: "Tội phạm đặc biệt nghiêm trọng"
+        vi_sao: "Đặc biệt nghiêm trọng là khung cao nhất trên 15 năm."
+      - chon: "Tội phạm ít nghiêm trọng"
+        vi_sao: "Lấy mức Tòa tuyên (3 năm) để phân loại; phải dùng mức cao nhất của khung."
+    giai_thich: Vỹ bị xử theo khung nào? Khoản 2 Điều 173, từ 2 đến 7 năm tù. Mức cao nhất của khung là bao nhiêu? 7 năm, thuộc khoảng trên 3 năm đến 7 năm, nên là tội phạm nghiêm trọng (điểm b khoản 1 Điều 9). Mức Viện kiểm sát đề nghị (5 năm) hay Tòa tuyên (3 năm) không dùng để phân loại.
+
+  - id: c1-dc243-02-chinh-phu
+    dang: khai-niem
+    the: c1-chinh-phu
+    muc: "1.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: hien-phap, dieu: 94, trich: "Chính phủ là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội." }
+    de: Trong bộ máy Nhà nước Việt Nam, Chính phủ là
+    vi_tri: D
+    dap_an: Cơ quan chấp hành của Quốc hội
+    sai:
+      - chon: "Có quyền ban hành mọi văn bản pháp luật"
+        vi_sao: "Chính phủ chỉ ban hành nghị định, nghị quyết theo thẩm quyền; luật do Quốc hội ban hành."
+      - chon: "Cơ quan hành chính nhà nước ở địa phương"
+        vi_sao: "Đó là Ủy ban nhân dân; Chính phủ là cơ quan hành chính nhà nước cao nhất."
+      - chon: "Cơ quan quyền lực nhà nước cao nhất"
+        vi_sao: "Đó là Quốc hội (Điều 69)."
+    giai_thich: Điều 94 Hiến pháp ghi Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội. Cơ quan quyền lực nhà nước cao nhất là Quốc hội.
+
+  - id: c3-dc243-03-hang-mot-cuong
+    dang: khai-niem
+    tinh_huong: true
+    the: c3-hang-thua-ke
+    muc: "3.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 651, khoan: 1, diem: a, trich: "Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;" }
+      - { van_ban: hngd, dieu: 57, khoan: 1, trich: "Quan hệ hôn nhân chấm dứt kể từ ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật." }
+    sua_de: Bản chép ghi "chờ giám định (không nhớ rõ)" và không nói Hùng có phải con của Cường không. Sửa thành Tòa đang giải quyết ly hôn và nói rõ đã xác định Hùng là con của Khánh.
+    de: Vợ chồng An và Bình có con là Cường. Năm 2005, Cường kết hôn với Diệu, có nhận Vy làm con nuôi (hợp pháp). Năm 2009, Cường và Diệu ly thân. Diệu sống chung với Khánh và sinh ra Hùng (đã xác định Hùng là con của Khánh). Sau đó Cường chung sống với Minh (không đăng ký kết hôn), sinh ra Ngân. Tháng 06/2020, Cường nộp đơn ly hôn; trong lúc Tòa án đang giải quyết, ngày 07/07/2020 Cường bị tai nạn giao thông qua đời, không để lại di chúc, di sản 5 tỷ đồng. Hãy xác định hàng thừa kế thứ nhất của Cường.
+    vi_tri: A
+    dap_an: An, Bình, Diệu, Vy, Ngân.
+    sai:
+      - chon: "An, Bình, Minh, Vy, Ngân."
+        vi_sao: "Minh chỉ chung sống không đăng ký kết hôn nên không phải vợ; Diệu mới là vợ hợp pháp."
+      - chon: "An, Bình, Vy và Ngân."
+        vi_sao: "Bỏ sót Diệu; ly thân hay đang chờ ly hôn thì hôn nhân vẫn còn."
+      - chon: "An, Bình, Diệu và Ngân."
+        vi_sao: "Bỏ sót Vy; con nuôi hợp pháp thuộc hàng thứ nhất như con đẻ."
+    giai_thich: Khi Cường chết, Cường và Diệu đã ly hôn chưa? Chưa, hôn nhân chỉ chấm dứt khi bản án ly hôn có hiệu lực (khoản 1 Điều 57 Luật HN&GĐ), nên Diệu vẫn là vợ. Minh có là vợ không? Không. Con của Cường gồm ai? Vy (con nuôi) và Ngân (con đẻ); Hùng là con của Khánh. Cộng cha mẹ An, Bình, hàng thứ nhất là An, Bình, Diệu, Vy, Ngân.
+
+  - id: c3-dc243-04-di-chuc-vo-hieu
+    dang: khai-niem
+    the: c3-di-chuc-hop-phap
+    muc: "3.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 630, khoan: 1, trich: "Di chúc hợp pháp phải có đủ các điều kiện sau đây: a) Người lập di chúc minh mẫn, sáng suốt trong khi lập di chúc; không bị lừa dối, đe doạ, cưỡng ép;" }
+    de: Theo Bộ luật Dân sự năm 2015, di chúc sẽ bị tuyên bố vô hiệu nếu
+    vi_tri: D
+    dap_an: chủ thể không tự nguyện khi lập di chúc.
+    sai:
+      - chon: "không định đoạt toàn bộ tài sản."
+        vi_sao: "Di chúc được định đoạt một phần; phần còn lại chia theo pháp luật (khoản 2 Điều 650)."
+      - chon: "không có tên vợ, chồng, cha, mẹ, con."
+        vi_sao: "Người lập di chúc có quyền không cho người thân hưởng; người thuộc Điều 644 vẫn được bảo vệ phần hai phần ba suất, di chúc không vì thế mà vô hiệu."
+      - chon: "đặt ra các điều kiện để hưởng di sản."
+        vi_sao: "Người lập di chúc được giao nghĩa vụ, đặt điều kiện cho người thừa kế, miễn không trái luật."
+    giai_thich: Điểm a khoản 1 Điều 630 đòi người lập di chúc không bị lừa dối, đe dọa, cưỡng ép, tức phải tự nguyện. Thiếu điều kiện đó thì di chúc không hợp pháp. Ba phương án còn lại là quyền của người lập di chúc.
+
+  - id: c4-dc243-05-khong-thu-viec
+    dang: moc-thoi-han
+    the: c4-thu-viec-hai-hinh-thuc
+    muc: "4.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blld, dieu: 24, khoan: 3, trich: "Không áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng." }
+    de: Theo Bộ luật Lao động năm 2019, không áp dụng thử việc đối với người lao động có hợp đồng lao động có thời hạn dưới bao nhiêu tháng?
+    vi_tri: C
+    dap_an: 01 tháng
+    sai:
+      - chon: "03 tháng"
+        vi_sao: "Không có mốc 03 tháng cho việc thử việc."
+      - chon: "06 tháng"
+        vi_sao: "Không có mốc 06 tháng."
+      - chon: "02 tháng"
+        vi_sao: "Không có mốc 02 tháng."
+    giai_thich: Khoản 3 Điều 24 BLLĐ không cho thử việc với hợp đồng dưới 01 tháng, vì việc quá ngắn thì không cần thời gian để thử.
+
+  - id: c4-dc243-06-huy-thu-viec
+    dang: khai-niem
+    the: c4-ket-thuc-thu-viec
+    muc: "4.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blld, dieu: 27, khoan: 2, trich: "Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường." }
+    de: Theo Bộ luật Lao động năm 2019, trong thời gian thử việc các bên có quyền
+    vi_tri: A
+    dap_an: Hủy bỏ hợp đồng thử việc không cần lí do, không cần báo trước.
+    sai:
+      - chon: "Hủy bỏ hợp đồng thử việc cần lí do đồng thời phải báo trước."
+        vi_sao: "Luật không đòi báo trước khi hủy trong thời gian thử việc."
+      - chon: "Tự do thay đổi mức lương thử việc nếu đạt được sự thống nhất."
+        vi_sao: "Lương thử việc do hai bên thỏa thuận nhưng ít nhất 85% lương công việc đó (Điều 26), không được tự do."
+      - chon: "Hủy bỏ hợp đồng thử việc cần lí do nhưng không cần báo trước."
+        vi_sao: "Luật không đòi nêu lý do."
+    giai_thich: Khoản 2 Điều 27 cho mỗi bên hủy bỏ hợp đồng thử việc mà không cần báo trước và không phải bồi thường; luật cũng không đòi nêu lý do. Thử việc là để hai bên tìm hiểu nhau nên được rút lui dễ dàng.
+
+  - id: c2-dc243-07-an-treo-hai-toi
+    dang: tong-hop-hinh-phat
+    tinh_huong: true
+    the: c2-an-treo-pham-toi-moi
+    muc: "2.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blhs, dieu: 56, khoan: 1, trich: "Trong trường hợp một người đang phải chấp hành một bản án mà lại bị xét xử về tội đã phạm trước khi có bản án này, thì Tòa án quyết định hình phạt đối với tội đang bị xét xử, sau đó quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
+      - { van_ban: blhs, dieu: 55, khoan: 1, diem: b, trich: "hình phạt cải tạo không giam giữ được chuyển đổi thành hình phạt tù theo tỷ lệ cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù" }
+    tinh: tinh/243-07-an-treo-hai-toi.py
+    bien_the:
+      - { treo: 30, ctkgg: 24, tu: 36, chung: "6 năm 2 tháng tù" }
+    sua_de: Bản chép không nhớ chữ sau "nhưng cho", tên hai tội sau và phương án D. Sửa thành "cho hưởng án treo", hai tội thực hiện trước bản án đầu, gọi là tội thứ hai, tội thứ ba; phương án D ghi 7 năm 6 tháng tù. Bỏ tên tội để mức án không phải đối chiếu khung.
+    de: Ông A phạm tội và bị Tòa án tuyên 02 năm 06 tháng tù nhưng cho hưởng án treo, thời gian thử thách 05 năm. Chấp hành được 04 năm thử thách thì A bị đưa ra xét xử về hai tội khác thực hiện trước bản án đó; Tòa tuyên 02 năm cải tạo không giam giữ cho tội thứ hai và 03 năm tù cho tội thứ ba. Hình phạt chung của ông A là
+    vi_tri: B
+    dap_an: 6 năm 2 tháng tù
+    sai:
+      - chon: "6 năm 4 tháng tù"
+        vi_sao: "Đổi 2 năm cải tạo không giam giữ ra 10 tháng tù; tỉ lệ đúng là 3 ngày cải tạo bằng 1 ngày tù, tức 8 tháng."
+      - chon: "4 năm 8 tháng tù"
+        vi_sao: "Bỏ 2 năm 6 tháng tù của bản án treo; người đang hưởng án treo bị xử thêm tội phạm trước đó phải chấp hành hình phạt tù của bản án treo."
+      - chon: "7 năm 6 tháng tù"
+        vi_sao: "Cộng thẳng 2 năm cải tạo như 2 năm tù."
+    giai_thich: Hai tội bị xử sau thực hiện trước hay sau bản án treo? Trước, nên tổng hợp theo khoản 1 Điều 56. A có còn được giữ án treo không? Không, phải chấp hành 2 năm 6 tháng tù; 4 năm thử thách không được trừ. 2 năm cải tạo đổi ra tù là bao nhiêu? 8 tháng. Hình phạt chung là 2 năm 6 tháng + 3 năm + 8 tháng = 6 năm 2 tháng tù.
+
+  - id: c4-dc243-08-cham-dut-trai-luat-giam-doc
+    dang: khai-niem
+    tinh_huong: true
+    the: c4-trai-luat-nsdld
+    muc: "4.4"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blld, dieu: 41, khoan: 1, trich: "Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động." }
+    sua_de: Bản chép ghi phương án C là "60 ngày lương"; luật ghi "02 tháng tiền lương", sửa cho khớp. Câu hỏi nói rõ là khoản tiền phải trả thêm.
+    de: Chị Phương là Giám đốc ở Công ty A theo hợp đồng không xác định thời hạn. Ngày 2/2/2023, Công ty ra quyết định đơn phương chấm dứt hợp đồng lao động với chị Phương kể từ ngày 4/2/2023 do "không đáp ứng nhu cầu công việc ở Công ty". Quyết định này trái pháp luật. Ngoài việc nhận chị trở lại làm việc và trả lương những ngày chị không được làm việc, Công ty phải trả thêm cho chị Phương ít nhất
+    vi_tri: C
+    dap_an: 02 tháng tiền lương theo hợp đồng lao động.
+    sai:
+      - chon: "20 ngày lương."
+        vi_sao: "Không có mốc 20 ngày trong Điều 41."
+      - chon: "30 ngày lương."
+        vi_sao: "Không phải; luật ghi ít nhất 02 tháng tiền lương."
+      - chon: "30 ngày."
+        vi_sao: "Đây là thời hạn, không phải khoản tiền."
+    giai_thich: Công ty chấm dứt trái luật thì phải làm gì? Nhận chị Phương trở lại, trả lương và đóng bảo hiểm những ngày chị không được làm việc. Phải trả thêm bao nhiêu? Ít nhất 02 tháng tiền lương theo hợp đồng (khoản 1 Điều 41). Ngoài ra Công ty chỉ báo trước 2 ngày thay vì 45 ngày, nên còn phải trả lương những ngày không báo trước.
+
+  - id: c1-dc243-09-an-che-tai
+    dang: tach-qppl
+    the: c1-bay-dieu-luat-khong-du-ba-bo-phan
+    muc: "1.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 133, khoan: 3, trich: "Chủ sở hữu không có quyền đòi lại tài sản từ người thứ ba ngay tình, nếu giao dịch dân sự với người này không bị vô hiệu theo quy định tại khoản 2 Điều này" }
+    de: "Theo quy định tại khoản 3 Điều 133 Bộ luật Dân sự năm 2015: “Chủ sở hữu không có quyền đòi lại tài sản từ người thứ ba ngay tình, nếu giao dịch dân sự với người này không bị vô hiệu theo quy định…”. Hãy xác định cơ cấu của quy phạm pháp luật nêu trên."
+    vi_tri: C
+    dap_an: Ẩn chế tài.
+    sai:
+      - chon: "Ẩn giả định."
+        vi_sao: "Giả định có mặt: chủ sở hữu, người thứ ba ngay tình, giao dịch không bị vô hiệu."
+      - chon: "Ẩn quy định."
+        vi_sao: "Quy định có mặt: chủ sở hữu không có quyền đòi lại tài sản."
+      - chon: "Đầy đủ bộ phận."
+        vi_sao: "Không nêu biện pháp nào Nhà nước áp dụng với người làm trái, nên thiếu chế tài."
+    giai_thich: Ai, trong hoàn cảnh nào? Chủ sở hữu, khi tài sản đã sang tay người thứ ba ngay tình qua giao dịch không vô hiệu, đó là giả định. Được làm gì, không được làm gì? Không có quyền đòi lại, đó là quy định. Quy phạm không nói làm trái thì bị xử lý thế nào, nên ẩn chế tài (slide chương 1 phần 2, tr. 38).
+
+  - id: c4-dc243-10-thong-bao-ket-qua
+    dang: khai-niem
+    the: c4-ket-thuc-thu-viec
+    muc: "4.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blld, dieu: 27, khoan: 1, trich: "Khi kết thúc thời gian thử việc, người sử dụng lao động phải thông báo kết quả thử việc cho người lao động." }
+    de: Theo Bộ luật Lao động năm 2019, kết thúc thời gian thử việc, người sử dụng lao động phải
+    vi_tri: A
+    dap_an: thông báo kết quả cho người lao động.
+    sai:
+      - chon: "giao kết hợp đồng lao động với người lao động."
+        vi_sao: "Chỉ phải giao kết khi thử việc đạt yêu cầu và trước đó ký hợp đồng thử việc riêng; không đạt thì chấm dứt."
+      - chon: "gia hạn hợp đồng nếu kết quả không đạt."
+        vi_sao: "Không đạt thì chấm dứt; chỉ được thử việc một lần cho một công việc (Điều 25)."
+      - chon: "bồi thường nếu không ký hợp đồng lao động."
+        vi_sao: "Không phải bồi thường khi thử việc không đạt."
+    giai_thich: Việc bắt buộc với mọi trường hợp khi hết thử việc là gì? Thông báo kết quả cho người lao động (khoản 1 Điều 27). Sau đó mới tùy kết quả là tiếp tục hợp đồng, ký hợp đồng mới, hay chấm dứt.
+
+  - id: c4-dc243-11-van-lam-sau-thu-viec
+    dang: khai-niem
+    the: c4-hdld-khai-niem
+    muc: "4.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blld, dieu: 13, trich: "Trường hợp hai bên thỏa thuận bằng tên gọi khác nhưng có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên thì được coi là hợp đồng lao động." }
+    de: Hết thời hạn thử việc, người lao động vẫn tiếp tục làm việc nhưng không được ký hợp đồng lao động thì giữa các bên
+    vi_tri: B
+    dap_an: vẫn tồn tại quan hệ lao động.
+    sai:
+      - chon: "không được tranh chấp."
+        vi_sao: "Quan hệ lao động vẫn có thì vẫn được giải quyết tranh chấp."
+      - chon: "phải chấm dứt việc làm."
+        vi_sao: "Không có quy định bắt chấm dứt; người lao động vẫn đang làm và được trả lương."
+      - chon: "không có quan hệ lao động."
+        vi_sao: "Có làm việc, có trả lương, có quản lý thì được coi là quan hệ lao động dù không ký giấy."
+    giai_thich: Người lao động vẫn làm việc, được trả lương và chịu sự quản lý của công ty thì quan hệ đó được coi là hợp đồng lao động, dù không ghi tên như vậy (đoạn 2 khoản 1 Điều 13). Công ty còn vi phạm nghĩa vụ giao kết hợp đồng bằng văn bản.
+
+  - id: c3-dc243-12-chau-yen
+    dang: chia-thua-ke
+    tinh_huong: true
+    the: c3-the-vi
+    muc: "3.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 650, khoan: 2, trich: "Thừa kế theo pháp luật cũng được áp dụng đối với các phần di sản sau đây: a) Phần di sản không được định đoạt trong di chúc;" }
+      - { van_ban: blds, dieu: 652, trich: "Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống" }
+    tinh: tinh/243-12-chau-yen.py
+    bien_the:
+      - { C_nam: 600, C_khanh: 200, khanh_nhan: 110, ds_khanh: 210, yen: 52.5 }
+    sua_de: Bản chép không nói Huy và ông Nam chết cùng lúc hay ai trước; hiểu là chết cùng thời điểm trong một tai nạn. Đề không nhắc cha mẹ ông Nam nên coi như đã mất.
+    de: Vợ chồng ông Nam và bà Hiền có 2 người con là Khánh và Huy (đều thành niên). Khánh có vợ là Mi, có 2 người con là Xuân và Yến; Huy có vợ là Uyên và con là Oanh. Ông Nam lập di chúc cho bà Hiền 90 triệu đồng, cho Khánh 60 triệu đồng và cho Huy 60 triệu đồng. Tháng 1/2020, Huy và ông Nam cùng tử vong trong một tai nạn (chết cùng thời điểm). Tháng 3/2022, Khánh qua đời không để lại di chúc. Biết tài sản chung của ông Nam và bà Hiền là 600 triệu đồng, tài sản chung của Khánh và Mi là 200 triệu đồng. Nếu có tranh chấp, cháu Yến được hưởng bao nhiêu từ di sản của Khánh?
+    vi_tri: A
+    dap_an: 52,5 triệu đồng.
+    sai:
+      - chon: "93,3 triệu đồng."
+        vi_sao: "Không ra từ cách tính đúng nào; thường do chia di sản của Khánh cho 3 người mà quên bà Hiền (mẹ) cũng ở hàng thứ nhất."
+      - chon: "70 triệu đồng."
+        vi_sao: "Chia 210 triệu cho 3 người (Mi, Xuân, Yến) mà bỏ sót bà Hiền."
+      - chon: "60 triệu đồng."
+        vi_sao: "Coi di sản của Khánh chỉ có 60 triệu theo di chúc, hoặc bỏ phần chia theo pháp luật từ ông Nam."
+    giai_thich: Di sản ông Nam là bao nhiêu? 600/2 = 300 triệu. Phần nào chia theo pháp luật? 60 triệu của Huy (chết cùng lúc) và 90 triệu chưa định đoạt, tổng 150 triệu, chia cho bà Hiền, Khánh và Oanh (thế vị Huy), mỗi suất 50 triệu. Khánh nhận 60 + 50 = 110 triệu (tài sản riêng). Năm 2022 di sản Khánh là 110 + 200/2 = 210 triệu. Hàng thứ nhất của Khánh có ai? Mi, Xuân, Yến và bà Hiền (mẹ), 4 người, nên Yến được 52,5 triệu.
+
+  - id: c3-dc243-13-bat-dong-san
+    dang: khai-niem
+    the: c3-dong-san-bds
+    muc: "3.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 107, khoan: 1, diem: b, trich: "Nhà, công trình xây dựng gắn liền với đất đai;" }
+    de: Theo Bộ luật Dân sự năm 2015, tài sản nào dưới đây là bất động sản?
+    vi_tri: C
+    dap_an: Cầu cống.
+    sai:
+      - chon: "Xe ô tô."
+        vi_sao: "Ô tô di chuyển được, là động sản (dù phải đăng ký)."
+      - chon: "Gia cầm."
+        vi_sao: "Gia cầm là động sản."
+      - chon: "Mái che di động."
+        vi_sao: "Di động, không gắn liền với đất."
+    giai_thich: Cầu cống là công trình xây dựng gắn liền với đất đai nên là bất động sản (điểm b khoản 1 Điều 107). Thứ gì không phải bất động sản là động sản.
+
+  - id: c1-dc243-14-doi-tuong-xu-phat
+    dang: tach-qppl
+    the: c1-qppl-che-tai
+    muc: "1.5"
+    nguon: { loai: slide, chi_tiet: "Slide chương 1 phần 2 (pháp luật), tr. 27, 33, 36" }
+    de: "Theo điểm a khoản 1 Điều 5 Luật Xử lý vi phạm hành chính năm 2012: “Người từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt vi phạm hành chính về vi phạm hành chính do cố ý; người từ đủ 16 tuổi trở lên bị xử phạt vi phạm hành chính về mọi vi phạm hành chính”. Hãy xác định cơ cấu của quy phạm pháp luật trên."
+    vi_tri: D
+    dap_an: Quy phạm trên có giả định và chế tài.
+    sai:
+      - chon: "Quy phạm trên có giả định và quy định."
+        vi_sao: "\"Bị xử phạt vi phạm hành chính\" là biện pháp bất lợi Nhà nước áp dụng với người vi phạm, tức chế tài; quy phạm không nêu cách xử sự được phép hay bắt buộc."
+      - chon: "Quy phạm trên có đầy đủ cả ba bộ phận."
+        vi_sao: "Không có phần nêu cách xử sự (quy định)."
+      - chon: "Quy phạm trên chỉ có bộ phận quy định."
+        vi_sao: "Có giả định rõ ràng: người từ đủ 14 đến dưới 16 tuổi vi phạm do cố ý, người từ đủ 16 tuổi vi phạm."
+    giai_thich: Ai, trong hoàn cảnh nào? Người từ đủ 14 đến dưới 16 tuổi vi phạm hành chính do cố ý, người từ đủ 16 tuổi vi phạm hành chính, đó là giả định. Họ chịu gì? Bị xử phạt vi phạm hành chính, một hậu quả bất lợi, đó là chế tài (giống mẫu "Người nào... thì bị phạt..." ở slide tr. 36). Quy phạm không nêu cách xử sự nên ẩn quy định.
+
+  - id: c2-dc243-15-khoan-bo-sung
+    dang: khai-niem
+    the: c2-hinh-phat-chinh-bo-sung
+    muc: "2.1"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blhs, dieu: 156, khoan: 4, trich: "Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng, cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định từ 01 năm đến 05 năm." }
+    de: "Khoản 4 Điều 156 Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017) quy định: “Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng, cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định từ 01 năm đến 05 năm”. Hãy xác định loại tội phạm của quy phạm pháp luật trên."
+    vi_tri: B
+    dap_an: Không phân loại tội phạm.
+    sai:
+      - chon: "Tội phạm ít nghiêm trọng."
+        vi_sao: "Thấy \"phạt tiền\" thì cho là ít nghiêm trọng; nhưng đây là hình phạt bổ sung, không phải khung hình phạt chính."
+      - chon: "Tội phạm nghiêm trọng."
+        vi_sao: "Lấy mức 05 năm cấm hành nghề làm mức cao nhất; đó là hình phạt bổ sung, không dùng để phân loại."
+      - chon: "Tội phạm rất nghiêm trọng."
+        vi_sao: "Không có căn cứ."
+    giai_thich: Phân loại tội phạm dựa vào mức cao nhất của khung hình phạt chính (Điều 9). Chữ "còn có thể bị" cho thấy khoản 4 chỉ nêu hình phạt bổ sung, đi kèm khung chính ở các khoản 1 đến 3, nên không dùng khoản này để phân loại.
+
+  - id: c3-dc243-16-bo-co-tu-cach-phap-nhan
+    dang: khai-niem
+    the: c3-phap-nhan-loai
+    muc: "3.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 76, khoan: 2, trich: "Pháp nhân phi thương mại bao gồm cơ quan nhà nước, đơn vị vũ trang nhân dân" }
+      - { van_ban: blds, dieu: 84, khoan: 1, trich: "Chi nhánh, văn phòng đại diện là đơn vị phụ thuộc của pháp nhân, không phải là pháp nhân." }
+    de: Tổ chức nào sau đây có tư cách pháp nhân theo Bộ luật Dân sự năm 2015?
+    vi_tri: D
+    dap_an: Các Bộ, cơ quan ngang Bộ.
+    sai:
+      - chon: "Hộ kinh doanh cá thể."
+        vi_sao: "Hộ kinh doanh không có tài sản độc lập với các thành viên, không phải pháp nhân."
+      - chon: "Doanh nghiệp tư nhân."
+        vi_sao: "Chủ doanh nghiệp tư nhân chịu trách nhiệm bằng toàn bộ tài sản của mình; doanh nghiệp không có tài sản độc lập nên không phải pháp nhân."
+      - chon: "Văn phòng đại diện."
+        vi_sao: "Văn phòng đại diện là đơn vị phụ thuộc, không phải pháp nhân (khoản 1 Điều 84)."
+    giai_thich: Bộ, cơ quan ngang Bộ là cơ quan nhà nước, thuộc nhóm pháp nhân phi thương mại (khoản 2 Điều 76). Ba tổ chức còn lại không có tài sản độc lập hoặc chỉ là đơn vị phụ thuộc, thiếu điều kiện ở Điều 74.
+
+  - id: c4-dc243-17-ban-thoi-gian
+    dang: khai-niem
+    the: c4-hdld-khai-niem
+    muc: "4.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blld, dieu: 13, khoan: 2, trich: "Trước khi nhận người lao động vào làm việc thì người sử dụng lao động phải giao kết hợp đồng lao động với người lao động." }
+      - { van_ban: blld, dieu: 32, khoan: 2, trich: "Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động." }
+    de: Theo Bộ luật Lao động năm 2019, nếu làm công việc bán thời gian thì các bên
+    vi_tri: A
+    dap_an: phải ký kết hợp đồng lao động.
+    sai:
+      - chon: "phải ký kết hợp đồng bán thời gian."
+        vi_sao: "Không có loại \"hợp đồng bán thời gian\"; làm không trọn thời gian là nội dung thỏa thuận trong hợp đồng lao động."
+      - chon: "không cần ký hợp đồng lao động."
+        vi_sao: "Người làm bán thời gian vẫn là người lao động; công ty phải giao kết hợp đồng trước khi nhận vào làm."
+      - chon: "có thể ký hợp đồng lao động."
+        vi_sao: "Giao kết hợp đồng là bắt buộc, không phải tùy chọn."
+    giai_thich: Làm bán thời gian có phải là làm việc theo quan hệ lao động không? Có, chỉ là thời gian làm ngắn hơn (khoản 1 Điều 32), thỏa thuận khi giao kết hợp đồng lao động (khoản 2). Trước khi nhận người vào làm, công ty phải giao kết hợp đồng lao động (khoản 2 Điều 13). Hợp đồng dưới 01 tháng thì được giao kết bằng lời nói.
+
+  - id: c1-dc243-18-chanh-an-thong-tu
+    dang: khai-niem
+    the: c1-ban-hanh-thong-tu
+    muc: "1.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: vbqppl-sua, dieu: 1, trich: "Thông tư của Chánh án Tòa án nhân dân tối cao; thông tư của Viện trưởng Viện kiểm sát nhân dân tối cao; thông tư của Bộ trưởng, Thủ trưởng cơ quan ngang Bộ; thông tư của Tổng Kiểm toán nhà nước." }
+    de: Chánh án Tòa án nhân dân tối cao có thẩm quyền ban hành loại văn bản quy phạm pháp luật nào sau đây?
+    vi_tri: B
+    dap_an: Thông tư.
+    sai:
+      - chon: "Quyết định."
+        vi_sao: "Quyết định là của Thủ tướng, Chủ tịch nước, Ủy ban nhân dân, Chủ tịch Ủy ban nhân dân cấp tỉnh."
+      - chon: "Bản án."
+        vi_sao: "Bản án là văn bản áp dụng pháp luật, không phải văn bản quy phạm pháp luật."
+      - chon: "Nghị quyết."
+        vi_sao: "Nghị quyết là của Hội đồng Thẩm phán Tòa án nhân dân tối cao, không phải của Chánh án."
+    giai_thich: Theo Điều 4 Luật Ban hành văn bản quy phạm pháp luật (đã sửa năm 2025), Chánh án Tòa án nhân dân tối cao ban hành thông tư; Hội đồng Thẩm phán mới ban hành nghị quyết. Dễ nhầm Chánh án với Hội đồng Thẩm phán.
+
+  - id: c1-dc243-19-cao-hon-nghi-dinh
+    dang: khai-niem
+    the: c1-van-ban-luat-duoi-luat
+    muc: "1.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: vbqppl-sua, dieu: 1, trich: "Bộ luật, luật (sau đây gọi chung là luật), nghị quyết của Quốc hội." }
+    de: Xét về tính hiệu lực của văn bản quy phạm pháp luật, văn bản nào sau đây có hiệu lực cao hơn Nghị định?
+    vi_tri: B
+    dap_an: Luật, Bộ luật do Quốc hội ban hành.
+    sai:
+      - chon: "Nghị quyết của Đảng Cộng sản Việt Nam."
+        vi_sao: "Nghị quyết của Đảng không phải văn bản quy phạm pháp luật."
+      - chon: "Thông tư của Bộ trưởng ban hành."
+        vi_sao: "Thông tư đứng sau nghị định trong hệ thống văn bản."
+      - chon: "Nghị quyết của Hội đồng Nhân dân cấp tỉnh."
+        vi_sao: "Văn bản của địa phương có hiệu lực thấp hơn văn bản của Chính phủ."
+    giai_thich: Trong hệ thống ở Điều 4 Luật Ban hành văn bản quy phạm pháp luật, bộ luật, luật của Quốc hội đứng ngay sau Hiến pháp, trên nghị định của Chính phủ. Nghị quyết của Đảng không nằm trong hệ thống này.
+
+  - id: c2-dc243-20-bien-phap-tu-phap
+    dang: khai-niem
+    the: c2-bien-phap-tu-phap
+    muc: "2.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blhs, dieu: 46, khoan: 1, trich: "Biện pháp tư pháp đối với người phạm tội bao gồm:" }
+    de: Theo pháp luật hình sự Việt Nam hiện hành, các biện pháp tư pháp áp dụng đối với cá nhân, pháp nhân thương mại
+    vi_tri: D
+    dap_an: không gây ra án tích cho đối tượng bị áp dụng.
+    sai:
+      - chon: "được quy định trong Bộ luật Tố tụng Hình sự."
+        vi_sao: "Biện pháp tư pháp quy định ở Điều 46 Bộ luật Hình sự."
+      - chon: "đi kèm với các hình phạt chính và phạt bổ sung."
+        vi_sao: "Biện pháp tư pháp có thể áp dụng riêng, vd bắt buộc chữa bệnh cho người không có năng lực trách nhiệm hình sự."
+      - chon: "nhằm mục đích trừng trị và phòng ngừa tội phạm."
+        vi_sao: "Trừng trị là mục đích của hình phạt; biện pháp tư pháp nhằm hỗ trợ, thay thế hình phạt."
+    giai_thich: Biện pháp tư pháp (Điều 46 BLHS) gồm tịch thu vật, tiền liên quan đến tội phạm; trả lại tài sản, bồi thường; bắt buộc chữa bệnh. Nó không phải hình phạt nên không để lại án tích; án tích chỉ có khi bị kết án.
+
+  - id: c4-dc243-21-nghia-vu-trai-luat
+    dang: khai-niem
+    the: c4-trai-luat-nsdld
+    muc: "4.4"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blld, dieu: 41, khoan: 1, trich: "phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc" }
+    de: Theo Bộ luật Lao động năm 2019, một trong các nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt hợp đồng lao động trái luật là phải
+    vi_tri: A
+    dap_an: trả tiền lương trong những ngày người lao động không được làm việc.
+    sai:
+      - chon: "hoàn trả toàn bộ chi phí đào tạo, trợ cấp thôi việc cho người lao động."
+        vi_sao: "Chi phí đào tạo là thứ người lao động hoàn trả khi tự nghỉ trái luật; trợ cấp thôi việc chỉ trả nếu người lao động không muốn quay lại."
+      - chon: "nhận người lao động quay trở lại làm việc và tăng hệ/bậc số lương."
+        vi_sao: "Luật buộc nhận lại theo hợp đồng đã giao kết, không buộc tăng lương."
+      - chon: "nhận người lao động quay trở lại làm việc và trong mọi trường hợp."
+        vi_sao: "Không phải mọi trường hợp; người lao động không muốn quay lại hoặc hai bên thỏa thuận khác thì không nhận lại (khoản 2, 3 Điều 41)."
+    giai_thich: Khoản 1 Điều 41 buộc công ty nhận người lao động trở lại, trả lương và đóng bảo hiểm những ngày họ không được làm việc, trả thêm ít nhất 02 tháng lương. Việc nhận lại không phải trong mọi trường hợp vì khoản 2, 3 có ngoại lệ.
+
+  - id: c1-dc243-22-quyen-luc-thong-nhat
+    dang: khai-niem
+    the: c1-bay-thong-nhat-khong-phan-lap
+    muc: "1.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: hien-phap, dieu: 2, khoan: 2, trich: "tất cả quyền lực nhà nước thuộc về Nhân dân" }
+      - { van_ban: hien-phap, dieu: 69, trich: "Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam." }
+    de: Trong bộ máy Nhà nước Việt Nam, quyền lực nhà nước là thống nhất thể hiện ở khía cạnh
+    vi_tri: D
+    dap_an: quyền lực nhà nước thuộc về Nhân dân và thống nhất ở Quốc hội.
+    sai:
+      - chon: "Quốc hội, Chính phủ, Tòa án có sự phân công, phối hợp, kiểm soát."
+        vi_sao: "Đây là vế phân công, phối hợp, kiểm soát của nguyên tắc, không phải khía cạnh thống nhất."
+      - chon: "không có cơ chế tam quyền phân lập nhưng có phân chia quyền lực."
+        vi_sao: "Việt Nam không phân chia quyền lực thành các nhánh độc lập; chỉ phân công thực hiện."
+      - chon: "Quốc hội là cơ quan duy nhất nắm mọi quyền lực nhà nước."
+        vi_sao: "Quốc hội là cơ quan quyền lực cao nhất nhưng các quyền hành pháp, tư pháp do Chính phủ, Tòa án thực hiện."
+    giai_thich: Quyền lực nhà nước thống nhất nghĩa là nó có một nguồn duy nhất là Nhân dân (khoản 2 Điều 2 Hiến pháp), và Nhân dân trao quyền đó cho cơ quan đại biểu cao nhất là Quốc hội (Điều 69). Sự phân công giữa các cơ quan là vế thứ hai của nguyên tắc (slide chương 1, tr. 28-30).
+
+  - id: c3-dc243-23-e-tu-z
+    dang: chia-thua-ke
+    tinh_huong: true
+    the: c3-khong-phu-thuoc-di-chuc
+    muc: "3.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 644, khoan: 1, trich: "Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật, trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít hơn hai phần ba suất đó:" }
+      - { van_ban: blds, dieu: 652, trich: "Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống" }
+    tinh: tinh/243-23-e-tu-z.py
+    bien_the:
+      - { C_zb: 1460, C_ch: 800, tu_c: 80, ds_z: 810, e: 286.875 }
+    sua_de: Thứ tự phương án của bản chép để "Đáp án khác" ở B; trang đưa nó xuống cuối, các phương án khác giữ thứ tự. Đề không nhắc cha mẹ của ông Z và của anh C ngoài ông Z, bà B.
+    de: Vợ chồng ông Z và bà B có 3 người con chung là C, D, E (đều thành niên). Anh C có vợ là H, có con là X và Y (đều thành niên). Năm 2019, C chết không để lại di chúc. Năm 2020, ông Z lập di chúc hợp pháp để lại một nửa tài sản của mình cho D và E được hưởng. Năm 2023, ông Z và D cùng bị tai nạn giao thông, ông Z chết còn D bị thương. Biết tài sản chung của ông Z và bà B là 1 tỷ 460 triệu đồng; tài sản chung của C và H là 800 triệu đồng. Nếu có tranh chấp, E sẽ được hưởng phần di sản từ ông Z là bao nhiêu?
+    vi_tri: B
+    dap_an: "286,875 triệu đồng."
+    sai:
+      - chon: "185,625 triệu đồng."
+        vi_sao: "Không ra từ cách tính đúng; thường do quên phần ông Z nhận từ anh C (80 triệu) hoặc chia sai phần theo di chúc."
+      - chon: "165,325 triệu đồng."
+        vi_sao: "Không ra từ cách tính đúng nào."
+      - chon: "Đáp án khác"
+        vi_sao: "Phương án B đúng."
+    giai_thich: "Ông Z có phần gì từ anh C không? Có: di sản C là 400 triệu, chia cho H, X, Y, ông Z, bà B, mỗi người 80 triệu. Di sản ông Z là 730 + 80 = 810 triệu. Theo di chúc D, E mỗi người 202,5 triệu; 405 triệu còn lại chia theo pháp luật cho bà B, C (X, Y thế vị), D, E, mỗi suất 101,25 triệu. Bà B có đủ hai phần ba suất không? Một suất tính trên cả di sản là 810/4 = 202,5 triệu, hai phần ba là 135 triệu; bà mới có 101,25 nên thiếu 33,75 triệu, lấy từ phần của D và E theo di chúc, mỗi người 16,875 triệu. E được 202,5 + 101,25 - 16,875 = 286,875 triệu."
+
+  - id: c1-dc243-24-chu-quyen-nhan-dan
+    dang: khai-niem
+    the: c1-nguyen-tac-quyen-luc-thuoc-ve-nhan-dan
+    muc: "1.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: hien-phap, dieu: 2, khoan: 2, trich: "Nước Cộng hòa xã hội chủ nghĩa Việt Nam do Nhân dân làm chủ; tất cả quyền lực nhà nước thuộc về Nhân dân" }
+    de: Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước của Nhân dân, do Nhân dân, vì Nhân dân, được tổ chức và hoạt động trên nguyên tắc đề cao
+    vi_tri: C
+    dap_an: chủ quyền Nhân dân.
+    sai:
+      - chon: "lợi ích tầng lớp, giai cấp."
+        vi_sao: "Nhà nước của Nhân dân không đặt lợi ích riêng một tầng lớp lên trên."
+      - chon: "bình đẳng địa vị pháp lý."
+        vi_sao: "Bình đẳng là nguyên tắc của luật dân sự, không phải nguyên tắc nền tảng của tổ chức nhà nước."
+      - chon: "vai trò lãnh đạo của Đảng."
+        vi_sao: "Đảng lãnh đạo là một nguyên tắc riêng (Điều 4); câu hỏi gắn với cụm \"của Nhân dân, do Nhân dân, vì Nhân dân\"."
+    giai_thich: Khoản 2 Điều 2 Hiến pháp ghi nước ta do Nhân dân làm chủ, tất cả quyền lực nhà nước thuộc về Nhân dân, tức đề cao chủ quyền Nhân dân.
+
+  - id: c3-dc243-25-huy-di-chuc
+    dang: chia-thua-ke
+    tinh_huong: true
+    the: c3-khong-duoc-huong-di-san
+    muc: "3.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 621, khoan: 1, diem: d, trich: "giả mạo di chúc, sửa chữa di chúc, hủy di chúc, che giấu di chúc nhằm hưởng một phần hoặc toàn bộ di sản trái với ý chí của người để lại di sản." }
+      - { van_ban: blds, dieu: 644, khoan: 1, diem: a, trich: "Con chưa thành niên, cha, mẹ, vợ, chồng;" }
+    tinh: tinh/243-25-huy-di-chuc.py
+    bien_the:
+      - { D: 450, minh: 360, tuan: 90, hang: 100, tuan_con: 70 }
+    sua_de: Đề không nhắc cha mẹ ông Xuân nên coi như đã mất.
+    de: Vợ chồng ông Xuân, bà Hằng có ba người con là Minh, Tuấn, Việt (đều đã thành niên). Di sản của ông Xuân là 450 triệu đồng. Ông Xuân lập di chúc hợp pháp cho Minh hưởng 360 triệu đồng và Tuấn hưởng 90 triệu đồng. Tháng 2/2021, ông Xuân qua đời. Sau khi công bố di chúc, Việt không đồng ý nên đã tiêu hủy di chúc. Nếu xảy ra tranh chấp, Tuấn được hưởng bao nhiêu?
+    vi_tri: D
+    dap_an: 70 triệu đồng.
+    sai:
+      - chon: "52,5 triệu đồng."
+        vi_sao: "Không ra từ cách tính đúng nào."
+      - chon: "15 triệu đồng."
+        vi_sao: "Đây là phần Tuấn phải trích ra khi tính sai (Việt vẫn được tính một suất), không phải phần Tuấn được hưởng."
+      - chon: "75 triệu đồng."
+        vi_sao: "Vẫn tính Việt vào số suất (450 chia 4). Người không có quyền hưởng di sản không được tính suất."
+    giai_thich: Việt hủy di chúc thì còn quyền hưởng không? Không (điểm d khoản 1 Điều 621), và không được tính vào số suất. Bà Hằng là vợ, không được cho theo di chúc, được bao nhiêu? Hai phần ba của 450/3 = 150, tức 100 triệu. 100 triệu đó lấy từ Minh và Tuấn theo tỉ lệ di chúc 360:90, tức 4:1, nên Tuấn trích 20 triệu. Tuấn còn 90 - 20 = 70 triệu.
+
+  - id: c1-dc243-26-phap-lenh
+    dang: khai-niem
+    the: c1-ban-hanh-quoc-hoi-ubtvqh-chu-tich-nuoc
+    muc: "1.5"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: vbqppl-sua, dieu: 1, trich: "Pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội;" }
+    de: Pháp lệnh là văn bản quy phạm pháp luật do chủ thể nào sau đây ban hành?
+    vi_tri: D
+    dap_an: Ủy ban thường vụ Quốc hội.
+    sai:
+      - chon: "Hội đồng thẩm phán."
+        vi_sao: "Hội đồng Thẩm phán Tòa án nhân dân tối cao ban hành nghị quyết."
+      - chon: "Thủ tướng Chính phủ."
+        vi_sao: "Thủ tướng ban hành quyết định."
+      - chon: "Ủy ban nhân dân cấp Tỉnh."
+        vi_sao: "Ủy ban nhân dân cấp tỉnh ban hành quyết định."
+    giai_thich: Điều 4 Luật Ban hành văn bản quy phạm pháp luật (sửa năm 2025) ghi pháp lệnh, nghị quyết là của Ủy ban Thường vụ Quốc hội.
+
+  - id: c3-dc243-27-chua-thanh-nien
+    dang: khai-niem
+    the: c3-tuoi-giao-dich
+    muc: "3.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 20, khoan: 2, trich: "Người thành niên có năng lực hành vi dân sự đầy đủ" }
+      - { van_ban: blds, dieu: 21, khoan: 3, trich: "Người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý" }
+    de: Theo pháp luật dân sự Việt Nam hiện hành, người chưa thành niên là
+    vi_tri: A
+    dap_an: người có năng lực hành vi dân sự chưa đầy đủ.
+    sai:
+      - chon: "người không có năng lực hành vi dân sự."
+        vi_sao: "Người từ đủ 6 tuổi đã tự xác lập được một số giao dịch, từ đủ 15 tuổi tự xác lập phần lớn giao dịch."
+      - chon: "người không có năng lực pháp luật dân sự."
+        vi_sao: "Năng lực pháp luật dân sự có từ khi sinh ra."
+      - chon: "được tự mình xác lập tất cả giao dịch dân sự."
+        vi_sao: "Nhiều giao dịch phải có người đại diện đồng ý hoặc xác lập thay (Điều 21)."
+    giai_thich: Chỉ người thành niên mới có năng lực hành vi dân sự đầy đủ (khoản 2 Điều 20). Người chưa thành niên tự làm được một phần giao dịch tùy độ tuổi, phần còn lại cần người đại diện (Điều 21), nên năng lực hành vi của họ chưa đầy đủ.
+
+  - id: c1-dc243-28-boi-thuong-che-tai
+    dang: tach-qppl
+    the: c1-qppl-che-tai
+    muc: "1.5"
+    nguon: { loai: slide, chi_tiet: "Slide chương 1 phần 2 (pháp luật), tr. 33-34" }
+    sua_de: Bản chép không giữ được phần gạch dưới. Ghi rõ phần được hỏi là "Bồi thường thiệt hại".
+    de: "Khoản 5 Điều 349 Bộ luật Dân sự năm 2015 quy định bên cầm giữ có nghĩa vụ: “Bồi thường thiệt hại nếu làm mất hoặc hư hỏng tài sản cầm giữ”. Phần “Bồi thường thiệt hại” thuộc bộ phận nào trong cơ cấu của quy phạm pháp luật?"
+    vi_tri: A
+    dap_an: Chế tài.
+    sai:
+      - chon: "Quy định."
+        vi_sao: "Quy định nêu cách xử sự; bồi thường là hậu quả bất lợi khi đã làm sai."
+      - chon: "Nghĩa vụ."
+        vi_sao: "Nghĩa vụ không phải tên một bộ phận của quy phạm pháp luật."
+      - chon: "Giả định."
+        vi_sao: "Giả định ở đây là \"nếu làm mất hoặc hư hỏng tài sản cầm giữ\"."
+    giai_thich: Hoàn cảnh nào? Bên cầm giữ làm mất hoặc hư hỏng tài sản, đó là giả định. Hậu quả bất lợi là gì? Bồi thường thiệt hại, đó là chế tài dân sự (slide tr. 34 liệt kê bồi thường thiệt hại là chế tài dân sự).
+
+  - id: c1-dc243-29-co-quan-lap-hien
+    dang: khai-niem
+    the: c1-quoc-hoi
+    muc: "1.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: hien-phap, dieu: 69, trich: "Quốc hội thực hiện quyền lập hiến, quyền lập pháp" }
+    de: Trong tổ chức bộ máy Nhà nước Việt Nam, cơ quan lập hiến là cơ quan
+    vi_tri: B
+    dap_an: đại diện, đại biểu của Nhân dân.
+    sai:
+      - chon: "quản lý nhà nước cấp địa phương."
+        vi_sao: "Đó là Ủy ban nhân dân."
+      - chon: "thực hiện quyền hành pháp."
+        vi_sao: "Đó là Chính phủ."
+      - chon: "thực hiện quyền công tố và xét xử."
+        vi_sao: "Công tố là Viện kiểm sát, xét xử là Tòa án."
+    giai_thich: Quyền lập hiến thuộc về Quốc hội (Điều 69 Hiến pháp), cơ quan đại biểu cao nhất của Nhân dân.
+
+  - id: c3-dc243-30-han-che-nang-luc
+    dang: khai-niem
+    the: c3-tuyen-bo-nang-luc
+    muc: "3.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 24, khoan: 1, trich: "Người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan hoặc của cơ quan, tổ chức hữu quan, Tòa án có thể ra quyết định tuyên bố người này là người bị hạn chế năng lực hành vi dân sự." }
+    de: Theo Bộ luật Dân sự năm 2015, người hạn chế năng lực hành vi dân sự là
+    vi_tri: B
+    dap_an: "người nghiện ma túy, nghiện các chất kích thích khác."
+    sai:
+      - chon: "người bị bệnh tâm thần hoặc bệnh khác tương tự."
+        vi_sao: "Đó là căn cứ tuyên bố mất năng lực hành vi dân sự (Điều 22)."
+      - chon: "người thành niên bị khiếm khuyết về mặt thể chất."
+        vi_sao: "Khiếm khuyết thể chất không làm hạn chế năng lực hành vi; tình trạng không đủ khả năng nhận thức do thể chất là người có khó khăn trong nhận thức (Điều 23)."
+      - chon: "người không thể nhận thức, làm chủ được hành vi."
+        vi_sao: "Đó là người mất năng lực hành vi dân sự."
+    giai_thich: Khoản 1 Điều 24 dành tên "hạn chế năng lực hành vi dân sự" cho người nghiện ma túy, chất kích thích khác dẫn tới phá tán tài sản gia đình, khi Tòa án tuyên bố. Lưu ý phải có quyết định của Tòa án và việc nghiện phải dẫn tới phá tán tài sản.
+
+  - id: c1-dc243-31-quyen-tu-phap
+    dang: khai-niem
+    the: c1-toa-an-nhan-dan
+    muc: "1.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: hien-phap, dieu: 102, khoan: 1, trich: "Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp." }
+    de: Trong tổ chức bộ máy Nhà nước Việt Nam, cơ quan thực hiện quyền tư pháp là
+    vi_tri: C
+    dap_an: Tòa án Nhân dân.
+    sai:
+      - chon: "Cơ quan thi hành án."
+        vi_sao: "Cơ quan thi hành án thuộc hệ thống hành chính (Bộ Tư pháp, Bộ Công an...)."
+      - chon: "Viện Kiểm sát Nhân dân."
+        vi_sao: "Viện kiểm sát thực hành quyền công tố, kiểm sát hoạt động tư pháp; Hiến pháp không ghi là cơ quan thực hiện quyền tư pháp."
+      - chon: "Bộ Tư pháp."
+        vi_sao: "Bộ Tư pháp là cơ quan của Chính phủ (hành pháp)."
+    giai_thich: Khoản 1 Điều 102 Hiến pháp ghi Tòa án nhân dân là cơ quan xét xử, thực hiện quyền tư pháp. Viện kiểm sát chỉ kiểm sát hoạt động tư pháp.
+
+  - id: c3-dc243-32-giao-tai-san-cho-b
+    dang: khai-niem
+    tinh_huong: true
+    the: c3-doi-lai-dong-san-khong-dk
+    muc: "3.4"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 167, trich: "trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu." }
+      - { van_ban: blds, dieu: 168, trich: "Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình" }
+    sua_de: Thêm ý M và N mua ngay tình, không biết đồ không phải của B, để câu chỉ có một đáp án.
+    de: Anh A là chủ sở hữu 01 xe gắn máy, 01 xe ô tô, 01 laptop và 01 két sắt có nữ trang, giao lại cho B quản lý. Sau khi A đi, B tìm đến C, nói mình có xe máy cũ mua từ trước năm 2000, không còn giấy tờ, muốn bán lại giá thấp; vì quen biết nên C tin và mua với giá 5 triệu. B còn bán laptop cho M, mở két sắt lấy nữ trang bán cho N (M và N không biết đồ không phải của B), và đem xe ô tô cầm cố để vay 500 triệu của X. Đi công tác về, A phát hiện sự việc. Khi phát sinh tranh chấp, A có thể đòi lại những tài sản nào?
+    vi_tri: A
+    dap_an: Xe gắn máy, ô tô.
+    sai:
+      - chon: "Xe máy, nữ trang, laptop."
+        vi_sao: "Bỏ ô tô (động sản phải đăng ký, đòi được) và thêm nữ trang, laptop (A tự giao cho B, M và N ngay tình mua có đền bù nên không đòi được)."
+      - chon: "Xe máy, xe ô tô, nữ trang, laptop."
+        vi_sao: "Nữ trang, laptop không phải đăng ký và không bị lấy cắp hay mất, nên không đòi được từ người mua ngay tình (Điều 167)."
+      - chon: "Laptop, nữ trang."
+        vi_sao: "Ngược với luật; hai xe phải đăng ký mới là thứ đòi được."
+    giai_thich: Xe máy, ô tô thuộc loại tài sản nào? Động sản phải đăng ký, chủ sở hữu đòi được kể cả từ người ngay tình (Điều 168); C mua xe không giấy tờ, X nhận cầm cố từ người không đứng tên, đều không được ngoại lệ khoản 2 Điều 133. Laptop, nữ trang thì sao? Không phải đăng ký, A tự giao cho B (không bị lấy cắp, không bị mất), M và N ngay tình trả tiền, nên A không đòi lại được; A đòi B bồi thường.
+
+  - id: c2-dc243-33-toi-cu-tran-30
+    dang: tong-hop-hinh-phat
+    tinh_huong: true
+    the: c2-tong-hop-nhieu-ban-an
+    muc: "2.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blhs, dieu: 56, khoan: 1, trich: "Trong trường hợp một người đang phải chấp hành một bản án mà lại bị xét xử về tội đã phạm trước khi có bản án này, thì Tòa án quyết định hình phạt đối với tội đang bị xét xử, sau đó quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
+      - { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn" }
+    tinh: tinh/243-33-toi-cu-tran.py
+    bien_the:
+      - { cu: 20, da: 5, moi: 12, chung: 30, con: 25 }
+    sua_de: Nói rõ câu hỏi là hình phạt chung.
+    de: Năm 2022, ông Q phạm tội giết người và bị Tòa tuyên phạt 20 năm tù theo Điều 123 Bộ luật Hình sự năm 2015. Đang chấp hành hình phạt tù được 5 năm thì ông Q bị đưa ra xét xử về tội mua bán trái phép chất ma túy (Điều 251 Bộ luật Hình sự năm 2015) thực hiện vào năm 2021 và bị tuyên phạt 12 năm tù. Hình phạt chung của hai bản án là
+    vi_tri: C
+    dap_an: 30 năm tù.
+    sai:
+      - chon: "27 năm tù."
+        vi_sao: "Lấy 32 trừ 5; phải áp trần 30 năm trước, và 5 năm đã chấp hành chỉ trừ vào phần còn phải chấp hành, không trừ vào hình phạt chung."
+      - chon: "32 năm tù."
+        vi_sao: "Cộng 20 + 12 mà quên trần 30 năm."
+      - chon: "25 năm tù."
+        vi_sao: "Đây là phần còn phải chấp hành (30 - 5), không phải hình phạt chung."
+    giai_thich: Tội ma túy phạm trước hay sau bản án giết người? Trước (năm 2021), nên tổng hợp theo khoản 1 Điều 56. Cộng hai bản án được bao nhiêu? 32 năm, vượt trần 30 năm nên hình phạt chung là 30 năm tù. 5 năm đã chấp hành trừ vào thời hạn chấp hành, nên ông Q còn phải chấp hành 25 năm.
+
+  - id: c1-dc243-34-dai-dien-lap-phap
+    dang: khai-niem
+    the: c1-quoc-hoi
+    muc: "1.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: hien-phap, dieu: 69, trich: "Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam." }
+      - { van_ban: hien-phap, dieu: 113, khoan: 1, trich: "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân" }
+    de: Nội dung nào thể hiện mối quan hệ giữa cơ quan đại diện của Nhân dân và cơ quan lập pháp trong bộ máy Nhà nước Việt Nam?
+    vi_tri: C
+    dap_an: Cơ quan lập pháp là cơ quan đại diện của Nhân dân.
+    sai:
+      - chon: "Cơ quan đại diện của Nhân dân không là cơ quan lập pháp."
+        vi_sao: "Quốc hội vừa là cơ quan đại biểu của Nhân dân vừa làm luật."
+      - chon: "Cơ quan lập pháp do cơ quan đại diện của Nhân dân là một."
+        vi_sao: "Câu sai ngữ pháp và không nêu được quan hệ."
+      - chon: "Cơ quan đại diện của Nhân dân là cơ quan lập pháp."
+        vi_sao: "Không phải cơ quan đại diện nào cũng làm luật: Hội đồng nhân dân cũng là cơ quan đại diện (khoản 1 Điều 113) nhưng không có quyền lập pháp."
+    giai_thich: Cơ quan lập pháp ở nước ta là ai? Quốc hội, và Quốc hội là cơ quan đại biểu cao nhất của Nhân dân (Điều 69), nên C đúng. Điều ngược lại có đúng không? Không, vì Hội đồng nhân dân cũng là cơ quan đại diện của Nhân dân ở địa phương mà không làm luật.
+
+  - id: c2-dc243-35-bay-dien
+    dang: xac-dinh-loi
+    tinh_huong: true
+    the: c2-bay-gian-tiep-hay-qua-tu-tin
+    muc: "2.1"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blhs, dieu: 11, khoan: 1, trich: "Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được;" }
+    de: Ông C thường xuyên bị mất trộm trái cây nên dùng bẫy điện để bắt trộm. Khu vườn được rào chắn cẩn thận, ông có ghi biển cảnh báo “cẩn thận có bẫy điện để bắt trộm”, đồng thời luôn giám sát khu vườn. Tối 20/02/2024, anh X vào vườn trộm trái cây và bị điện giật tử vong. Trong tình huống trên, ông C có lỗi
+    vi_tri: B
+    dap_an: vô ý vì quá tự tin.
+    sai:
+      - chon: "cố ý trực tiếp."
+        vi_sao: "Ông C không mong muốn có người chết."
+      - chon: "cố ý gián tiếp."
+        vi_sao: "Cố ý gián tiếp là để mặc hậu quả xảy ra; ông C đã rào chắn, cắm biển, giám sát để ngăn hậu quả."
+      - chon: "vô ý do cẩu thả."
+        vi_sao: "Ông C có thấy trước nguy hiểm (nên mới cắm biển, rào chắn); cẩu thả là không thấy trước."
+    giai_thich: Ông C có thấy trước bẫy điện có thể làm chết người không? Có, nên mới cắm biển, rào chắn. Ông mong muốn, để mặc, hay tin là ngăn được? Ông tin các biện pháp đó sẽ ngăn được hậu quả. Đó là vô ý vì quá tự tin (khoản 1 Điều 11). Nếu ông giăng điện mà không có biện pháp ngăn ngừa nào, mặc kệ ai vào thì chết, thì là cố ý gián tiếp.
+
+  - id: c2-dc243-36-benh-tam-than
+    dang: khai-niem
+    the: c2-nang-luc-trach-nhiem-hinh-su
+    muc: "2.1"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blhs, dieu: 21, trich: "Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần, một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình, thì không phải chịu trách nhiệm hình sự." }
+    de: Theo pháp luật hình sự Việt Nam hiện hành, người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần (mất khả năng nhận thức) thì người đó
+    vi_tri: C
+    dap_an: không phải chịu trách nhiệm hình sự.
+    sai:
+      - chon: "được miễn truy cứu trách nhiệm hình sự."
+        vi_sao: "Miễn trách nhiệm hình sự áp dụng cho người có lỗi, đủ điều kiện được miễn; người mất khả năng nhận thức không có lỗi nên không phải chịu từ đầu."
+      - chon: "được miễn chấp hành hình phạt tù."
+        vi_sao: "Miễn chấp hành hình phạt là sau khi đã bị kết án."
+      - chon: "vẫn phải chịu trách nhiệm hình sự."
+        vi_sao: "Trái Điều 21."
+    giai_thich: Điều 21 BLHS ghi người mắc bệnh làm mất khả năng nhận thức hoặc điều khiển hành vi thì không phải chịu trách nhiệm hình sự, vì không có năng lực trách nhiệm hình sự. Họ có thể bị áp dụng biện pháp tư pháp bắt buộc chữa bệnh.
+
+  - id: c4-dc243-37-thu-viec-lan-hai
+    dang: khai-niem
+    tinh_huong: true
+    the: c4-thoi-gian-thu-viec
+    muc: "4.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blld, dieu: 25, trich: "chỉ được thử việc một lần đối với một công việc" }
+    de: Ông Q kết thúc thời gian thử việc ở công ty nhưng không đạt yêu cầu. Công ty tạo điều kiện cho ông Q thử việc thêm một lần nữa cho cùng công việc đó và ông Q đồng ý. Theo Bộ luật Lao động năm 2019, việc ký hợp đồng thử việc như trên là
+    vi_tri: A
+    dap_an: Trái luật, vì chỉ được thử việc 01 lần cho 01 công việc.
+    sai:
+      - chon: "Đúng luật, ông Q đồng ý với yêu cầu của công ty."
+        vi_sao: "Hai bên đồng ý cũng không được thỏa thuận trái quy định bắt buộc của luật."
+      - chon: "Đúng luật, vì được phép thử việc tối đa 02 lần."
+        vi_sao: "Không có mốc 02 lần; luật chỉ cho 01 lần."
+      - chon: "Trái luật, vì thử việc lần 01 không đạt, cần lần 02."
+        vi_sao: "Kết luận trái luật đúng nhưng lý do sai và tự mâu thuẫn."
+    giai_thich: Ông Q thử việc lần hai cho cùng một công việc có được không? Không, Điều 25 chỉ cho thử việc một lần đối với một công việc. Ông Q đồng ý có làm khác đi không? Không, vì đây là quy định bắt buộc để bảo vệ người lao động khỏi bị thử việc mãi với lương thấp.
+
+  - id: c3-dc243-38-khong-can-cu-khong-ngay-tinh
+    dang: khai-niem
+    the: c3-doi-lai-nguyen-tac
+    muc: "3.4"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blds, dieu: 166, khoan: 1, trich: "Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật." }
+    de: Theo Bộ luật Dân sự năm 2015, tài sản bị chiếm hữu không có căn cứ pháp luật và không ngay tình thì chủ sở hữu
+    vi_tri: B
+    dap_an: Có quyền đòi lại tài sản.
+    sai:
+      - chon: "Phải trả lại tài sản đó."
+        vi_sao: "Người phải trả là người chiếm hữu, không phải chủ sở hữu."
+      - chon: "Không được đòi lại tài sản."
+        vi_sao: "Ngược với khoản 1 Điều 166."
+      - chon: "Chỉ được bồi thường thiệt hại."
+        vi_sao: "Chủ sở hữu đòi lại được chính tài sản; bồi thường chỉ thay thế khi không đòi được."
+    giai_thich: Khoản 1 Điều 166 cho chủ sở hữu đòi lại tài sản từ người chiếm hữu không có căn cứ pháp luật. Người đó lại không ngay tình thì không có ngoại lệ nào bảo vệ họ.
+
+  - id: c1-dc243-39-kiem-sat-tu-phap
+    dang: khai-niem
+    the: c1-vien-kiem-sat
+    muc: "1.3"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: hien-phap, dieu: 107, khoan: 1, trich: "Viện kiểm sát nhân dân thực hành quyền công tố, kiểm sát hoạt động tư pháp." }
+    de: Trong bộ máy Nhà nước Việt Nam, chức năng kiểm sát hoạt động tư pháp của Viện kiểm sát nhân dân được hiểu là
+    vi_tri: B
+    dap_an: Kiểm sát việc tuân theo pháp luật các hoạt động bảo vệ pháp luật.
+    sai:
+      - chon: "Có quyền tham gia tranh luận và xét xử các vụ việc tại phiên tòa."
+        vi_sao: "Viện kiểm sát không xét xử; xét xử là của Tòa án."
+      - chon: "Truy tố cá nhân, pháp nhân thương mại phạm tội ra trước Tòa án."
+        vi_sao: "Truy tố thuộc chức năng thực hành quyền công tố, chức năng còn lại của Viện kiểm sát."
+      - chon: "Điều tra và tiến hành khởi tố các vụ án hình sự ra trước Tòa án."
+        vi_sao: "Điều tra là của cơ quan điều tra; khởi tố, truy tố gắn với quyền công tố."
+    giai_thich: Viện kiểm sát có hai chức năng (khoản 1 Điều 107 Hiến pháp; slide chương 1, tr. 61). Thực hành quyền công tố là buộc tội, truy tố. Kiểm sát hoạt động tư pháp là xem các cơ quan điều tra, xét xử, thi hành án có làm đúng pháp luật không. Phương án B gần nhất với nghĩa thứ hai.
+
+  - id: c2-dc243-40-ctkgg-roi-lua-dao
+    dang: tong-hop-hinh-phat
+    tinh_huong: true
+    the: c2-tong-hop-toi-moi
+    muc: "2.2"
+    nguon: { loai: luat }
+    can_cu:
+      - { van_ban: blhs, dieu: 56, khoan: 2, trich: "Tòa án quyết định hình phạt đối với tội mới, sau đó tổng hợp với phần hình phạt chưa chấp hành của bản án trước rồi quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này." }
+      - { van_ban: blhs, dieu: 55, khoan: 1, diem: b, trich: "hình phạt cải tạo không giam giữ được chuyển đổi thành hình phạt tù theo tỷ lệ cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù" }
+    tinh: tinh/243-40-ctkgg-toi-moi.py
+    bien_the:
+      - { ct: 27, da_ct: 6, tu: 36, tg: 6, con: 37 }
+    de: Ngày 03/04/2019, ông Quang bị khởi tố về tội trộm cắp tài sản nhưng được tại ngoại. Ngày 03/07/2019, Tòa tuyên ông Quang 27 tháng cải tạo không giam giữ. Ngày 03/01/2020, ông Quang phạm tội lừa đảo nên bị bắt tạm giam; ngày 03/07/2020, Tòa tuyên ông Quang 03 năm tù về tội lừa đảo chiếm đoạt tài sản. Kể từ ngày 03/07/2020, ông Quang còn phải chấp hành hình phạt là
+    vi_tri: C
+    dap_an: 37 tháng tù giam
+    sai:
+      - chon: "40 tháng tù giam"
+        vi_sao: "Đổi cả 27 tháng cải tạo ra 9 tháng tù mà quên 6 tháng đã chấp hành, rồi trừ tạm giam."
+      - chon: "32 tháng tù giam"
+        vi_sao: "Không ra từ cách tính đúng nào."
+      - chon: "34 tháng tù giam"
+        vi_sao: "Trừ tạm giam hai lần hoặc tính sai phần cải tạo còn lại."
+    giai_thich: Từ 03/7/2019 tới 03/01/2020, ông Quang đã chấp hành bao nhiêu? 6 tháng cải tạo, còn 21 tháng. Tội lừa đảo phạm khi đang chấp hành án nên tổng hợp theo khoản 2 Điều 56; 21 tháng cải tạo đổi ra 7 tháng tù, cộng 36 tháng được 43 tháng. Đã tạm giam bao lâu? 6 tháng (03/01 tới 03/7/2020). Vậy còn phải chấp hành 37 tháng tù.

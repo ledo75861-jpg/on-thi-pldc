@@ -1682,3 +1682,312 @@
     - { chon: "Áp dụng từ 06 tháng đến 05 năm đối với người phạm tội ít nghiêm trọng, phạm tội nghiêm trọng do Bộ luật Hình sự quy định.", vi_sao: "Mức tối đa đúng là 03 năm. 05 năm là mức tối đa của thời gian thử thách án treo." }
     - { chon: "Áp dụng từ 06 tháng đến 03 năm đối với người phạm tội rất nghiêm trọng, đặc biệt nghiêm trọng do Bộ luật Hình sự quy định.", vi_sao: "Hình phạt này chỉ áp dụng cho tội ít nghiêm trọng và nghiêm trọng. Cụm sai là \"rất nghiêm trọng, đặc biệt nghiêm trọng\"." }
   giai_thich: "Cải tạo không giam giữ dài tối thiểu và tối đa bao lâu? 06 tháng đến 03 năm. Áp dụng cho mức tội nào? Ít nghiêm trọng và nghiêm trọng (Điều 36 khoản 1). Ba phương án sai đổi một mốc hoặc đổi nhóm tội."
+
+# Thêm 19/12 theo tỷ lệ dạng câu của đề thật HK232, HK243.
+- id: c2-tt-tong-hop-vuot-tran-30
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-toi
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 55
+    khoan: 1
+    diem: a
+    trich: hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn
+  tinh: tinh/tt-vuot-tran.py
+  de: Bị cáo Đạt bị Tòa án xét xử cùng một lần về hai tội, tội thứ nhất bị tuyên {{a_txt}} tù, tội thứ hai bị tuyên {{b_txt}} tù. Hình phạt chung Đạt phải chấp hành là bao nhiêu?
+  dap_an: '{{chung}}'
+  sai:
+  - chon: '{{tong}}'
+    vi_sao: 'Cộng đúng nhưng quên trần: hình phạt chung tù có thời hạn không được vượt quá 30 năm.'
+  - chon: '{{cao}}'
+    vi_sao: Chỉ lấy hình phạt nặng nhất. Hai hình phạt tù cùng loại phải cộng lại.
+  - chon: 20 năm tù
+    vi_sao: Nhầm với mức tối đa của tù có thời hạn cho một tội (Điều 38). Khi tổng hợp nhiều tội, trần là 30 năm.
+  giai_thich: 'Hai hình phạt của Đạt có cùng loại không? Có, cùng là tù có thời hạn, nên cộng lại: {{a_txt}} + {{b_txt}} = {{tong}}. Tổng có vượt 30 năm không? Có, nên hình phạt chung hạ xuống {{chung}} (điểm a khoản 1 Điều 55).'
+  bien_the:
+  - a: 216
+    b: 180
+    a_txt: 18 năm
+    b_txt: 15 năm
+    tong: 33 năm tù
+    cao: 18 năm tù
+    chung: 30 năm tù
+  - a: 228
+    b: 168
+    a_txt: 19 năm
+    b_txt: 14 năm
+    tong: 33 năm tù
+    cao: 19 năm tù
+    chung: 30 năm tù
+  - a: 204
+    b: 192
+    a_txt: 17 năm
+    b_txt: 16 năm
+    tong: 33 năm tù
+    cao: 17 năm tù
+    chung: 30 năm tù
+  - a: 210
+    b: 174
+    a_txt: 17 năm 6 tháng
+    b_txt: 14 năm 6 tháng
+    tong: 32 năm tù
+    cao: 17 năm 6 tháng tù
+    chung: 30 năm tù
+- id: c2-tt-toi-moi-phan-chua-chap-hanh
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-toi-moi
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 56
+    khoan: 2
+    trich: Tòa án quyết định hình phạt đối với tội mới, sau đó tổng hợp với phần hình phạt chưa chấp hành của bản án trước rồi quyết định hình phạt chung
+  tinh: tinh/tt-toi-moi-chua-chap-hanh.py
+  de: Anh Khánh đang chấp hành bản án {{a_txt}} tù. Khi đã chấp hành được {{d_txt}}, anh phạm tội mới trong trại và bị tuyên {{b_txt}} tù. Hình phạt chung của anh Khánh là bao nhiêu?
+  dap_an: '{{chung}}'
+  sai:
+  - chon: '{{s1}}'
+    vi_sao: Cộng cả bản án cũ như trường hợp tội phạm trước khi có bản án (khoản 1). Tội mới phạm sau thì chỉ cộng phần chưa chấp hành.
+  - chon: '{{s2}}'
+    vi_sao: Chỉ tính tội mới, bỏ phần còn lại của bản án trước. Phần chưa chấp hành vẫn phải tổng hợp.
+  - chon: '{{s3}}'
+    vi_sao: 'Trừ thời gian đã chấp hành hai lần: đã lấy phần chưa chấp hành rồi lại trừ thêm {{d_txt}}.'
+  giai_thich: Anh Khánh phạm tội mới trước hay sau khi có bản án? Sau, đang chấp hành án, nên áp dụng khoản 2 Điều 56. Bản án trước còn bao nhiêu chưa chấp hành? {{a_txt}} trừ {{d_txt}} còn {{con_lai}}. Cộng với {{b_txt}} của tội mới được hình phạt chung {{chung}}, không vượt 30 năm.
+  bien_the:
+  - a: 120
+    d: 36
+    b: 84
+    a_txt: 10 năm
+    d_txt: 3 năm
+    b_txt: 7 năm
+    con_lai: 7 năm
+    chung: 14 năm tù
+    s1: 17 năm tù
+    s2: 7 năm tù
+    s3: 11 năm tù
+  - a: 96
+    d: 60
+    b: 72
+    a_txt: 8 năm
+    d_txt: 5 năm
+    b_txt: 6 năm
+    con_lai: 3 năm
+    chung: 9 năm tù
+    s1: 14 năm tù
+    s2: 6 năm tù
+    s3: 4 năm tù
+  - a: 180
+    d: 42
+    b: 66
+    a_txt: 15 năm
+    d_txt: 3 năm 6 tháng
+    b_txt: 5 năm 6 tháng
+    con_lai: 11 năm 6 tháng
+    chung: 17 năm tù
+    s1: 20 năm 6 tháng tù
+    s2: 5 năm 6 tháng tù
+    s3: 13 năm 6 tháng tù
+  - a: 144
+    d: 30
+    b: 90
+    a_txt: 12 năm
+    d_txt: 2 năm 6 tháng
+    b_txt: 7 năm 6 tháng
+    con_lai: 9 năm 6 tháng
+    chung: 17 năm tù
+    s1: 19 năm 6 tháng tù
+    s2: 7 năm 6 tháng tù
+    s3: 14 năm 6 tháng tù
+- id: c2-tt-toi-cu-con-phai-chap-hanh
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-ban-an
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 56
+    trich: Thời gian đã chấp hành hình phạt của bản án trước được trừ vào thời hạn chấp hành hình phạt chung.
+  - van_ban: blhs
+    dieu: 55
+    khoan: 1
+    diem: a
+    trich: 30 năm đối với hình phạt tù có thời hạn
+  tinh: tinh/tt-toi-cu-vuot-tran.py
+  de: Ông Thuận đang chấp hành bản án {{a_txt}} tù, đã chấp hành {{d_txt}} thì bị đưa ra xét xử về một tội ông phạm trước khi có bản án đó và bị tuyên {{b_txt}} tù. Sau khi tổng hợp, ông Thuận còn phải chấp hành bao nhiêu năm tù?
+  dap_an: '{{con}}'
+  sai:
+  - chon: '{{s1}}'
+    vi_sao: Cộng hai bản án rồi trừ thời gian đã chấp hành nhưng quên hạ hình phạt chung xuống trần 30 năm trước khi trừ.
+  - chon: '{{s2}}'
+    vi_sao: Đây là hình phạt chung. Câu hỏi hỏi phần còn phải chấp hành, phải trừ {{d_txt}} đã chấp hành.
+  - chon: '{{s3}}'
+    vi_sao: Chỉ tính hình phạt của tội vừa xét xử. Điều 56 buộc tổng hợp với bản án đang chấp hành theo Điều 55.
+  giai_thich: Tội vừa xét xử được phạm trước hay sau khi có bản án? Trước, nên áp dụng khoản 1 Điều 56. Cộng hai bản án được bao nhiêu? {{a_txt}} + {{b_txt}} = {{tong}}, vượt 30 năm nên hình phạt chung là {{s2}}. Thời gian đã chấp hành {{d_txt}} được trừ vào hình phạt chung, nên ông Thuận còn phải chấp hành {{con}}.
+  bien_the:
+  - a: 228
+    b: 204
+    d: 36
+    a_txt: 19 năm
+    b_txt: 17 năm
+    d_txt: 3 năm
+    tong: 36 năm
+    con: 27 năm tù
+    s1: 33 năm tù
+    s2: 30 năm tù
+    s3: 17 năm tù
+  - a: 240
+    b: 180
+    d: 48
+    a_txt: 20 năm
+    b_txt: 15 năm
+    d_txt: 4 năm
+    tong: 35 năm
+    con: 26 năm tù
+    s1: 31 năm tù
+    s2: 30 năm tù
+    s3: 15 năm tù
+  - a: 210
+    b: 198
+    d: 24
+    a_txt: 17 năm 6 tháng
+    b_txt: 16 năm 6 tháng
+    d_txt: 2 năm
+    tong: 34 năm
+    con: 28 năm tù
+    s1: 32 năm tù
+    s2: 30 năm tù
+    s3: 16 năm 6 tháng tù
+  - a: 204
+    b: 216
+    d: 30
+    a_txt: 17 năm
+    b_txt: 18 năm
+    d_txt: 2 năm 6 tháng
+    tong: 35 năm
+    con: 27 năm 6 tháng tù
+    s1: 32 năm 6 tháng tù
+    s2: 30 năm tù
+    s3: 18 năm tù
+- id: c2-tt-an-treo-pham-toi-moi
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-an-treo-pham-toi-moi
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 65
+    khoan: 5
+    trich: Trường hợp thực hiện hành vi phạm tội mới thì Tòa án buộc người đó phải chấp hành hình phạt của bản án trước và tổng hợp với hình phạt của bản án mới theo quy định tại Điều 56 của Bộ luật này.
+  tinh: tinh/tt-an-treo-toi-moi.py
+  de: Chị Diệp bị phạt {{a_txt}} tù nhưng cho hưởng án treo, thời gian thử thách {{T_txt}}. Khi đã qua {{x_txt}} thử thách, chị phạm tội mới và bị tuyên {{b_txt}} tù. Hình phạt chung chị Diệp phải chấp hành là bao nhiêu?
+  dap_an: '{{chung}}'
+  sai:
+  - chon: '{{s1}}'
+    vi_sao: Bỏ qua bản án treo. Phạm tội mới trong thời gian thử thách thì phải chấp hành cả hình phạt của bản án trước.
+  - chon: '{{s2}}'
+    vi_sao: Trừ {{x_txt}} thử thách đã qua. Thời gian thử thách không phải thời gian chấp hành hình phạt tù nên không được trừ.
+  - chon: '{{s3}}'
+    vi_sao: Chỉ buộc chấp hành bản án treo, quên tổng hợp với {{b_txt}} của tội mới.
+  giai_thich: Chị Diệp phạm tội mới khi nào? Trong thời gian thử thách, nên Tòa buộc chấp hành hình phạt của bản án trước (khoản 5 Điều 65). Chị đã ngồi tù ngày nào chưa? Chưa, án treo không phải chấp hành tù, nên phần chưa chấp hành là đủ {{a_txt}}. Cộng với {{b_txt}} được {{chung}}.
+  bien_the:
+  - a: 24
+    T: 48
+    x: 18
+    b: 36
+    a_txt: 2 năm
+    T_txt: 4 năm
+    x_txt: 1 năm 6 tháng
+    b_txt: 3 năm
+    chung: 5 năm tù
+    s1: 3 năm tù
+    s2: 3 năm 6 tháng tù
+    s3: 2 năm tù
+  - a: 36
+    T: 36
+    x: 12
+    b: 30
+    a_txt: 3 năm
+    T_txt: 3 năm
+    x_txt: 1 năm
+    b_txt: 2 năm 6 tháng
+    chung: 5 năm 6 tháng tù
+    s1: 2 năm 6 tháng tù
+    s2: 4 năm 6 tháng tù
+    s3: 3 năm tù
+  - a: 18
+    T: 36
+    x: 24
+    b: 48
+    a_txt: 1 năm 6 tháng
+    T_txt: 3 năm
+    x_txt: 2 năm
+    b_txt: 4 năm
+    chung: 5 năm 6 tháng tù
+    s1: 4 năm tù
+    s2: 3 năm 6 tháng tù
+    s3: 1 năm 6 tháng tù
+  - a: 30
+    T: 60
+    x: 20
+    b: 42
+    a_txt: 2 năm 6 tháng
+    T_txt: 5 năm
+    x_txt: 1 năm 8 tháng
+    b_txt: 3 năm 6 tháng
+    chung: 6 năm tù
+    s1: 3 năm 6 tháng tù
+    s2: 4 năm 4 tháng tù
+    s3: 2 năm 6 tháng tù
+- id: c2-tt-tong-hop-chung-than
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-toi
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 55
+    khoan: 1
+    diem: c
+    trich: Nếu hình phạt nặng nhất trong số các hình phạt đã tuyên là tù chung thân thì hình phạt chung là tù chung thân;
+  tinh: tinh/tt-chung-than.py
+  de: 'Bị cáo Lực bị Tòa án xét xử cùng một lần về hai tội: một tội bị tuyên tù chung thân, tội còn lại bị tuyên {{x_txt}} tù. Hình phạt chung của Lực là gì?'
+  dap_an: Tù chung thân
+  sai:
+  - chon: 30 năm tù
+    vi_sao: Trần 30 năm chỉ dùng khi các hình phạt đều là tù có thời hạn. Ở đây có tù chung thân.
+  - chon: 20 năm tù
+    vi_sao: Nhầm với mức tối đa của tù có thời hạn cho một tội; tù chung thân không quy đổi thành năm.
+  - chon: '{{kep}}'
+    vi_sao: Không tổng hợp mà bắt chấp hành lần lượt. Điểm c khoản 1 Điều 55 lấy tù chung thân làm hình phạt chung.
+  giai_thich: Trong các hình phạt đã tuyên, hình phạt nào nặng nhất? Tù chung thân. Khi nặng nhất là tù chung thân thì có cộng thêm {{x_txt}} không? Không, hình phạt chung là tù chung thân (điểm c khoản 1 Điều 55).
+  bien_the:
+  - x: 15
+    x_txt: 15 năm
+    kep: Tù chung thân và 15 năm tù
+  - x: 12
+    x_txt: 12 năm
+    kep: Tù chung thân và 12 năm tù
+  - x: 18
+    x_txt: 18 năm
+    kep: Tù chung thân và 18 năm tù
+  - x: 9
+    x_txt: 9 năm
+    kep: Tù chung thân và 9 năm tù
