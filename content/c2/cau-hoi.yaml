@@ -792,7 +792,7 @@
   de: Chị Liễu là cán bộ phòng đăng ký kinh doanh đang thụ lý hồ sơ của doanh nghiệp B. Dịp Tết, doanh nghiệp B biếu chị phong bì 2 triệu đồng "cảm ơn". Việc chị Liễu nhận phong bì có vi phạm quy định về nhận quà tặng không?
   dap_an: "Có, vì doanh nghiệp B có hồ sơ chị đang giải quyết"
   sai:
-    - { chon: "Có, vì cán bộ không được nhận bất kỳ quà tặng nào", vi_sao: "Khoản 2 Điều 22 không cấm mọi quà tặng, mà cấm quà từ người có liên quan đến công việc mình giải quyết hoặc thuộc phạm vi quản lý." }
+    - { chon: "Có, vì cán bộ không được nhận quà tặng", vi_sao: "Khoản 2 Điều 22 không cấm mọi quà tặng, mà cấm quà từ người có liên quan đến công việc mình giải quyết hoặc thuộc phạm vi quản lý." }
     - { chon: "Không, vì giá trị 2 triệu đồng là nhỏ", vi_sao: "Câu cấm ở khoản 2 Điều 22 không đặt ngưỡng giá trị: quà dưới mọi hình thức từ người có liên quan đều không được nhận." }
     - { chon: "Không, vì hồ sơ chưa giải quyết xong nên chưa liên quan", vi_sao: "Hồ sơ đang thụ lý chính là công việc chị đang giải quyết, đã liên quan." }
   giai_thich: |
@@ -1535,14 +1535,14 @@
   can_cu:
     - { van_ban: blhs, dieu: 11, khoan: 2, trich: "không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
     - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
-  de: Ông Cương lái xe tải chạy 90 km/h trong khu dân cư đông đúc vào giờ tan học, nơi giới hạn là 40 km/h. Ông không nghĩ sẽ đâm ai nhưng một học sinh băng qua đường và bị xe tông tử vong. Dấu hiệu có lỗi của ông Cương thuộc trường hợp nào?
+  de: Ông Cương lái xe tải chạy 90 km/h trong khu dân cư đông đúc vào giờ tan học, nơi giới hạn là 40 km/h. Ông không hề nghĩ tới khả năng có thể tông phải người, nhưng một học sinh băng qua đường và bị xe tông tử vong. Dấu hiệu có lỗi của ông Cương thuộc trường hợp nào?
   dap_an: Lỗi vô ý do cẩu thả.
   sai:
     - { chon: "Sự kiện bất ngờ, không có lỗi.", vi_sao: "Chạy hơn gấp đôi tốc độ giờ tan học thì ông phải thấy trước và có thể thấy trước hậu quả, nên không phải bất ngờ (Điều 20)." }
-    - { chon: "Lỗi vô ý vì quá tự tin.", vi_sao: "Quá tự tin đòi hỏi đã thấy trước hậu quả nhưng cho rằng sẽ không xảy ra. Ông không hề nghĩ sẽ đâm ai." }
+    - { chon: "Lỗi vô ý vì quá tự tin.", vi_sao: "Quá tự tin đòi hỏi đã thấy trước hậu quả nhưng cho rằng sẽ không xảy ra. Ông không hề nghĩ tới khả năng tông phải người." }
     - { chon: "Lỗi cố ý gián tiếp.", vi_sao: "Cố ý gián tiếp đòi hỏi thấy trước hậu quả và để mặc. Ông không thấy trước hậu quả." }
   giai_thich: |
-    Ông Cương có thấy trước hậu quả không? Không, ông không nghĩ sẽ đâm ai, nên không phải quá tự tin hay cố ý. Ông có phải thấy trước và có thể thấy trước không? Có, khu dân cư đông, giờ tan học, chạy hơn gấp đôi giới hạn. Vậy là lỗi vô ý do cẩu thả (khoản 2 Điều 11), không phải sự kiện bất ngờ ở Điều 20.
+    Ông Cương có thấy trước hậu quả không? Không, ông không hề nghĩ tới khả năng tông phải người, nên không phải quá tự tin hay cố ý. Ông có phải thấy trước và có thể thấy trước không? Có, khu dân cư đông, giờ tan học, chạy hơn gấp đôi giới hạn. Vậy là lỗi vô ý do cẩu thả (khoản 2 Điều 11), không phải sự kiện bất ngờ ở Điều 20.
 
 - id: c2-dh-ts-mien-trach-nhiem-hoi-nhap
   nhom: thi-thu
