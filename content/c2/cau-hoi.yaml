@@ -1559,3 +1559,124 @@
     - { chon: "Hành vi là tội phạm nhưng ông phải chấp hành hình phạt như bình thường.", vi_sao: "Tòa đã miễn trách nhiệm hình sự nên không đưa ông ra chịu hình phạt." }
   giai_thich: |
     Khi ông Đông làm hành vi, có đủ bốn dấu hiệu không? Có, ông cố ý gây thương tích, luật quy định xử lý hình sự. Việc miễn sau đó thay đổi gì? Chỉ thay đổi cách xử lý (không đưa ra chịu hình phạt), không xóa việc hành vi đã là tội phạm. Điều 29 khoản 2 điểm b gọi ông là "người phạm tội" được miễn.
+
+# Bổ sung câu để riêng trong trọng tâm (19/12)
+- id: c2-ts-phan-loai-it-nghiem-trong
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-phan-loai-toi-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 9, khoan: 1, diem: a, trich: "Tội phạm ít nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội không lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm" }
+  de: "Nhận định nào sau đây đúng khi nói về tội phạm ít nghiêm trọng?"
+  dap_an: "Mức cao nhất của khung hình phạt đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm."
+  sai:
+    - { chon: "Mức cao nhất của khung hình phạt đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 05 năm.", vi_sao: "Điều 9 khoản 1 điểm a ghi mốc 03 năm. Số sai là 05 năm." }
+    - { chon: "Mức cao nhất của khung hình phạt đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 02 năm.", vi_sao: "Mốc đúng là 03 năm. Số sai là 02 năm." }
+    - { chon: "Mức thấp nhất của khung hình phạt đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm.", vi_sao: "Luật xếp loại theo mức cao nhất của khung, không theo mức thấp nhất. Cụm sai là \"mức thấp nhất\"." }
+  giai_thich: "Luật xếp loại tội phạm theo mức nào của khung hình phạt? Mức cao nhất. Với tội ít nghiêm trọng mốc là bao nhiêu? Đến 03 năm tù (Điều 9 khoản 1 điểm a). Ba phương án sai đổi mốc năm hoặc đổi \"cao nhất\" thành \"thấp nhất\"."
+
+- id: c2-ts-phan-loai-dac-biet-nghiem-trong
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-phan-loai-toi-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 9, khoan: 1, diem: d, trich: "Tội phạm đặc biệt nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội đặc biệt lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 15 năm tù đến 20 năm tù" }
+  de: "Nhận định nào sau đây đúng khi nói về tội phạm đặc biệt nghiêm trọng?"
+  dap_an: "Mức cao nhất của khung hình phạt đối với tội ấy là từ trên 15 năm tù đến 20 năm tù."
+  sai:
+    - { chon: "Mức cao nhất của khung hình phạt đối với tội ấy là từ trên 07 năm tù đến 15 năm tù.", vi_sao: "Đó là mốc của tội phạm rất nghiêm trọng. Số sai là \"07 đến 15 năm\"." }
+    - { chon: "Mức cao nhất của khung hình phạt đối với tội ấy là từ trên 20 năm tù đến 30 năm tù.", vi_sao: "Mốc đúng là trên 15 đến 20 năm tù. 30 năm là trần khi tổng hợp hình phạt, không phải mốc phân loại." }
+    - { chon: "Mức cao nhất của khung hình phạt đối với tội ấy là từ trên 03 năm tù đến 07 năm tù.", vi_sao: "Đó là mốc của tội phạm nghiêm trọng. Số sai là \"03 đến 07 năm\"." }
+  giai_thich: "Tội phạm được xếp theo mức cao nhất của khung. Mốc của loại đặc biệt nghiêm trọng là gì? Từ trên 15 năm đến 20 năm tù (Điều 9 khoản 1 điểm d). Ba phương án sai lấy mốc của loại khác hoặc của trần tổng hợp."
+
+- id: c2-ts-chua-dat-nguyen-nhan
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-pham-toi-chua-dat
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 15, trich: "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội." }
+  de: "Nhận định nào sau đây đúng khi nói về phạm tội chưa đạt?"
+  dap_an: "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội."
+  sai:
+    - { chon: "Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân theo ý muốn của người phạm tội.", vi_sao: "Nếu người phạm tội tự dừng thì là tự ý nửa chừng chấm dứt. Cụm sai là \"theo ý muốn\"." }
+    - { chon: "Phạm tội chưa đạt là vô ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội.", vi_sao: "Chưa đạt chỉ xảy ra với lỗi cố ý (Điều 15). Chữ sai là \"vô ý\"." }
+    - { chon: "Phạm tội chưa đạt là cố ý thực hiện tội phạm và đã thực hiện được đến cùng nhưng chưa gây ra hậu quả.", vi_sao: "Điều 15 nói \"không thực hiện được đến cùng\". Cụm sai là \"đã thực hiện được đến cùng\"." }
+  giai_thich: "Phạm tội chưa đạt có lỗi gì? Cố ý. Việc dừng là do ý muốn của người phạm tội hay do nguyên nhân bên ngoài? Nguyên nhân ngoài ý muốn. Vậy nhận định đúng là phương án chép đúng Điều 15."
+
+- id: c2-ts-tu-y-bo-dao
+  nhom: thi-thu
+  dang: giai-doan
+  tinh_huong: true
+  the: c2-tu-y-nua-chung-cham-dut
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 16, trich: "Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản." }
+    - { van_ban: blhs, dieu: 16, trich: "Người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm" }
+  de: "Chị Mỹ vào nhà bà Lài, giơ dao lên định giết bà. Nhìn thấy bà quỳ khóc, chị thấy thương, tự hạ dao xuống rồi bỏ đi, lúc đó không ai ngăn cản và bà Lài không bị thương tích gì. Hành vi của chị Mỹ ở giai đoạn nào và hậu quả pháp lý ra sao?"
+  dap_an: "Tự ý nửa chừng chấm dứt việc phạm tội, được miễn trách nhiệm hình sự về tội định phạm."
+  sai:
+    - { chon: "Phạm tội chưa đạt, phải chịu trách nhiệm hình sự về tội chưa đạt.", vi_sao: "Chị Mỹ dừng do tự mình thương, không có gì ngăn cản. Chưa đạt đòi hỏi nguyên nhân ngoài ý muốn." }
+    - { chon: "Phạm tội hoàn thành, phải chịu trách nhiệm hình sự về tội hoàn thành.", vi_sao: "Bà Lài không bị thương tích, chưa có hậu quả nào." }
+    - { chon: "Chuẩn bị phạm tội, phải chịu trách nhiệm hình sự về việc chuẩn bị.", vi_sao: "Chị đã giơ dao vào việc thực hiện, không còn dừng ở tìm kiếm, sửa soạn." }
+  giai_thich: "Chị Mỹ có dừng vì có gì ngăn cản không? Không, chị tự thấy thương. Vậy đó là nguyên nhân ngoài ý muốn hay do ý muốn của chị? Do ý muốn của chị. Điều 16 gọi đây là tự ý nửa chừng chấm dứt, người này được miễn trách nhiệm hình sự về tội định phạm, trừ khi hành vi đã làm đủ yếu tố của tội khác (ở đây không có thương tích)."
+
+- id: c2-ts-tuoi-14-den-16
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-tuoi-chiu-trach-nhiem
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 12, khoan: 2, trich: "Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một trong các điều" }
+  de: "Nhận định nào sau đây đúng khi nói về trách nhiệm hình sự của người từ đủ 14 tuổi đến dưới 16 tuổi?"
+  dap_an: "Họ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng thuộc các điều luật mà khoản 2 Điều 12 liệt kê."
+  sai:
+    - { chon: "Họ phải chịu trách nhiệm hình sự về mọi tội phạm.", vi_sao: "Đó là quy định với người từ đủ 16 tuổi (khoản 1). Cụm sai là \"mọi tội phạm\"." }
+    - { chon: "Họ phải chịu trách nhiệm hình sự về tội phạm ít nghiêm trọng trở lên thuộc các điều luật mà khoản 2 Điều 12 liệt kê.", vi_sao: "Luật chỉ đặt từ mức rất nghiêm trọng. Cụm sai là \"ít nghiêm trọng trở lên\"." }
+    - { chon: "Họ phải chịu trách nhiệm hình sự về tội phạm nghiêm trọng, tội phạm rất nghiêm trọng thuộc các điều luật mà khoản 2 Điều 12 liệt kê.", vi_sao: "Tội nghiêm trọng không nằm trong khoản 2, loại cao nhất là đặc biệt nghiêm trọng. Cụm sai là \"nghiêm trọng, tội phạm rất nghiêm trọng\"." }
+  giai_thich: "Ở tuổi từ đủ 14 đến dưới 16, luật đặt ngưỡng tội ở mức nào? Rất nghiêm trọng và đặc biệt nghiêm trọng, và chỉ trong danh sách điều luật của khoản 2 Điều 12. Ba phương án sai đổi mức tội hoặc mở rộng ra mọi tội."
+
+- id: c2-ts-tu-co-thoi-han-muc
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-tu-co-thoi-han
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 38, trich: "Tù có thời hạn đối với người phạm một tội có mức tối thiểu là 03 tháng và mức tối đa là 20 năm." }
+  de: "Nhận định nào sau đây đúng khi nói về hình phạt tù có thời hạn đối với người phạm một tội?"
+  dap_an: "Mức tối thiểu là 03 tháng và mức tối đa là 20 năm."
+  sai:
+    - { chon: "Mức tối thiểu là 06 tháng và mức tối đa là 20 năm.", vi_sao: "Điều 38 khoản 1 ghi mức tối thiểu 03 tháng. Số sai là 06 tháng." }
+    - { chon: "Mức tối thiểu là 03 tháng và mức tối đa là 30 năm.", vi_sao: "30 năm là trần khi tổng hợp nhiều hình phạt, không phải mức tối đa cho một tội. Số sai là 30 năm." }
+    - { chon: "Mức tối thiểu là 01 năm và mức tối đa là 15 năm.", vi_sao: "Cả hai số đều sai: mức đúng là 03 tháng và 20 năm." }
+  giai_thich: "Tù có thời hạn cho một tội thấp nhất và cao nhất là bao nhiêu? 03 tháng và 20 năm (Điều 38 khoản 1). 30 năm chỉ là trần khi tổng hợp nhiều hình phạt tù, nên không phải đáp án cho một tội."
+
+- id: c2-ts-ctkgg-thoi-han
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-cai-tao-khong-giam-giu
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 36, khoan: 1, trich: "Cải tạo không giam giữ được áp dụng từ 06 tháng đến 03 năm đối với người phạm tội ít nghiêm trọng, phạm tội nghiêm trọng do Bộ luật này quy định" }
+  de: "Nhận định nào sau đây đúng khi nói về hình phạt cải tạo không giam giữ?"
+  dap_an: "Được áp dụng từ 06 tháng đến 03 năm đối với người phạm tội ít nghiêm trọng, phạm tội nghiêm trọng do Bộ luật Hình sự quy định."
+  sai:
+    - { chon: "Được áp dụng từ 03 tháng đến 03 năm đối với người phạm tội ít nghiêm trọng, phạm tội nghiêm trọng do Bộ luật Hình sự quy định.", vi_sao: "Mức tối thiểu đúng là 06 tháng. 03 tháng là mức tối thiểu của tù có thời hạn." }
+    - { chon: "Được áp dụng từ 06 tháng đến 05 năm đối với người phạm tội ít nghiêm trọng, phạm tội nghiêm trọng do Bộ luật Hình sự quy định.", vi_sao: "Mức tối đa đúng là 03 năm. Số sai là 05 năm." }
+    - { chon: "Được áp dụng từ 06 tháng đến 03 năm đối với người phạm tội rất nghiêm trọng, đặc biệt nghiêm trọng do Bộ luật Hình sự quy định.", vi_sao: "Hình phạt này chỉ áp dụng cho tội ít nghiêm trọng và nghiêm trọng. Cụm sai là \"rất nghiêm trọng, đặc biệt nghiêm trọng\"." }
+  giai_thich: "Cải tạo không giam giữ dài tối thiểu và tối đa bao lâu? 06 tháng đến 03 năm. Áp dụng cho mức tội nào? Ít nghiêm trọng và nghiêm trọng (Điều 36 khoản 1). Ba phương án sai đổi một mốc hoặc đổi nhóm tội."
