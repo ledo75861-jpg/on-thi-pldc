@@ -1,12 +1,14 @@
 ma: c3
 so: 3
 ten: Dân sự và tố tụng dân sự
-gioi_thieu: Chủ thể, tài sản và quyền sở hữu (gồm quyền đòi lại tài sản), giao dịch dân sự, thừa kế và tố tụng dân sự cơ bản.
+gioi_thieu: Đối tượng và phương pháp điều chỉnh, chủ thể, tài sản và quyền sở hữu (gồm quyền đòi lại tài sản), giao dịch dân sự, thừa kế và tố tụng dân sự cơ bản.
 doi_chieu_slide: true
+doc_them: ["3.6", "3.7"]
 muc:
-  "3.1": Chủ thể của quan hệ dân sự
-  "3.2": Tài sản và quyền sở hữu
-  "3.3": Quyền đòi lại tài sản
-  "3.4": Giao dịch dân sự
+  "3.1": Đối tượng và phương pháp điều chỉnh
+  "3.2": Chủ thể của quan hệ dân sự
+  "3.3": Tài sản và quyền sở hữu
+  "3.4": Quyền đòi lại tài sản
   "3.5": Thừa kế
-  "3.6": Tố tụng dân sự
+  "3.6": "Đọc thêm: Giao dịch dân sự"
+  "3.7": "Đọc thêm: Tố tụng dân sự"
