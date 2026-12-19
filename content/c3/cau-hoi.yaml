@@ -3,7 +3,7 @@
 - id: c3-nlpl-tu-khi-sinh
   dang: khai-niem
   the: c3-nlpl-nlhv
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 16, khoan: 3, trich: Năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết.}
@@ -20,7 +20,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tuoi-giao-dich
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 21, khoan: 3, trich: 'Người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý, trừ giao dịch dân sự phục vụ nhu cầu sinh hoạt hàng ngày phù hợp với lứa tuổi.'}
@@ -37,7 +37,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tuoi-giao-dich
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 21, khoan: 4, trich: 'Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý.'}
@@ -54,7 +54,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tuyen-bo-nang-luc
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 22, khoan: 2, trich: 'Giao dịch dân sự của người mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện.'}
@@ -71,7 +71,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tuyen-bo-nang-luc
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 24, khoan: 2, trich: 'Việc xác lập, thực hiện giao dịch dân sự liên quan đến tài sản của người bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự phải có sự đồng ý của người đại diện theo pháp luật, trừ giao dịch nhằm phục vụ nhu cầu sinh hoạt hàng ngày hoặc luật liên quan có quy định khác.'}
@@ -88,7 +88,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-phap-nhan
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 74, khoan: 1, diem: c, trich: 'Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình;'}
@@ -105,7 +105,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-chi-nhanh
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 84, khoan: 6, trich: 'Pháp nhân có quyền, nghĩa vụ dân sự phát sinh từ giao dịch dân sự do chi nhánh, văn phòng đại diện xác lập, thực hiện.'}
@@ -122,7 +122,7 @@
   dang: moc-thoi-han
   tinh_huong: true
   the: c3-mat-tich-chet
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 71, khoan: 1, diem: c, trich: 'Bị tai nạn hoặc thảm họa, thiên tai mà sau 02 năm, kể từ ngày tai nạn hoặc thảm hoạ, thiên tai đó chấm dứt vẫn không có tin tức xác thực là còn sống'}
@@ -139,7 +139,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-mat-tich-chet
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 71, khoan: 1, diem: d, trich: Biệt tích 05 năm liền trở lên và không có tin tức xác thực là còn sống}
@@ -156,7 +156,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-dong-san-bds
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 107, khoan: 1, diem: c, trich: 'Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;'}
@@ -174,7 +174,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-hoa-loi-loi-tuc
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 109, khoan: 1, trich: Hoa lợi là sản vật tự nhiên mà tài sản mang lại.}
@@ -191,7 +191,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-quyen-so-huu
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 192, trich: 'Quyền định đoạt là quyền chuyển giao quyền sở hữu tài sản, từ bỏ quyền sở hữu, tiêu dùng hoặc tiêu hủy tài sản.'}
@@ -208,7 +208,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-chiem-huu-ngay-tinh
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 180, trich: Chiếm hữu ngay tình là việc chiếm hữu mà người chiếm hữu có căn cứ để tin rằng mình có quyền đối với tài sản đang chiếm hữu.}
@@ -226,7 +226,7 @@
   dang: moc-thoi-han
   tinh_huong: true
   the: c3-xac-lap-thoi-hieu
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 236, trich: 'Người chiếm hữu, người được lợi về tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai trong thời hạn 10 năm đối với động sản, 30 năm đối với bất động sản thì trở thành chủ sở hữu tài sản đó'}
@@ -249,7 +249,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-giu-lau-thanh-chu
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 188, khoan: 3, trich: Người được giao tài sản không thể trở thành chủ sở hữu đối với tài sản được giao theo quy định tại Điều 236 của Bộ luật này.}
@@ -266,7 +266,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-quyen-khac
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 257, trich: 'Quyền hưởng dụng là quyền của chủ thể được khai thác công dụng và hưởng hoa lợi, lợi tức đối với tài sản thuộc quyền sở hữu của chủ thể khác trong một thời hạn nhất định.'}
@@ -284,7 +284,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-nguyen-tac
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 166, khoan: 1, trich: 'Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật.'}
@@ -301,7 +301,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-doi-lai-quyen-khac
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 166, khoan: 2, trich: Chủ sở hữu không có quyền đòi lại tài sản từ sự chiếm hữu của chủ thể đang có quyền khác đối với tài sản đó.}
@@ -318,7 +318,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-dong-san-khong-dk
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: Chủ sở hữu có quyền đòi lại động sản không phải đăng ký quyền sở hữu từ người chiếm hữu ngay tình trong trường hợp người chiếm hữu ngay tình có được động sản này thông qua hợp đồng không có đền bù với người không có quyền định đoạt tài sản}
@@ -335,7 +335,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-theo-y-chi
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: 'trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
@@ -353,7 +353,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-dong-san-khong-dk
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: 'chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
@@ -370,7 +370,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-bds
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 168, trich: 'Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này.'}
@@ -387,7 +387,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-ngoai-le-133
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 133, khoan: 2, trich: 'Trường hợp giao dịch dân sự vô hiệu nhưng tài sản đã được đăng ký tại cơ quan nhà nước có thẩm quyền, sau đó được chuyển giao bằng một giao dịch dân sự khác cho người thứ ba ngay tình và người này căn cứ vào việc đăng ký đó mà xác lập, thực hiện giao dịch thì giao dịch đó không bị vô hiệu.'}
@@ -404,7 +404,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-bds
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 168, trich: 'Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này.'}
@@ -420,7 +420,7 @@
 - id: c3-khi-nao-doi-co-den-bu
   dang: khai-niem
   the: c3-bay-theo-y-chi
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: 'trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
@@ -437,7 +437,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-giao-dich-hieu-luc
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 117, khoan: 1, diem: c, trich: 'Mục đích và nội dung của giao dịch dân sự không vi phạm điều cấm của luật, không trái đạo đức xã hội.'}
@@ -455,7 +455,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-chu-the
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 125, khoan: 1, trich: 'theo yêu cầu của người đại diện của người đó, Tòa án tuyên bố giao dịch đó vô hiệu nếu theo quy định của pháp luật giao dịch này phải do người đại diện của họ xác lập, thực hiện hoặc đồng ý'}
@@ -472,7 +472,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-lua-doi-de-doa
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 127, trich: 'Lừa dối trong giao dịch dân sự là hành vi cố ý của một bên hoặc của người thứ ba nhằm làm cho bên kia hiểu sai lệch về chủ thể, tính chất của đối tượng hoặc nội dung của giao dịch dân sự nên đã xác lập giao dịch đó.'}
@@ -489,7 +489,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-nham-lan
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 126, khoan: 1, trich: Trường hợp giao dịch dân sự được xác lập có sự nhầm lẫn làm cho một bên hoặc các bên không đạt được mục đích của việc xác lập giao dịch thì bên bị nhầm lẫn có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu}
@@ -506,7 +506,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-hinh-thuc
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 129, khoan: 2, trich: 'Giao dịch dân sự đã được xác lập bằng văn bản nhưng vi phạm quy định bắt buộc về công chứng, chứng thực mà một bên hoặc các bên đã thực hiện ít nhất hai phần ba nghĩa vụ trong giao dịch thì theo yêu cầu của một bên hoặc các bên, Tòa án ra quyết định công nhận hiệu lực của giao dịch đó.'}
@@ -529,7 +529,7 @@
   dang: moc-thoi-han
   tinh_huong: true
   the: c3-thoi-hieu-vo-hieu
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 132, khoan: 1, diem: b, trich: 'Người bị nhầm lẫn, bị lừa dối biết hoặc phải biết giao dịch được xác lập do bị nhầm lẫn, do bị lừa dối;'}
@@ -553,7 +553,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-vo-hieu-khong-han-che
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 132, khoan: 3, trich: Đối với giao dịch dân sự quy định tại Điều 123 và Điều 124 của Bộ luật này thì thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu không bị hạn chế.}
@@ -570,7 +570,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-gia-tao
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 124, khoan: 1, trich: 'Khi các bên xác lập giao dịch dân sự một cách giả tạo nhằm che giấu một giao dịch dân sự khác thì giao dịch dân sự giả tạo vô hiệu, còn giao dịch dân sự bị che giấu vẫn có hiệu lực, trừ trường hợp giao dịch đó cũng vô hiệu theo quy định của Bộ luật này hoặc luật khác có liên quan.'}
@@ -587,7 +587,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-dai-dien
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 134, khoan: 1, trich: 'Đại diện là việc cá nhân, pháp nhân (sau đây gọi chung là người đại diện) nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác (sau đây gọi chung là người được đại diện) xác lập, thực hiện giao dịch dân sự.'}
@@ -851,7 +851,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-vu-an-viec-dan-su
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 27, khoan: 4, trich: Yêu cầu tuyên bố hoặc hủy bỏ quyết định tuyên bố một người là đã chết.}
@@ -869,7 +869,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tham-quyen-cap
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 35, trich: 'Tòa án nhân dân khu vực có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp quy định tại các điều 26, 28, 30 và 32 của Bộ luật này'}
@@ -887,7 +887,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-tham-quyen-lanh-tho
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 39, khoan: 1, diem: a, trich: 'Tòa án nơi bị đơn cư trú, làm việc, nếu bị đơn là cá nhân hoặc nơi bị đơn có trụ sở, nếu bị đơn là cơ quan, tổ chức có thẩm quyền giải quyết theo thủ tục sơ thẩm những tranh chấp về dân sự, hôn nhân và gia đình, kinh doanh, thương mại, lao động quy định tại các điều 26, 28, 30 và 32 của Bộ luật này;'}
@@ -904,7 +904,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-tham-quyen-bds
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 39, khoan: 1, diem: c, trich: Đối tượng tranh chấp là bất động sản thì chỉ Tòa án nơi có bất động sản có thẩm quyền giải quyết.}
@@ -921,7 +921,7 @@
   dang: moc-thoi-han
   tinh_huong: true
   the: c3-khoi-kien-thu-ly
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 195, khoan: 3, trich: Thẩm phán thụ lý vụ án khi người khởi kiện nộp cho Tòa án biên lai thu tiền tạm ứng án phí.}
@@ -945,7 +945,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-nghia-vu-chung-minh
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 91, khoan: 2, trich: 'Đương sự phản đối yêu cầu của người khác đối với mình phải thể hiện bằng văn bản và phải thu thập, cung cấp, giao nộp cho Tòa án tài liệu, chứng cứ để chứng minh cho sự phản đối đó.'}
@@ -962,7 +962,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-phan-to
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 200, khoan: 2, diem: a, trich: 'Yêu cầu phản tố để bù trừ nghĩa vụ với yêu cầu của nguyên đơn, người có quyền lợi, nghĩa vụ liên quan có yêu cầu độc lập;'}
@@ -978,7 +978,7 @@
 - id: c3-tt-co-quan-tuyen-bo
   dang: khai-niem
   the: c3-tuyen-bo-nang-luc
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 22, khoan: 1, trich: 'Khi một người do bị bệnh tâm thần hoặc mắc bệnh khác mà không thể nhận thức, làm chủ được hành vi thì theo yêu cầu của người có quyền, lợi ích liên quan hoặc của cơ quan, tổ chức hữu quan, Tòa án ra quyết định tuyên bố người này là người mất năng lực hành vi dân sự trên cơ sở kết luận giám định pháp y tâm thần.'}
@@ -996,7 +996,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-phap-nhan-loai
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 76, khoan: 1, trich: Pháp nhân phi thương mại là pháp nhân không có mục tiêu chính là tìm kiếm lợi nhuận; nếu có lợi nhuận thì cũng không được phân chia cho các thành viên.}
@@ -1013,7 +1013,7 @@
 - id: c3-tt-quyen-tai-san
   dang: khai-niem
   the: c3-tai-san
-  muc: '3.1'
+  muc: '3.2'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 115, trich: 'Quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng quyền sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác.'}
@@ -1031,7 +1031,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-hoa-loi-loi-tuc
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 109, khoan: 2, trich: Lợi tức là khoản lợi thu được từ việc khai thác tài sản.}
@@ -1049,7 +1049,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-chiem-huu-ngay-tinh
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 181, trich: Chiếm hữu không ngay tình là việc chiếm hữu mà người chiếm hữu biết hoặc phải biết rằng mình không có quyền đối với tài sản đang chiếm hữu.}
@@ -1067,7 +1067,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-xac-lap-thoi-hieu
-  muc: '3.2'
+  muc: '3.3'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 236, trich: 'Người chiếm hữu, người được lợi về tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai trong thời hạn 10 năm đối với động sản, 30 năm đối với bất động sản thì trở thành chủ sở hữu tài sản đó'}
@@ -1084,7 +1084,7 @@
 - id: c3-tt-ai-doi-lai
   dang: khai-niem
   the: c3-doi-lai-nguyen-tac
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 166, khoan: 1, trich: 'Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật.'}
@@ -1102,7 +1102,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-doi-lai-dong-san-khong-dk
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 167, trich: 'chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu'}
@@ -1120,7 +1120,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-chiem-huu-can-cu
-  muc: '3.3'
+  muc: '3.4'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 165, khoan: 1, diem: d, trich: 'Người phát hiện và giữ tài sản vô chủ, tài sản không xác định được ai là chủ sở hữu, tài sản bị đánh rơi, bị bỏ quên, bị chôn, giấu, bị vùi lấp, chìm đắm phù hợp với điều kiện theo quy định của Bộ luật này, quy định khác của pháp luật có liên quan;'}
@@ -1137,7 +1137,7 @@
 - id: c3-tt-vo-hieu-tu-luc-nao
   dang: khai-niem
   the: c3-hau-qua-vo-hieu
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 131, khoan: 1, trich: 'Giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm giao dịch được xác lập.'}
@@ -1149,13 +1149,13 @@
   - {chon: Kể từ khi hết thời hiệu yêu cầu tuyên bố vô hiệu, vi_sao: 'Hết thời hiệu thì giao dịch còn có thể có hiệu lực, không phải mốc phát sinh hậu quả vô hiệu.'}
   giai_thich: |
     Luật coi giao dịch vô hiệu như chưa từng có hiệu lực, nên hậu quả tính từ lúc giao dịch được xác lập (khoản 1 Điều 131), rồi các bên hoàn trả cho nhau những gì đã nhận.
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-14-tuoi-duoc-tang
   dang: khai-niem
   tinh_huong: true
   the: c3-vo-hieu-chu-the
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 125, khoan: 2, diem: b, trich: 'Giao dịch dân sự chỉ làm phát sinh quyền hoặc chỉ miễn trừ nghĩa vụ cho người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi, người bị hạn chế năng lực hành vi dân sự với người đã xác lập, thực hiện giao dịch với họ;'}
@@ -1167,13 +1167,13 @@
   - {chon: 'Có, vì người tặng không xin phép cha mẹ em', vi_sao: Luật không đặt nghĩa vụ xin phép trong trường hợp chỉ làm phát sinh quyền cho người chưa thành niên.}
   giai_thich: |
     Em Na có phải gánh nghĩa vụ gì khi nhận xe không? Không, chỉ nhận quyền. Giao dịch chỉ làm phát sinh quyền cho người chưa thành niên có bị vô hiệu theo khoản 1 Điều 125 không? Không, thuộc ngoại lệ ở điểm b khoản 2 Điều 125.
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-mat-nhan-thuc-ky-giay
   dang: khai-niem
   tinh_huong: true
   the: c3-bay-chua-co-quyet-dinh
-  muc: '3.4'
+  muc: '3.6'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: blds, dieu: 128, trich: Người có năng lực hành vi dân sự nhưng đã xác lập giao dịch vào đúng thời điểm không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu.}
@@ -1185,7 +1185,7 @@
   - {chon: 'Bị đe dọa, cưỡng ép', vi_sao: Đề không nêu ai đe dọa hay cưỡng ép ông.}
   giai_thich: |
     Ông Sâm có bị Tòa tuyên bố mất năng lực hành vi chưa? Chưa. Lúc ký giấy ông có nhận thức, làm chủ được hành vi không? Không. Người có năng lực nhưng xác lập giao dịch vào đúng thời điểm không nhận thức được thì có quyền yêu cầu Tòa tuyên vô hiệu (Điều 128).
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-nghia-vu-trong-di-san
   dang: chia-thua-ke
@@ -1319,7 +1319,7 @@
   dang: khai-niem
   tinh_huong: true
   the: c3-duong-su
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 68, khoan: 4, trich: 'Người có quyền lợi, nghĩa vụ liên quan trong vụ án dân sự là người tuy không khởi kiện, không bị kiện, nhưng việc giải quyết vụ án dân sự có liên quan đến quyền lợi, nghĩa vụ của họ'}
@@ -1331,13 +1331,13 @@
   - {chon: Người làm chứng, vi_sao: 'Anh Đan có quyền lợi bị ảnh hưởng bởi kết quả vụ án, không chỉ là người biết sự việc.'}
   giai_thich: |
     Anh Đan có khởi kiện không? Không. Anh có bị kiện không? Không. Kết quả vụ án có liên quan đến quyền lợi, nghĩa vụ của anh không? Có. Vậy anh là người có quyền lợi, nghĩa vụ liên quan (khoản 4 Điều 68).
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-toa-tu-buoc-them
   dang: khai-niem
   tinh_huong: true
   the: c3-nguyen-tac-tu-dinh-doat
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 5, khoan: 1, trich: 'Tòa án chỉ thụ lý giải quyết vụ việc dân sự khi có đơn khởi kiện, đơn yêu cầu của đương sự và chỉ giải quyết trong phạm vi đơn khởi kiện, đơn yêu cầu đó.'}
@@ -1349,12 +1349,12 @@
   - {chon: 'Sai, vì Tòa án chỉ được giải quyết vụ án khi Viện kiểm sát đề nghị', vi_sao: 'Tòa án thụ lý khi có đơn khởi kiện, yêu cầu của đương sự, không cần Viện kiểm sát đề nghị.'}
   giai_thich: |
     Anh Tuệ có yêu cầu 10 triệu đồng kia không? Không. Tòa án giải quyết trong phạm vi nào? Trong phạm vi đơn khởi kiện, đơn yêu cầu của đương sự. Vậy việc tự buộc trả thêm là sai (khoản 1 Điều 5).
-  nhom: thi-thu
+  nhom: luyen-tap
 
 - id: c3-tt-thong-bao-thu-ly
   dang: moc-thoi-han
   the: c3-khoi-kien-thu-ly
-  muc: '3.6'
+  muc: '3.7'
   nguon: {loai: luat}
   can_cu:
   - {van_ban: bltds, dieu: 196, khoan: 1, trich: 'Trong thời hạn 03 ngày làm việc, kể từ ngày thụ lý vụ án, Thẩm phán phải thông báo bằng văn bản cho nguyên đơn, bị đơn, cơ quan, tổ chức, cá nhân có quyền lợi, nghĩa vụ liên quan đến việc giải quyết vụ án, cho Viện kiểm sát cùng cấp về việc Tòa án đã thụ lý vụ án.'}
@@ -1366,4 +1366,85 @@
   - {chon: 15 ngày kể từ ngày thụ lý, vi_sao: Luật không quy định thời hạn 15 ngày cho việc thông báo này.}
   giai_thich: |
     Luật đặt thời hạn thông báo ngắn để bị đơn và những người liên quan sớm biết vụ án và chuẩn bị ý kiến. Thời hạn là 03 ngày làm việc kể từ ngày thụ lý vụ án (khoản 1 Điều 196).
-  nhom: thi-thu
+  nhom: luyen-tap
+
+# ===== 3.1 Đối tượng và phương pháp điều chỉnh (soạn theo trọng tâm 19/12) =====
+- id: c3-dt-nd-nhan-than
+  dang: khai-niem
+  the: c3-doi-tuong-dieu-chinh
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 25, khoan: 1, trich: "Quyền nhân thân được quy định trong Bộ luật này là quyền dân sự gắn liền với mỗi cá nhân, không thể chuyển giao cho người khác, trừ trường hợp luật khác có liên quan quy định khác." }
+  de: Nhận định nào sau đây đúng khi nói về quan hệ nhân thân trong Luật Dân sự?
+  dap_an: "Quan hệ nhân thân là quan hệ về lợi ích phi vật chất, gắn liền với cá nhân, tổ chức nhất định và không thể chuyển giao."
+  sai:
+    - { chon: "Quan hệ nhân thân là quan hệ về lợi ích vật chất, gắn liền với cá nhân, tổ chức nhất định và không thể chuyển giao.", vi_sao: "Sai ở chữ \"vật chất\". Lợi ích vật chất gắn với tài sản là quan hệ tài sản; quan hệ nhân thân là lợi ích phi vật chất." }
+    - { chon: "Quan hệ nhân thân là quan hệ về lợi ích phi vật chất, gắn liền với cá nhân, tổ chức nhất định và có thể chuyển giao cho người khác.", vi_sao: "Sai ở cụm \"có thể chuyển giao\". Quyền nhân thân gắn liền với từng người nên không chuyển giao được (khoản 1 Điều 25)." }
+    - { chon: "Quan hệ nhân thân là quan hệ về lợi ích phi vật chất, gắn liền với một tài sản nhất định và không thể chuyển giao.", vi_sao: "Sai ở cụm \"một tài sản nhất định\". Quan hệ nhân thân gắn với cá nhân, tổ chức; gắn với tài sản là quan hệ tài sản." }
+  giai_thich: |
+    Quan hệ nhân thân là quan hệ về lợi ích phi vật chất, gắn liền với một cá nhân hay tổ chức nhất định nên không chuyển giao được (khoản 1 Điều 25). Đối chiếu từng phương án: chữ "vật chất" sai (phải là phi vật chất); cụm "có thể chuyển giao" sai (không thể); cụm "gắn với một tài sản" sai (gắn với cá nhân, tổ chức). Chỉ phương án đầu không sai chữ nào.
+
+- id: c3-dt-nd-phuong-phap
+  dang: khai-niem
+  the: c3-bay-thoa-thuan-gioi-han
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 3, khoan: 2, trich: "Mọi cam kết, thỏa thuận không vi phạm điều cấm của luật, không trái đạo đức xã hội có hiệu lực thực hiện đối với các bên và phải được chủ thể khác tôn trọng." }
+  de: Nhận định nào sau đây sai khi nói về phương pháp điều chỉnh của Luật Dân sự?
+  dap_an: "Mọi cam kết, thỏa thuận không vi phạm điều cấm của luật, không trái đạo đức xã hội thì không có hiệu lực thực hiện đối với các bên."
+  sai:
+    - { chon: "Mọi cá nhân, pháp nhân đều bình đẳng, không được lấy bất kỳ lý do nào để phân biệt đối xử.", vi_sao: "Nhận định này đúng (khoản 1 Điều 3), nên không phải đáp án của câu hỏi tìm nhận định sai." }
+    - { chon: "Cá nhân, pháp nhân xác lập, thực hiện, chấm dứt quyền, nghĩa vụ dân sự của mình trên cơ sở tự do, tự nguyện cam kết, thỏa thuận.", vi_sao: "Nhận định này đúng (khoản 2 Điều 3), nên không phải đáp án." }
+    - { chon: "Cá nhân có quyền xác định lại giới tính, là việc thuộc quyền tự quyết của chính cá nhân đó.", vi_sao: "Nhận định này đúng (khoản 1 Điều 36, ví dụ phương pháp tự định đoạt trong slide), nên không phải đáp án." }
+  giai_thich: |
+    Đề hỏi nhận định SAI. Ba phương án còn lại lấy đúng ý khoản 1, khoản 2 Điều 3 và khoản 1 Điều 36. Phương án đáp án chỉ khác khoản 2 Điều 3 ở cụm "không có hiệu lực": luật nói cam kết, thỏa thuận không vi phạm điều cấm và không trái đạo đức xã hội thì CÓ hiệu lực thực hiện đối với các bên.
+
+- id: c3-dt-nd-bon-nen-tang
+  dang: khai-niem
+  the: c3-bon-dac-diem-quan-he
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 1, trich: "trong các quan hệ được hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm (sau đây gọi chung là quan hệ dân sự)" }
+  de: Nhận định nào sau đây đúng khi nói về các quan hệ do Bộ luật Dân sự điều chỉnh?
+  dap_an: "Các quan hệ này hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm."
+  sai:
+    - { chon: "Các quan hệ này hình thành trên cơ sở quyền lực và phục tùng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm.", vi_sao: "Sai ở cụm \"quyền lực và phục tùng\". Quan hệ dân sự dựa trên bình đẳng, không bên nào ra lệnh cho bên nào." }
+    - { chon: "Các quan hệ này hình thành trên cơ sở bình đẳng, tự do ý chí, chung về tài sản và tự chịu trách nhiệm.", vi_sao: "Sai ở cụm \"chung về tài sản\". Luật ghi độc lập về tài sản." }
+    - { chon: "Các quan hệ này hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và Nhà nước chịu trách nhiệm thay.", vi_sao: "Sai ở cụm \"Nhà nước chịu trách nhiệm thay\". Luật ghi tự chịu trách nhiệm: mỗi chủ thể tự gánh hậu quả hành vi của mình." }
+  giai_thich: |
+    Điều 1 liệt kê bốn nền tảng: bình đẳng, tự do ý chí, độc lập về tài sản, tự chịu trách nhiệm. Ba phương án sai đều thay đúng một cụm: "quyền lực và phục tùng" thay "bình đẳng", "chung" thay "độc lập", "Nhà nước chịu trách nhiệm thay" thay "tự chịu trách nhiệm".
+
+- id: c3-dt-quan-he-nhan-than
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-tuong-dieu-chinh
+  muc: "3.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 34, khoan: 1, trich: "Danh dự, nhân phẩm, uy tín của cá nhân là bất khả xâm phạm và được pháp luật bảo vệ." }
+  de: "Trong bốn quan hệ sau, quan hệ nào là quan hệ nhân thân? "
+  dap_an: "Chị Hà yêu cầu một tờ báo cải chính thông tin xúc phạm danh dự của chị."
+  sai:
+    - { chon: "Ông Kiên bán căn nhà của mình cho ông Lộc.", vi_sao: "Gắn với tài sản (căn nhà) và chuyển giao được, nên là quan hệ tài sản." }
+    - { chon: "Công ty M thuê văn phòng của công ty N và trả tiền thuê hằng tháng.", vi_sao: "Gắn với tài sản (văn phòng, tiền thuê), nên là quan hệ tài sản giữa hai tổ chức." }
+    - { chon: "Anh Long cho em trai mượn chiếc xe máy trong một tuần.", vi_sao: "Gắn với tài sản (xe máy), nên là quan hệ tài sản dù hai người là anh em." }
+  giai_thich: |
+    Quan hệ đó có gắn với tài sản nào không? Ba phương án sai đều có tài sản (nhà, văn phòng, xe) nên là quan hệ tài sản. Lợi ích đó đo bằng tiền được không, chuyển giao được không? Danh dự của chị Hà là lợi ích phi vật chất, gắn riêng với chị, được pháp luật bảo vệ (khoản 1 Điều 34). Vậy đó là quan hệ nhân thân.
+
+- id: c3-dt-pp-thoa-thuan-thue
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-phuong-phap-dieu-chinh
+  muc: "3.1"
+  nguon: { loai: slide, chi_tiet: "Slide chương 3 P1, tr. 11-12" }
+  de: Chị Quỳnh và anh Dũng ngồi lại bàn bạc, cùng đồng ý mức tiền thuê một gian hàng. Không bên nào ra lệnh cho bên nào. Việc này thể hiện phương pháp điều chỉnh nào của Luật Dân sự?
+  dap_an: Bình đẳng, thỏa thuận
+  sai:
+    - { chon: Tự định đoạt, vi_sao: "Tự định đoạt là một chủ thể tự quyết việc của chính mình. Ở đây có hai bên cùng thỏa thuận." }
+    - { chon: "Mệnh lệnh, phục tùng", vi_sao: "Luật Dân sự không dùng phương pháp này. Ở đây không bên nào ra lệnh." }
+    - { chon: Cưỡng chế của cơ quan nhà nước, vi_sao: "Không có cơ quan nhà nước áp đặt gì, hai bên tự nguyện thỏa thuận." }
+  giai_thich: |
+    Có mấy bên tham gia? Hai bên, ngang hàng nhau. Có ai ra lệnh không? Không, họ cùng bàn và cùng đồng ý. Vậy đây là phương pháp bình đẳng, thỏa thuận, dựa trên khoản 1, khoản 2 Điều 3 (bình đẳng, tự do cam kết thỏa thuận).
