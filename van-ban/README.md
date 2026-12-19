@@ -6,6 +6,8 @@ Chỉ giữ các chương thuộc phạm vi đề cương SP1007.
 
 | Văn bản | Bản dùng | Chương đã tách | Số điều đã tách / cả văn bản |
 |---|---|---|---|
+
+**Luật Ban hành văn bản quy phạm pháp luật:** `vbqppl` là Luật 64/2025/QH15 (hiệu lực 01/4/2025); `vbqppl-sua` là Luật 87/2025/QH15 (hiệu lực 01/7/2025) sửa 25 chỗ, trong đó Điều 4 (hệ thống văn bản) được thay hoàn toàn. Điều đã bị sửa trong `vbqppl` bị script kiểm tra chặn (danh sách `dieu_da_sua` ở `config/kiem-tra.yaml`); trích bản mới từ `vbqppl-sua` Điều 1 (`dieu: 1`).
 | Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam (`hien-phap`) | [52/VBHN-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-52-vbhn-vpqh-45714.htm) | I, II, III, IV, V, VI, VII, VIII, IX, X, XI | 120 / 120 |
 | Bộ luật Hình sự (`blhs`) | [135/VBHN-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-135-vbhn-vpqh-46165.htm) | I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XIV, XVI, XXIII | 151 / 410 |
 | Bộ luật Tố tụng hình sự (`bltths`) | [172/2026/VBHN-LQ-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-172-2026-vbhn-lq-vpqh-470669.htm) | I, II, III, IV, V, VI, VII, VIII | 142 / 493 |
@@ -14,6 +16,9 @@ Chỉ giữ các chương thuộc phạm vi đề cương SP1007.
 | Bộ luật Tố tụng dân sự (`bltds`) | [21/VBHN-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-468974.htm) | I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII | 202 / 517 |
 | Bộ luật Lao động (`blld`) | [18/VBHN-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm) | I, III, IV, VIII, XI, XII | 100 / 220 |
 | Luật Sở hữu trí tuệ (`shtt`) | [160/2026/VBHN-LQ-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-160-2026-vbhn-lq-vpqh-470657.htm) | Phần thứ nhất, I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, Phần thứ sáu | 240 / 240 |
+| Luật Ban hành văn bản quy phạm pháp luật (`vbqppl`) | [64/2025/QH15](https://congbao.chinhphu.vn/van-ban/luat-so-64-2025-qh15-44584.htm) | I, II, III, IV, V, VI, VII, VIII, IX | 72 / 72 |
+| Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật (`vbqppl-sua`) | [87/2025/QH15](https://congbao.chinhphu.vn/van-ban/luat-so-87-2025-qh15-45526.htm) | toàn văn | 3 / 3 |
+| Luật Hôn nhân và gia đình (`hngd`) | [52/2014/QH13](https://congbao.chinhphu.vn/van-ban/luat-so-52-2014-qh13-6127.htm) | I, III, IV | 58 / 133 |
 
 ## Phần có hiệu lực sau ngày thi (không dùng để ra câu hỏi)
 

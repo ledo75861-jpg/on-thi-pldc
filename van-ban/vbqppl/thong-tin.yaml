@@ -1,0 +1,82 @@
+ma: vbqppl
+ten: Luật Ban hành văn bản quy phạm pháp luật
+so_hieu: 64/2025/QH15
+trang: https://congbao.chinhphu.vn/van-ban/luat-so-64-2025-qh15-44584.htm
+tai_ngay: '2026-12-19'
+tep_goc:
+- tep: 2025_603 + 604_64-2025-QH15.doc
+  sha256: ae04cc50bf77779f1242f77edc21d5ce04ae58ba7048409c4d68adae8f987c3b
+ngay_thi: '2026-12-23'
+van_ban_sua_doi: []
+tong_so_dieu_trong_van_ban: 72
+chuong_bai_bo: []
+so_dieu_da_tach: 72
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: null
+  ten: NHỮNG QUY ĐỊNH CHUNG
+  so_dieu: 9
+  tu_dieu: '1'
+  den_dieu: '9'
+- file: chuong-02.md
+  chuong: II
+  phan: null
+  ten: THẨM QUYỀN BAN HÀNH, NỘI DUNG VĂN BẢN QUY PHẠM PHÁP LUẬT
+  so_dieu: 13
+  tu_dieu: '10'
+  den_dieu: '22'
+- file: chuong-03.md
+  chuong: III
+  phan: null
+  ten: XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA QUỐC HỘI, ỦY BAN THƯỜNG VỤ QUỐC HỘI
+  so_dieu: 21
+  tu_dieu: '23'
+  den_dieu: '43'
+- file: chuong-04.md
+  chuong: IV
+  phan: null
+  ten: XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT CỦA CÁC CƠ QUAN KHÁC
+  so_dieu: 6
+  tu_dieu: '44'
+  den_dieu: '49'
+- file: chuong-05.md
+  chuong: V
+  phan: null
+  ten: XÂY DỰNG, BAN HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT THEO TRÌNH TỰ, THỦ TỤC RÚT GỌN VÀ TRONG TRƯỜNG HỢP ĐẶC BIỆT
+  so_dieu: 3
+  tu_dieu: '50'
+  den_dieu: '52'
+- file: chuong-06.md
+  chuong: VI
+  phan: null
+  ten: HIỆU LỰC VÀ NGUYÊN TẮC ÁP DỤNG VĂN BẢN QUY PHẠM PHÁP LUẬT
+  so_dieu: 6
+  tu_dieu: '53'
+  den_dieu: '58'
+- file: chuong-07.md
+  chuong: VII
+  phan: null
+  ten: TỔ CHỨC THI HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT
+  so_dieu: 8
+  tu_dieu: '59'
+  den_dieu: '66'
+- file: chuong-08.md
+  chuong: VIII
+  phan: null
+  ten: TRÁCH NHIỆM VÀ NGUỒN LỰC TRONG XÂY DỰNG, BAN HÀNH VÀ TỔ CHỨC THI HÀNH VĂN BẢN QUY PHẠM PHÁP LUẬT
+  so_dieu: 4
+  tu_dieu: '67'
+  den_dieu: '70'
+- file: chuong-09.md
+  chuong: IX
+  phan: null
+  ten: ĐIỀU KHOẢN THI HÀNH
+  so_dieu: 2
+  tu_dieu: '71'
+  den_dieu: '72'
+doan_chua_co_hieu_luc_vao_ngay_thi: 0
+doi_chieu_pdf:
+  so_dieu_pdf: 72
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []

@@ -64,7 +64,7 @@ export async function luyen(main, { index, maChuong }) {
       const tl = phuongAnTracNghiem(bt, xong);
       xoaVa(
         vung,
-        h('div.hang-nut', { style: { justifyContent: 'space-between' } }, h('span.phu.nho', `Chương ${ch.so} · Luyện tập`), c.tinh_huong ? h('span.chip', 'Tình huống') : null),
+        h('div.hang-nut', { style: { justifyContent: 'space-between' } }, h('span.phu.nho', `Chương ${ch.so} · Luyện tập`), h('span', c.doc_them ? h('span.chip', 'Đọc thêm') : null, c.tinh_huong ? h('span.chip', 'Tình huống') : null)),
         ghiChuSlide(ch),
         thanhTienDo(i, luot.length, `Câu ${i + 1}/${luot.length}`),
         deCau(bt),

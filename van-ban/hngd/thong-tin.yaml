@@ -1,0 +1,40 @@
+ma: hngd
+ten: Luật Hôn nhân và gia đình
+so_hieu: 52/2014/QH13
+trang: https://congbao.chinhphu.vn/van-ban/luat-so-52-2014-qh13-6127.htm
+tai_ngay: '2026-12-19'
+tep_goc:
+- tep: 2014_681 + 682-52_2014_QH13.pdf
+  sha256: 4b878d5f7f9fe2df14ece0eb5476029b763e6c966cca79c6c39b0078498354f9
+ngay_thi: '2026-12-23'
+van_ban_sua_doi: []
+tong_so_dieu_trong_van_ban: 133
+chuong_bai_bo: []
+so_dieu_da_tach: 58
+chuong:
+- file: chuong-01.md
+  chuong: I
+  phan: null
+  ten: NHỮNG QUY ĐỊNH CHUNG
+  so_dieu: 7
+  tu_dieu: '1'
+  den_dieu: '7'
+- file: chuong-03.md
+  chuong: III
+  phan: null
+  ten: QUAN HỆ GIỮA VỢ VÀ CHỒNG
+  so_dieu: 34
+  tu_dieu: '17'
+  den_dieu: '50'
+- file: chuong-04.md
+  chuong: IV
+  phan: null
+  ten: CHẤM DỨT HÔN NHÂN
+  so_dieu: 17
+  tu_dieu: '51'
+  den_dieu: '67'
+doan_chua_co_hieu_luc_vao_ngay_thi: 0
+doi_chieu_pdf:
+  so_dieu_pdf: 133
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []

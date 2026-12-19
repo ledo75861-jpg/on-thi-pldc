@@ -90,3 +90,30 @@ van_ban:
     doi_chieu_pdf: ["2026_540-VBHN_160/2026/VBHN-LQ-VPQH.pdf"]
     giu: { chuong: all }
     dung_cho: [c5]
+
+  - ma: vbqppl
+    ten: Luật Ban hành văn bản quy phạm pháp luật
+    so_hieu: 64/2025/QH15
+    trang: https://congbao.chinhphu.vn/van-ban/luat-so-64-2025-qh15-44584.htm
+    tep: ["2025_603 + 604_64-2025-QH15.doc"]
+    doi_chieu_pdf: ["2025_603 + 604_64-2025-QH15.pdf"]
+    giu: { chuong: all }
+    dung_cho: [c1]
+
+  - ma: vbqppl-sua
+    ten: Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật
+    so_hieu: 87/2025/QH15
+    trang: https://congbao.chinhphu.vn/van-ban/luat-so-87-2025-qh15-45526.htm
+    tep: ["2025_955 + 956_87-2025-QH15.doc"]
+    doi_chieu_pdf: ["2025_955 + 956_87-2025-QH15.pdf"]
+    giu: { chuong: all }
+    dung_cho: [c1]
+
+  - ma: hngd
+    ten: Luật Hôn nhân và gia đình
+    so_hieu: 52/2014/QH13
+    trang: https://congbao.chinhphu.vn/van-ban/luat-so-52-2014-qh13-6127.htm
+    tep: ["2014_681 + 682-52_2014_QH13.pdf"]
+    doi_chieu_pdf: ["2014_681 + 682-52_2014_QH13.pdf"]
+    giu: { chuong: [I, III, IV] }   # I: giải thích từ ngữ; III: quan hệ vợ chồng, gồm chế độ tài sản; IV: chấm dứt hôn nhân, gồm Điều 59 (chia tài sản khi ly hôn) và Điều 66 (tài sản chung khi vợ hoặc chồng chết)
+    dung_cho: [c3]
