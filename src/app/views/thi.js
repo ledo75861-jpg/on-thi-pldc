@@ -12,6 +12,7 @@ const KHOA_DANG_LAM = 'pldc-thi-dang-lam';
 
 export async function dsThi(main, { index }) {
   const thi = await layThiThu();
+  const deCu = thi.de_cu ?? [];
   const daLam = layTienDo().thi;
   const dangLam = JSON.parse(localStorage.getItem(KHOA_DANG_LAM) || 'null');
   const tt = thi.cau_hinh;
@@ -25,15 +26,28 @@ export async function dsThi(main, { index }) {
       dangLam ? h('p.thong-bao.canh', `Bạn đang làm dở đề ${dangLam.so}. `, h('a', { href: `#/thi/${dangLam.so}` }, 'Làm tiếp')) : null,
       thi.de.length ? null : h('p.thong-bao', 'Chưa đủ câu để ghép đề thi thử. Đề sẽ có khi các chương soạn xong phần câu để riêng.'),
     ),
-    h(
-      'div.luoi',
-      thi.de.map((d) => {
-        const ls = daLam.filter((x) => x.de === d.so);
-        const tot = ls.length ? Math.max(...ls.map((x) => x.diem)) : null;
-        return h('a.o', { href: `#/thi/${d.so}` }, h('div.o-so', `${d.cau.length} câu · ${tt.thoi_gian_phut} phút`), h('div.o-ten', `Đề ${d.so}`), h('div.o-dem', tot == null ? 'Chưa làm' : `Đã làm ${ls.length} lần · cao nhất ${tot.toFixed(2)} điểm`));
-      }),
-    ),
+    h('div.luoi', thi.de.map((d) => oDe(d, `Đề ${d.so}`))),
+    deCu.length
+      ? h(
+          'div.doc',
+          h('h2', 'Đề thi các năm trước'),
+          h('p', 'Đề thật của môn, giữ nguyên thứ tự câu và thứ tự phương án như đề gốc. Đề gốc không kèm đáp án: đáp án và lời giải theo luật có hiệu lực vào ngày thi của bạn. Câu nào đề gốc ghi sai hoặc thiếu dữ kiện thì đã sửa, lời giải ghi rõ sửa gì.'),
+        )
+      : null,
+    deCu.length ? h('div.luoi', deCu.map((d) => oDe(d, d.ten, d.mo_ta))) : null,
   );
+  function oDe(d, ten, moTa) {
+    const ls = daLam.filter((x) => x.de === d.so);
+    const tot = ls.length ? Math.max(...ls.map((x) => x.diem)) : null;
+    return h(
+      'a.o',
+      { href: `#/thi/${d.so}` },
+      h('div.o-so', `${d.cau.length} câu · ${tt.thoi_gian_phut} phút`),
+      h('div.o-ten', ten),
+      moTa ? h('div.o-dem', moTa) : null,
+      h('div.o-dem', tot == null ? 'Chưa làm' : `Đã làm ${ls.length} lần · cao nhất ${tot.toFixed(2)} điểm`),
+    );
+  }
 }
 
 const dinhDangGio = (ms) => {
@@ -43,8 +57,9 @@ const dinhDangGio = (ms) => {
 
 export async function lamThi(main, { index }, so) {
   const thi = await layThiThu();
-  const de = thi.de.find((d) => d.so === so);
+  const de = thi.de.find((d) => d.so === so) ?? (thi.de_cu ?? []).find((d) => d.so === so);
   if (!de) throw new Error('Không có đề này.');
+  const tenDe = de.ten ?? `Đề thi thử ${so}`;
   const tt = thi.cau_hinh;
   const timCau = (id) => thi.cau.find((c) => c.id === id);
 
@@ -59,7 +74,8 @@ export async function lamThi(main, { index }, so) {
     for (const id of de.cau) {
       const c = timCau(id);
       bl.bt[id] = Math.floor(Math.random() * c.bt.length);
-      bl.thuTuPa[id] = thuTuPhuongAn(c.bt[bl.bt[id]].pa);
+      // Đề các năm trước giữ thứ tự phương án như đề gốc; đề thi thử thì xáo.
+      bl.thuTuPa[id] = c.giu_thu_tu ? c.bt[bl.bt[id]].pa.map((_, i) => i) : thuTuPhuongAn(c.bt[bl.bt[id]].pa);
     }
   }
   const luu = () => localStorage.setItem(KHOA_DANG_LAM, JSON.stringify(bl));
@@ -107,7 +123,8 @@ export async function lamThi(main, { index }, so) {
   const than = h(
     'div.doc',
     { style: { maxWidth: '820px' } },
-    h('div.thanh-thi', h('strong', `Đề thi thử ${so}`), daTraLoi, dongHo, nutNop),
+    h('div.thanh-thi', h('strong', tenDe), daTraLoi, dongHo, nutNop),
+    de.mo_ta ? h('p.phu.nho', de.mo_ta) : null,
     vungKq,
     phan.map((p) => p.el),
     h('div.day-hanh-dong', nutNopDuoi),
@@ -147,7 +164,7 @@ export async function lamThi(main, { index }, so) {
       chiTiet.push({ id: p.c.id, dung });
       danhDau(p.nut, p.ds, chon);
       p.el.append(
-        h('div.ket-qua', { class: dung ? 'dung' : 'sai' }, h('div.ket-qua-dau', dung ? '✓ Đúng' : chon == null ? '✗ Chưa trả lời' : '✗ Sai'), h('div', { html: md(p.bt.giai_thich) })),
+        h('div.ket-qua', { class: dung ? 'dung' : 'sai' }, h('div.ket-qua-dau', dung ? '✓ Đúng' : chon == null ? '✗ Chưa trả lời' : '✗ Sai'), h('div', { html: md(p.bt.giai_thich) }), p.c.sua_de ? h('p.nho', h('strong', 'Sửa so với đề gốc: '), p.c.sua_de) : null),
         h(
           'div.hang-nut',
           p.c.luat.length ? h('button.nut', { type: 'button', onclick: () => moLuatTrongHop(p.c.luat) }, 'Xem điều luật') : null,

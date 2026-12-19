@@ -15,6 +15,7 @@
 //  5. Cấu trúc van-ban/ (danh sách điều khớp tiêu đề).
 //  6. Độ cân phương án (tools/lib/can-phuong-an.mjs, chỉ cảnh báo): độ dài đáp án đúng so với phương án sai,
 //     tỉ lệ trúng khi luôn chọn phương án dài nhất, chia phe Có/Không 2-2. Chương áp dụng: config/kiem-tra.yaml.
+//  7. Đề thi các năm trước (content/_de-cu/, tools/lib/de-cu.mjs).
 // Chỉ in câu, thẻ bị lỗi và một dòng tổng kết.
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
@@ -22,6 +23,7 @@ import * as yaml from 'js-yaml';
 import { docNoiDung } from './lib/noi-dung.mjs';
 import { docVanBan } from './lib/van-ban.mjs';
 import { doChuong } from './lib/can-phuong-an.mjs';
+import { docDeCu } from './lib/de-cu.mjs';
 
 const args = process.argv.slice(2);
 const lay = (ten) => {
@@ -37,6 +39,8 @@ const vanBan = docVanBan(lay('--van-ban') ?? 'van-ban');
 const ctx = { cfg, vanBan };
 const { chuong, loi } = docNoiDung(thuMuc, ctx);
 for (const v of vanBan.values()) for (const e of v.loiCauTruc) loi.them('van-ban', e);
+// Đề thi các năm trước (content/_de-cu/): kiểm như câu thường, giữ thứ tự phương án của đề gốc.
+const deCu = docDeCu(thuMuc, chuong, loi, ctx);
 
 // Script tính số: chạy một lần cho cả lô bằng Python.
 if (ctx.viecTinh.length) {
@@ -70,6 +74,8 @@ for (const c of chuong) {
   const tl = cfg.ti_le_tinh_huong_toi_thieu?.[c.ma];
   if (tl && luyen.length && th / luyen.length < tl) loi.canh(c.ma, `câu tình huống ${th}/${luyen.length}, cần ít nhất ${Math.round(tl * 100)}%`);
 }
+
+if (deCu.length) dem.push(`Đề các năm trước: ${deCu.map((d) => `${d.ten} (${d.cau.length} câu)`).join(', ')}`);
 
 const hop = (x) => !chiChuong || chiChuong.some((m) => x.noi.startsWith(m + '/') || x.noi === m || x.noi.includes(`/${m}/`));
 const loiIn = loi.loi.filter(hop);

@@ -36,6 +36,6 @@ export async function trangChu(main, { index, maChuong }) {
       }),
     ),
     h('h2', 'Thi thử'),
-    h('p', index.so_de_thi ? `${index.so_de_thi} đề, mỗi đề ${index.thi_thu.so_cau} câu trong ${index.thi_thu.thoi_gian_phut} phút. Câu trong đề thi thử không xuất hiện ở phần luyện tập. ` : 'Đề thi thử sẽ có khi các chương soạn đủ câu để riêng. ', h('a', { href: '#/thi' }, 'Xem đề thi thử')),
+    h('p', index.so_de_thi ? `${index.so_de_thi} đề, mỗi đề ${index.thi_thu.so_cau} câu trong ${index.thi_thu.thoi_gian_phut} phút. Câu trong đề thi thử không xuất hiện ở phần luyện tập. ` : 'Đề thi thử sẽ có khi các chương soạn đủ câu để riêng. ', index.de_cu?.length ? `Có thêm đề thi các năm trước: ${index.de_cu.map((d) => d.ten).join(', ')}. ` : '', h('a', { href: '#/thi' }, 'Xem đề thi thử')),
   );
 }
