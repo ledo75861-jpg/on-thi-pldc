@@ -24,7 +24,7 @@ export async function hoc(main, { maChuong }, viTri) {
     { 'aria-label': 'Nhảy tới mục', style: { minHeight: '40px', fontWeight: 500, fontSize: '14px', maxWidth: '100%' }, onchange: (e) => di(Number(e.target.value)) },
     Object.entries(ch.muc).map(([so, ten]) => {
       const dau = ch.the.findIndex((t) => t.muc === so);
-      return dau >= 0 ? h('option', { value: dau, selected: !het && ch.the[i].muc === so }, `${so}. ${ten}`) : null;
+      return dau >= 0 ? h('option', { value: dau, selected: !het && ch.the[i].muc === so }, `${so}. ${ten}${ch.muc_doc_them?.includes(so) ? ' (Đọc thêm)' : ''}`) : null;
     }),
   );
   const nutTiep = het

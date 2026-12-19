@@ -111,25 +111,30 @@ function xuatThe(t, ma) {
 
 const index = [];
 const kho = {};
+// "Đọc thêm": chương hoặc mục ngoài trọng tâm thi (chuong.yaml: doc_them). Xếp cuối, có nhãn, không vào thi thử.
+const laDocThem = (ch, muc) => ch.doc_them === true || (Array.isArray(ch.doc_them) && ch.doc_them.map(String).includes(String(muc)));
+const xepCuoi = (ds, f) => [...ds.filter((x) => !f(x)), ...ds.filter(f)];
 for (const ch of chuong) {
   const luyen = (x) => (x.nhom ?? 'luyen-tap') === 'luyen-tap';
   const du = {
     ma: ch.ma,
     so: ch.so,
     ten: ch.ten,
-    muc: Object.fromEntries(Object.entries(ch.muc).map(([k, v]) => [String(k), v])),
+    doc_them: ch.doc_them === true,
+    muc_doc_them: Object.keys(ch.muc).map(String).filter((k) => laDocThem(ch, k)),
+    muc: Object.fromEntries(xepCuoi(Object.entries(ch.muc), ([k]) => laDocThem(ch, k)).map(([k, v]) => [String(k), v])),
     gioi_thieu: ch.gioi_thieu ?? null,
     doi_chieu_slide: ch.doi_chieu_slide !== false,
-    the: ch.the.map((t) => xuatThe(t, ch.ma)),
-    cau: ch.cauHoi.filter(luyen).map(xuatCau),
+    the: xepCuoi(ch.the, (t) => laDocThem(ch, t.muc)).map((t) => ({ ...xuatThe(t, ch.ma), doc_them: laDocThem(ch, t.muc) })),
+    cau: xepCuoi(ch.cauHoi.filter(luyen), (c) => laDocThem(ch, c.muc)).map((c) => ({ ...xuatCau(c), doc_them: laDocThem(ch, c.muc) })),
   };
   writeFileSync(join(DIST, 'data', ch.ma + '.json'), JSON.stringify(du));
   if (existsSync(join(ch.dir, 'hinh'))) xuatHinh(join(ch.dir, 'hinh'), join(DIST, 'data', ch.ma, 'hinh'));
-  index.push({ ma: ch.ma, so: ch.so, ten: ch.ten, so_the: du.the.length, so_cau: du.cau.length, doi_chieu_slide: du.doi_chieu_slide, phien_ban: bam(JSON.stringify(du)).slice(0, 10) });
+  index.push({ ma: ch.ma, so: ch.so, ten: ch.ten, doc_them: du.doc_them, so_the: du.the.length, so_cau: du.cau.length, doi_chieu_slide: du.doi_chieu_slide, phien_ban: bam(JSON.stringify(du)).slice(0, 10) });
   // Câu để riêng chỉ dùng trong đề thi thử, không có trong phần luyện tập.
-  kho[ch.ma] = ch.cauHoi.filter((x) => x.nhom === 'thi-thu').map(xuatCau);
+  kho[ch.ma] = ch.cauHoi.filter((x) => x.nhom === 'thi-thu' && !laDocThem(ch, x.muc)).map(xuatCau);
 }
-index.sort((a, b) => a.so - b.so);
+index.sort((a, b) => Number(a.doc_them) - Number(b.doc_them) || a.so - b.so);
 
 const tt = cauHinh.thi_thu;
 const ghep = ghepDe(kho, tt);

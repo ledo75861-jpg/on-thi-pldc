@@ -8,7 +8,7 @@ export const TEN_LOAI = { 'khai-niem': 'Khái niệm', bay: 'Bẫy hay gặp', '
 export function veThe(t, { tenMuc } = {}) {
   return h(
     'article.the',
-    h('div.the-nhan', h('b', TEN_LOAI[t.loai] ?? t.loai), h('span', `Mục ${t.muc}${tenMuc ? '. ' + tenMuc : ''}`)),
+    h('div.the-nhan', h('b', TEN_LOAI[t.loai] ?? t.loai), t.doc_them ? h('span.chip', 'Đọc thêm') : null, h('span', `Mục ${t.muc}${tenMuc ? '. ' + tenMuc : ''}`)),
     h('h2', { style: { marginTop: '8px' }, html: mdDong(t.tieu_de) }),
     t.khoi.map((k) => {
       if (k.bay !== undefined)

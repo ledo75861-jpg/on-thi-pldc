@@ -115,5 +115,5 @@ van_ban:
     trang: https://congbao.chinhphu.vn/van-ban/luat-so-52-2014-qh13-6127.htm
     tep: ["2014_681 + 682-52_2014_QH13.pdf"]
     doi_chieu_pdf: ["2014_681 + 682-52_2014_QH13.pdf"]
-    giu: { chuong: [I, III] }      # I: giải thích từ ngữ; III: quan hệ vợ chồng, gồm chế độ tài sản vợ chồng
+    giu: { chuong: [I, III, IV] }   # I: giải thích từ ngữ; III: quan hệ vợ chồng, gồm chế độ tài sản; IV: chấm dứt hôn nhân, gồm Điều 59 (chia tài sản khi ly hôn) và Điều 66 (tài sản chung khi vợ hoặc chồng chết)
     dung_cho: [c3]

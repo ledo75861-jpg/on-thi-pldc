@@ -1262,7 +1262,6 @@
   giai_thich: |
     Khoản 6 Điều 96 giao Chính phủ nhiệm vụ này.
 - id: c6-t-an-sinh
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-an-sinh-va-lam-viec
@@ -1285,7 +1284,6 @@
   giai_thich: |
     Điều 34: "Công dân có quyền được bảo đảm an sinh xã hội."
 - id: c6-t-muc-tieu-nha-nuoc
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-cong-nhan-ton-trong-bao-ve-bao-dam
@@ -1308,7 +1306,6 @@
   giai_thich: |
     Điều 3 nêu mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh.
 - id: c6-t-nghia-vu-ton-trong
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c6-quyen-va-nghia-vu
@@ -1332,7 +1329,6 @@
   giai_thich: |
     Khoản 2 Điều 15 ghi chủ thể là ai? Mọi người. Chi là người nước ngoài có nằm trong "mọi người" không? Có. Vậy nghĩa vụ áp dụng với Chi.
 - id: c6-t-tu-choi-thue-nha
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c6-binh-dang
@@ -1356,7 +1352,6 @@
   giai_thich: |
     Việc từ chối vì dân tộc có phải phân biệt đối xử không? Có. Việc thuê phòng thuộc đời sống nào trong khoản 2 Điều 16? Đời sống dân sự. Vậy trái khoản 2.
 - id: c6-t-viet-kieu
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-nguoi-viet-dinh-cu
@@ -1380,7 +1375,6 @@
   giai_thich: |
     Khoản 1 Điều 18 nêu họ là bộ phận không tách rời của cộng đồng dân tộc Việt Nam.
 - id: c6-t-livestream-nhuc-ma
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c6-bat-kha-xam-pham-than-the
@@ -1404,7 +1398,6 @@
   giai_thich: |
     Việc lăng mạ có làm tổn hại danh dự, nhân phẩm không? Có. Khoản 1 Điều 20 có cấm hình thức đối xử xúc phạm danh dự, nhân phẩm không? Có.
 - id: c6-t-chup-len-phong-ngu
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c6-doi-song-rieng-tu
@@ -1428,7 +1421,6 @@
   giai_thich: |
     Sinh hoạt trong nhà có thuộc đời sống riêng tư không? Có. Điều 21 khoản 1 cho phép người khác đưa ra công chúng không? Không, đây là quyền bất khả xâm phạm.
 - id: c6-t-ra-nuoc-ngoai
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-di-lai-cu-tru
@@ -1451,7 +1443,6 @@
   giai_thich: |
     Điều 23: công dân có quyền ra nước ngoài, từ nước ngoài về nước; việc thực hiện do pháp luật quy định.
 - id: c6-t-ung-cu-co-quan
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-ba-quyen-chinh-tri
@@ -1474,7 +1465,6 @@
   giai_thich: |
     Điều 27: công dân đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân.
 - id: c6-t-tu-choi-nhan-don
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c6-khieu-nai-to-cao
@@ -1498,7 +1488,6 @@
   giai_thich: |
     Cơ quan có thẩm quyền? Có. Khoản 2 Điều 30 dùng chữ "phải" hay "có thể"? Phải tiếp nhận, giải quyết khiếu nại, tố cáo.
 - id: c6-t-xu-ly-nguoi-bat-trai-luat
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c6-quyen-bao-chua-boi-thuong
@@ -1522,7 +1511,6 @@
   giai_thich: |
     Việc bắt giữ có trái pháp luật và gây thiệt hại không? Có. Người vi phạm bị xử lý ra sao theo khoản 5 Điều 31? Phải bị xử lý theo pháp luật.
 - id: c6-t-bao-ho-me-tre-em
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-hon-nhan-gia-dinh
@@ -1546,7 +1534,6 @@
   giai_thich: |
     Khoản 2 Điều 36 ghi Nhà nước bảo hộ hôn nhân và gia đình, bảo hộ quyền lợi của người mẹ và trẻ em.
 - id: c6-t-nguoi-cao-tuoi
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-tre-em-thanh-nien-cao-tuoi
@@ -1570,7 +1557,6 @@
   giai_thich: |
     Khoản 3 Điều 37: người cao tuổi được Nhà nước, gia đình và xã hội tôn trọng, chăm sóc và phát huy vai trò trong sự nghiệp xây dựng và bảo vệ Tổ quốc.
 - id: c6-t-sang-tac-nghe-thuat
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c6-khoa-hoc-van-hoa
@@ -1593,7 +1579,6 @@
   giai_thich: |
     Quân sáng tác tiểu thuyết có thuộc sáng tạo văn học không? Có. Điều 40 gồm cả thụ hưởng lợi ích không? Có, và chủ thể là mọi người.
 - id: c6-t-ngon-ngu-me-de
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-dan-toc-ngon-ngu
@@ -1616,7 +1601,6 @@
   giai_thich: |
     Điều 42: công dân có quyền xác định dân tộc của mình, sử dụng ngôn ngữ mẹ đẻ, lựa chọn ngôn ngữ giao tiếp.
 - id: c6-t-bao-ve-to-quoc
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-nghia-vu-co-ban
@@ -1640,7 +1624,6 @@
   giai_thich: |
     Khoản 1 Điều 45: "Bảo vệ Tổ quốc là nghĩa vụ thiêng liêng và quyền cao quý của công dân."
 - id: c6-t-ai-bao-ve-hien-phap
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: false
   the: c6-bao-ve-hien-phap
@@ -1664,7 +1647,6 @@
   giai_thich: |
     Khoản 2 Điều 119 kể Quốc hội, các cơ quan của Quốc hội, Chủ tịch nước, Chính phủ, Tòa án, Viện kiểm sát, cơ quan khác và toàn thể Nhân dân đều có trách nhiệm bảo vệ Hiến pháp.
 - id: c6-t-tranh-tung-toa
-  nhom: thi-thu
   dang: khai-niem
   tinh_huong: true
   the: c6-nguyen-tac-xet-xu

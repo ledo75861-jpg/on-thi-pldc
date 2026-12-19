@@ -10,7 +10,7 @@ ngay_thi: '2026-12-23'
 van_ban_sua_doi: []
 tong_so_dieu_trong_van_ban: 133
 chuong_bai_bo: []
-so_dieu_da_tach: 41
+so_dieu_da_tach: 58
 chuong:
 - file: chuong-01.md
   chuong: I
@@ -26,6 +26,13 @@ chuong:
   so_dieu: 34
   tu_dieu: '17'
   den_dieu: '50'
+- file: chuong-04.md
+  chuong: IV
+  phan: null
+  ten: CHẤM DỨT HÔN NHÂN
+  so_dieu: 17
+  tu_dieu: '51'
+  den_dieu: '67'
 doan_chua_co_hieu_luc_vao_ngay_thi: 0
 doi_chieu_pdf:
   so_dieu_pdf: 133

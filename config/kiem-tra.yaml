@@ -12,12 +12,13 @@ van_ban_cam:
 # Số câu mỗi chương (hướng dẫn project, mục 4). Script nhắc khi chưa đủ, không chặn PR,
 # vì mỗi chương nộp hai PR (luyện tập trước, câu để riêng sau).
 so_cau:
-  c1: { luyen_tap: 65, thi_thu: 21, kien_thuc_chung_luyen_tap: 15, kien_thuc_chung_thi_thu: 3 }
-  c2: { luyen_tap: 50, thi_thu: 21 }
-  c3: { luyen_tap: 50, thi_thu: 21 }
-  c4: { luyen_tap: 50, thi_thu: 21 }
-  c5: { luyen_tap: 50, thi_thu: 18 }
-  c6: { luyen_tap: 50, thi_thu: 18 }
+  # Trọng tâm 19/12: luyện tập thêm C1 +12, C2 +8, C3 +11, C4 +6; câu để riêng thêm C1 +4, C2 +4, C3 +7 (2 đề x số câu mỗi chương).
+  c1: { luyen_tap: 77, thi_thu: 25, kien_thuc_chung_luyen_tap: 15, kien_thuc_chung_thi_thu: 3 }
+  c2: { luyen_tap: 58, thi_thu: 25 }
+  c3: { luyen_tap: 61, thi_thu: 28 }
+  c4: { luyen_tap: 56, thi_thu: 21 }
+  c5: { luyen_tap: 50, thi_thu: 0 }   # Đọc thêm, không vào thi thử
+  c6: { luyen_tap: 50, thi_thu: 0 }
 # C2, C3, C4: ít nhất một nửa câu luyện tập là tình huống.
 ti_le_tinh_huong_toi_thieu: { c2: 0.5, c3: 0.5, c4: 0.5 }
 
