@@ -988,6 +988,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/quoc-hoi-thong-qua-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-ca-nuoc-co-34-tinh-thanh-102250612100156988.htm
+    chi_tiet: "Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh; Báo điện tử Chính phủ"
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay cả nước có tất cả bao nhiêu đơn vị hành chính cấp tỉnh (tỉnh và thành phố trực thuộc Trung ương)?
   dap_an: '34'
@@ -1007,16 +1008,17 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/quoc-hoi-thong-qua-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-ca-nuoc-co-34-tinh-thanh-102250612100156988.htm
+    chi_tiet: "Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh; Báo điện tử Chính phủ"
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay, trong 34 đơn vị hành chính cấp tỉnh có bao nhiêu tỉnh (không tính thành phố trực thuộc Trung ương)?
   dap_an: 28 tỉnh
   sai:
   - chon: 34 tỉnh
     vi_sao: 34 là tổng số đơn vị cấp tỉnh, gồm cả thành phố trực thuộc Trung ương.
-  - chon: 23 tỉnh
-    vi_sao: Không khớp số liệu hiện nay.
+  - chon: '29 tỉnh'
+    vi_sao: Lấy 34 trừ 5, tức dùng số thành phố trực thuộc Trung ương trước sắp xếp (5) thay vì số hiện nay (6).
   - chon: 30 tỉnh
-    vi_sao: Không khớp số liệu hiện nay.
+    vi_sao: Lấy 34 trừ 4, tức nhầm số thành phố trực thuộc Trung ương là 4 thay vì 6.
   giai_thich: Tổng 34 đơn vị gồm 6 thành phố trực thuộc Trung ương. Vậy số tỉnh là 34 trừ 6 bằng 28.
 - id: c1-kc-so-thanh-pho
   nhom: luyen-tap
@@ -1026,16 +1028,17 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/quoc-hoi-thong-qua-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-ca-nuoc-co-34-tinh-thanh-102250612100156988.htm
+    chi_tiet: "Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh; Báo điện tử Chính phủ"
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay cả nước có bao nhiêu thành phố trực thuộc Trung ương?
   dap_an: '6'
   sai:
   - chon: '5'
     vi_sao: Đây là số thành phố trực thuộc Trung ương trước khi sắp xếp năm 2025.
-  - chon: '8'
-    vi_sao: Không khớp số liệu hiện nay.
-  - chon: '4'
-    vi_sao: Không khớp số liệu hiện nay.
+  - chon: '28'
+    vi_sao: Đây là số tỉnh, không phải số thành phố trực thuộc Trung ương.
+  - chon: '34'
+    vi_sao: Đây là tổng số đơn vị cấp tỉnh (28 tỉnh và 6 thành phố), không phải riêng số thành phố.
   giai_thich: Cả nước có 34 đơn vị cấp tỉnh, trong đó 28 tỉnh và 6 thành phố trực thuộc Trung ương.
 - id: c1-kc-mo-hinh-hai-cap
   nhom: luyen-tap
@@ -1045,6 +1048,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
+    chi_tiet: "Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025; Hiến pháp bản hợp nhất 52/VBHN-VPQH"
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay chính quyền địa phương ở nước ta được tổ chức theo mô hình mấy cấp?
   dap_an: Hai cấp
@@ -1052,9 +1056,9 @@
   - chon: 'Ba cấp: tỉnh, huyện, xã'
     vi_sao: Đây là mô hình trước ngày 01/7/2025 (cũng là cách ghi trong slide).
   - chon: Một cấp
-    vi_sao: Không có mô hình một cấp.
+    vi_sao: Hiến pháp bản hợp nhất ghi đơn vị hành chính tổ chức thành hai cấp, không phải một cấp.
   - chon: Bốn cấp
-    vi_sao: Không có mô hình bốn cấp.
+    vi_sao: Bốn cấp là cộng thêm hai cấp so với hiện nay; trước 01/7/2025 chỉ có ba cấp.
   giai_thich: Từ 01/7/2025, địa phương chuyển từ mô hình ba cấp sang hai cấp. Hiến pháp (bản hợp nhất) cũng ghi các đơn vị hành chính được tổ chức thành hai cấp.
 - id: c1-kc-ngay-hai-cap
   nhom: luyen-tap
@@ -1064,6 +1068,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/quoc-hoi-thong-qua-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-ca-nuoc-co-34-tinh-thanh-102250612100156988.htm
+    chi_tiet: "Nghị quyết 202/2025/QH15; Báo điện tử Chính phủ"
     ngay_kiem_tra: '2026-12-16'
   de: Mô hình chính quyền địa phương hai cấp hiện nay bắt đầu vận hành từ ngày nào?
   dap_an: 01/7/2025
@@ -1071,7 +1076,7 @@
   - chon: 12/6/2025
     vi_sao: Đây là ngày Nghị quyết sắp xếp đơn vị cấp tỉnh có hiệu lực (ngày thông qua), chưa phải ngày chính quyền hai cấp vận hành.
   - chon: 01/01/2026
-    vi_sao: Không đúng; mô hình đã vận hành từ giữa năm 2025.
+    vi_sao: Nhầm sang đầu năm sau; thực tế mô hình hai cấp đã vận hành từ giữa năm 2025.
   - chon: 16/6/2025
     vi_sao: Đây là ngày Nghị quyết sửa đổi Hiến pháp có hiệu lực, không phải ngày vận hành.
   giai_thich: Chính quyền địa phương mới hình thành sau sắp xếp chính thức hoạt động từ 01/7/2025, trong khi nghị quyết cấp tỉnh có hiệu lực từ 12/6/2025.
@@ -1083,6 +1088,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
+    chi_tiet: Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay cả nước có bao nhiêu đơn vị hành chính cấp xã (xã, phường, đặc khu)?
   dap_an: '3.321'
@@ -1102,6 +1108,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
+    chi_tiet: Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025
     ngay_kiem_tra: '2026-12-16'
   de: Trong 3.321 đơn vị hành chính cấp xã hiện nay, có bao nhiêu xã (không tính phường, đặc khu)?
   dap_an: '2.621'
@@ -1121,6 +1128,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
+    chi_tiet: Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay, trong các đơn vị hành chính cấp xã, có bao nhiêu phường?
   dap_an: '687'
@@ -1140,6 +1148,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
+    chi_tiet: Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay, cả nước có bao nhiêu đặc khu trong số các đơn vị hành chính cấp xã?
   dap_an: '13'
@@ -1159,6 +1168,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://nhandan.vn/infographic-500-nguoi-trung-cu-dai-bieu-quoc-hoi-khoa-xvi-post950116.html
+    chi_tiet: Báo Nhân Dân, infographic 500 người trúng cử đại biểu Quốc hội khóa XVI
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay Quốc hội khóa XVI có nhiệm kỳ nào?
   dap_an: 2026-2031
@@ -1178,16 +1188,17 @@
   nguon:
     loai: kien-thuc-chung
     url: https://nhandan.vn/infographic-500-nguoi-trung-cu-dai-bieu-quoc-hoi-khoa-xvi-post950116.html
+    chi_tiet: Báo Nhân Dân, infographic 500 người trúng cử đại biểu Quốc hội khóa XVI
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay Quốc hội khóa XVI có bao nhiêu đại biểu trúng cử?
   dap_an: '500'
   sai:
   - chon: '499'
-    vi_sao: Số lẻ, không khớp kết quả bầu cử.
+    vi_sao: Đây là số đại biểu trúng cử Quốc hội khóa XV (2021), không phải khóa XVI.
   - chon: '498'
-    vi_sao: Số lẻ, không khớp kết quả bầu cử.
+    vi_sao: Thiếu hai đại biểu so với số trúng cử khóa XVI (500).
   - chon: '450'
-    vi_sao: Không khớp kết quả bầu cử.
+    vi_sao: Thiếu 50 đại biểu so với số trúng cử khóa XVI (500).
   giai_thich: Theo kết quả đăng trên Báo Nhân Dân, khóa XVI có 500 đại biểu trúng cử.
 - id: c1-kc-ngay-bau-cu
   nhom: luyen-tap
@@ -1197,6 +1208,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://nhandan.vn/infographic-500-nguoi-trung-cu-dai-bieu-quoc-hoi-khoa-xvi-post950116.html
+    chi_tiet: Báo Nhân Dân, infographic 500 người trúng cử đại biểu Quốc hội khóa XVI
     ngay_kiem_tra: '2026-12-16'
   de: Cuộc bầu cử đại biểu Quốc hội khóa XVI hiện nay đã diễn ra vào ngày nào?
   dap_an: 15/3/2026
@@ -1216,16 +1228,17 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/quoc-hoi-khoa-xvi-co-6-pho-chu-tich-kien-toan-loat-chuc-danh-102260406180108912.htm
+    chi_tiet: Báo điện tử Chính phủ, bài về kiện toàn chức danh Quốc hội khóa XVI (06/4/2026)
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay Quốc hội khóa XVI có bao nhiêu Phó Chủ tịch Quốc hội?
   dap_an: '6'
   sai:
   - chon: '4'
-    vi_sao: Không khớp số liệu khóa XVI.
+    vi_sao: Đây là số Phó Chủ tịch Quốc hội khóa XV, không phải khóa XVI.
   - chon: '5'
-    vi_sao: Không khớp số liệu khóa XVI.
+    vi_sao: Thiếu một Phó Chủ tịch so với khóa XVI (6).
   - chon: '3'
-    vi_sao: Không khớp số liệu khóa XVI.
+    vi_sao: Thiếu ba Phó Chủ tịch so với khóa XVI (6).
   giai_thich: Báo điện tử Chính phủ đưa tin Quốc hội khóa XVI có 6 Phó Chủ tịch.
 - id: c1-kc-ngay-phap-luat
   nhom: luyen-tap
@@ -1235,6 +1248,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/ngay-phap-luat-viet-nam-2026-dua-phap-luat-tro-thanh-dong-luc-kien-tao-phat-trien-102261106132012869.htm
+    chi_tiet: Báo điện tử Chính phủ, bài về Ngày Pháp luật Việt Nam 2026
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay Ngày Pháp luật Việt Nam được tổ chức vào ngày nào hằng năm?
   dap_an: 9/11
@@ -1254,6 +1268,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://xaydungchinhsach.chinhphu.vn/hien-phap-viet-nam-qua-cac-thoi-ky-119250506164837894.htm
+    chi_tiet: Cổng thông tin Xây dựng chính sách, pháp luật của Chính phủ, bài Hiến pháp Việt Nam qua các thời kỳ
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay Hiến pháp đang có hiệu lực của nước ta là Hiến pháp năm nào?
   dap_an: Hiến pháp năm 2013
@@ -1660,6 +1675,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://xaydungchinhsach.chinhphu.vn/hien-phap-viet-nam-qua-cac-thoi-ky-119250506164837894.htm
+    chi_tiet: Cổng thông tin Xây dựng chính sách, pháp luật của Chính phủ, bài Hiến pháp Việt Nam qua các thời kỳ
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay, tính đến Hiến pháp 2013, nước ta đã có tất cả bao nhiêu bản Hiến pháp?
   dap_an: 5 bản
@@ -1679,6 +1695,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://xaydungchinhsach.chinhphu.vn/hien-phap-viet-nam-qua-cac-thoi-ky-119250506164837894.htm
+    chi_tiet: Cổng thông tin Xây dựng chính sách, pháp luật của Chính phủ, bài Hiến pháp Việt Nam qua các thời kỳ
     ngay_kiem_tra: '2026-12-16'
   de: Theo các nguồn hiện nay, Hiến pháp năm 1980 do Quốc hội khóa nào thông qua?
   dap_an: Quốc hội khóa VI
@@ -1698,6 +1715,7 @@
   nguon:
     loai: kien-thuc-chung
     url: https://baochinhphu.vn/ngay-phap-luat-viet-nam-2026-dua-phap-luat-tro-thanh-dong-luc-kien-tao-phat-trien-102261106132012869.htm
+    chi_tiet: Báo điện tử Chính phủ, bài về Ngày Pháp luật Việt Nam 2026
     ngay_kiem_tra: '2026-12-16'
   de: Hiện nay, Ngày Pháp luật Việt Nam (9/11) được chọn theo ngày Quốc hội thông qua bản Hiến pháp nào?
   dap_an: Hiến pháp năm 1946
