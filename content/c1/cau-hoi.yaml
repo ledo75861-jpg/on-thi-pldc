@@ -2012,3 +2012,49 @@
   - chon: Câu lạc bộ đặt nội quy mới cho hội viên
     vi_sao: Nội quy do câu lạc bộ đặt ra, không phải Nhà nước, nên không phải pháp luật.
   giai_thich: Ai đặt ra quy tắc? Phải là Nhà nước. Quy tắc mới hay có sẵn? Phải là mới. Chỉ việc Quốc hội thông qua luật mới thỏa cả hai. Tòa công nhận tục có sẵn là thừa nhận; tư hữu và giai cấp là mặt khách quan; câu lạc bộ không phải Nhà nước.
+
+# Thêm 19/12 theo tỷ lệ dạng câu của đề thật HK232, HK243.
+- id: c1-tt-tach-che-tai-tro-cap
+  nhom: thi-thu
+  dang: tach-qppl
+  the: c1-qppl-che-tai
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blld
+    dieu: 40
+    khoan: 1
+    trich: Không được trợ cấp thôi việc.
+  de: 'Điều 40 Bộ luật Lao động: người lao động đơn phương chấm dứt hợp đồng lao động trái pháp luật thì "Không được trợ cấp thôi việc". Phần "không được trợ cấp thôi việc" là bộ phận nào của quy phạm?'
+  dap_an: Chế tài
+  sai:
+  - chon: Giả định
+    vi_sao: 'Giả định là hoàn cảnh: người lao động đơn phương chấm dứt hợp đồng trái pháp luật.'
+  - chon: Quy định
+    vi_sao: Quy định nêu cách xử sự được phép hoặc buộc phải làm; đây là hậu quả bất lợi khi đã làm trái.
+  - chon: Giả định và quy định
+    vi_sao: Phần được hỏi không nêu hoàn cảnh hay cách xử sự, chỉ nêu hậu quả.
+  giai_thich: 'Phần này trả lời câu hỏi nào: hoàn cảnh nào, phải làm gì, hay làm trái thì sao? Làm trái thì sao: mất trợ cấp thôi việc. Hậu quả bất lợi Nhà nước áp dụng với người làm trái là chế tài.'
+- id: c1-tt-tach-gia-dinh-tai-san-chung
+  nhom: thi-thu
+  dang: tach-qppl
+  the: c1-qppl-gia-dinh
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hngd
+    dieu: 34
+    khoan: 1
+    trich: Trong trường hợp tài sản thuộc sở hữu chung của vợ chồng mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng thì giấy chứng nhận quyền sở hữu, giấy chứng nhận quyền sử dụng phải ghi tên cả hai vợ chồng
+  de: 'Khoản 1 Điều 34 Luật Hôn nhân và gia đình: "Trong trường hợp tài sản thuộc sở hữu chung của vợ chồng mà pháp luật quy định phải đăng ký quyền sở hữu, quyền sử dụng thì giấy chứng nhận quyền sở hữu, giấy chứng nhận quyền sử dụng phải ghi tên cả hai vợ chồng". Phần "Trong trường hợp tài sản thuộc sở hữu chung của vợ chồng mà pháp luật quy định phải đăng ký" là bộ phận nào?'
+  dap_an: Giả định
+  sai:
+  - chon: Quy định
+    vi_sao: 'Quy định là việc phải làm: ghi tên cả hai vợ chồng. Phần được hỏi chỉ nêu hoàn cảnh.'
+  - chon: Chế tài
+    vi_sao: Đoạn trích không nêu hậu quả bất lợi nào cho người làm trái.
+  - chon: Giả định và quy định
+    vi_sao: Phần được hỏi dừng trước cụm "phải ghi tên cả hai vợ chồng", nên không chứa quy định.
+  giai_thich: 'Phần này nêu điều gì: trong hoàn cảnh nào, hay phải làm gì? Nó nêu hoàn cảnh: tài sản chung thuộc loại phải đăng ký. Hoàn cảnh áp dụng quy phạm là giả định; "phải ghi tên cả hai vợ chồng" mới là quy định.'

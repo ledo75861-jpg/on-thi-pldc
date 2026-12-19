@@ -28,6 +28,17 @@ test('ghepDe: thiếu câu thì bớt đề và nói rõ thiếu ở đâu', () 
   assert.ok(gioiHan.some((s) => s.startsWith('c2')));
 });
 
+test('ghepDe: toi_thieu đặt đủ câu mỗi dạng vào từng đề, thiếu thì bớt đề', () => {
+  const k2 = { ...kho, c2: kho.c2.map((c, i) => ({ ...c, dang: i < 3 ? 'tong-hop' : 'khac' })) };
+  const t2 = { ...tt, toi_thieu: [{ chuong: 'c2', dang: 'tong-hop', so: 1 }] };
+  const { de } = ghepDe(k2, t2);
+  assert.equal(de.length, 3);
+  for (const d of de) assert.equal(d.cau.filter((i) => Number(i.split('-')[1]) < 3).length, 1);
+  const r = ghepDe(k2, { ...t2, toi_thieu: [{ chuong: 'c2', dang: 'tong-hop', so: 2 }] });
+  assert.equal(r.de.length, 1);
+  assert.ok(r.gioiHan.some((s) => s.includes('tong-hop')));
+});
+
 test('thuTuPhuongAn: "Đáp án khác" luôn ở cuối', () => {
   const pa = [{ chon: 'a' }, { chon: 'b' }, { chon: 'c' }, { chon: 'Đáp án khác', cuoi: true }];
   for (let i = 0; i < 30; i++) assert.equal(thuTuPhuongAn(pa).at(-1), 3);

@@ -1402,3 +1402,51 @@
     - { chon: "Người tập nghề không được trả lương", vi_sao: "Người tập nghề được tuyển vào để hướng dẫn thực hành một nghề. Chị Nhàn đi dạy chứ không đi tập nghề." }
   giai_thich: |
     Chị Nhàn có được thuê mướn bằng hợp đồng lao động không? Không, chị không ký hợp đồng. Chị có được trả lương không? Không. Vậy chị có đủ dấu hiệu người lao động không? Không, thiếu cả lương lẫn thuê mướn. Chị làm việc không trên cơ sở thuê mướn bằng hợp đồng lao động nên là người làm việc không có quan hệ lao động (khoản 6 Điều 3).
+
+# Thêm 19/12 theo tỷ lệ dạng câu của đề thật HK232, HK243.
+- id: c4-t-thu-viec-quan-ly-doanh-nghiep
+  nhom: thi-thu
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-thoi-gian-thu-viec
+  muc: '4.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blld
+    dieu: 25
+    khoan: 1
+    trich: Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp
+  de: Công ty cổ phần Sao Việt tuyển ông Toại làm Tổng giám đốc, là người quản lý doanh nghiệp theo Luật Doanh nghiệp. Hai bên muốn thỏa thuận thử việc. Thời gian thử việc tối đa là bao lâu?
+  dap_an: 180 ngày
+  sai:
+  - chon: 60 ngày
+    vi_sao: Đây là mức cho công việc cần trình độ từ cao đẳng trở lên. Người quản lý doanh nghiệp có mức riêng cao hơn.
+  - chon: 30 ngày
+    vi_sao: Đây là mức cho trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ.
+  - chon: 06 ngày làm việc
+    vi_sao: Đây là mức cho công việc khác, không đòi hỏi trình độ.
+  giai_thich: Công việc của ông Toại thuộc nhóm nào? Người quản lý doanh nghiệp. Nhóm này được thử việc tối đa bao lâu? Không quá 180 ngày (khoản 1 Điều 25), vì việc điều hành cả doanh nghiệp cần nhiều thời gian nhất để đánh giá.
+- id: c4-t-huy-thu-viec-khong-bao-truoc
+  nhom: thi-thu
+  dang: khac
+  tinh_huong: true
+  the: c4-ket-thuc-thu-viec
+  muc: '4.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blld
+    dieu: 27
+    khoan: 2
+    trich: Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường.
+  de: Chị Hoài ký hợp đồng thử việc 40 ngày với công ty Sao Việt. Đến ngày thứ 20, công ty thấy chị không phù hợp và báo chấm dứt ngay trong ngày. Chị Hoài cho rằng công ty làm sai. Nhận định nào đúng?
+  dap_an: Công ty được hủy bỏ ngay, không cần báo trước và không phải bồi thường.
+  sai:
+  - chon: Công ty phải báo trước 03 ngày làm việc, nhưng không phải bồi thường.
+    vi_sao: Mốc báo trước 03 ngày làm việc dùng khi chấm dứt hợp đồng lao động trong một số trường hợp, không dùng trong thời gian thử việc.
+  - chon: Công ty được hủy bỏ, nhưng phải trả lương đủ 40 ngày thử việc.
+    vi_sao: Hủy bỏ trong thời gian thử việc không phải bồi thường, nên không phải trả lương cho những ngày chưa làm.
+  - chon: Công ty phải chờ hết 40 ngày mới được báo kết quả không đạt.
+    vi_sao: Trong thời gian thử việc, mỗi bên đều có quyền hủy bỏ bất cứ lúc nào.
+  giai_thich: Việc hủy bỏ xảy ra khi nào? Ngày thứ 20, còn trong thời gian thử việc. Trong thời gian đó, mỗi bên có phải báo trước hay bồi thường không? Không (khoản 2 Điều 27). Công ty hủy bỏ ngay là đúng luật.
