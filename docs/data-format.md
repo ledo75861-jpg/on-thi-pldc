@@ -118,6 +118,26 @@ Mã văn bản bổ sung 19/12: `vbqppl` (Luật 64/2025/QH15), `vbqppl-sua` (Lu
 `van-ban/<mã>/chu-thich.yaml`: chú thích cuối trang của bản hợp nhất, kèm ngày hiệu lực.
 Tạo lại: `python3 tools/van-ban/tao.py` (cần curl, libreoffice, pdftotext, python3-pdfplumber, pyyaml).
 
+## 6. Đề thi các năm trước (`content/_de-cu/de-<so>.yaml`)
+
+Đề thật sinh viên chép lại, giữ nguyên thứ tự câu và thứ tự phương án của đề gốc (trang không xáo).
+
+```yaml
+so: 232                      # số nguyên ≥ 100, không trùng
+ten: Đề 232
+mo_ta: Học kỳ 2 năm học 2023-2024 ...
+cau:
+  - id: c1-dc232-05-...      # c<chương>-dc<so>-...
+    # các trường như câu luyện (dang, the, muc, de, dap_an, sai, giai_thich, can_cu/nguon, tinh, bien_the)
+    vi_tri: B                # chữ cái của đáp án đúng trong đề gốc; sai[] giữ thứ tự gốc
+    sua_de: ...              # tùy chọn: chỗ đã sửa so với đề gốc (số luật mới, chỗ mơ hồ)
+```
+
+- "Đáp án khác" nếu có phải là phương án sai cuối cùng và `vi_tri` khác D.
+- Được dùng phương án kiểu "A và B đúng" như đề gốc.
+- Script tính đặt trong `content/_de-cu/tinh/`, đường dẫn `tinh` tính từ `content/_de-cu/`; cần ít nhất 1 biến thể.
+- Kiểm bằng `npm run kiem-tra`; build ghi vào `thi-thu.json` (khóa `de_cu`).
+
 ## Trang web
 - `npm run build` tạo `dist/` (danh sách chương tự lấy từ `content/`); `npm run dev` build rồi mở trang thử trên máy.
 - Cấu hình trang và đề thi thử (40 câu, 50 phút, số câu mỗi chương) ở `config/site.yaml`; sửa số ở đó, không sửa code. Từ 19/12: 2 đề, C1 12 (1 câu kiến thức chung), C2 9, C3 11, C4 8; C5, C6 và phần Đọc thêm không vào thi thử. Câu `nhom: thi-thu` được ghép thành tối đa 2 đề không trùng nhau.

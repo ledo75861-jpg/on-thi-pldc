@@ -85,20 +85,21 @@ cau:
 
   - id: c1-dc232-05-ket-hon-dang-ky
     dang: tach-qppl
-    the: c1-qppl-co-cau-ba-bo-phan
+    the: c1-qppl-quy-dinh
     muc: "1.5"
     nguon: { loai: slide, chi_tiet: "Slide chương 1 phần 2 (pháp luật), tr. 27-33" }
-    de: "Quy phạm pháp luật dân sự như sau: “Việc kết hôn phải được đăng ký tại cơ quan nhà nước có thẩm quyền, mọi hình thức kết hôn khác không có giá trị về mặt pháp lý”. Quy phạm bao gồm:"
-    vi_tri: D
-    dap_an: Giả định và quy định.
+    sua_de: Đề gốc hỏi cả quy phạm gồm những bộ phận nào; phần "mọi hình thức kết hôn khác không có giá trị pháp lý" có thể coi là quy định hoặc chế tài nên câu có hai cách hiểu. Trang sửa thành hỏi riêng phần "phải được đăng ký tại cơ quan nhà nước có thẩm quyền" và đổi phương án C, D.
+    de: "Quy phạm pháp luật dân sự như sau: “Việc kết hôn phải được đăng ký tại cơ quan nhà nước có thẩm quyền, mọi hình thức kết hôn khác không có giá trị về mặt pháp lý”. Phần “phải được đăng ký tại cơ quan nhà nước có thẩm quyền” là bộ phận nào?"
+    vi_tri: B
+    dap_an: Quy định.
     sai:
       - chon: "Giả định."
-        vi_sao: "Quy phạm còn nêu cách xử sự bắt buộc là phải đăng ký."
-      - chon: "Quy định."
-        vi_sao: "Quy phạm có nêu hoàn cảnh áp dụng: khi kết hôn."
-      - chon: "Quy định và chế tài."
-        vi_sao: "Câu \"không có giá trị pháp lý\" chỉ nói lại rằng chỉ việc đăng ký mới được công nhận, không nêu biện pháp Nhà nước áp dụng với người vi phạm; và đáp án này bỏ mất giả định."
-    giai_thich: Hoàn cảnh nào? Khi kết hôn, đó là giả định. Phải làm gì? Đăng ký tại cơ quan nhà nước có thẩm quyền, đó là quy định. Phần "mọi hình thức khác không có giá trị pháp lý" chỉ khẳng định lại cách xử sự đó, không nêu hình phạt hay biện pháp xử lý người vi phạm. Đề gốc không có phương án "đủ ba bộ phận", nên đáp án là giả định và quy định.
+        vi_sao: "Giả định là hoàn cảnh áp dụng, ở đây là \"việc kết hôn\"; phần được hỏi nêu việc phải làm."
+      - chon: "Chế tài."
+        vi_sao: "Chế tài là biện pháp bất lợi Nhà nước áp dụng với người làm trái; phải đăng ký là yêu cầu, chưa phải hậu quả."
+      - chon: "Giả định và chế tài."
+        vi_sao: "Phần được hỏi chỉ là cách xử sự bắt buộc, không chứa hoàn cảnh hay hậu quả."
+    giai_thich: Hoàn cảnh nào? Khi kết hôn, đó là giả định. Khi đó phải làm gì? Đăng ký tại cơ quan nhà nước có thẩm quyền, đó là cách xử sự bắt buộc, tức quy định (slide tr. 30). Phần sau "mọi hình thức khác không có giá trị pháp lý" mới là chỗ còn tranh luận nên không hỏi.
 
   - id: c1-dc232-06-nhiem-ky-quoc-hoi
     dang: khai-niem
