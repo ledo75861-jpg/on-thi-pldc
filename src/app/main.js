@@ -33,7 +33,7 @@ function veDau(maChuong, phan) {
         location.hash = `#/${e.target.value}/${p}`;
       },
     },
-    index.chuong.map((c) => h('option', { value: c.ma, selected: c.ma === maChuong }, `Chương ${c.so}. ${c.ten}`)),
+    index.chuong.map((c) => h('option', { value: c.ma, selected: c.ma === maChuong }, `Chương ${c.so}. ${c.ten}${c.doc_them ? ' (Đọc thêm)' : ''}`)),
   );
   const nutGiaoDien = h(
     'button.nut-icon',

@@ -18,7 +18,7 @@ Chỉ giữ các chương thuộc phạm vi đề cương SP1007.
 | Luật Sở hữu trí tuệ (`shtt`) | [160/2026/VBHN-LQ-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-160-2026-vbhn-lq-vpqh-470657.htm) | Phần thứ nhất, I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, Phần thứ sáu | 240 / 240 |
 | Luật Ban hành văn bản quy phạm pháp luật (`vbqppl`) | [64/2025/QH15](https://congbao.chinhphu.vn/van-ban/luat-so-64-2025-qh15-44584.htm) | I, II, III, IV, V, VI, VII, VIII, IX | 72 / 72 |
 | Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật (`vbqppl-sua`) | [87/2025/QH15](https://congbao.chinhphu.vn/van-ban/luat-so-87-2025-qh15-45526.htm) | toàn văn | 3 / 3 |
-| Luật Hôn nhân và gia đình (`hngd`) | [52/2014/QH13](https://congbao.chinhphu.vn/van-ban/luat-so-52-2014-qh13-6127.htm) | I, III | 41 / 133 |
+| Luật Hôn nhân và gia đình (`hngd`) | [52/2014/QH13](https://congbao.chinhphu.vn/van-ban/luat-so-52-2014-qh13-6127.htm) | I, III, IV | 58 / 133 |
 
 ## Phần có hiệu lực sau ngày thi (không dùng để ra câu hỏi)
 

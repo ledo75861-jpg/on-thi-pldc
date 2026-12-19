@@ -12,3 +12,4 @@ muc:
   "5.6": Đăng ký, văn bằng bảo hộ và thời hạn bảo hộ
   "5.7": Quyền của chủ sở hữu và chuyển giao quyền
   "5.8": Bảo vệ quyền sở hữu trí tuệ
+doc_them: true      # ngoài trọng tâm thi: nhãn "Đọc thêm", xếp cuối, không vào thi thử
