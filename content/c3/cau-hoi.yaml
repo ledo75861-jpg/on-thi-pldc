@@ -1566,3 +1566,259 @@
     - { chon: "Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi được lập di chúc, nếu được Tòa án đồng ý.", vi_sao: "Sai ở chữ \"Tòa án\". Người đồng ý là cha, mẹ hoặc người giám hộ." }
   giai_thich: |
     Khoản 2 Điều 625 có hai chi tiết: mốc từ đủ mười lăm tuổi (người này đã hiểu việc định đoạt tài sản hơn trẻ nhỏ nhưng chưa thành niên), và điều kiện cha, mẹ hoặc người giám hộ đồng ý. Ba phương án sai đổi từng chi tiết: mốc tuổi, điều kiện, người đồng ý.
+
+# ===== Thừa kế có tài sản chung vợ chồng (chia đôi trước rồi mới tính di sản) =====
+- id: c3-tsc-con-nhan
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Ông Quân chết không để lại di chúc. Vợ chồng ông có tài sản chung {{C}} triệu đồng, ông còn tài sản riêng {{R}} triệu đồng. Người thừa kế gồm vợ và hai con. Theo Luật Hôn nhân và gia đình và Bộ luật Dân sự, mỗi người con được nhận bao nhiêu triệu đồng?"
+  dap_an: "{{suat}} triệu đồng"
+  sai:
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia ba cả khối {{C}} + {{R}} mà chưa chia đôi tài sản chung. Nửa của vợ không phải di sản." }
+    - { chon: "{{hai}} triệu đồng", vi_sao: "Chia di sản cho hai con mà quên bà vợ. Vợ cùng hàng thứ nhất nên là người thứ ba." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Lấy cả nửa tài sản chung cho một người con. Nửa này phải cộng tài sản riêng rồi chia ba." }
+  giai_thich: |
+    Tài sản chung {{C}} triệu có toàn bộ là di sản của ông Quân không? Không, phải chia đôi trước: {{C}} : 2 = {{nua}} triệu (khoản 2 Điều 66). Tài sản riêng {{R}} triệu có chia đôi không? Không, toàn bộ thuộc di sản của ông. Di sản = {{nua}} + {{R}} = {{ds}} triệu. Có mấy người cùng hàng thứ nhất? Ba (vợ, hai con), mỗi người {{ds}} : 3 = {{suat}} triệu.
+  bien_the:
+    - { C: 3600, R: 300, n: 3, nua: 1800, ds: 2100, suat: 700, vo_tong: 2500, tong: 3900, ca: 1300, hai: 1050 }
+    - { C: 3000, R: 300, n: 3, nua: 1500, ds: 1800, suat: 600, vo_tong: 2100, tong: 3300, ca: 1100, hai: 900 }
+    - { C: 1800, R: 300, n: 3, nua: 900, ds: 1200, suat: 400, vo_tong: 1300, tong: 2100, ca: 700, hai: 600 }
+    - { C: 2400, R: 300, n: 3, nua: 1200, ds: 1500, suat: 500, vo_tong: 1700, tong: 2700, ca: 900, hai: 750 }
+
+- id: c3-tsc-di-san-ba-thao
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Bà Thảo chết, chồng bà và một người con còn sống. Hai vợ chồng có tài sản chung {{C}} triệu đồng; bà Thảo còn {{R}} triệu đồng tài sản riêng (được thừa kế riêng từ mẹ). Di sản của bà Thảo là bao nhiêu triệu đồng?"
+  dap_an: "{{ds}} triệu đồng"
+  sai:
+    - { chon: "{{tong}} triệu đồng", vi_sao: "Cộng cả khối tài sản chung vào di sản. Nửa của người chồng còn sống không phải di sản của bà." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Chỉ tính nửa tài sản chung, bỏ tài sản riêng. Theo Điều 612, di sản gồm cả tài sản riêng của người chết." }
+    - { chon: "{{R}} triệu đồng", vi_sao: "Chỉ tính tài sản riêng, bỏ phần của bà trong tài sản chung. Phần này cũng là di sản." }
+  giai_thich: |
+    Di sản gồm những gì? Tài sản riêng của bà và phần của bà trong tài sản chung (Điều 612). Phần của bà trong tài sản chung là bao nhiêu? Chia đôi: {{C}} : 2 = {{nua}} triệu (khoản 2 Điều 66). Vậy di sản = {{nua}} + {{R}} = {{ds}} triệu.
+  bien_the:
+    - { C: 3800, R: 400, n: 2, nua: 1900, ds: 2300, suat: 1150, vo_tong: 3050, tong: 4200, ca: 2100 }
+    - { C: 3400, R: 300, n: 2, nua: 1700, ds: 2000, suat: 1000, vo_tong: 2700, tong: 3700, ca: 1850 }
+    - { C: 2800, R: 800, n: 2, nua: 1400, ds: 2200, suat: 1100, vo_tong: 2500, tong: 3600, ca: 1800 }
+    - { C: 1200, R: 500, n: 2, nua: 600, ds: 1100, suat: 550, vo_tong: 1150, tong: 1700, ca: 850 }
+
+- id: c3-tsc-vo-tong-hoa
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-bay-chia-ca-khoi-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Anh Sơn chết, không để lại di chúc. Anh và vợ là chị Hoa có tài sản chung {{C}} triệu đồng; anh còn {{R}} triệu đồng tài sản riêng. Người thừa kế gồm chị Hoa, cha mẹ đẻ của anh và một người con. Sau khi chia xong, chị Hoa có tất cả bao nhiêu triệu đồng (gồm phần tài sản của chị trong khối chung và phần thừa kế)?"
+  dap_an: "{{vo_tong}} triệu đồng"
+  sai:
+    - { chon: "{{suat}} triệu đồng", vi_sao: "Chỉ tính phần thừa kế, quên nửa tài sản chung vốn của chị Hoa." }
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia cả khối {{C}} + {{R}} cho 4 người mà không chia đôi tài sản chung trước." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Chỉ tính nửa tài sản chung, quên phần thừa kế của chị." }
+  giai_thich: |
+    Chị Hoa có sẵn bao nhiêu trong khối chung? Chia đôi: {{C}} : 2 = {{nua}} triệu, đó là của chị, không phải di sản. Di sản của anh Sơn là bao nhiêu? {{nua}} + {{R}} = {{ds}} triệu. Có mấy người cùng hàng thứ nhất? Bốn (vợ, cha, mẹ, con), mỗi người {{ds}} : 4 = {{suat}} triệu. Tổng của chị Hoa: {{nua}} + {{suat}} = {{vo_tong}} triệu.
+  bien_the:
+    - { C: 2600, R: 300, n: 4, nua: 1300, ds: 1600, suat: 400, vo_tong: 1700, tong: 2900, ca: 725 }
+    - { C: 1200, R: 600, n: 4, nua: 600, ds: 1200, suat: 300, vo_tong: 900, tong: 1800, ca: 450, hai: 400 }
+    - { C: 3800, R: 700, n: 4, nua: 1900, ds: 2600, suat: 650, vo_tong: 2550, tong: 4500, ca: 1125 }
+    - { C: 1400, R: 1000, n: 4, nua: 700, ds: 1700, suat: 425, vo_tong: 1125, tong: 2400, ca: 600 }
+
+- id: c3-tsc-me-chet-con-nhan
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Bà Dung chết không để lại di chúc, bà không có tài sản riêng. Tài sản chung của vợ chồng bà là {{C}} triệu đồng. Người thừa kế gồm chồng và hai con. Mỗi người con được nhận bao nhiêu triệu đồng?"
+  dap_an: "{{suat}} triệu đồng"
+  sai:
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia ba cả khối tài sản chung. Nửa của người chồng còn sống không phải di sản của bà." }
+    - { chon: "{{hai}} triệu đồng", vi_sao: "Chia nửa tài sản chung cho hai con, quên ông chồng cũng là người thừa kế hàng thứ nhất." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Đây là cả phần của bà Dung, chưa chia cho ba người thừa kế." }
+  giai_thich: |
+    Tài sản chung có phải toàn bộ là di sản không? Không, chia đôi trước: {{C}} : 2 = {{nua}} triệu (khoản 2 Điều 66), đây là di sản vì bà không có tài sản riêng. Có mấy người thừa kế cùng hàng? Ba (chồng, hai con), mỗi người {{nua}} : 3 = {{suat}} triệu.
+  bien_the:
+    - { C: 1200, R: 0, n: 3, nua: 600, ds: 600, suat: 200, vo_tong: 800, tong: 1200, ca: 400, hai: 300 }
+    - { C: 2400, R: 0, n: 3, nua: 1200, ds: 1200, suat: 400, vo_tong: 1600, tong: 2400, ca: 800, hai: 600 }
+    - { C: 3000, R: 0, n: 3, nua: 1500, ds: 1500, suat: 500, vo_tong: 2000, tong: 3000, ca: 1000, hai: 750 }
+    - { C: 3600, R: 0, n: 3, nua: 1800, ds: 1800, suat: 600, vo_tong: 2400, tong: 3600, ca: 1200, hai: 900 }
+
+- id: c3-tsc-nd-chia-doi-ngoai-le
+  dang: khai-niem
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+  de: "Nhận định nào sau đây đúng khi nói về tài sản chung của vợ chồng trong trường hợp một bên chết và có yêu cầu chia di sản?"
+  dap_an: "Tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản."
+  sai:
+    - { chon: "Tài sản chung của vợ chồng được chia theo công sức đóng góp, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản.", vi_sao: "Sai ở cụm “theo công sức đóng góp”. Khoản 2 Điều 66 ghi chia đôi." }
+    - { chon: "Tài sản chung của vợ chồng được chia đôi, không có trường hợp ngoại lệ nào.", vi_sao: "Sai ở cụm “không có trường hợp ngoại lệ”. Luật chừa trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { chon: "Toàn bộ tài sản chung của vợ chồng là di sản của người chết.", vi_sao: "Sai ở chữ “toàn bộ”. Chỉ phần của người chết (sau khi chia đôi) mới là di sản." }
+  giai_thich: |
+    Khoản 2 Điều 66: tài sản chung được chia đôi, trừ khi vợ chồng có thỏa thuận về chế độ tài sản. Ba phương án sai đổi ba chỗ: "theo công sức", "không ngoại lệ", "toàn bộ là di sản".
+
+- id: c3-tsc-nd-tai-san-rieng
+  dang: khai-niem
+  the: c3-bay-tai-san-rieng-khong-chia-doi
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 43, khoan: 1, trich: "Tài sản riêng của vợ, chồng gồm tài sản mà mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, được tặng cho riêng trong thời kỳ hôn nhân;" }
+  de: "Nhận định nào sau đây sai khi nói về tài sản riêng của vợ, chồng?"
+  dap_an: "Tài sản được thừa kế riêng trong thời kỳ hôn nhân là tài sản chung của vợ chồng."
+  sai:
+    - { chon: "Tài sản mà mỗi người có trước khi kết hôn là tài sản riêng của người đó.", vi_sao: "Nhận định đúng (khoản 1 Điều 43), nên không phải đáp án của câu hỏi tìm nhận định sai." }
+    - { chon: "Tài sản được tặng cho riêng trong thời kỳ hôn nhân là tài sản riêng của người được tặng.", vi_sao: "Nhận định đúng (khoản 1 Điều 43), nên không phải đáp án." }
+    - { chon: "Tài sản được chia riêng cho vợ, chồng theo các Điều 38, 39 và 40 là tài sản riêng của người được chia.", vi_sao: "Nhận định đúng (khoản 1 Điều 43), nên không phải đáp án." }
+  giai_thich: |
+    Đề hỏi nhận định SAI. Khoản 1 Điều 43 xếp tài sản được thừa kế riêng là tài sản RIÊNG, không phải chung; nhận định đáp án sai ở chữ "chung". Ba nhận định còn lại đúng nguyên văn các ý của khoản 1 Điều 43.
+
+
+# ===== Câu để riêng: tài sản chung vợ chồng =====
+- id: c3-tt-tsc-con-nhan-lua
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Chị Lụa chết không để lại di chúc. Vợ chồng chị có tài sản chung {{C}} triệu đồng, chị còn tài sản riêng {{R}} triệu đồng. Người thừa kế gồm chồng và một người con. Người con được nhận bao nhiêu triệu đồng?"
+  dap_an: "{{suat}} triệu đồng"
+  sai:
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia đôi cả khối {{C}} + {{R}} mà chưa chia đôi tài sản chung trước." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Lấy nửa tài sản chung, bỏ tài sản riêng và chưa chia cho chồng." }
+    - { chon: "{{ds}} triệu đồng", vi_sao: "Đây là cả di sản của chị Lụa, chưa chia cho hai người thừa kế." }
+  giai_thich: |
+    Di sản của chị Lụa gồm những gì? Nửa tài sản chung {{C}} : 2 = {{nua}} triệu (khoản 2 Điều 66) và tài sản riêng {{R}} triệu, tổng {{ds}} triệu (Điều 612). Có mấy người cùng hàng? Hai (chồng, con), mỗi người {{ds}} : 2 = {{suat}} triệu.
+  bien_the:
+    - { C: 1800, R: 200, n: 2, nua: 900, ds: 1100, suat: 550, vo_tong: 1450, tong: 2000, ca: 1000 }
+    - { C: 3200, R: 300, n: 2, nua: 1600, ds: 1900, suat: 950, vo_tong: 2550, tong: 3500, ca: 1750 }
+    - { C: 1800, R: 400, n: 2, nua: 900, ds: 1300, suat: 650, vo_tong: 1550, tong: 2200, ca: 1100 }
+    - { C: 3400, R: 200, n: 2, nua: 1700, ds: 1900, suat: 950, vo_tong: 2650, tong: 3600, ca: 1800 }
+
+- id: c3-tt-tsc-chong-tong-minh
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-bay-chia-ca-khoi-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản." }
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+    - { van_ban: blds, dieu: 651, khoan: 2, trich: "Những người thừa kế cùng hàng được hưởng phần di sản bằng nhau." }
+  tinh: tinh/chia-doi-chung.py
+  de: "Bà Minh chết, không để lại di chúc. Bà và chồng là ông Tâm có tài sản chung {{C}} triệu đồng; bà còn {{R}} triệu đồng tài sản riêng. Người thừa kế gồm ông Tâm và hai người con. Sau khi chia xong, ông Tâm có tất cả bao nhiêu triệu đồng (gồm phần của ông trong khối chung và phần thừa kế)?"
+  dap_an: "{{vo_tong}} triệu đồng"
+  sai:
+    - { chon: "{{suat}} triệu đồng", vi_sao: "Chỉ tính phần thừa kế, quên nửa tài sản chung vốn của ông Tâm." }
+    - { chon: "{{ca}} triệu đồng", vi_sao: "Chia cả khối {{C}} + {{R}} cho 3 người mà chưa chia đôi tài sản chung." }
+    - { chon: "{{nua}} triệu đồng", vi_sao: "Chỉ tính nửa tài sản chung, quên phần thừa kế của ông." }
+  giai_thich: |
+    Ông Tâm có sẵn bao nhiêu trong khối chung? {{C}} : 2 = {{nua}} triệu, đó là của ông. Di sản của bà Minh: {{nua}} + {{R}} = {{ds}} triệu. Có mấy người cùng hàng? Ba (chồng, hai con), mỗi người {{ds}} : 3 = {{suat}} triệu. Tổng của ông Tâm: {{nua}} + {{suat}} = {{vo_tong}} triệu.
+  bien_the:
+    - { C: 3600, R: 600, n: 3, nua: 1800, ds: 2400, suat: 800, vo_tong: 2600, tong: 4200, ca: 1400, hai: 1200 }
+    - { C: 3000, R: 300, n: 3, nua: 1500, ds: 1800, suat: 600, vo_tong: 2100, tong: 3300, ca: 1100, hai: 900 }
+    - { C: 1800, R: 600, n: 3, nua: 900, ds: 1500, suat: 500, vo_tong: 1400, tong: 2400, ca: 800, hai: 750 }
+    - { C: 1800, R: 300, n: 3, nua: 900, ds: 1200, suat: 400, vo_tong: 1300, tong: 2100, ca: 700, hai: 600 }
+
+- id: c3-tt-nd-khong-chung-minh-rieng
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 33, khoan: 3, trich: "Trong trường hợp không có căn cứ để chứng minh tài sản mà vợ, chồng đang có tranh chấp là tài sản riêng của mỗi bên thì tài sản đó được coi là tài sản chung." }
+  de: "Nhận định nào sau đây đúng về tài sản vợ chồng đang tranh chấp mà không có căn cứ chứng minh là tài sản riêng?"
+  dap_an: "Tài sản đó được coi là tài sản chung của vợ chồng."
+  sai:
+    - { chon: "Tài sản đó được coi là tài sản riêng của người đứng tên.", vi_sao: "Sai ở cụm “tài sản riêng của người đứng tên”. Khi không chứng minh được là riêng thì coi là chung." }
+    - { chon: "Tài sản đó được coi là tài sản riêng của người đang giữ.", vi_sao: "Sai ở cụm “người đang giữ”. Việc ai giữ không quyết định tài sản riêng hay chung." }
+    - { chon: "Tài sản đó được coi là tài sản của người có thu nhập cao hơn.", vi_sao: "Sai ở cụm “người có thu nhập cao hơn”. Luật coi là tài sản chung, không xét ai kiếm nhiều hơn." }
+  giai_thich: |
+    Khoản 3 Điều 33: không có căn cứ chứng minh là tài sản riêng thì coi là tài sản chung. Ba phương án sai gắn tài sản cho một người (người đứng tên, người đang giữ, người thu nhập cao).
+
+- id: c3-tt-nd-di-san-gom-gi
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+  de: "Nhận định nào sau đây đúng khi nói về di sản?"
+  dap_an: "Di sản bao gồm tài sản riêng của người chết và phần tài sản của người chết trong tài sản chung với người khác."
+  sai:
+    - { chon: "Di sản bao gồm tài sản riêng của người chết và toàn bộ tài sản chung với người khác.", vi_sao: "Sai ở chữ “toàn bộ”. Chỉ phần của người chết trong khối chung mới là di sản." }
+    - { chon: "Di sản chỉ bao gồm tài sản riêng của người chết.", vi_sao: "Sai ở chữ “chỉ”. Phần của người chết trong tài sản chung cũng là di sản." }
+    - { chon: "Di sản bao gồm tài sản riêng của người chết và phần tài sản của người còn sống trong tài sản chung.", vi_sao: "Sai ở cụm “người còn sống”. Phần của người còn sống không phải di sản." }
+  giai_thich: |
+    Điều 612: di sản gồm tài sản riêng của người chết và phần tài sản CỦA NGƯỜI CHẾT trong tài sản chung. Ba phương án sai đổi: "toàn bộ", "chỉ", "người còn sống".
+
+- id: c3-tt-nd-quyen-su-dung-dat
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-bay-tai-san-rieng-khong-chia-doi
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 33, trich: "Quyền sử dụng đất mà vợ, chồng có được sau khi kết hôn là tài sản chung của vợ chồng, trừ trường hợp vợ hoặc chồng được thừa kế riêng, được tặng cho riêng hoặc có được thông qua giao dịch bằng tài sản riêng." }
+  de: "Nhận định nào sau đây đúng về quyền sử dụng đất mà vợ, chồng có được sau khi kết hôn?"
+  dap_an: "Quyền sử dụng đất đó là tài sản chung của vợ chồng, trừ trường hợp vợ hoặc chồng được thừa kế riêng, được tặng cho riêng hoặc có được thông qua giao dịch bằng tài sản riêng."
+  sai:
+    - { chon: "Quyền sử dụng đất đó là tài sản riêng của người đứng tên trên giấy chứng nhận.", vi_sao: "Sai ở cụm “tài sản riêng của người đứng tên”. Nguyên tắc là tài sản chung." }
+    - { chon: "Quyền sử dụng đất đó là tài sản chung của vợ chồng, kể cả khi vợ hoặc chồng được thừa kế riêng.", vi_sao: "Sai ở cụm “kể cả khi được thừa kế riêng”. Được thừa kế riêng thì là tài sản riêng." }
+    - { chon: "Quyền sử dụng đất đó là tài sản chung của vợ chồng, trừ trường hợp chỉ đứng tên một người.", vi_sao: "Sai ở cụm “chỉ đứng tên một người”. Việc đứng tên không phải là trường hợp loại trừ trong luật." }
+  giai_thich: |
+    Khoản 1 Điều 33 đoạn sau: quyền sử dụng đất có sau khi kết hôn là tài sản chung, trừ ba trường hợp riêng (thừa kế riêng, tặng cho riêng, giao dịch bằng tài sản riêng). Phương án sai đổi hoặc thêm: "người đứng tên", "kể cả thừa kế riêng", "đứng tên một người".
+
+- id: c3-tt-nd-lao-dong-gia-dinh
+  nhom: thi-thu
+  dang: khai-niem
+  the: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: hngd, dieu: 29, khoan: 1, trich: "Vợ, chồng bình đẳng với nhau về quyền, nghĩa vụ trong việc tạo lập, chiếm hữu, sử dụng, định đoạt tài sản chung; không phân biệt giữa lao động trong gia đình và lao động có thu nhập." }
+  de: "Nhận định nào sau đây đúng khi nói về vợ, chồng trong việc tạo lập, chiếm hữu, sử dụng, định đoạt tài sản chung?"
+  dap_an: "Vợ, chồng bình đẳng với nhau, không phân biệt giữa lao động trong gia đình và lao động có thu nhập."
+  sai:
+    - { chon: "Vợ, chồng bình đẳng với nhau, nhưng lao động có thu nhập được hưởng nhiều hơn lao động trong gia đình.", vi_sao: "Sai ở cụm “được hưởng nhiều hơn”. Luật không phân biệt hai loại lao động." }
+    - { chon: "Người có thu nhập cao hơn quyết định việc định đoạt tài sản chung.", vi_sao: "Sai ở cụm “người có thu nhập cao hơn quyết định”. Hai bên bình đẳng." }
+    - { chon: "Vợ, chồng bình đẳng với nhau, nhưng lao động trong gia đình không được tính là đóng góp.", vi_sao: "Sai ở cụm “không được tính là đóng góp”. Luật không phân biệt hai loại lao động." }
+  giai_thich: |
+    Khoản 1 Điều 29: vợ, chồng bình đẳng, không phân biệt lao động trong gia đình và lao động có thu nhập. Ba phương án sai thêm sự phân biệt giữa hai loại lao động hoặc giữa hai người.
+

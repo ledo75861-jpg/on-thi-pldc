@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="sans-serif" font-size="13">
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1d4ed8"/></marker></defs>
+<rect x="0" y="0" width="760" height="480" fill="#ffffff"/>
+<rect x="230" y="15" width="300" height="56" rx="8" fill="#dbeafe" stroke="#1e293b" stroke-width="1"/><text x="380.0" y="39.0" fill="#1e293b" text-anchor="middle" font-size="13">Tài sản chung của vợ chồng: 1.600 triệu</text><text x="380.0" y="57.0" fill="#1e293b" text-anchor="middle" font-size="13">(tạo ra trong thời kỳ hôn nhân)</text>
+<rect x="20" y="115" width="260" height="64" rx="8" fill="#e2e8f0" stroke="#1e293b" stroke-width="1" stroke-dasharray="5 4"/><text x="150.0" y="143.0" fill="#1e293b" text-anchor="middle" font-size="13">Nửa của bà Mai (vợ): 800 triệu</text><text x="150.0" y="161.0" fill="#1e293b" text-anchor="middle" font-size="13">KHÔNG phải di sản, bà giữ nguyên</text>
+<rect x="300" y="115" width="200" height="64" rx="8" fill="#dbeafe" stroke="#1e293b" stroke-width="1"/><text x="400.0" y="143.0" fill="#1e293b" text-anchor="middle" font-size="13">Nửa của ông Hiệp: 800 triệu</text><text x="400.0" y="161.0" fill="#1e293b" text-anchor="middle" font-size="13">(chia đôi trước)</text>
+<rect x="520" y="115" width="220" height="64" rx="8" fill="#dbeafe" stroke="#1e293b" stroke-width="1"/><text x="630.0" y="143.0" fill="#1e293b" text-anchor="middle" font-size="13">Tài sản riêng của ông Hiệp</text><text x="630.0" y="161.0" fill="#1e293b" text-anchor="middle" font-size="13">400 triệu (không chia đôi)</text>
+<line x1="330" y1="71" x2="150" y2="115" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+<line x1="430" y1="71" x2="400" y2="115" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+<rect x="300" y="215" width="440" height="56" rx="8" fill="#e9d5ff" stroke="#1e293b" stroke-width="3"/><text x="520.0" y="239.0" fill="#1e293b" text-anchor="middle" font-size="13" font-weight="bold">DI SẢN của ông Hiệp: 800 + 400 = 1.200 triệu</text><text x="520.0" y="257.0" fill="#1e293b" text-anchor="middle" font-size="13" font-weight="bold">(chỉ phần này mới đem chia thừa kế)</text>
+<line x1="400" y1="179" x2="450" y2="215" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+<line x1="630" y1="179" x2="600" y2="215" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+<rect x="250" y="310" width="150" height="56" rx="8" fill="#bbf7d0" stroke="#1e293b" stroke-width="1"/><text x="325.0" y="334.0" fill="#1e293b" text-anchor="middle" font-size="13">Bà Mai (vợ)</text><text x="325.0" y="352.0" fill="#1e293b" text-anchor="middle" font-size="13">1.200 : 3 = 400 triệu</text>
+<rect x="420" y="310" width="150" height="56" rx="8" fill="#bbf7d0" stroke="#1e293b" stroke-width="1"/><text x="495.0" y="334.0" fill="#1e293b" text-anchor="middle" font-size="13">Con An</text><text x="495.0" y="352.0" fill="#1e293b" text-anchor="middle" font-size="13">400 triệu</text>
+<rect x="590" y="310" width="150" height="56" rx="8" fill="#bbf7d0" stroke="#1e293b" stroke-width="1"/><text x="665.0" y="334.0" fill="#1e293b" text-anchor="middle" font-size="13">Con Bình</text><text x="665.0" y="352.0" fill="#1e293b" text-anchor="middle" font-size="13">400 triệu</text>
+<line x1="450" y1="271" x2="325" y2="310" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+<line x1="520" y1="271" x2="495" y2="310" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+<line x1="600" y1="271" x2="665" y2="310" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+<rect x="20" y="405" width="720" height="60" rx="8" fill="#fde68a" stroke="#1e293b" stroke-width="3"/><text x="380.0" y="431.0" fill="#1e293b" text-anchor="middle" font-size="15" font-weight="bold">KẾT QUẢ: bà Mai nhận tổng cộng 800 (nửa của bà) + 400 (suất thừa kế) = 1.200 triệu</text><text x="380.0" y="449.0" fill="#1e293b" text-anchor="middle" font-size="15" font-weight="bold">An: 400 triệu. Bình: 400 triệu.</text>
+<line x1="150" y1="179" x2="150" y2="405" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+<line x1="325" y1="366" x2="325" y2="405" stroke="#1e293b" stroke-width="1.5" marker-end="url(#m)"/>
+</svg>

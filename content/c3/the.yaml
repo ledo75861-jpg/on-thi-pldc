@@ -464,6 +464,42 @@
     - luat: { van_ban: blds, dieu: 611, khoan: 1, trich: "Thời điểm mở thừa kế là thời điểm người có tài sản chết." }
     - luat: { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
 
+- id: c3-chia-doi-tai-san-chung
+  muc: "3.5"
+  tieu_de: Chồng chết, tài sản chung phải chia đôi trước
+  loai: khai-niem
+  khoi:
+    - md: |
+        Chồng mất, ngôi nhà vợ chồng cùng gây dựng có phải toàn bộ là di sản của người chồng không?
+
+        Không. **Di sản** là tài sản của người chết để lại. Khi hai vợ chồng có **tài sản chung** (tài sản tạo ra trong thời kỳ hôn nhân, mỗi người sở hữu như nhau), chỉ **phần của người chết** trong khối chung mới là di sản. Vì vậy phải làm hai bước: **bước 1** chia đôi tài sản chung, nửa của người còn sống không phải di sản; **bước 2** lấy nửa của người chết, cộng tài sản riêng của người đó (nếu có), ra di sản rồi mới chia thừa kế.
+
+        Ông Hiệp chết không để lại di chúc. Vợ chồng ông có tài sản chung 1.600 triệu, ông còn 400 triệu tài sản riêng (thừa kế riêng từ cha ông). Bà Mai (vợ) và hai con An, Bình là hàng thừa kế thứ nhất. Bước 1: 1.600 : 2 = 800 triệu, nửa của bà Mai thuộc về bà, không phải di sản. Bước 2: di sản = 800 + 400 = 1.200 triệu, chia cho 3 người cùng hàng: 1.200 : 3 = 400 triệu mỗi người. Bà Mai nhận tổng cộng 800 + 400 = 1.200 triệu (Hình 3.5).
+    - hinh: hinh/chia-doi-tai-san-chung.svg
+      chu_thich: "Hình 3.5. Ông Hiệp chết, chia đôi tài sản chung 1.600 triệu trước rồi mới tính di sản 1.200 triệu chia cho 3 người, mỗi người 400 triệu."
+    - luat: { van_ban: hngd, dieu: 66, khoan: 2, trich: "Khi có yêu cầu về chia di sản thì tài sản chung của vợ chồng được chia đôi, trừ trường hợp vợ chồng có thỏa thuận về chế độ tài sản. Phần tài sản của vợ, chồng chết hoặc bị Tòa án tuyên bố là đã chết được chia theo quy định của pháp luật về thừa kế." }
+    - luat: { van_ban: blds, dieu: 612, trich: "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác." }
+
+- id: c3-bay-chia-ca-khoi-chung
+  muc: "3.5"
+  tieu_de: Lấy cả khối tài sản chung làm di sản
+  loai: bay
+  khoi:
+    - bay: Đem cả 1.600 triệu ra chia ba
+      md: |
+        Với ông Hiệp, nếu lấy cả 1.600 triệu chung rồi chia 3 thì mỗi người được hơn 533 triệu và bà Mai chỉ nhận một suất. Cách này sai vì quên rằng 800 triệu trong đó đã là của bà Mai từ đầu. Đúng: bà Mai có 800 triệu của mình và cộng thêm 400 triệu thừa kế. Gặp đề có tài sản chung vợ chồng, câu đầu tiên phải hỏi: đã chia đôi chưa?
+    - luat: { van_ban: hngd, dieu: 33, khoan: 2, trich: "Tài sản chung của vợ chồng thuộc sở hữu chung hợp nhất, được dùng để bảo đảm nhu cầu của gia đình, thực hiện nghĩa vụ chung của vợ chồng." }
+
+- id: c3-bay-tai-san-rieng-khong-chia-doi
+  muc: "3.5"
+  tieu_de: Tài sản riêng không chia đôi
+  loai: bay
+  khoi:
+    - bay: Cái gì cũng chia đôi?
+      md: |
+        Chỉ **tài sản chung** mới chia đôi. Tài sản mà người chồng có trước khi cưới, hoặc được thừa kế riêng, tặng cho riêng, là **tài sản riêng**: toàn bộ thuộc di sản của ông, không chia đôi với vợ. Chẳng hạn căn nhà bà Liên có trước khi kết hôn: khi bà chết, cả căn nhà là di sản của bà, chồng bà không được "lấy trước một nửa".
+    - luat: { van_ban: hngd, dieu: 43, khoan: 1, trich: "Tài sản riêng của vợ, chồng gồm tài sản mà mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, được tặng cho riêng trong thời kỳ hôn nhân;" }
+
 - id: c3-nguoi-thua-ke
   muc: "3.5"
   tieu_de: Ai có thể là người thừa kế
