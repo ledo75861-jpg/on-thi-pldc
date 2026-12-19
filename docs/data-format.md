@@ -89,6 +89,10 @@ Thẻ và câu thuộc mục đó tự có nhãn "Đọc thêm", xếp cuối ch
   cơ quan nhà nước hoặc báo trong `config/kiem-tra.yaml`, ngày kiểm tra không quá 60 ngày trước ngày thi,
   đề có chữ "hiện nay". Trang hiện nguồn, ngày kiểm tra sau khi trả lời.
 - Cấm: phương án "Cả A và B…", số hiệu 36/2026/QH16, 50/2026/QH16, 52/2026/QH16, chữ "tử hình" trong đề và phương án.
+- Độ cân phương án (C1–C4, chỉ cảnh báo, xem bằng `--canh-bao`): (a) số từ đáp án đúng lệch không quá 25% so với
+  trung bình 3 phương án sai (lệch dưới 3 từ thì bỏ qua); (b) mỗi chương, cách "luôn chọn phương án dài nhất" trúng
+  không quá 35%; (c) cả 4 phương án mở đầu bằng Có/Không, Được/Không được, Đúng/Sai thì chia 2-2. Ngưỡng ở
+  `config/kiem-tra.yaml` (`can_phuong_an`).
 - Tình huống: `giai_thich` có ít nhất 2 câu hỏi đặt vào nhân vật. Tổng hợp hình phạt: đề hỏi rõ "hình phạt chung"
   hay "còn phải chấp hành".
 

@@ -22,6 +22,17 @@ so_cau:
 # C2, C3, C4: ít nhất một nửa câu luyện tập là tình huống.
 ti_le_tinh_huong_toi_thieu: { c2: 0.5, c3: 0.5, c4: 0.5 }
 
+# Độ cân phương án (chỉ cảnh báo). Tính trên mọi câu của chương (luyện tập và để riêng), đếm theo từ.
+#  lech_toi_da: đáp án đúng lệch quá tỉ lệ này so với trung bình 3 phương án sai thì cảnh báo (a),
+#    trừ khi lệch dưới lech_bo_qua_duoi từ.
+#  dai_nhat_toi_da: tỉ lệ trúng tối đa của cách "luôn chọn phương án dài nhất" trong một chương (b).
+#  Cả 4 phương án mở đầu bằng Có/Không, Được/Không được, Đúng/Sai thì phải chia 2-2 (c).
+can_phuong_an:
+  chuong: [c1, c2, c3, c4]
+  lech_toi_da: 0.25
+  lech_bo_qua_duoi: 3
+  dai_nhat_toi_da: 0.35
+
 # Nguồn được phép cho câu kiến thức chung (c1-kc-...): trang cơ quan nhà nước (*.gov.vn) và báo chính thống.
 nguon_kien_thuc_chung:
   duoi_ten_mien: [.gov.vn]
