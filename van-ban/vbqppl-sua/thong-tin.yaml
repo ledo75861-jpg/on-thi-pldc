@@ -1,0 +1,26 @@
+ma: vbqppl-sua
+ten: Luật sửa đổi, bổ sung một số điều của Luật Ban hành văn bản quy phạm pháp luật
+so_hieu: 87/2025/QH15
+trang: https://congbao.chinhphu.vn/van-ban/luat-so-87-2025-qh15-45526.htm
+tai_ngay: '2026-12-19'
+tep_goc:
+- tep: 2025_955 + 956_87-2025-QH15.doc
+  sha256: 39648812711046a3fff1bb9f1ff43be157041728fd9b522d2db35a058e0917e2
+ngay_thi: '2026-12-23'
+van_ban_sua_doi: []
+tong_so_dieu_trong_van_ban: 3
+chuong_bai_bo: []
+so_dieu_da_tach: 3
+chuong:
+- file: phan-0.md
+  chuong: null
+  phan: null
+  ten: ''
+  so_dieu: 3
+  tu_dieu: '1'
+  den_dieu: '3'
+doan_chua_co_hieu_luc_vao_ngay_thi: 0
+doi_chieu_pdf:
+  so_dieu_pdf: 3
+  co_trong_pdf_khong_co_trong_ban_word: []
+  co_trong_ban_word_khong_co_trong_pdf: []
