@@ -987,19 +987,20 @@
   muc: '1.7'
   nguon:
     loai: kien-thuc-chung
-    url: https://baochinhphu.vn/quoc-hoi-thong-qua-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-ca-nuoc-co-34-tinh-thanh-102250612100156988.htm
-    chi_tiet: "Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh; Báo điện tử Chính phủ"
-    ngay_kiem_tra: '2026-12-16'
+    url: https://www.vietnamplus.vn/9-thanh-pho-truc-thuoc-trung-uong-tu-2092026-post1137232.vnp
+    chi_tiet: "Báo VietnamPlus: từ 20/9/2026 có 9 thành phố trực thuộc Trung ương (Nghị quyết của Quốc hội ngày 24/8/2026 thành lập thành phố Bắc Ninh); Nghị quyết 202/2025/QH15 (34 đơn vị cấp tỉnh)"
+    ngay_kiem_tra: '2026-12-19'
   de: Hiện nay cả nước có tất cả bao nhiêu đơn vị hành chính cấp tỉnh (tỉnh và thành phố trực thuộc Trung ương)?
   dap_an: '34'
   sai:
   - chon: '63'
     vi_sao: Đây là số trước khi sắp xếp năm 2025.
   - chon: '58'
-    vi_sao: Đây là số tỉnh trước sắp xếp, không tính các thành phố trực thuộc Trung ương.
-  - chon: '28'
-    vi_sao: Đây chỉ là số tỉnh, chưa tính 6 thành phố trực thuộc Trung ương.
-  giai_thich: Sau Nghị quyết sắp xếp đơn vị hành chính cấp tỉnh có hiệu lực từ 12/6/2025, cả nước có 28 tỉnh cộng 6 thành phố trực thuộc Trung ương, tổng 34.
+    vi_sao: Đây là số tỉnh trước sắp xếp năm 2025, không tính các thành phố trực thuộc Trung ương.
+  - chon: '25'
+    vi_sao: Đây chỉ là số tỉnh hiện nay, chưa tính 9 thành phố trực thuộc Trung ương.
+  giai_thich: >-
+    Sau Nghị quyết sắp xếp đơn vị cấp tỉnh có hiệu lực từ 12/6/2025, cả nước có 34 đơn vị cấp tỉnh. Các nghị quyết thành lập thành phố Đồng Nai, Quảng Ninh, Bắc Ninh chuyển tỉnh thành thành phố trực thuộc Trung ương nên tổng vẫn là 34 (hiện nay 25 tỉnh và 9 thành phố).
 - id: c1-kc-so-tinh
   nhom: luyen-tap
   dang: kien-thuc-chung
@@ -1007,19 +1008,20 @@
   muc: '1.7'
   nguon:
     loai: kien-thuc-chung
-    url: https://baochinhphu.vn/quoc-hoi-thong-qua-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-ca-nuoc-co-34-tinh-thanh-102250612100156988.htm
-    chi_tiet: "Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh; Báo điện tử Chính phủ"
-    ngay_kiem_tra: '2026-12-16'
+    url: https://www.vietnamplus.vn/9-thanh-pho-truc-thuoc-trung-uong-tu-2092026-post1137232.vnp
+    chi_tiet: "Báo VietnamPlus: từ 20/9/2026 có 9 thành phố trực thuộc Trung ương (Nghị quyết của Quốc hội ngày 24/8/2026 thành lập thành phố Bắc Ninh); Nghị quyết 202/2025/QH15 (34 đơn vị cấp tỉnh)"
+    ngay_kiem_tra: '2026-12-19'
   de: Hiện nay, trong 34 đơn vị hành chính cấp tỉnh có bao nhiêu tỉnh (không tính thành phố trực thuộc Trung ương)?
-  dap_an: 28 tỉnh
+  dap_an: 25 tỉnh
   sai:
-  - chon: 34 tỉnh
+  - chon: '34 tỉnh'
     vi_sao: 34 là tổng số đơn vị cấp tỉnh, gồm cả thành phố trực thuộc Trung ương.
-  - chon: '29 tỉnh'
-    vi_sao: Lấy 34 trừ 5, tức dùng số thành phố trực thuộc Trung ương trước sắp xếp (5) thay vì số hiện nay (6).
-  - chon: 30 tỉnh
-    vi_sao: Lấy 34 trừ 4, tức nhầm số thành phố trực thuộc Trung ương là 4 thay vì 6.
-  giai_thich: Tổng 34 đơn vị gồm 6 thành phố trực thuộc Trung ương. Vậy số tỉnh là 34 trừ 6 bằng 28.
+  - chon: '28 tỉnh'
+    vi_sao: Đây là số tỉnh trong năm 2025, khi mới có 6 thành phố trực thuộc Trung ương; từ 20/9/2026 có thêm Đồng Nai, Quảng Ninh, Bắc Ninh.
+  - chon: '26 tỉnh'
+    vi_sao: Đây là số tỉnh khi có 8 thành phố trực thuộc Trung ương, trước khi Bắc Ninh trở thành thành phố ngày 20/9/2026.
+  giai_thich: >-
+    Cả nước có bao nhiêu đơn vị cấp tỉnh và bao nhiêu thành phố? Tổng 34 đơn vị, trong đó từ 20/9/2026 có 9 thành phố trực thuộc Trung ương (Hà Nội, Thành phố Hồ Chí Minh, Hải Phòng, Đà Nẵng, Cần Thơ, Huế, Đồng Nai, Quảng Ninh, Bắc Ninh). Vậy số tỉnh là 34 trừ 9 bằng 25.
 - id: c1-kc-so-thanh-pho
   nhom: luyen-tap
   dang: kien-thuc-chung
@@ -1027,19 +1029,20 @@
   muc: '1.7'
   nguon:
     loai: kien-thuc-chung
-    url: https://baochinhphu.vn/quoc-hoi-thong-qua-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-ca-nuoc-co-34-tinh-thanh-102250612100156988.htm
-    chi_tiet: "Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh; Báo điện tử Chính phủ"
-    ngay_kiem_tra: '2026-12-16'
+    url: https://www.vietnamplus.vn/9-thanh-pho-truc-thuoc-trung-uong-tu-2092026-post1137232.vnp
+    chi_tiet: "Báo VietnamPlus: từ 20/9/2026 có 9 thành phố trực thuộc Trung ương (Nghị quyết của Quốc hội ngày 24/8/2026 thành lập thành phố Bắc Ninh); Nghị quyết 202/2025/QH15 (34 đơn vị cấp tỉnh)"
+    ngay_kiem_tra: '2026-12-19'
   de: Hiện nay cả nước có bao nhiêu thành phố trực thuộc Trung ương?
-  dap_an: '6'
+  dap_an: '9'
   sai:
-  - chon: '5'
-    vi_sao: Đây là số thành phố trực thuộc Trung ương trước khi sắp xếp năm 2025.
-  - chon: '28'
-    vi_sao: Đây là số tỉnh, không phải số thành phố trực thuộc Trung ương.
-  - chon: '34'
-    vi_sao: Đây là tổng số đơn vị cấp tỉnh (28 tỉnh và 6 thành phố), không phải riêng số thành phố.
-  giai_thich: Cả nước có 34 đơn vị cấp tỉnh, trong đó 28 tỉnh và 6 thành phố trực thuộc Trung ương.
+  - chon: '6'
+    vi_sao: Đây là số thành phố trực thuộc Trung ương năm 2025, trước khi thành lập thành phố Đồng Nai, Quảng Ninh, Bắc Ninh.
+  - chon: '8'
+    vi_sao: Đây là số thành phố trước ngày 20/9/2026, khi Bắc Ninh chưa là thành phố trực thuộc Trung ương.
+  - chon: '25'
+    vi_sao: Đây là số tỉnh hiện nay, không phải số thành phố.
+  giai_thich: >-
+    Từ 20/9/2026, Việt Nam có 9 thành phố trực thuộc Trung ương: Hà Nội, Thành phố Hồ Chí Minh, Hải Phòng, Đà Nẵng, Cần Thơ, Huế, Đồng Nai, Quảng Ninh và Bắc Ninh.
 - id: c1-kc-mo-hinh-hai-cap
   nhom: luyen-tap
   dang: kien-thuc-chung
@@ -1080,86 +1083,6 @@
   - chon: 16/6/2025
     vi_sao: Đây là ngày Nghị quyết sửa đổi Hiến pháp có hiệu lực, không phải ngày vận hành.
   giai_thich: Chính quyền địa phương mới hình thành sau sắp xếp chính thức hoạt động từ 01/7/2025, trong khi nghị quyết cấp tỉnh có hiệu lực từ 12/6/2025.
-- id: c1-kc-tong-xa
-  nhom: luyen-tap
-  dang: kien-thuc-chung
-  the: c1-kc-don-vi-hanh-chinh
-  muc: '1.7'
-  nguon:
-    loai: kien-thuc-chung
-    url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
-    chi_tiet: Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025
-    ngay_kiem_tra: '2026-12-16'
-  de: Hiện nay cả nước có bao nhiêu đơn vị hành chính cấp xã (xã, phường, đặc khu)?
-  dap_an: '3.321'
-  sai:
-  - chon: '10.035'
-    vi_sao: Đây là số đơn vị cấp xã trước khi sắp xếp năm 2025.
-  - chon: '2.621'
-    vi_sao: Đây chỉ là số xã, chưa tính phường và đặc khu.
-  - chon: '687'
-    vi_sao: Đây chỉ là số phường.
-  giai_thich: 'Sau sắp xếp còn 3.321 đơn vị cấp xã: 2.621 xã, 687 phường, 13 đặc khu.'
-- id: c1-kc-so-xa
-  nhom: luyen-tap
-  dang: kien-thuc-chung
-  the: c1-kc-don-vi-hanh-chinh
-  muc: '1.7'
-  nguon:
-    loai: kien-thuc-chung
-    url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
-    chi_tiet: Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025
-    ngay_kiem_tra: '2026-12-16'
-  de: Trong 3.321 đơn vị hành chính cấp xã hiện nay, có bao nhiêu xã (không tính phường, đặc khu)?
-  dap_an: '2.621'
-  sai:
-  - chon: '3.321'
-    vi_sao: Đây là tổng số đơn vị cấp xã.
-  - chon: '687'
-    vi_sao: Đây là số phường.
-  - chon: '2.634'
-    vi_sao: Đây là số xã cộng đặc khu, không phải chỉ số xã.
-  giai_thich: Cấp xã gồm 2.621 xã, 687 phường và 13 đặc khu.
-- id: c1-kc-so-phuong
-  nhom: luyen-tap
-  dang: kien-thuc-chung
-  the: c1-kc-don-vi-hanh-chinh
-  muc: '1.7'
-  nguon:
-    loai: kien-thuc-chung
-    url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
-    chi_tiet: Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025
-    ngay_kiem_tra: '2026-12-16'
-  de: Hiện nay, trong các đơn vị hành chính cấp xã, có bao nhiêu phường?
-  dap_an: '687'
-  sai:
-  - chon: '2.621'
-    vi_sao: Đây là số xã.
-  - chon: '13'
-    vi_sao: Đây là số đặc khu.
-  - chon: '3.321'
-    vi_sao: Đây là tổng số đơn vị cấp xã.
-  giai_thich: Cấp xã gồm 2.621 xã, 687 phường và 13 đặc khu.
-- id: c1-kc-so-dac-khu
-  nhom: luyen-tap
-  dang: kien-thuc-chung
-  the: c1-kc-don-vi-hanh-chinh
-  muc: '1.7'
-  nguon:
-    loai: kien-thuc-chung
-    url: https://baochinhphu.vn/truc-tiep-sang-30-6-ca-nuoc-cong-bo-nghi-quyet-quyet-dinh-sap-nhap-don-vi-hanh-chinh-chi-dinh-nhan-su-102250630063406336.htm
-    chi_tiet: Báo điện tử Chính phủ, bài tường thuật lễ công bố ngày 30/6/2025
-    ngay_kiem_tra: '2026-12-16'
-  de: Hiện nay, cả nước có bao nhiêu đặc khu trong số các đơn vị hành chính cấp xã?
-  dap_an: '13'
-  sai:
-  - chon: '687'
-    vi_sao: Đây là số phường.
-  - chon: '2.621'
-    vi_sao: Đây là số xã.
-  - chon: '6'
-    vi_sao: Đây là số thành phố trực thuộc Trung ương.
-  giai_thich: Cấp xã gồm 2.621 xã, 687 phường và 13 đặc khu.
 - id: c1-kc-nhiem-ky-khoa-xvi
   nhom: luyen-tap
   dang: kien-thuc-chung

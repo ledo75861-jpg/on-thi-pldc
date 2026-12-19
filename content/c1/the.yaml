@@ -688,17 +688,21 @@
 
 - id: c1-kc-don-vi-hanh-chinh
   muc: "1.7"
-  tieu_de: Số tỉnh, thành phố và đơn vị cấp xã hiện nay
+  tieu_de: Số tỉnh, thành phố hiện nay
   loai: tom-tat
   khoi:
     - md: |
-        Đề hỏi "hiện nay cả nước có bao nhiêu tỉnh, thành phố" thì nhớ con số nào?
+        Đề hỏi "hiện nay cả nước có bao nhiêu tỉnh, bao nhiêu thành phố" thì nhớ con số nào, và nhớ mốc thời gian nào?
 
-        Từ **12/6/2025**, Nghị quyết của Quốc hội về sắp xếp đơn vị hành chính cấp tỉnh có hiệu lực: cả nước có **34 đơn vị hành chính cấp tỉnh**, gồm **28 tỉnh** và **6 thành phố trực thuộc Trung ương**. Từ **01/7/2025**, chính quyền địa phương chuyển sang **mô hình hai cấp** (thay mô hình ba cấp), và cả nước còn **3.321 đơn vị hành chính cấp xã**, gồm **2.621 xã, 687 phường và 13 đặc khu** (trước đó là 10.035 đơn vị cấp xã).
+        Từ **12/6/2025**, Nghị quyết của Quốc hội về sắp xếp đơn vị hành chính cấp tỉnh có hiệu lực: cả nước có **34 đơn vị hành chính cấp tỉnh**, lúc đó gồm 28 tỉnh và 6 thành phố trực thuộc Trung ương. Từ **01/7/2025**, chính quyền địa phương chuyển sang **mô hình hai cấp** (thay mô hình ba cấp).
 
-        Con số cũ hay xuất hiện làm phương án sai: **63** tỉnh, thành phố; **ba** cấp hành chính (tỉnh, huyện, xã); **10.035** đơn vị cấp xã. Đề thật dùng số đúng vào ngày thi, nên nhớ số mới.
+        Năm 2026 có thêm ba thành phố trực thuộc Trung ương là **Đồng Nai, Quảng Ninh, Bắc Ninh**; thành phố cuối cùng, Bắc Ninh, có hiệu lực từ **20/9/2026**. Mỗi nghị quyết chỉ đổi một tỉnh thành thành phố nên tổng vẫn **34**. Vậy hiện nay: **9 thành phố trực thuộc Trung ương** và **25 tỉnh** (34 trừ 9).
 
-        Nguồn: Báo điện tử Chính phủ, bài ngày 12/6/2025 và bài ngày 30/6/2025 (trang nguồn ghi ở từng câu hỏi). Kiểm lại ngày 16/12/2026.
+        Con số cũ hay làm phương án sai: **63** tỉnh, thành phố (trước 2025); **28 tỉnh và 6 thành phố** (2025); **26 tỉnh và 8 thành phố** (trước 20/9/2026); **ba** cấp hành chính. Đề thật dùng số đúng vào ngày thi (23/12/2026), nên nhớ số mới.
+
+        Số đơn vị cấp xã (3.321 vào 30/6/2025) đã thay đổi khi lập thành phố mới, nên không ra câu về số xã, phường, đặc khu.
+
+        Nguồn: Báo điện tử Chính phủ (12/6/2025) và Báo VietnamPlus (từ 20/9/2026 có 9 thành phố). Kiểm lại ngày 19/12/2026.
 
 - id: c1-kc-quoc-hoi-khoa-xvi
   muc: "1.7"
