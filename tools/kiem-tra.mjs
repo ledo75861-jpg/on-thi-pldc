@@ -13,12 +13,15 @@
 //  3. Câu kiến thức chung có nguồn chính thống, ngày kiểm tra.
 //  4. Chạy lại script tính số (Python) cho mọi biến thể.
 //  5. Cấu trúc van-ban/ (danh sách điều khớp tiêu đề).
+//  6. Độ cân phương án (tools/lib/can-phuong-an.mjs, chỉ cảnh báo): độ dài đáp án đúng so với phương án sai,
+//     tỉ lệ trúng khi luôn chọn phương án dài nhất, chia phe Có/Không 2-2. Chương áp dụng: config/kiem-tra.yaml.
 // Chỉ in câu, thẻ bị lỗi và một dòng tổng kết.
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import * as yaml from 'js-yaml';
 import { docNoiDung } from './lib/noi-dung.mjs';
 import { docVanBan } from './lib/van-ban.mjs';
+import { doChuong } from './lib/can-phuong-an.mjs';
 
 const args = process.argv.slice(2);
 const lay = (ten) => {
@@ -53,6 +56,16 @@ for (const c of chuong) {
   if (yc) {
     if (luyen.length < yc.luyen_tap) loi.canh(c.ma, `mới có ${luyen.length}/${yc.luyen_tap} câu luyện tập`);
     if (rieng.length < yc.thi_thu) loi.canh(c.ma, `mới có ${rieng.length}/${yc.thi_thu} câu để riêng cho thi thử`);
+  }
+  const cpa = cfg.can_phuong_an;
+  if (cpa?.chuong?.includes(c.ma)) {
+    const r = doChuong(c.ma, c.cauHoi, cpa);
+    for (const e of r.canhCau) loi.canh(e.noi, e.thongBao);
+    for (const t of r.canhChuong) loi.canh(c.ma, t);
+    dem.push(
+      `  độ cân phương án: (a) ${r.lechQua}/${r.coSo} câu lệch độ dài, ` +
+        `(b) chọn dài nhất trúng ${Math.round(r.tiLeDaiNhat * 100)}%, (c) ${r.chiaPheLech} câu Có/Không chưa chia 2-2`,
+    );
   }
   const tl = cfg.ti_le_tinh_huong_toi_thieu?.[c.ma];
   if (tl && luyen.length && th / luyen.length < tl) loi.canh(c.ma, `câu tình huống ${th}/${luyen.length}, cần ít nhất ${Math.round(tl * 100)}%`);
