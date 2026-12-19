@@ -1353,3 +1353,216 @@
     - { chon: "Không, vì tự thú thì chuyển ngay sang tạm giam", vi_sao: "Tạm giam áp dụng với bị can, bị cáo. Chị Hoa chưa là bị can nên không tạm giam ngay." }
   giai_thich: |
     Chị Hoa thuộc nhóm nào trong khoản 1 Điều 117? Người phạm tội tự thú. Nhóm đó có thể bị tạm giữ không? Có. Chị đã là bị can chưa? Chưa, nên chưa đến lượt tạm giam. Vậy chị có thể bị tạm giữ.
+
+# ===== Trọng tâm 19/12: bốn dấu hiệu của tội phạm (8 câu luyện, 4 câu để riêng) =====
+- id: c2-dh-trai-phap-luat-van-ban
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-dau-hieu-trai-phap-luat-hinh-su
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 2, khoan: 1, trich: "Chỉ người nào phạm một tội đã được Bộ luật Hình sự quy định mới phải chịu trách nhiệm hình sự." }
+    - { van_ban: blhs, dieu: 8, khoan: 1, trich: "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự" }
+  de: Nhận định nào sau đây đúng khi nói về dấu hiệu trái pháp luật hình sự của tội phạm?
+  dap_an: Một hành vi chỉ bị coi là tội phạm khi được Bộ luật Hình sự quy định là tội phạm.
+  sai:
+    - { chon: "Một hành vi chỉ bị coi là tội phạm khi được Bộ luật Dân sự quy định là tội phạm.", vi_sao: "Bộ luật Dân sự điều chỉnh quan hệ tài sản, nhân thân; nó không quy định tội phạm. Chữ sai là \"Bộ luật Dân sự\"." }
+    - { chon: "Một hành vi chỉ bị coi là tội phạm khi được Bộ luật Lao động quy định là tội phạm.", vi_sao: "Bộ luật Lao động điều chỉnh quan hệ lao động, không quy định tội phạm. Chữ sai là \"Bộ luật Lao động\"." }
+    - { chon: "Một hành vi chỉ bị coi là tội phạm khi được Hiến pháp quy định là tội phạm.", vi_sao: "Hiến pháp quy định nguyên tắc nền tảng, các tội cụ thể nằm trong Bộ luật Hình sự. Chữ sai là \"Hiến pháp\"." }
+  giai_thich: |
+    Chữ sai nằm ở tên văn bản. Điều 2 khoản 1 nói người phạm "một tội đã được Bộ luật Hình sự quy định" mới phải chịu trách nhiệm hình sự, và Điều 8 khoản 1 định nghĩa tội phạm là hành vi "được quy định trong Bộ luật Hình sự". Ba phương án sai đổi tên văn bản thành Bộ luật Dân sự, Bộ luật Lao động, Hiến pháp.
+
+- id: c2-dh-chu-the-toi-pham
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-tom-tat-bon-dau-hieu
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 8, khoan: 1, trich: "do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý" }
+  de: Nhận định nào sau đây SAI khi nói về tội phạm?
+  dap_an: Tội phạm chỉ do người có năng lực trách nhiệm hình sự thực hiện.
+  sai:
+    - { chon: "Tội phạm do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện.", vi_sao: "Đây là nhận định đúng theo Điều 8 khoản 1. Đề hỏi nhận định sai." }
+    - { chon: "Tội phạm là hành vi được thực hiện một cách cố ý hoặc vô ý.", vi_sao: "Đây là nhận định đúng theo Điều 8 khoản 1, lỗi gồm cố ý và vô ý. Đề hỏi nhận định sai." }
+    - { chon: "Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự.", vi_sao: "Đây là nhận định đúng theo Điều 8 khoản 1. Đề hỏi nhận định sai." }
+  giai_thich: |
+    Đề hỏi nhận định sai nên phải tìm câu chép sai luật. Điều 8 khoản 1 ghi chủ thể là "người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại". Phương án đáp án chỉ có chữ "chỉ" và bỏ mất "pháp nhân thương mại". Ba phương án còn lại chép đúng Điều 8 khoản 1.
+
+- id: c2-dh-bat-ngo-khong-loi
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-dau-hieu-co-loi
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
+  de: Nhận định nào sau đây đúng khi nói về người gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hậu quả?
+  dap_an: Người đó không có lỗi nên không phải chịu trách nhiệm hình sự.
+  sai:
+    - { chon: "Người đó có lỗi vô ý nên phải chịu trách nhiệm hình sự.", vi_sao: "Vô ý đòi hỏi \"phải thấy trước và có thể thấy trước\" (Điều 11 khoản 2). Người không thể thấy trước thì không rơi vào đó. Chữ sai là \"có lỗi vô ý\"." }
+    - { chon: "Người đó có lỗi cố ý gián tiếp nên phải chịu trách nhiệm hình sự.", vi_sao: "Cố ý gián tiếp cần thấy trước hậu quả có thể xảy ra. Người không thể thấy trước thì không có. Chữ sai là \"cố ý gián tiếp\"." }
+    - { chon: "Người đó không có lỗi nhưng vẫn phải chịu trách nhiệm hình sự.", vi_sao: "Điều 20 nói rõ \"không phải chịu trách nhiệm hình sự\". Cụm sai là \"nhưng vẫn phải chịu\"." }
+  giai_thich: |
+    Điều 20 nói gì về người không thể thấy trước hậu quả? Họ "không phải chịu trách nhiệm hình sự". Họ có lỗi không? Không, vì lỗi cần thấy trước hoặc phải thấy trước hậu quả. Ba phương án sai đổi cụm "không có lỗi", "không phải chịu".
+
+- id: c2-dh-mien-trach-nhiem-benh-hiem-ngheo
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-bay-mien-trach-nhiem-van-la-toi-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 29, khoan: 2, diem: b, trich: "Khi tiến hành điều tra, truy tố, xét xử, người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội nữa" }
+  de: Nhận định nào sau đây đúng khi nói về người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội nữa trong lúc điều tra?
+  dap_an: Người đó có thể được miễn trách nhiệm hình sự.
+  sai:
+    - { chon: "Người đó phải được miễn trách nhiệm hình sự.", vi_sao: "Điều 29 khoản 2 dùng \"có thể\", việc miễn không bắt buộc. Chữ sai là \"phải\"." }
+    - { chon: "Người đó có thể được miễn trách nhiệm hình sự vì hành vi của họ chưa bao giờ là tội phạm.", vi_sao: "Miễn trách nhiệm chỉ áp dụng cho \"người phạm tội\", hành vi lúc làm vẫn là tội phạm. Cụm sai là \"chưa bao giờ là tội phạm\"." }
+    - { chon: "Người đó có thể được miễn trách nhiệm hình sự nhưng chỉ sau khi chấp hành xong bản án.", vi_sao: "Điều 29 khoản 2 điểm b nói thời điểm \"điều tra, truy tố, xét xử\", trước khi có bản án. Cụm sai là \"sau khi chấp hành xong bản án\"." }
+  giai_thich: |
+    Đề ở giai đoạn nào? Điều tra. Điểm b khoản 2 Điều 29 dùng chữ "có thể" hay "phải"? "Có thể". Người được miễn vẫn là "người phạm tội", nên hành vi vẫn là tội phạm. Ba phương án sai đổi từng cụm: "phải", "chưa bao giờ là tội phạm", "sau khi chấp hành xong bản án".
+
+- id: c2-dh-nguy-hiem-khong-dang-ke
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-dau-hieu-toi-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 8, khoan: 2, trich: "Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác." }
+  de: Nhận định nào sau đây đúng khi nói về hành vi có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể?
+  dap_an: Hành vi đó không phải là tội phạm và được xử lý bằng các biện pháp khác.
+  sai:
+    - { chon: "Hành vi đó vẫn là tội phạm nhưng được miễn hình phạt.", vi_sao: "Điều 8 khoản 2 nói \"không phải là tội phạm\". Cụm sai là \"vẫn là tội phạm nhưng được miễn hình phạt\"." }
+    - { chon: "Hành vi đó không phải là tội phạm và không bị xử lý bằng biện pháp nào.", vi_sao: "Luật nói \"được xử lý bằng các biện pháp khác\", ví dụ nhắc nhở hay xử phạt hành chính. Cụm sai là \"không bị xử lý bằng biện pháp nào\"." }
+    - { chon: "Hành vi đó là tội phạm ít nghiêm trọng và bị xử lý hình sự.", vi_sao: "Tội ít nghiêm trọng vẫn là tội phạm, còn hành vi không đáng kể thì không phải. Cụm sai là \"là tội phạm ít nghiêm trọng\"." }
+  giai_thich: |
+    Điều 8 khoản 2 kết luận hành vi không đáng kể thế nào? "Không phải là tội phạm". Rồi xử lý ra sao? "Bằng các biện pháp khác", tức là vẫn có xử lý nhưng không phải xử lý hình sự. Ba phương án sai đổi hai vế này.
+
+- id: c2-dh-chi-khong-dang-ke
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tom-tat-bon-dau-hieu
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 8, khoan: 2, trich: "Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác." }
+  de: Anh Văn, 22 tuổi, tỉnh táo, lén lấy một chiếc thước kẻ giá 5 nghìn đồng của đồng nghiệp rồi mang về dùng. Vì sao hành vi của anh Văn không phải là tội phạm?
+  dap_an: Vì tính chất nguy hiểm cho xã hội của hành vi không đáng kể.
+  sai:
+    - { chon: "Vì anh Văn không có lỗi.", vi_sao: "Anh lén lấy để dùng, đó là lỗi cố ý. Không phải dấu hiệu thiếu ở đây." }
+    - { chon: "Vì anh Văn chưa đủ tuổi chịu trách nhiệm hình sự.", vi_sao: "Anh 22 tuổi, đã đủ tuổi (đủ 16 tuổi là chịu về mọi tội)." }
+    - { chon: "Vì anh Văn được miễn trách nhiệm hình sự.", vi_sao: "Miễn trách nhiệm chỉ dành cho \"người phạm tội\". Ở đây hành vi ngay từ đầu không phải tội phạm." }
+  giai_thich: |
+    Anh Văn có lỗi không? Có, anh cố ý lấy để dùng. Anh có đủ tuổi và tỉnh táo không? Có, 22 tuổi. Thiệt hại 5 nghìn đồng có đáng kể không? Không. Điều 8 khoản 2 nói hành vi như vậy "không phải là tội phạm". Đây không phải trường hợp "được miễn", vì miễn chỉ áp dụng cho người đã phạm tội.
+
+- id: c2-dh-ky-thuat-y-te-bat-ngo
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-dau-hieu-co-loi
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
+  de: Chị Hà là y tá, tiêm thuốc đúng quy trình cho bệnh nhân. Bệnh nhân bị sốc phản vệ do một cơ địa hiếm chưa từng được ghi nhận và tử vong. Vì sao chị Hà không phải chịu trách nhiệm hình sự?
+  dap_an: Vì chị không thể thấy trước và không buộc phải thấy trước hậu quả, nên không có lỗi.
+  sai:
+    - { chon: "Vì cái chết của bệnh nhân không do việc tiêm thuốc gây ra.", vi_sao: "Việc tiêm thuốc là nguyên nhân trực tiếp. Mối quan hệ nhân quả có, thứ thiếu là lỗi." }
+    - { chon: "Vì chị Hà là nhân viên y tế nên đương nhiên được miễn trách nhiệm hình sự.", vi_sao: "Không có quy định miễn theo nghề nghiệp. Chị không chịu trách nhiệm vì không có lỗi." }
+    - { chon: "Vì chị Hà có lỗi vô ý nhưng lỗi nhẹ nên không bị xử lý.", vi_sao: "Vô ý cần \"phải thấy trước và có thể thấy trước\". Chị không thể thấy trước nên không có lỗi vô ý nào." }
+  giai_thich: |
+    Hành vi tiêm thuốc có gây ra cái chết không? Có. Chị Hà có thể thấy trước cơ địa hiếm chưa từng ghi nhận không? Không. Chị có buộc phải thấy trước không? Không, vì chị làm đúng quy trình. Vậy chị không có lỗi, theo Điều 20 là sự kiện bất ngờ nên không phải chịu trách nhiệm hình sự.
+
+- id: c2-dh-vay-gian-doi-hay-thua-lo
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-dau-hieu-trai-phap-luat-hinh-su
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 2, khoan: 1, trich: "Chỉ người nào phạm một tội đã được Bộ luật Hình sự quy định mới phải chịu trách nhiệm hình sự." }
+    - { van_ban: blhs, dieu: 174, khoan: 1, trich: "Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác" }
+  de: Chị Ly vay bạn 100 triệu đồng để nhập hàng, hàng ế nên không trả được. Anh Mạnh nộp sổ đỏ giả để vay 100 triệu đồng của ngân hàng, ngay từ đầu đã định không trả và đã nhận tiền. Hành vi của ai có dấu hiệu trái pháp luật hình sự?
+  dap_an: Chỉ hành vi của anh Mạnh.
+  sai:
+    - { chon: "Chỉ hành vi của chị Ly.", vi_sao: "Chị Ly không trả nợ vì ế hàng, đó là vi phạm nghĩa vụ dân sự. Nhầm hai người." }
+    - { chon: "Cả hành vi của chị Ly và anh Mạnh.", vi_sao: "Hành vi của chị Ly không bị Bộ luật Hình sự quy định là tội." }
+    - { chon: "Không hành vi nào.", vi_sao: "Anh Mạnh dùng thủ đoạn gian dối để chiếm đoạt tài sản, hành vi này đã được Bộ luật Hình sự quy định." }
+  giai_thich: |
+    Chị Ly không trả được vì lý do gì? Hàng ế, không gian dối, nên chỉ là chuyện dân sự. Anh Mạnh có dùng thủ đoạn gian dối để chiếm đoạt tài sản không? Có, anh nộp sổ đỏ giả và đã định không trả. Hành vi đó có trong Bộ luật Hình sự (Điều 174). Vậy chỉ hành vi của anh Mạnh có dấu hiệu trái pháp luật hình sự.
+
+# Câu để riêng (thi thử)
+- id: c2-dh-ts-co-y-hoac-vo-y
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-dau-hieu-co-loi
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 8, khoan: 1, trich: "do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý" }
+  de: Nhận định nào sau đây đúng khi nói về dấu hiệu lỗi trong khái niệm tội phạm?
+  dap_an: Tội phạm là hành vi được thực hiện một cách cố ý hoặc vô ý.
+  sai:
+    - { chon: "Tội phạm là hành vi chỉ được thực hiện một cách cố ý.", vi_sao: "Luật còn gồm vô ý. Chữ sai là \"chỉ ... cố ý\"." }
+    - { chon: "Tội phạm là hành vi được thực hiện một cách cố ý hoặc bất ngờ.", vi_sao: "Bất ngờ là trường hợp không có lỗi, không thuộc dạng lỗi. Chữ sai là \"bất ngờ\"." }
+    - { chon: "Tội phạm là hành vi được thực hiện một cách cố ý và vô ý.", vi_sao: "Một hành vi chỉ có một dạng lỗi, nên là \"hoặc\", không phải \"và\". Chữ sai là \"và\"." }
+  giai_thich: |
+    Điều 8 khoản 1 nối cố ý với vô ý bằng chữ nào? "Hoặc". Ba phương án sai đổi: thêm "chỉ", thay vô ý bằng "bất ngờ", thay "hoặc" bằng "và".
+
+- id: c2-dh-ts-phap-nhan-dieu-76
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: false
+  the: c2-dau-hieu-trai-phap-luat-hinh-su
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 2, khoan: 2, trich: "Chỉ pháp nhân thương mại nào phạm một tội đã được quy định tại Điều 76 của Bộ luật này mới phải chịu trách nhiệm hình sự." }
+  de: Nhận định nào sau đây đúng khi nói về cơ sở trách nhiệm hình sự của pháp nhân thương mại?
+  dap_an: Chỉ pháp nhân thương mại nào phạm một tội đã được quy định tại Điều 76 của Bộ luật Hình sự mới phải chịu trách nhiệm hình sự.
+  sai:
+    - { chon: "Chỉ pháp nhân thương mại nào phạm một tội đã được quy định tại Điều 8 của Bộ luật Hình sự mới phải chịu trách nhiệm hình sự.", vi_sao: "Điều 8 là khái niệm tội phạm, không liệt kê tội của pháp nhân. Số sai là \"Điều 8\"." }
+    - { chon: "Chỉ pháp nhân thương mại nào phạm một tội đã được quy định tại Điều 9 của Bộ luật Hình sự mới phải chịu trách nhiệm hình sự.", vi_sao: "Điều 9 là phân loại tội phạm. Số sai là \"Điều 9\"." }
+    - { chon: "Chỉ pháp nhân thương mại nào phạm một tội đã được quy định tại Điều 12 của Bộ luật Hình sự mới phải chịu trách nhiệm hình sự.", vi_sao: "Điều 12 là tuổi chịu trách nhiệm hình sự của cá nhân. Số sai là \"Điều 12\"." }
+  giai_thich: |
+    Điều 2 khoản 2 dẫn tới điều nào để biết pháp nhân chịu trách nhiệm về tội gì? Điều 76, liệt kê các điều luật mà pháp nhân thương mại phải chịu trách nhiệm. Ba phương án sai đổi số điều thành 8, 9, 12.
+
+- id: c2-dh-ts-lai-xe-tai-cau-tha
+  nhom: thi-thu
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-dau-hieu-co-loi
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 11, khoan: 2, trich: "không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó" }
+    - { van_ban: blhs, dieu: 20, trich: "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự." }
+  de: Ông Cương lái xe tải chạy 90 km/h trong khu dân cư đông đúc vào giờ tan học, nơi giới hạn là 40 km/h. Ông không nghĩ sẽ đâm ai nhưng một học sinh băng qua đường và bị xe tông tử vong. Dấu hiệu có lỗi của ông Cương thuộc trường hợp nào?
+  dap_an: Có lỗi vô ý do cẩu thả.
+  sai:
+    - { chon: "Không có lỗi, thuộc sự kiện bất ngờ.", vi_sao: "Chạy quá tốc độ giờ tan học thì ông phải thấy trước và có thể thấy trước hậu quả, nên không phải bất ngờ." }
+    - { chon: "Có lỗi cố ý trực tiếp.", vi_sao: "Ông không mong muốn ai chết." }
+    - { chon: "Có lỗi cố ý gián tiếp.", vi_sao: "Ông không thấy trước hậu quả và không có ý thức để mặc nó xảy ra." }
+  giai_thich: |
+    Ông Cương có thấy trước hậu quả không? Không, ông không nghĩ sẽ đâm ai. Ông có phải thấy trước và có thể thấy trước không? Có, khu dân cư đông, giờ tan học, chạy hơn gấp đôi giới hạn. Vậy là lỗi vô ý do cẩu thả (Điều 11 khoản 2), không phải bất ngờ ở Điều 20 và cũng không phải cố ý.
+
+- id: c2-dh-ts-mien-trach-nhiem-hoi-nhap
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-bay-mien-trach-nhiem-van-la-toi-pham
+  muc: "2.1"
+  nguon: { loai: luat }
+  can_cu:
+    - { van_ban: blhs, dieu: 29, khoan: 2, diem: b, trich: "Khi tiến hành điều tra, truy tố, xét xử, người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội nữa" }
+  de: Ông Đông cố ý gây thương tích cho người khác. Trong lúc xét xử, ông mắc bệnh hiểm nghèo nên không còn khả năng gây nguy hiểm cho xã hội, và Tòa án quyết định miễn trách nhiệm hình sự cho ông. Nhận định nào đúng về hành vi gây thương tích của ông Đông?
+  dap_an: Hành vi vẫn là tội phạm, ông được miễn trách nhiệm hình sự.
+  sai:
+    - { chon: "Hành vi không còn là tội phạm kể từ khi ông mắc bệnh.", vi_sao: "Bệnh xảy ra sau khi phạm tội, không làm hành vi đã thực hiện mất tính tội phạm." }
+    - { chon: "Hành vi chưa bao giờ là tội phạm vì ông được miễn trách nhiệm.", vi_sao: "Miễn trách nhiệm chỉ dành cho người phạm tội, tức hành vi đã là tội phạm." }
+    - { chon: "Hành vi là tội phạm nhưng ông phải chấp hành hình phạt như bình thường.", vi_sao: "Tòa đã miễn trách nhiệm hình sự nên không đưa ông ra chịu hình phạt." }
+  giai_thich: |
+    Khi ông Đông làm hành vi, có đủ bốn dấu hiệu không? Có, ông cố ý gây thương tích, luật quy định xử lý hình sự. Việc miễn sau đó thay đổi gì? Chỉ thay đổi cách xử lý (không đưa ra chịu hình phạt), không xóa việc hành vi đã là tội phạm. Điều 29 khoản 2 điểm b gọi ông là "người phạm tội" được miễn.
