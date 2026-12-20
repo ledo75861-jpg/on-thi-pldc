@@ -135,7 +135,7 @@ cau:
 
 - "Đáp án khác" nếu có phải là phương án sai cuối cùng và `vi_tri` khác D.
 - Phương án nhắc phương án khác viết chữ cái gốc trong `[[ ]]`: `"[[A]] và [[B]] đúng."` (cả trong `vi_sao`, `giai_thich`). Trang đổi sang chữ cái đang hiện và giữ phương án đó ở cuối, cũng như "Tất cả đều đúng/sai" và "Đáp án khác". Viết chữ cái trần ("A và B đúng") thì `kiem-tra` báo lỗi.
-- Script tính đặt trong `content/_de-cu/tinh/`, đường dẫn `tinh` tính từ `content/_de-cu/`; cần ít nhất 1 biến thể.
+- Script tính đặt trong `content/_de-cu/tinh/`, đường dẫn `tinh` tính từ `content/_de-cu/`; cần ít nhất 3 biến thể, biến thể đầu là số của đề gốc, script trả về cả giá trị của các phương án sai.
 - Kiểm bằng `npm run kiem-tra`; build ghi vào `thi-thu.json` (khóa `de_cu`).
 
 ## Trang web
