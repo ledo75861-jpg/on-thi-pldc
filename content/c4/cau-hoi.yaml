@@ -1450,3 +1450,140 @@
   - chon: Công ty phải chờ hết 40 ngày mới được báo kết quả không đạt.
     vi_sao: Trong thời gian thử việc, mỗi bên đều có quyền hủy bỏ bất cứ lúc nào.
   giai_thich: Việc hủy bỏ xảy ra khi nào? Ngày thứ 20, còn trong thời gian thử việc. Trong thời gian đó, mỗi bên có phải báo trước hay bồi thường không? Không (khoản 2 Điều 27). Công ty hủy bỏ ngay là đúng luật.
+
+# --- Thêm 20/12: câu để riêng soạn theo dạng câu trong Đề 211, 232, 243 ---
+- id: c4-t-dg-ky-su-thu-viec-90-ngay
+  nhom: thi-thu
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-thoi-gian-thu-viec
+  muc: '4.2'
+  nguon: &id001
+    loai: luat
+  can_cu:
+  - van_ban: blld
+    dieu: 25
+    khoan: 2
+    trich: Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên;
+  de: Công ty Bình Minh tuyển chị Hạnh vào vị trí kỹ sư phần mềm, công việc đòi hỏi trình độ đại học (không phải người quản lý doanh nghiệp). Hai bên thỏa thuận thử việc 90 ngày. Thỏa thuận này thế nào?
+  dap_an: Trái luật, tối đa chỉ 60 ngày
+  sai:
+  - chon: Hợp pháp, vì hai bên tự thỏa thuận
+    vi_sao: Hai bên được thỏa thuận nhưng phải trong mức tối đa của Điều 25.
+  - chon: Hợp pháp, vì tối đa là 180 ngày
+    vi_sao: 180 ngày chỉ dành cho công việc của người quản lý doanh nghiệp. Chị Hạnh là kỹ sư.
+  - chon: Trái luật, tối đa chỉ 30 ngày
+    vi_sao: 30 ngày dành cho trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ. Công việc cần trình độ đại học được tới 60 ngày.
+  giai_thich: 'Công việc của chị Hạnh cần trình độ gì? Đại học, tức từ cao đẳng trở lên. Chị có phải người quản lý doanh nghiệp không? Không. Vậy mức tối đa là 60 ngày (khoản 2 Điều 25): việc đòi hỏi trình độ cao hơn thì cần nhiều thời gian hơn để biết người đó làm được không. Thỏa thuận 90 ngày vượt mức nên trái luật.'
+- id: c4-t-dg-phuc-vu-thu-viec-hai-tuan
+  nhom: thi-thu
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-thoi-gian-thu-viec
+  muc: '4.2'
+  nguon: *id001
+  can_cu:
+  - van_ban: blld
+    dieu: 25
+    khoan: 4
+    trich: Không quá 06 ngày làm việc đối với công việc khác.
+  de: Quán ăn Phố Xưa nhận anh Lộc làm nhân viên phục vụ bàn, công việc không đòi hỏi trình độ chuyên môn. Quán yêu cầu anh thử việc 2 tuần (12 ngày làm việc). Yêu cầu này thế nào?
+  dap_an: Trái luật, tối đa 06 ngày làm việc
+  sai:
+  - chon: Hợp pháp, vì chưa quá 30 ngày
+    vi_sao: 30 ngày dành cho trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ. Phục vụ bàn không đòi hỏi trình độ là "công việc khác".
+  - chon: Hợp pháp, vì chưa quá 60 ngày
+    vi_sao: 60 ngày dành cho công việc cần trình độ từ cao đẳng trở lên.
+  - chon: Trái luật, vì việc này không được thử việc
+    vi_sao: Mọi công việc đều có thể thử việc, trừ hợp đồng dưới 01 tháng. Ở đây chỉ vượt mức thời gian.
+  giai_thich: Công việc phục vụ bàn có đòi hỏi trình độ chuyên môn không? Không, nên thuộc "công việc khác" ở khoản 4 Điều 25. Mức tối đa là bao nhiêu? 06 ngày làm việc, vì việc đơn giản thì chỉ cần ít ngày để biết người đó làm được không. 12 ngày làm việc vượt mức nên trái luật.
+- id: c4-t-dg-bao-truoc-hop-dong-18-thang
+  nhom: thi-thu
+  dang: moc-thoi-han
+  tinh_huong: true
+  the: c4-nld-bao-truoc
+  muc: '4.4'
+  nguon: *id001
+  can_cu:
+  - van_ban: blld
+    dieu: 35
+    khoan: 1
+    diem: b
+    trich: Ít nhất 30 ngày nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng;
+  de: Chị Ngọc làm việc theo hợp đồng lao động xác định thời hạn 18 tháng. Vì lý do cá nhân (không thuộc trường hợp được nghỉ ngay), ngày 01/3 chị báo công ty và ngày 20/3 nghỉ hẳn. Chị Ngọc đã báo trước đúng luật chưa?
+  dap_an: Chưa, phải báo trước ít nhất 30 ngày
+  sai:
+  - chon: Rồi, chỉ cần báo trước 03 ngày làm việc
+    vi_sao: 03 ngày làm việc dành cho hợp đồng dưới 12 tháng. Hợp đồng của chị Ngọc 18 tháng.
+  - chon: Chưa, phải báo trước ít nhất 45 ngày
+    vi_sao: 45 ngày dành cho hợp đồng không xác định thời hạn.
+  - chon: Rồi, chỉ cần báo trước 15 ngày
+    vi_sao: Điều 35 không có mức 15 ngày cho người lao động.
+  giai_thich: Chị Ngọc làm theo loại hợp đồng nào? Xác định thời hạn 18 tháng, nằm trong khoảng 12 đến 36 tháng. Mức báo trước là bao nhiêu? Ít nhất 30 ngày (điểm b khoản 1 Điều 35). Từ 01/3 đến 20/3 chưa đủ 30 ngày, nên chị báo trước chưa đúng luật.
+- id: c4-t-dg-tra-luong-tre-nghi-ngay
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-nld-khong-bao-truoc
+  muc: '4.4'
+  nguon: *id001
+  can_cu:
+  - van_ban: blld
+    dieu: 35
+    khoan: 2
+    diem: b
+    trich: Không được trả đủ lương hoặc trả lương không đúng thời hạn, trừ trường hợp quy định tại khoản 4 Điều 97 của Bộ luật này;
+  de: Anh Hải làm việc theo hợp đồng lao động 2 năm. Ba tháng liền công ty trả lương trễ hạn từ 10 đến 20 ngày, không có lý do bất khả kháng. Anh Hải muốn nghỉ việc. Anh phải làm thế nào?
+  dap_an: Được nghỉ ngay, không cần báo trước
+  sai:
+  - chon: Phải báo trước ít nhất 30 ngày
+    vi_sao: Đó là mức báo trước thông thường cho hợp đồng 12 đến 36 tháng. Bị trả lương không đúng hạn thì không cần báo trước.
+  - chon: Phải báo trước ít nhất 45 ngày
+    vi_sao: 45 ngày dành cho hợp đồng không xác định thời hạn, và ở đây không cần báo trước.
+  - chon: Phải chờ hết hợp đồng mới được nghỉ
+    vi_sao: Người lao động có quyền đơn phương chấm dứt hợp đồng; trả lương không đúng hạn còn cho phép nghỉ ngay.
+  giai_thich: Công ty có trả lương đúng thời hạn không? Không, trễ ba tháng liền. Đây có phải trường hợp người lao động được nghỉ không cần báo trước không? Có, điểm b khoản 2 Điều 35. Vậy anh Hải được đơn phương chấm dứt hợp đồng ngay, không cần báo trước.
+- id: c4-t-dg-trai-luat-nhan-lai
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-trai-luat-nsdld
+  muc: '4.4'
+  nguon: *id001
+  can_cu:
+  - van_ban: blld
+    dieu: 41
+    khoan: 1
+    trich: Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động.
+  de: Công ty Hưng Thịnh đơn phương chấm dứt hợp đồng lao động không xác định thời hạn với anh Toàn trái pháp luật. Anh Toàn muốn quay lại làm việc. Nghĩa vụ nào sau đây là của công ty?
+  dap_an: Nhận anh Toàn trở lại theo hợp đồng đã giao kết
+  sai:
+  - chon: Chỉ trả trợ cấp thôi việc cho anh Toàn rồi thôi
+    vi_sao: Trợ cấp thôi việc dành cho trường hợp người lao động không muốn quay lại (khoản 2 Điều 41). Anh Toàn muốn quay lại.
+  - chon: Trả thêm cho anh ít nhất 01 tháng tiền lương
+    vi_sao: Khoản trả thêm ít nhất bằng 02 tháng tiền lương, không phải 01 tháng.
+  - chon: Ký với anh Toàn một hợp đồng mới có thời hạn
+    vi_sao: Công ty phải nhận lại theo hợp đồng đã giao kết, không được đổi sang hợp đồng mới.
+  giai_thich: 'Công ty chấm dứt hợp đồng đúng hay trái luật? Trái luật. Anh Toàn có muốn quay lại không? Có, nên áp dụng khoản 1 Điều 41: công ty phải nhận anh trở lại theo hợp đồng đã giao kết, trả lương, bảo hiểm những ngày anh không được làm và trả thêm ít nhất 02 tháng tiền lương.'
+- id: c4-t-dg-lam-khong-tron-thoi-gian
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-hdld-khai-niem
+  muc: '4.3'
+  nguon: *id001
+  can_cu:
+  - van_ban: blld
+    dieu: 32
+    khoan: 3
+    trich: Người lao động làm việc không trọn thời gian được hưởng lương; bình đẳng trong thực hiện quyền và nghĩa vụ với người lao động làm việc trọn thời gian; bình đẳng về cơ hội, không bị phân biệt đối xử, bảo đảm an toàn, vệ sinh lao động.
+  de: Sinh viên Kiên giao kết hợp đồng lao động làm pha chế 4 giờ mỗi ngày tại một quán cà phê. Nhận định nào sau đây đúng?
+  dap_an: Kiên bình đẳng về quyền, nghĩa vụ với người làm trọn thời gian
+  sai:
+  - chon: Kiên chỉ được nhận thù lao, không được hưởng lương
+    vi_sao: Người làm việc không trọn thời gian vẫn được hưởng lương (khoản 3 Điều 32).
+  - chon: Quán không phải bảo đảm an toàn, vệ sinh lao động cho Kiên
+    vi_sao: Người làm việc không trọn thời gian vẫn được bảo đảm an toàn, vệ sinh lao động.
+  - chon: Quán được ưu tiên người làm trọn thời gian khi xét thưởng
+    vi_sao: Người làm việc không trọn thời gian được bình đẳng về cơ hội, không bị phân biệt đối xử.
+  giai_thich: 'Kiên làm 4 giờ mỗi ngày, ngắn hơn thời gian làm việc bình thường, vậy Kiên là ai theo Điều 32? Người lao động làm việc không trọn thời gian. Người này có bị đối xử kém hơn không? Không: được hưởng lương, bình đẳng về quyền, nghĩa vụ, cơ hội và được bảo đảm an toàn, vệ sinh lao động (khoản 3 Điều 32).'

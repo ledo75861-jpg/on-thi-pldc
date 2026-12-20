@@ -1991,3 +1991,484 @@
   - x: 9
     x_txt: 9 năm
     kep: Tù chung thân và 9 năm tù
+
+# --- Thêm 20/12: câu để riêng soạn theo dạng câu trong Đề 211, 232, 243 ---
+- id: c2-tt-dg-ctkgg-tu-tam-giam
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-toi
+  muc: '2.2'
+  nguon: &id001
+    loai: luat
+  can_cu:
+  - &id003
+    van_ban: blhs
+    dieu: 55
+    khoan: 1
+    diem: b
+    trich: Nếu các hình phạt đã tuyên là cải tạo không giam giữ, tù có thời hạn, thì hình phạt cải tạo không giam giữ được chuyển đổi thành hình phạt tù theo tỷ lệ cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù để tổng hợp thành hình phạt chung theo quy định tại điểm a khoản 1 Điều này;
+  - &id004
+    van_ban: blhs
+    dieu: 38
+    trich: Thời gian tạm giữ, tạm giam được trừ vào thời hạn chấp hành hình phạt tù, cứ 01 ngày tạm giữ, tạm giam bằng 01 ngày tù.
+  tinh: tinh/tt-ctkgg-tu-tam-giam.py
+  de: 'Anh Hòa bị bắt tạm giam {{g_txt}} rồi bị Tòa án xét xử cùng một lần về hai tội: tội thứ nhất {{c_txt}} cải tạo không giam giữ, tội thứ hai {{t_txt}} tù. Sau khi tổng hợp, anh Hòa còn phải chấp hành bao nhiêu?'
+  dap_an: '{{con}}'
+  sai:
+  - chon: '{{s1}}'
+    vi_sao: Đây là hình phạt chung, quên trừ {{g_txt}} tạm giam. Đề hỏi phần còn phải chấp hành.
+  - chon: '{{s2}}'
+    vi_sao: Cộng thẳng {{c_txt}} cải tạo không giam giữ vào tù. Phải đổi 3 ngày cải tạo không giam giữ thành 1 ngày tù trước.
+  - chon: '{{s3}}'
+    vi_sao: Bỏ hình phạt cải tạo không giam giữ. Khi có cả cải tạo không giam giữ và tù, phải đổi ra tù rồi cộng vào.
+  giai_thich: Hai hình phạt của anh Hòa có cùng loại không? Không, một là cải tạo không giam giữ, một là tù, nên đổi {{c_txt}} cải tạo không giam giữ ra {{doi}} tù (điểm b khoản 1 Điều 55). Hình phạt chung là bao nhiêu? {{t_txt}} + {{doi}} = {{chung_txt}} tù. Thời gian tạm giam có được trừ không? Có, 1 ngày tạm giam bằng 1 ngày tù (Điều 38). Còn phải chấp hành {{chung_txt}} − {{g_txt}} = {{con}}.
+  bien_the:
+  - c: 24
+    t: 120
+    g: 5
+    c_txt: 2 năm
+    t_txt: 10 năm
+    g_txt: 5 tháng
+    doi: 8 tháng
+    chung_txt: 10 năm 8 tháng
+    con: 10 năm 3 tháng tù
+    s1: 10 năm 8 tháng tù
+    s2: 11 năm 7 tháng tù
+    s3: 9 năm 7 tháng tù
+  - c: 18
+    t: 96
+    g: 3
+    c_txt: 1 năm 6 tháng
+    t_txt: 8 năm
+    g_txt: 3 tháng
+    doi: 6 tháng
+    chung_txt: 8 năm 6 tháng
+    con: 8 năm 3 tháng tù
+    s1: 8 năm 6 tháng tù
+    s2: 9 năm 3 tháng tù
+    s3: 7 năm 9 tháng tù
+  - c: 30
+    t: 84
+    g: 6
+    c_txt: 2 năm 6 tháng
+    t_txt: 7 năm
+    g_txt: 6 tháng
+    doi: 10 tháng
+    chung_txt: 7 năm 10 tháng
+    con: 7 năm 4 tháng tù
+    s1: 7 năm 10 tháng tù
+    s2: 9 năm tù
+    s3: 6 năm 6 tháng tù
+  - c: 12
+    t: 60
+    g: 2
+    c_txt: 1 năm
+    t_txt: 5 năm
+    g_txt: 2 tháng
+    doi: 4 tháng
+    chung_txt: 5 năm 4 tháng
+    con: 5 năm 2 tháng tù
+    s1: 5 năm 4 tháng tù
+    s2: 5 năm 10 tháng tù
+    s3: 4 năm 10 tháng tù
+- id: c2-tt-dg-toi-moi-cham-tran
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-toi-moi
+  muc: '2.2'
+  nguon: *id001
+  can_cu:
+  - &id002
+    van_ban: blhs
+    dieu: 56
+    khoan: 2
+    trich: Khi xét xử một người đang phải chấp hành một bản án mà lại thực hiện hành vi phạm tội mới, Tòa án quyết định hình phạt đối với tội mới, sau đó tổng hợp với phần hình phạt chưa chấp hành của bản án trước rồi quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này.
+  - &id005
+    van_ban: blhs
+    dieu: 55
+    khoan: 1
+    diem: a
+    trich: Nếu các hình phạt đã tuyên cùng là cải tạo không giam giữ hoặc cùng là tù có thời hạn, thì các hình phạt đó được cộng lại thành hình phạt chung; hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn;
+  tinh: tinh/tt-toi-moi-cham-tran.py
+  de: Ông Hào đang chấp hành bản án {{a_txt}} tù. Khi đã chấp hành được {{d_txt}}, ông đánh bạn tù trong trại và bị Tòa án tuyên {{b_txt}} tù về tội mới. Hình phạt chung của ông Hào là bao nhiêu?
+  dap_an: '{{chung}}'
+  sai:
+  - chon: '{{s1}}'
+    vi_sao: Cộng nguyên {{a_txt}} của bản án trước. Phạm tội mới thì chỉ lấy phần chưa chấp hành, và tổng không được vượt 30 năm.
+  - chon: '{{s2}}'
+    vi_sao: Chỉ lấy hình phạt của tội mới. Phải tổng hợp với phần chưa chấp hành của bản án trước.
+  - chon: '{{s3}}'
+    vi_sao: Chỉ lấy phần còn lại của bản án trước, bỏ quên {{b_txt}} của tội mới.
+  giai_thich: 'Ông Hào phạm tội mới khi nào? Khi đang chấp hành bản án, nên áp dụng khoản 2 Điều 56: lấy phần chưa chấp hành {{a_txt}} − {{d_txt}} = {{con_lai}}. Cộng với tội mới được bao nhiêu? {{con_lai}} + {{b_txt}} = {{tong}}. Có vượt trần 30 năm của điểm a khoản 1 Điều 55 không? Tổng {{buoc_tran}}. Hình phạt chung là {{chung}}.'
+  bien_the:
+  - a: 240
+    d: 36
+    b: 180
+    a_txt: 20 năm
+    d_txt: 3 năm
+    b_txt: 15 năm
+    con_lai: 17 năm
+    tong: 32 năm
+    buoc_tran: vượt 30 năm nên hạ xuống 30 năm
+    chung: 30 năm tù
+    s1: 35 năm tù
+    s2: 15 năm tù
+    s3: 17 năm tù
+  - a: 216
+    d: 72
+    b: 120
+    a_txt: 18 năm
+    d_txt: 6 năm
+    b_txt: 10 năm
+    con_lai: 12 năm
+    tong: 22 năm
+    buoc_tran: không vượt 30 năm nên giữ nguyên
+    chung: 22 năm tù
+    s1: 28 năm tù
+    s2: 10 năm tù
+    s3: 12 năm tù
+  - a: 180
+    d: 48
+    b: 210
+    a_txt: 15 năm
+    d_txt: 4 năm
+    b_txt: 17 năm 6 tháng
+    con_lai: 11 năm
+    tong: 28 năm 6 tháng
+    buoc_tran: không vượt 30 năm nên giữ nguyên
+    chung: 28 năm 6 tháng tù
+    s1: 32 năm 6 tháng tù
+    s2: 17 năm 6 tháng tù
+    s3: 11 năm tù
+  - a: 228
+    d: 24
+    b: 168
+    a_txt: 19 năm
+    d_txt: 2 năm
+    b_txt: 14 năm
+    con_lai: 17 năm
+    tong: 31 năm
+    buoc_tran: vượt 30 năm nên hạ xuống 30 năm
+    chung: 30 năm tù
+    s1: 33 năm tù
+    s2: 14 năm tù
+    s3: 17 năm tù
+- id: c2-tt-dg-ctkgg-dang-chap-hanh-toi-moi
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-toi-moi
+  muc: '2.2'
+  nguon: *id001
+  can_cu:
+  - *id002
+  - *id003
+  - *id004
+  tinh: tinh/tt-ctkgg-dang-chap-hanh-toi-moi.py
+  de: Chị Ngân bị tuyên {{c_txt}} cải tạo không giam giữ. Khi đã chấp hành được {{x_txt}}, chị phạm tội mới, bị tạm giam {{g_txt}} rồi bị Tòa án tuyên {{t_txt}} tù. Kể từ ngày tuyên án tội mới, chị Ngân còn phải chấp hành bao nhiêu?
+  dap_an: '{{con}}'
+  sai:
+  - chon: '{{s1}}'
+    vi_sao: Đổi cả {{c_txt}} ra tù, quên trừ {{x_txt}} cải tạo không giam giữ đã chấp hành. Chỉ phần chưa chấp hành mới tổng hợp.
+  - chon: '{{s2}}'
+    vi_sao: Đây là hình phạt chung, quên trừ {{g_txt}} tạm giam vì tội mới.
+  - chon: '{{s3}}'
+    vi_sao: Cộng thẳng {{con_ct}} cải tạo không giam giữ vào tù, không đổi 3 ngày thành 1 ngày tù.
+  giai_thich: 'Chị Ngân phạm tội mới lúc nào? Khi đang chấp hành án, nên lấy phần chưa chấp hành: {{c_txt}} − {{x_txt}} = {{con_ct}} cải tạo không giam giữ (khoản 2 Điều 56). Phần này có cộng thẳng vào tù được không? Không, phải đổi 3 ngày thành 1 ngày tù, được {{doi}} (điểm b khoản 1 Điều 55). Hình phạt chung {{t_txt}} + {{doi}} = {{chung_txt}} tù. Thời gian tạm giam có được trừ không? Có, 1 ngày bằng 1 ngày tù (Điều 38). Còn phải chấp hành {{con}}.'
+  bien_the:
+  - c: 24
+    x: 9
+    t: 48
+    g: 4
+    c_txt: 2 năm
+    x_txt: 9 tháng
+    t_txt: 4 năm
+    g_txt: 4 tháng
+    con_ct: 1 năm 3 tháng
+    doi: 5 tháng
+    chung_txt: 4 năm 5 tháng
+    con: 4 năm 1 tháng tù
+    s1: 4 năm 4 tháng tù
+    s2: 4 năm 5 tháng tù
+    s3: 4 năm 11 tháng tù
+  - c: 30
+    x: 12
+    t: 24
+    g: 3
+    c_txt: 2 năm 6 tháng
+    x_txt: 1 năm
+    t_txt: 2 năm
+    g_txt: 3 tháng
+    con_ct: 1 năm 6 tháng
+    doi: 6 tháng
+    chung_txt: 2 năm 6 tháng
+    con: 2 năm 3 tháng tù
+    s1: 2 năm 7 tháng tù
+    s2: 2 năm 6 tháng tù
+    s3: 3 năm 3 tháng tù
+  - c: 21
+    x: 9
+    t: 60
+    g: 5
+    c_txt: 1 năm 9 tháng
+    x_txt: 9 tháng
+    t_txt: 5 năm
+    g_txt: 5 tháng
+    con_ct: 1 năm
+    doi: 4 tháng
+    chung_txt: 5 năm 4 tháng
+    con: 4 năm 11 tháng tù
+    s1: 5 năm 2 tháng tù
+    s2: 5 năm 4 tháng tù
+    s3: 5 năm 7 tháng tù
+  - c: 36
+    x: 6
+    t: 42
+    g: 4
+    c_txt: 3 năm
+    x_txt: 6 tháng
+    t_txt: 3 năm 6 tháng
+    g_txt: 4 tháng
+    con_ct: 2 năm 6 tháng
+    doi: 10 tháng
+    chung_txt: 4 năm 4 tháng
+    con: 4 năm tù
+    s1: 4 năm 2 tháng tù
+    s2: 4 năm 4 tháng tù
+    s3: 5 năm 8 tháng tù
+- id: c2-tt-dg-ba-toi-co-ctkgg
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-nhieu-toi
+  muc: '2.2'
+  nguon: *id001
+  can_cu:
+  - *id003
+  - *id005
+  tinh: tinh/tt-ba-toi-co-ctkgg.py
+  de: Bị cáo Khôi bị Tòa án xét xử cùng một lần về ba tội, bị tuyên {{t1_txt}} tù, {{t2_txt}} tù và {{c_txt}} cải tạo không giam giữ. Hình phạt chung của Khôi là bao nhiêu?
+  dap_an: '{{chung}}'
+  sai:
+  - chon: '{{s1}}'
+    vi_sao: Cộng thẳng {{c_txt}} cải tạo không giam giữ vào tù. Phải đổi 3 ngày thành 1 ngày tù.
+  - chon: '{{s2}}'
+    vi_sao: Bỏ hình phạt cải tạo không giam giữ. Hình phạt này vẫn phải đổi ra tù và cộng vào.
+  - chon: '{{s3}}'
+    vi_sao: 'Đổi ngược: nhân 3 thay vì chia 3. Cải tạo không giam giữ nhẹ hơn tù nên 3 ngày mới bằng 1 ngày tù.'
+  giai_thich: Ba hình phạt của Khôi có cùng loại không? Không, có hai hình phạt tù và một hình phạt cải tạo không giam giữ. Đổi thế nào? {{c_txt}} cải tạo không giam giữ chia 3 được {{doi}} tù (điểm b khoản 1 Điều 55). Cộng lại {{t1_txt}} + {{t2_txt}} + {{doi}}, không vượt 30 năm, nên hình phạt chung là {{chung}}.
+  bien_the:
+  - t1: 48
+    t2: 30
+    c: 18
+    t1_txt: 4 năm
+    t2_txt: 2 năm 6 tháng
+    c_txt: 1 năm 6 tháng
+    doi: 6 tháng
+    chung: 7 năm tù
+    s1: 8 năm tù
+    s2: 6 năm 6 tháng tù
+    s3: 11 năm tù
+  - t1: 60
+    t2: 42
+    c: 24
+    t1_txt: 5 năm
+    t2_txt: 3 năm 6 tháng
+    c_txt: 2 năm
+    doi: 8 tháng
+    chung: 9 năm 2 tháng tù
+    s1: 10 năm 6 tháng tù
+    s2: 8 năm 6 tháng tù
+    s3: 14 năm 6 tháng tù
+  - t1: 36
+    t2: 18
+    c: 15
+    t1_txt: 3 năm
+    t2_txt: 1 năm 6 tháng
+    c_txt: 1 năm 3 tháng
+    doi: 5 tháng
+    chung: 4 năm 11 tháng tù
+    s1: 5 năm 9 tháng tù
+    s2: 4 năm 6 tháng tù
+    s3: 8 năm 3 tháng tù
+  - t1: 120
+    t2: 96
+    c: 36
+    t1_txt: 10 năm
+    t2_txt: 8 năm
+    c_txt: 3 năm
+    doi: 1 năm
+    chung: 19 năm tù
+    s1: 21 năm tù
+    s2: 18 năm tù
+    s3: 27 năm tù
+- id: c2-tt-dg-hai-ctkgg-tam-giam
+  nhom: thi-thu
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-cai-tao-khong-giam-giu
+  muc: '2.2'
+  nguon: *id001
+  can_cu:
+  - *id005
+  - van_ban: blhs
+    dieu: 36
+    trich: Nếu người bị kết án đã bị tạm giữ, tạm giam thì thời gian tạm giữ, tạm giam được trừ vào thời gian chấp hành hình phạt cải tạo không giam giữ, cứ 01 ngày tạm giữ, tạm giam bằng 03 ngày cải tạo không giam giữ.
+  tinh: tinh/tt-hai-ctkgg-tam-giam.py
+  de: Chị Thoa bị tạm giam {{g_txt}} rồi bị Tòa án xét xử cùng một lần về hai tội, bị tuyên {{c1_txt}} và {{c2_txt}} cải tạo không giam giữ. Sau khi tổng hợp, chị Thoa còn phải chấp hành bao nhiêu cải tạo không giam giữ?
+  dap_an: '{{con}}'
+  sai:
+  - chon: '{{s1}}'
+    vi_sao: Trừ tạm giam theo tỷ lệ 1 ngày bằng 1 ngày. Với cải tạo không giam giữ, 1 ngày tạm giam bằng 3 ngày.
+  - chon: '{{s2}}'
+    vi_sao: 'Quên trần: hình phạt chung cải tạo không giam giữ không vượt quá 03 năm.'
+  - chon: '{{s3}}'
+    vi_sao: Vừa quên trần 03 năm, vừa trừ tạm giam theo tỷ lệ 1 ngày bằng 1 ngày.
+  giai_thich: Hai hình phạt của chị Thoa cùng loại không? Có, cùng là cải tạo không giam giữ, cộng lại được {{tong}}. Có vượt trần không? Có, trần là 03 năm (điểm a khoản 1 Điều 55), nên hình phạt chung là 3 năm. Tạm giam {{g_txt}} trừ bao nhiêu? 1 ngày tạm giam bằng 3 ngày cải tạo không giam giữ (Điều 36), tức trừ {{tru}}. Còn phải chấp hành {{con}} cải tạo không giam giữ.
+  bien_the:
+  - c1: 24
+    c2: 18
+    g: 2
+    c1_txt: 2 năm
+    c2_txt: 1 năm 6 tháng
+    g_txt: 2 tháng
+    tong: 3 năm 6 tháng
+    tru: 6 tháng
+    con: 2 năm 6 tháng
+    s1: 2 năm 10 tháng
+    s2: 3 năm
+    s3: 3 năm 4 tháng
+  - c1: 20
+    c2: 20
+    g: 1
+    c1_txt: 1 năm 8 tháng
+    c2_txt: 1 năm 8 tháng
+    g_txt: 1 tháng
+    tong: 3 năm 4 tháng
+    tru: 3 tháng
+    con: 2 năm 9 tháng
+    s1: 2 năm 11 tháng
+    s2: 3 năm 1 tháng
+    s3: 3 năm 3 tháng
+  - c1: 30
+    c2: 15
+    g: 3
+    c1_txt: 2 năm 6 tháng
+    c2_txt: 1 năm 3 tháng
+    g_txt: 3 tháng
+    tong: 3 năm 9 tháng
+    tru: 9 tháng
+    con: 2 năm 3 tháng
+    s1: 2 năm 9 tháng
+    s2: 3 năm
+    s3: 3 năm 6 tháng
+  - c1: 24
+    c2: 24
+    g: 4
+    c1_txt: 2 năm
+    c2_txt: 2 năm
+    g_txt: 4 tháng
+    tong: 4 năm
+    tru: 1 năm
+    con: 2 năm
+    s1: 2 năm 8 tháng
+    s2: 3 năm
+    s3: 3 năm 8 tháng
+- id: c2-tt-dg-truc-xuat-bo-sung
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-hinh-phat-chinh-bo-sung
+  muc: '2.2'
+  nguon: *id001
+  can_cu:
+  - van_ban: blhs
+    dieu: 37
+    trich: Trục xuất được Tòa án áp dụng là hình phạt chính hoặc hình phạt bổ sung trong từng trường hợp cụ thể.
+  - van_ban: blhs
+    dieu: 32
+    khoan: 3
+    trich: Đối với mỗi tội phạm, người phạm tội chỉ bị áp dụng một hình phạt chính và có thể bị áp dụng một hoặc một số hình phạt bổ sung.
+  de: Ông John, người nước ngoài, phạm một tội và bị Tòa án tuyên 3 năm tù, kèm trục xuất. Trục xuất trong bản án này là gì?
+  dap_an: Hình phạt bổ sung
+  sai:
+  - chon: Hình phạt chính thứ hai
+    vi_sao: Mỗi tội chỉ có một hình phạt chính (khoản 3 Điều 32). Ở đây hình phạt chính đã là 3 năm tù.
+  - chon: Biện pháp tư pháp
+    vi_sao: Trục xuất nằm trong danh sách hình phạt của Điều 32, không phải biện pháp tư pháp.
+  - chon: Biện pháp xử lý hành chính
+    vi_sao: Trục xuất ở đây do Tòa án tuyên trong bản án hình sự, là hình phạt.
+  giai_thich: Một tội có thể có mấy hình phạt chính? Chỉ một (khoản 3 Điều 32), và ở đây đã là 3 năm tù. Trục xuất có thể đóng vai trò nào? Hình phạt chính hoặc bổ sung tùy trường hợp (Điều 37). Vì tù đã là hình phạt chính, trục xuất là hình phạt bổ sung.
+- id: c2-tt-dg-15-tuoi-cuop-giat-khoan-2
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c2-tuoi-chiu-trach-nhiem
+  muc: '2.1'
+  nguon: *id001
+  can_cu:
+  - van_ban: blhs
+    dieu: 12
+    khoan: 2
+    trich: Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng quy định tại một trong các điều 123, 134, 141, 142, 143, 144, 150, 151, 168, 169, 170, 171,
+  - van_ban: blhs
+    dieu: 9
+    khoan: 1
+    diem: c
+    trich: Tội phạm rất nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội rất lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là từ trên 07 năm tù đến 15 năm tù;
+  de: Tín, 15 tuổi, giật túi xách trị giá 60 triệu đồng của một người đi đường, thuộc khoản 2 Điều 171 Bộ luật Hình sự (phạt tù từ 03 năm đến 10 năm). Tín có phải chịu trách nhiệm hình sự không?
+  dap_an: Có, vì đây là tội rất nghiêm trọng thuộc Điều 171
+  sai:
+  - chon: Có, vì từ đủ 14 tuổi phải chịu mọi tội phạm
+    vi_sao: Chịu mọi tội phạm là người từ đủ 16 tuổi (khoản 1 Điều 12). Người 14 đến dưới 16 tuổi chỉ chịu một số tội.
+  - chon: Không, vì Tín chưa đủ 16 tuổi
+    vi_sao: Người từ đủ 14 đến dưới 16 tuổi vẫn chịu trách nhiệm về tội rất nghiêm trọng, đặc biệt nghiêm trọng trong danh sách khoản 2 Điều 12.
+  - chon: Không, vì khung này chỉ là tội nghiêm trọng
+    vi_sao: Mức cao nhất của khung là 10 năm, trên 07 năm, nên là tội rất nghiêm trọng (điểm c khoản 1 Điều 9).
+  giai_thich: Tín bao nhiêu tuổi? 15, nên xét khoản 2 Điều 12. Khung Tín bị truy cứu thuộc loại tội nào? Mức cao nhất 10 năm tù, trên 07 đến 15 năm, nên là tội rất nghiêm trọng. Điều 171 có trong danh sách khoản 2 Điều 12 không? Có. Vậy Tín phải chịu trách nhiệm hình sự.
+- id: c2-tt-dg-dot-rom-qua-tu-tin
+  nhom: thi-thu
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-vo-y-pham-toi
+  muc: '2.1'
+  nguon: *id001
+  can_cu:
+  - van_ban: blhs
+    dieu: 11
+    khoan: 1
+    trich: Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được;
+  de: Ông Tám đốt rơm ngoài ruộng sát kho lúa nhà bên. Ông biết lửa có thể bén sang kho, nên đào rãnh ngăn và nghĩ rãnh đủ chặn lửa. Gió đổi chiều, lửa vượt rãnh làm cháy kho. Lỗi của ông Tám là gì?
+  dap_an: Vô ý vì quá tự tin
+  sai:
+  - chon: Cố ý gián tiếp
+    vi_sao: Cố ý gián tiếp là để mặc cho hậu quả xảy ra. Ông Tám đào rãnh để ngăn, tức không để mặc.
+  - chon: Vô ý do cẩu thả
+    vi_sao: Cẩu thả là không thấy trước hậu quả. Ông Tám đã thấy trước lửa có thể bén sang kho.
+  - chon: Không có lỗi vì gió đổi chiều bất ngờ
+    vi_sao: Sự kiện bất ngờ là không thể thấy trước. Ông Tám đã thấy trước và chủ động đốt sát kho.
+  giai_thich: Ông Tám có thấy trước lửa có thể làm cháy kho không? Có, nên ông mới đào rãnh. Ông có để mặc hậu quả không? Không, ông tin rãnh sẽ chặn được lửa. Thấy trước nhưng cho rằng ngăn ngừa được là vô ý vì quá tự tin (khoản 1 Điều 11).
+- id: c2-tt-dg-day-dien-gian-tiep
+  nhom: thi-thu
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-co-y-pham-toi
+  muc: '2.1'
+  nguon: *id001
+  can_cu:
+  - van_ban: blhs
+    dieu: 10
+    khoan: 2
+    trich: Người phạm tội nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó có thể xảy ra, tuy không mong muốn nhưng vẫn có ý thức để mặc cho hậu quả xảy ra.
+  de: Bà Năm giăng dây điện trần quanh vườn xoài không rào, sát lối đi người dân hay qua lại, không đặt biển báo. Bà biết có thể có người bị điện giật chết, không muốn vậy nhưng nghĩ "ai vào thì ráng chịu". Một người đi tắt qua vườn bị điện giật chết. Lỗi của bà Năm là gì?
+  dap_an: Cố ý gián tiếp
+  sai:
+  - chon: Cố ý trực tiếp
+    vi_sao: Cố ý trực tiếp là mong muốn hậu quả. Bà Năm không muốn có người chết.
+  - chon: Vô ý vì quá tự tin
+    vi_sao: Quá tự tin là tin hậu quả không xảy ra hoặc ngăn được. Bà Năm không làm gì để ngăn và để mặc.
+  - chon: Vô ý do cẩu thả
+    vi_sao: Cẩu thả là không thấy trước hậu quả. Bà Năm đã thấy trước có thể có người chết.
+  giai_thich: Bà Năm có thấy trước có thể có người bị điện giật chết không? Có. Bà có mong muốn hậu quả đó không? Không. Bà có làm gì để ngăn không, như rào vườn hay đặt biển báo? Không, bà mặc kệ "ai vào thì ráng chịu". Thấy trước, không mong muốn nhưng để mặc là cố ý gián tiếp (khoản 2 Điều 10).
