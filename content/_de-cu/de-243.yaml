@@ -466,7 +466,7 @@ cau:
       - chon: "165,325 triệu đồng."
         vi_sao: "Không ra từ cách tính đúng nào."
       - chon: "Đáp án khác"
-        vi_sao: "Phương án B đúng."
+        vi_sao: "Phương án [[B]] đúng."
     giai_thich: "Ông Z có phần gì từ anh C không? Có: di sản C là 400 triệu, chia cho H, X, Y, ông Z, bà B, mỗi người 80 triệu. Di sản ông Z là 730 + 80 = 810 triệu. Theo di chúc D, E mỗi người 202,5 triệu; 405 triệu còn lại chia theo pháp luật cho bà B, C (X, Y thế vị), D, E, mỗi suất 101,25 triệu. Bà B có đủ hai phần ba suất không? Một suất tính trên cả di sản là 810/4 = 202,5 triệu, hai phần ba là 135 triệu; bà mới có 101,25 nên thiếu 33,75 triệu, lấy từ phần của D và E theo di chúc, mỗi người 16,875 triệu. E được 202,5 + 101,25 - 16,875 = 286,875 triệu."
 
   - id: c1-dc243-24-chu-quyen-nhan-dan

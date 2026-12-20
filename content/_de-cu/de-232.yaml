@@ -233,7 +233,7 @@ cau:
       - chon: "Phòng ngừa và cải tạo phạm tội."
         vi_sao: "Giáo dục, cải tạo là mục đích của hình phạt (Điều 31 BLHS), không phải của tạm giam."
       - chon: "Tất cả đều đúng."
-        vi_sao: "Hai phương án B và C sai nên không thể tất cả đều đúng."
+        vi_sao: "Hai phương án [[B]] và [[C]] sai nên không thể tất cả đều đúng."
     giai_thich: Tạm giam là biện pháp ngăn chặn trong tố tụng hình sự (khoản 1 Điều 109 BLTTHS), dùng khi người bị buộc tội có thể gây khó khăn cho việc điều tra, truy tố, xét xử, tiếp tục phạm tội, hoặc để bảo đảm thi hành án. Người bị tạm giam chưa bị kết án nên tạm giam không nhằm trừng trị hay cải tạo.
 
   - id: c3-dc232-12-tai-hai-phan-ba
@@ -405,8 +405,8 @@ cau:
         vi_sao: "Di chúc đã có hiệu lực; người thừa kế được tự định đoạt phần mình nhận, kể cả chia lại cho người khác."
       - chon: "Sai, vì ông Lập không chia cho Quốc và Hoa nên Quốc và Hoa không có quyền tham gia thỏa thuận."
         vi_sao: "Ba người thừa kế tự nguyện nhường một phần cho Quốc và Hoa; luật dân sự tôn trọng thỏa thuận tự nguyện đó."
-      - chon: "A, B đúng."
-        vi_sao: "A và B đều sai."
+      - chon: "[[A]], [[B]] đúng."
+        vi_sao: "[[A]] và [[B]] đều sai."
     giai_thich: Sau khi ông Lập chết, di sản thuộc về ai? Lăng, Lân, Lâm theo di chúc. Họ có được thỏa thuận cách chia, kể cả nhường phần cho người khác không? Có, quan hệ dân sự dựa trên tự do, tự nguyện thỏa thuận (khoản 2 Điều 3) và người thừa kế được họp mặt thỏa thuận cách phân chia (Điều 656). Thỏa thuận phải lập thành văn bản.
 
   - id: c3-dc232-20-con-nuoi-15-tuoi
@@ -629,8 +629,8 @@ cau:
         vi_sao: "Đương nhiên xóa án tích không đòi điều kiện cải tạo tốt; điều kiện là chấp hành xong bản án và không phạm tội mới trong thời hạn luật định."
       - chon: "Sau 7 năm kể từ ngày chấp hành xong hình phạt tù."
         vi_sao: "Không có mốc 7 năm ở khoản 2 Điều 70."
-      - chon: "A và C đều đúng."
-        vi_sao: "A sai nên phương án này sai."
+      - chon: "[[A]] và [[C]] đều đúng."
+        vi_sao: "[[A]] sai nên phương án này sai."
     giai_thich: Tội của bà Mỹ có thuộc Chương XIII, XXVI không? Không, mua bán trái phép chất ma túy được đương nhiên xóa án tích (Điều 70). Bà Mỹ bị phạt tù bao lâu? 18 năm, tức trên 15 năm, nên thời hạn là 05 năm kể từ khi chấp hành xong hình phạt chính (điểm d khoản 2).
 
   - id: c2-dc232-31-an-treo-tam-giam
@@ -780,7 +780,7 @@ cau:
       - chon: "Sai, vì đây là tội nghiêm trọng nên chỉ áp dụng cho người đã thành niên."
         vi_sao: "Người từ đủ 16 tuổi (chưa thành niên) vẫn chịu trách nhiệm về mọi tội phạm; mốc ở đây là 16 tuổi, không phải 18 tuổi."
       - chon: "Tất cả đều đúng."
-        vi_sao: "Hai phương án A và C sai."
+        vi_sao: "Hai phương án [[A]] và [[C]] sai."
     giai_thich: Tội của hai người thuộc loại nào? Khoản 1 Điều 171 cao nhất 5 năm tù nên là tội nghiêm trọng. Người 15 tuổi chịu trách nhiệm hình sự về loại tội nào? Chỉ tội rất nghiêm trọng, đặc biệt nghiêm trọng ở các điều được liệt kê (khoản 2 Điều 12). Vậy Lê Áp không phải chịu trách nhiệm hình sự, không bị áp dụng hình phạt; chỉ Nguyễn Hồ bị xử.
 
   - id: c2-dc232-38-ctkgg-ba-thang
@@ -825,8 +825,8 @@ cau:
         vi_sao: "Quên trừ cả hai lần tạm giam và 6 tháng đã chấp hành cải tạo."
       - chon: "5 năm 1 tháng tù giam."
         vi_sao: "Quên trừ 3 tháng tạm giam của vụ sau."
-      - chon: "A, B, C sai."
-        vi_sao: "Phương án C đúng."
+      - chon: "[[A]], [[B]], [[C]] sai."
+        vi_sao: "Phương án [[C]] đúng."
     giai_thich: Mến đã trả bao nhiêu cho bản án đầu? Lần tạm giam đầu 3 tháng đổi ra cải tạo được mấy tháng? 9 tháng (1 ngày = 3 ngày). Từ 1/10/2009 đến 1/4/2010 Mến đã chấp hành 6 tháng cải tạo, nên còn 21 - 9 - 6 = 6 tháng cải tạo, đổi ra tù là 2 tháng. Tội mới phạm khi đang chấp hành án nên cộng 5 năm + 2 tháng = 5 năm 2 tháng (khoản 2 Điều 56). Trừ 3 tháng tạm giam vụ sau, Mến còn phải chấp hành 4 năm 11 tháng tù.
 
   - id: c2-dc232-40-dieu-kien-an-treo
@@ -840,12 +840,12 @@ cau:
     sua_de: Đề gốc ghi "khoản 1 Điều 136 BLHS" theo BLHS 1999; nay là khoản 1 Điều 171 BLHS 2015, nội dung không đổi.
     de: Trần M bị xét xử theo khoản 1 Điều 171 BLHS (“Người nào cướp giật tài sản của người khác, thì bị phạt tù từ 01 năm đến 05 năm”). Tòa có thể xem xét cho Trần M hưởng án treo được không?
     vi_tri: D
-    dap_an: A và B đúng.
+    dap_an: "[[A]] và [[B]] đúng."
     sai:
       - chon: "Có thể, nếu Trần M bị kết án ba năm tù."
-        vi_sao: "Đúng nhưng chưa đủ, vì mức dưới ba năm cũng được xem xét; đáp án đầy đủ là D."
+        vi_sao: "Đúng nhưng chưa đủ, vì mức dưới ba năm cũng được xem xét; đáp án đầy đủ là [[D]]."
       - chon: "Có thể, nếu Trần M bị kết án dưới ba năm tù."
-        vi_sao: "Đúng nhưng chưa đủ, vì đúng ba năm cũng được xem xét; đáp án đầy đủ là D."
+        vi_sao: "Đúng nhưng chưa đủ, vì đúng ba năm cũng được xem xét; đáp án đầy đủ là [[D]]."
       - chon: "Có thể, nếu Trần M không phạm tội mới trong thời gian thử thách."
         vi_sao: "Không phạm tội mới là nghĩa vụ sau khi đã được hưởng án treo, không phải điều kiện để được cho hưởng."
-    giai_thich: Khung của Trần M là 1 đến 5 năm tù; Tòa có thể tuyên mức nào? Bất kỳ mức nào trong khung. Điều kiện về mức án để được xét cho hưởng án treo là gì? Bị xử phạt tù không quá 03 năm (khoản 1 Điều 65), tức đúng 3 năm hoặc dưới 3 năm đều được. Nên cả A và B đều đúng. Đề gốc dùng phương án "A và B đúng" nên trang giữ nguyên thứ tự phương án.
+    giai_thich: Khung của Trần M là 1 đến 5 năm tù; Tòa có thể tuyên mức nào? Bất kỳ mức nào trong khung. Điều kiện về mức án để được xét cho hưởng án treo là gì? Bị xử phạt tù không quá 03 năm (khoản 1 Điều 65), tức đúng 3 năm hoặc dưới 3 năm đều được. Nên cả [[A]] và [[B]] đều đúng.
