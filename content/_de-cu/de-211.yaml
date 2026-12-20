@@ -232,7 +232,7 @@ cau:
     vi_sao: Đã có một bản án nên là tổng hợp nhiều bản án (khoản 1 Điều 56), dù cách cộng giống Điều 55.
   - chon: Người đã chấp hành xong hình phạt lại phạm tội mới và bị xét xử.
     vi_sao: Bản án cũ đã chấp hành xong nên không tổng hợp; đây là trường hợp có thể bị coi là tái phạm.
-  giai_thich: Điều 55 áp dụng khi nào? Khi xét xử cùng một lần một người phạm nhiều tội, chưa có bản án nào. Nếu người đó đã có một bản án đang chấp hành thì áp dụng Điều 56 (tổng hợp nhiều bản án). Chỉ phương án A chưa có bản án nào.
+  giai_thich: Điều 55 áp dụng khi nào? Khi xét xử cùng một lần một người phạm nhiều tội, chưa có bản án nào. Nếu người đó đã có một bản án đang chấp hành thì áp dụng Điều 56 (tổng hợp nhiều bản án). Chỉ phương án [[A]] chưa có bản án nào.
 - id: c2-dc211-11-con-phai-chap-hanh
   dang: tong-hop-hinh-phat
   tinh_huong: true
@@ -485,7 +485,7 @@ cau:
     vi_sao: Chỉ năng lực hành vi dân sự phụ thuộc tuổi và nhận thức; năng lực pháp luật thì không.
   - chon: được xây dựng dựa trên các yếu tố chính trị, xã hội, kinh tế.
     vi_sao: Không phải cách luật dân sự xác định năng lực chủ thể.
-  giai_thich: Slide chương 3 phần 1 (tr. 16) ghi năng lực chủ thể của cá nhân gồm năng lực pháp luật dân sự (khả năng có quyền, nghĩa vụ, Điều 16) và năng lực hành vi dân sự (khả năng tự mình xác lập, thực hiện quyền, nghĩa vụ, Điều 19). Hai phương án B và C mỗi cái chỉ đúng với một nửa.
+  giai_thich: Slide chương 3 phần 1 (tr. 16) ghi năng lực chủ thể của cá nhân gồm năng lực pháp luật dân sự (khả năng có quyền, nghĩa vụ, Điều 16) và năng lực hành vi dân sự (khả năng tự mình xác lập, thực hiện quyền, nghĩa vụ, Điều 19). Hai phương án [[B]] và [[C]] mỗi cái chỉ đúng với một nửa.
 - id: c3-dc211-20-nguoi-thanh-nien
   dang: moc-thoi-han
   the: c3-nlpl-nlhv
@@ -511,7 +511,7 @@ cau:
     vi_sao: Lẫn với mốc 16 tuổi chịu trách nhiệm hình sự về mọi tội phạm.
   - chon: người luôn có năng lực hành vi dân sự đầy đủ.
     vi_sao: Người thành niên vẫn có thể bị mất, hạn chế năng lực hoặc khó khăn trong nhận thức (khoản 2 Điều 20).
-  giai_thich: 'Khoản 1 Điều 20 BLDS: người thành niên là người từ đủ 18 tuổi trở lên. Thành niên thì thường có năng lực hành vi đầy đủ, nhưng có ngoại lệ ở Điều 22, 23, 24, nên phương án D sai ở chữ "luôn".'
+  giai_thich: 'Khoản 1 Điều 20 BLDS: người thành niên là người từ đủ 18 tuổi trở lên. Thành niên thì thường có năng lực hành vi đầy đủ, nhưng có ngoại lệ ở Điều 22, 23, 24, nên phương án [[D]] sai ở chữ "luôn".'
 - id: c3-dc211-21-han-che-nang-luc
   dang: khai-niem
   the: c3-bay-chua-co-quyet-dinh
@@ -536,7 +536,7 @@ cau:
     vi_sao: Phải có quyết định của Tòa án tuyên bố mới là người bị hạn chế năng lực hành vi (khoản 1 Điều 24).
   - chon: Người mất năng lực hành vi dân sự vẫn có khả năng nhận thức, làm chủ hành vi.
     vi_sao: 'Ngược lại: họ không thể nhận thức, làm chủ hành vi (khoản 1 Điều 22).'
-  giai_thich: 'Người bị hạn chế năng lực hành vi muốn giao dịch liên quan tài sản phải có người đại diện đồng ý (khoản 2 Điều 24), nên năng lực hành vi của họ không đầy đủ. Bẫy ở phương án C: nghiện ma túy, phá tán tài sản mới là điều kiện; chỉ khi Tòa án ra quyết định thì người đó mới bị hạn chế năng lực.'
+  giai_thich: 'Người bị hạn chế năng lực hành vi muốn giao dịch liên quan tài sản phải có người đại diện đồng ý (khoản 2 Điều 24), nên năng lực hành vi của họ không đầy đủ. Bẫy ở phương án [[C]]: nghiện ma túy, phá tán tài sản mới là điều kiện; chỉ khi Tòa án ra quyết định thì người đó mới bị hạn chế năng lực.'
 - id: c3-dc211-22-phap-nhan
   dang: khai-niem
   the: c3-phap-nhan
