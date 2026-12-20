@@ -1978,3 +1978,394 @@
     s1: 320
     s2: 260
     s3: 450
+
+# --- Thêm 20/12: câu để riêng soạn theo dạng câu trong Đề 211, 232, 243 ---
+- id: c3-tt-dg-di-chuc-con-chet-truoc
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-hieu-luc-di-chuc
+  muc: '3.5'
+  nguon: &id001
+    loai: luat
+  can_cu:
+  - &id002
+    van_ban: blds
+    dieu: 643
+    khoan: 2
+    diem: a
+    trich: Người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc;
+  - van_ban: blds
+    dieu: 650
+    khoan: 2
+    diem: c
+    trich: Phần di sản có liên quan đến người được thừa kế theo di chúc nhưng họ không có quyền hưởng di sản, từ chối nhận di sản, chết trước hoặc chết cùng thời điểm với người lập di chúc;
+  - &id003
+    van_ban: blds
+    dieu: 652
+    trich: Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống; nếu cháu cũng chết trước hoặc cùng một thời điểm với người để lại di sản thì chắt được hưởng phần di sản mà cha hoặc mẹ của chắt được hưởng nếu còn sống.
+  tinh: tinh/tt-di-chuc-con-chet-truoc.py
+  de: Bà Ánh góa chồng, cha mẹ đã mất, để lại di chúc chia đều di sản {{D}} triệu đồng cho hai con là anh Ân và chị Bảo. Anh Ân chết trước bà Ánh, để lại {{m}} người con. Chị Bảo được hưởng tất cả bao nhiêu từ di sản của bà Ánh?
+  dap_an: '{{dap}} triệu đồng'
+  sai:
+  - chon: '{{s1}} triệu đồng'
+    vi_sao: Chỉ tính phần di chúc của chị Bảo. Phần di chúc cho anh Ân không có hiệu lực, chia theo pháp luật và chị Bảo cũng được hưởng phần đó.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Cho chị Bảo hưởng cả phần của anh Ân. Con của anh Ân được thế vị phần cha mình được hưởng theo pháp luật.
+  - chon: '{{s3}} triệu đồng'
+    vi_sao: Chia phần của anh Ân đều theo đầu người cho chị Bảo và {{m}} cháu. Các cháu thế vị chỉ chung nhau một phần của cha.
+  giai_thich: Phần di chúc cho anh Ân có hiệu lực không? Không, vì anh chết trước bà Ánh (điểm a khoản 2 Điều 643), nên {{nua}} triệu đồng đó chia theo pháp luật (điểm c khoản 2 Điều 650). Ai thuộc hàng thứ nhất? Chị Bảo và anh Ân; anh Ân chết trước nên các con anh thế vị (Điều 652). Mỗi nhánh {{tu}} triệu đồng. Chị Bảo có {{nua}} + {{tu}} = {{dap}} triệu đồng.
+  bien_the:
+  - D: 480
+    m: 2
+    nua: 240
+    tu: 120
+    dap: 360
+    s1: 240
+    s2: 480
+    s3: 320
+  - D: 600
+    m: 3
+    nua: 300
+    tu: 150
+    dap: 450
+    s1: 300
+    s2: 600
+    s3: 375
+  - D: 720
+    m: 2
+    nua: 360
+    tu: 180
+    dap: 540
+    s1: 360
+    s2: 720
+    s3: 480
+  - D: 400
+    m: 4
+    nua: 200
+    tu: 100
+    dap: 300
+    s1: 200
+    s2: 400
+    s3: 240
+- id: c3-tt-dg-chet-cung-luc-di-chuc
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-the-vi
+  muc: '3.5'
+  nguon: *id001
+  can_cu:
+  - *id002
+  - *id003
+  tinh: tinh/tt-chet-cung-luc-di-chuc.py
+  de: Ông Sơn góa vợ, cha mẹ đã mất, lập di chúc để toàn bộ di sản {{D}} triệu đồng cho con trai là anh Hải. Ông Sơn và anh Hải chết trong cùng một vụ tai nạn, không xác định được ai chết trước. Ông Sơn còn con gái là chị Hằng; anh Hải có {{m}} người con. Mỗi người con của anh Hải được hưởng bao nhiêu từ di sản của ông Sơn?
+  dap_an: '{{dap}} triệu đồng'
+  sai:
+  - chon: Không được hưởng gì
+    vi_sao: Cho rằng di chúc mất hiệu lực thì nhánh anh Hải mất quyền. Di sản chia theo pháp luật và các cháu vẫn thế vị phần của cha.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Cho các cháu hưởng thay toàn bộ di chúc của cha. Di chúc không có hiệu lực nên không ai hưởng thay theo di chúc; chia theo pháp luật.
+  - chon: '{{s3}} triệu đồng'
+    vi_sao: Chia đều cho chị Hằng và các cháu theo đầu người. Các cháu thế vị chỉ chung nhau một phần của cha.
+  giai_thich: Di chúc cho anh Hải có hiệu lực không? Không, vì anh chết cùng thời điểm với ông Sơn (điểm a khoản 2 Điều 643), nên di sản chia theo pháp luật. Hàng thứ nhất gồm ai? Chị Hằng và anh Hải; anh Hải chết cùng lúc nên con anh thế vị (Điều 652). Nhánh anh Hải được {{nua}} triệu đồng, chia cho {{m}} người con, mỗi người {{dap}} triệu đồng.
+  bien_the:
+  - D: 600
+    m: 2
+    nua: 300
+    dap: 150
+    s2: 300
+    s3: 200
+  - D: 480
+    m: 3
+    nua: 240
+    dap: 80
+    s2: 160
+    s3: 120
+  - D: 900
+    m: 2
+    nua: 450
+    dap: 225
+    s2: 450
+    s3: 300
+  - D: 840
+    m: 4
+    nua: 420
+    dap: 105
+    s2: 210
+    s3: 168
+- id: c3-tt-dg-644-me-de
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-khong-phu-thuoc-di-chuc
+  muc: '3.5'
+  nguon: *id001
+  can_cu:
+  - van_ban: blds
+    dieu: 644
+    khoan: 1
+    trich: 'Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật, trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít hơn hai phần ba suất đó: a) Con chưa thành niên, cha, mẹ, vợ, chồng;'
+  - &id004
+    van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  tinh: tinh/tt-644-cha-me.py
+  de: Ông Định chết, để lại di chúc hợp pháp cho con trai là anh Khoa toàn bộ di sản {{D}} triệu đồng. Ông còn vợ, cha đẻ, mẹ đẻ và {{n}} người con đều đã thành niên, có khả năng lao động (trong đó có anh Khoa). Mẹ đẻ của ông Định được hưởng bao nhiêu?
+  dap_an: '{{dap}} triệu đồng'
+  sai:
+  - chon: Không được hưởng gì
+    vi_sao: Bỏ qua Điều 644. Mẹ là người thừa kế không phụ thuộc vào nội dung di chúc.
+  - chon: '{{s1}} triệu đồng'
+    vi_sao: Cho hưởng nguyên một suất. Điều 644 chỉ cho hai phần ba suất.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Tính suất chỉ trên cha, mẹ, vợ. Suất phải tính trên toàn bộ hàng thứ nhất, kể cả các con.
+  giai_thich: Mẹ ông Định có được di chúc cho hưởng không? Không. Bà có thuộc người ở khoản 1 Điều 644 không? Có, mẹ được hưởng không phụ thuộc di chúc. Nếu chia theo pháp luật, hàng thứ nhất có bao nhiêu người? Vợ, cha, mẹ và {{n}} con, tức {{k}} người, mỗi suất {{suat}} triệu đồng. Hai phần ba suất là {{dap}} triệu đồng.
+  bien_the:
+  - D: 900
+    n: 2
+    k: 5
+    suat: 180
+    dap: 120
+    s1: 180
+    s2: 200
+  - D: 720
+    n: 3
+    k: 6
+    suat: 120
+    dap: 80
+    s1: 120
+    s2: 160
+  - D: 540
+    n: 3
+    k: 6
+    suat: 90
+    dap: 60
+    s1: 90
+    s2: 120
+  - D: 630
+    n: 4
+    k: 7
+    suat: 90
+    dap: 60
+    s1: 90
+    s2: 140
+- id: c3-tt-dg-chet-sau-mo-thua-ke
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-nguoi-thua-ke
+  muc: '3.5'
+  nguon: *id001
+  can_cu:
+  - van_ban: blds
+    dieu: 613
+    trich: Người thừa kế là cá nhân phải là người còn sống vào thời điểm mở thừa kế
+  - van_ban: blds
+    dieu: 611
+    khoan: 1
+    trich: Thời điểm mở thừa kế là thời điểm người có tài sản chết.
+  - *id003
+  tinh: tinh/tt-chet-sau-mo-thua-ke.py
+  de: Bà Kiều chết không để lại di chúc, di sản {{D}} triệu đồng; chồng và cha mẹ bà đã mất. Bà có {{n}} người con. Hai tháng sau, khi chưa chia di sản, con trai bà là anh Phong chết, để lại vợ là chị Lan và {{k}} người con. Từ phần di sản của bà Kiều mà anh Phong được hưởng, chị Lan nhận bao nhiêu?
+  dap_an: '{{dap}} triệu đồng'
+  sai:
+  - chon: Không được hưởng gì
+    vi_sao: Nhầm sang thừa kế thế vị (chỉ cháu được hưởng). Anh Phong còn sống lúc bà Kiều chết nên anh đã là người thừa kế; phần của anh thành di sản của anh.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Cho chị Lan nhận cả phần của chồng. Phần đó là di sản của anh Phong, chia cho cả vợ và các con anh.
+  - chon: '{{s3}} triệu đồng'
+    vi_sao: Cho chị Lan đứng chung hàng với các con bà Kiều. Con dâu không thuộc hàng thừa kế của mẹ chồng.
+  giai_thich: 'Anh Phong có còn sống lúc mở thừa kế của bà Kiều không? Có (Điều 611, 613), nên anh được hưởng {{phan}} triệu đồng, không phải thế vị. Khi anh Phong chết, phần đó thuộc về ai? Là di sản của anh, chia cho hàng thứ nhất của anh: chị Lan và {{k}} người con (cha mẹ anh đã mất), tức {{nguoi}} người. Chị Lan nhận {{dap}} triệu đồng.'
+  bien_the:
+  - D: 600
+    n: 3
+    k: 1
+    phan: 200
+    dap: 100
+    s2: 200
+    s3: 150
+    nguoi: 2
+  - D: 900
+    n: 3
+    k: 2
+    phan: 300
+    dap: 100
+    s2: 300
+    s3: 225
+    nguoi: 3
+  - D: 720
+    n: 2
+    k: 2
+    phan: 360
+    dap: 120
+    s2: 360
+    s3: 240
+    nguoi: 3
+  - D: 960
+    n: 4
+    k: 1
+    phan: 240
+    dap: 120
+    s2: 240
+    s3: 192
+    nguoi: 2
+- id: c3-tt-dg-di-chuc-mot-phan
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-khi-nao-thua-ke-phap-luat
+  muc: '3.5'
+  nguon: *id001
+  can_cu:
+  - van_ban: blds
+    dieu: 650
+    khoan: 2
+    diem: a
+    trich: Phần di sản không được định đoạt trong di chúc;
+  - *id004
+  tinh: tinh/tt-di-chuc-mot-phan.py
+  de: Ông Bình chết, di sản {{D}} triệu đồng. Di chúc hợp pháp của ông chỉ ghi cho con gái là chị Cúc {{x}} triệu đồng, phần còn lại không nói đến. Cha mẹ ông đã mất; ông còn vợ và {{n}} người con (trong đó có chị Cúc). Chị Cúc được hưởng tất cả bao nhiêu?
+  dap_an: '{{dap}} triệu đồng'
+  sai:
+  - chon: '{{s1}} triệu đồng'
+    vi_sao: Chỉ tính phần di chúc. Chị Cúc vẫn là người thừa kế theo pháp luật của phần di sản không được định đoạt.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Bỏ qua di chúc, chia đều cả di sản. Phần di chúc định đoạt vẫn có hiệu lực.
+  - chon: '{{s3}} triệu đồng'
+    vi_sao: Chỉ tính phần chia theo pháp luật, quên {{x}} triệu đồng chị Cúc được hưởng theo di chúc.
+  giai_thich: Di chúc định đoạt bao nhiêu? {{x}} triệu đồng cho chị Cúc. Phần còn lại {{con_lai}} triệu đồng chia thế nào? Theo pháp luật (điểm a khoản 2 Điều 650), cho vợ và {{n}} con, tức {{nguoi}} người, mỗi người {{moi}} triệu đồng. Chị Cúc được {{x}} + {{moi}} = {{dap}} triệu đồng.
+  bien_the:
+  - D: 600
+    x: 120
+    n: 2
+    con_lai: 480
+    nguoi: 3
+    moi: 160
+    dap: 280
+    s1: 120
+    s2: 200
+    s3: 160
+  - D: 900
+    x: 300
+    n: 3
+    con_lai: 600
+    nguoi: 4
+    moi: 150
+    dap: 450
+    s1: 300
+    s2: 225
+    s3: 150
+  - D: 720
+    x: 90
+    n: 2
+    con_lai: 630
+    nguoi: 3
+    moi: 210
+    dap: 300
+    s1: 90
+    s2: 240
+    s3: 210
+  - D: 1000
+    x: 400
+    n: 4
+    con_lai: 600
+    nguoi: 5
+    moi: 120
+    dap: 520
+    s1: 400
+    s2: 200
+    s3: 120
+- id: c3-tt-dg-chat-the-vi
+  nhom: thi-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-the-vi
+  muc: '3.5'
+  nguon: *id001
+  can_cu:
+  - *id003
+  tinh: tinh/tt-chat-the-vi.py
+  de: Cụ Hòa chết không để lại di chúc, di sản {{D}} triệu đồng; vợ và cha mẹ cụ đã mất. Cụ có hai con là bà Lan và ông Minh. Ông Minh chết trước cụ, có một con là anh Phúc. Anh Phúc cũng chết trước cụ Hòa, để lại {{m}} người con. Mỗi người con của anh Phúc được hưởng bao nhiêu?
+  dap_an: '{{dap}} triệu đồng'
+  sai:
+  - chon: Không được hưởng gì
+    vi_sao: Cho rằng thế vị chỉ đến cháu. Điều 652 cho chắt thế vị khi cháu cũng chết trước.
+  - chon: '{{s2}} triệu đồng'
+    vi_sao: Chia đều cho bà Lan và các chắt theo đầu người. Các chắt chỉ chung nhau phần của nhánh ông Minh.
+  - chon: '{{s3}} triệu đồng'
+    vi_sao: Cho mỗi chắt nguyên phần của nhánh ông Minh. Phần đó phải chia cho {{m}} chắt.
+  giai_thich: 'Hàng thứ nhất của cụ Hòa gồm ai? Bà Lan và ông Minh, mỗi nhánh {{nua}} triệu đồng. Ông Minh chết trước thì ai thế vị? Anh Phúc, nhưng anh Phúc cũng chết trước, nên các con anh (chắt của cụ) thế vị (Điều 652). Mỗi chắt nhận {{nua}} : {{m}} = {{dap}} triệu đồng.'
+  bien_the:
+  - D: 600
+    m: 2
+    nua: 300
+    dap: 150
+    s2: 200
+    s3: 300
+  - D: 480
+    m: 3
+    nua: 240
+    dap: 80
+    s2: 120
+    s3: 240
+  - D: 900
+    m: 2
+    nua: 450
+    dap: 225
+    s2: 300
+    s3: 450
+  - D: 800
+    m: 4
+    nua: 400
+    dap: 100
+    s2: 160
+    s3: 400
+- id: c3-tt-dg-cho-muon-nhieu-tai-san
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-lai-bds
+  muc: '3.4'
+  nguon: *id001
+  can_cu:
+  - van_ban: blds
+    dieu: 168
+    trich: Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này.
+  - van_ban: blds
+    dieu: 167
+    trich: trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu.
+  de: Chị Vy cho anh Lâm mượn một chiếc ô tô (đứng tên chị Vy), một máy tính xách tay và một tủ lạnh. Anh Lâm đem bán cả ba cho những người mua ngay tình, với giá thị trường. Chị Vy đòi lại được tài sản nào từ người mua?
+  dap_an: Chỉ chiếc ô tô
+  sai:
+  - chon: Cả ba tài sản
+    vi_sao: Máy tính và tủ lạnh là động sản không phải đăng ký, chị Vy tự giao cho anh Lâm, người mua ngay tình có đền bù nên không đòi được (Điều 167).
+  - chon: Không đòi được tài sản nào
+    vi_sao: Ô tô là động sản phải đăng ký, chủ được đòi lại từ người chiếm hữu ngay tình (Điều 168).
+  - chon: Ô tô và máy tính xách tay
+    vi_sao: Máy tính đắt tiền nhưng vẫn là động sản không phải đăng ký, xét như tủ lạnh theo Điều 167.
+  giai_thich: Tài sản nào phải đăng ký quyền sở hữu? Chỉ ô tô, nên đòi được từ người ngay tình (Điều 168). Máy tính và tủ lạnh rời khỏi chị Vy theo ý chí của chị hay bị lấy cắp? Chị tự cho mượn, và người mua trả tiền (có đền bù), nên theo Điều 167 chị không đòi lại được. Chị Vy chỉ đòi được ô tô, phần còn lại yêu cầu anh Lâm bồi thường.
+- id: c3-tt-dg-17-tuoi-ban-xe-may
+  nhom: thi-thu
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-tuoi-giao-dich
+  muc: '3.2'
+  nguon: *id001
+  can_cu:
+  - van_ban: blds
+    dieu: 21
+    khoan: 4
+    trich: Người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý.
+  de: Thư, 17 tuổi, muốn tự bán chiếc xe máy đứng tên mình (được bà tặng) và chiếc điện thoại của mình. Theo Bộ luật Dân sự, Thư cần sự đồng ý của người đại diện theo pháp luật cho giao dịch nào?
+  dap_an: Chỉ giao dịch bán xe máy
+  sai:
+  - chon: Cả hai giao dịch
+    vi_sao: Người từ đủ 15 đến chưa đủ 18 tuổi tự mình bán điện thoại được, vì đó là động sản không phải đăng ký.
+  - chon: Không cần cho giao dịch nào
+    vi_sao: Xe máy là động sản phải đăng ký, nên Thư cần người đại diện đồng ý.
+  - chon: Chỉ giao dịch bán điện thoại
+    vi_sao: 'Đảo ngược quy tắc: chính tài sản phải đăng ký (xe máy) mới cần người đại diện đồng ý.'
+  giai_thich: 'Thư bao nhiêu tuổi? 17, thuộc khoản 4 Điều 21: tự mình giao dịch, trừ giao dịch liên quan đến bất động sản, động sản phải đăng ký. Xe máy có phải động sản phải đăng ký không? Có. Điện thoại thì sao? Không. Vậy chỉ bán xe máy mới cần người đại diện đồng ý.'

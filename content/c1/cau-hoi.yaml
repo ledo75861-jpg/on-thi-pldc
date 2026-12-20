@@ -2058,3 +2058,115 @@
   - chon: Giả định và quy định
     vi_sao: Phần được hỏi dừng trước cụm "phải ghi tên cả hai vợ chồng", nên không chứa quy định.
   giai_thich: 'Phần này nêu điều gì: trong hoàn cảnh nào, hay phải làm gì? Nó nêu hoàn cảnh: tài sản chung thuộc loại phải đăng ký. Hoàn cảnh áp dụng quy phạm là giả định; "phải ghi tên cả hai vợ chồng" mới là quy định.'
+
+# --- Thêm 20/12: câu để riêng soạn theo dạng câu trong Đề 211, 232, 243 ---
+- id: c1-tt-dg-gia-dinh-huy-hoai-tai-san
+  nhom: thi-thu
+  dang: tach-qppl
+  the: c1-qppl-gia-dinh
+  muc: '1.5'
+  nguon: &id001
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 178
+    khoan: 1
+    trich: Người nào hủy hoại hoặc cố ý làm hư hỏng tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng hoặc dưới 2.000.000 đồng nhưng thuộc một trong các trường hợp sau đây, thì bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm
+  de: 'Khoản 1 Điều 178 Bộ luật Hình sự (lược bớt): "Người nào hủy hoại hoặc cố ý làm hư hỏng tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng […] thì bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm". Bộ phận giả định của quy phạm này là'
+  dap_an: Người nào hủy hoại hoặc cố ý làm hư hỏng tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng
+  sai:
+  - chon: Người nào hủy hoại hoặc cố ý làm hư hỏng tài sản của người khác
+    vi_sao: Cắt thiếu giá trị tài sản. Giá trị từ 2.000.000 đồng là một phần của hoàn cảnh mà quy phạm áp dụng.
+  - chon: Thì bị phạt tiền từ 10.000.000 đồng đến 50.000.000 đồng, phạt cải tạo không giam giữ đến 03 năm
+    vi_sao: Đây là một phần của chế tài (hậu quả bất lợi), không phải giả định.
+  - chon: Người nào hủy hoại hoặc cố ý làm hư hỏng tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng, thì bị phạt tiền
+    vi_sao: Lấy lẫn cả chế tài. "Bị phạt tiền" là hậu quả bất lợi, thuộc chế tài.
+  giai_thich: Quy phạm áp dụng cho ai, trong hoàn cảnh nào? Người hủy hoại hoặc cố ý làm hư hỏng tài sản của người khác, trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng. Đó là giả định, phải lấy đủ cả giá trị tài sản. Phần nào nêu hậu quả bất lợi? Từ "thì bị phạt tiền" trở đi, đó là chế tài.
+- id: c1-tt-dg-co-cau-doi-lai-tai-san
+  nhom: thi-thu
+  dang: tach-qppl
+  the: c1-bay-dieu-luat-khong-du-ba-bo-phan
+  muc: '1.5'
+  nguon: *id001
+  can_cu:
+  - van_ban: blds
+    dieu: 166
+    khoan: 1
+    trich: Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật.
+  de: 'Khoản 1 Điều 166 Bộ luật Dân sự: "Chủ sở hữu, chủ thể có quyền khác đối với tài sản có quyền đòi lại tài sản từ người chiếm hữu, người sử dụng tài sản, người được lợi về tài sản không có căn cứ pháp luật." Cơ cấu của quy phạm này là'
+  dap_an: Có giả định và quy định, ẩn chế tài
+  sai:
+  - chon: Có giả định và chế tài, ẩn quy định
+    vi_sao: '"Có quyền đòi lại tài sản" là cách xử sự được phép làm, tức quy định, không phải hậu quả bất lợi.'
+  - chon: Có đủ giả định, quy định và chế tài
+    vi_sao: Câu này không nêu hậu quả bất lợi nào cho người vi phạm, nên không có chế tài.
+  - chon: Chỉ có quy định, ẩn giả định và chế tài
+    vi_sao: 'Câu có nêu chủ thể và hoàn cảnh: chủ sở hữu khi tài sản bị người khác chiếm hữu không có căn cứ. Đó là giả định.'
+  giai_thich: 'Câu này nói ai, trong hoàn cảnh nào? Chủ sở hữu, chủ thể có quyền khác, khi tài sản bị người khác chiếm hữu, sử dụng, được lợi không có căn cứ: đó là giả định. Họ được xử sự thế nào? Có quyền đòi lại: đó là quy định. Có nêu hậu quả bất lợi cho người chiếm hữu không? Không, nên chế tài bị ẩn (nằm ở quy định khác).'
+- id: c1-tt-dg-co-cau-cuop-giat
+  nhom: thi-thu
+  dang: tach-qppl
+  the: c1-bay-dieu-luat-khong-du-ba-bo-phan
+  muc: '1.5'
+  nguon: *id001
+  can_cu:
+  - van_ban: blhs
+    dieu: 171
+    khoan: 1
+    trich: Người nào cướp giật tài sản của người khác, thì bị phạt tù từ 01 năm đến 05 năm.
+  de: 'Khoản 1 Điều 171 Bộ luật Hình sự: "Người nào cướp giật tài sản của người khác, thì bị phạt tù từ 01 năm đến 05 năm." Cơ cấu của quy phạm này là'
+  dap_an: Có giả định và chế tài, ẩn quy định
+  sai:
+  - chon: Có giả định và quy định, ẩn chế tài
+    vi_sao: '"Bị phạt tù từ 01 năm đến 05 năm" là hậu quả bất lợi, tức chế tài, không phải quy định.'
+  - chon: Có đủ giả định, quy định và chế tài
+    vi_sao: Câu không nói thẳng phải xử sự thế nào. Lời cấm cướp giật chỉ được hiểu ngầm, nên quy định bị ẩn.
+  - chon: Chỉ có chế tài, ẩn giả định và quy định
+    vi_sao: '"Người nào cướp giật tài sản của người khác" nêu chủ thể và hoàn cảnh, đó là giả định.'
+  giai_thich: 'Câu nói ai, trong hoàn cảnh nào? Người cướp giật tài sản của người khác: giả định. Có nêu hậu quả bất lợi không? Có, phạt tù từ 01 năm đến 05 năm: chế tài. Có câu nào nói thẳng được hay phải làm gì không? Không, lời cấm cướp giật chỉ hiểu ngầm, nên quy định bị ẩn.'
+- id: c1-tt-dg-quy-dinh-nghia-vu-thua-ke
+  nhom: thi-thu
+  dang: tach-qppl
+  the: c1-qppl-quy-dinh
+  muc: '1.5'
+  nguon: *id001
+  can_cu:
+  - van_ban: blds
+    dieu: 615
+    khoan: 1
+    trich: Những người hưởng thừa kế có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại, trừ trường hợp có thỏa thuận khác.
+  de: 'Khoản 1 Điều 615 Bộ luật Dân sự: "Những người hưởng thừa kế có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại, trừ trường hợp có thỏa thuận khác." Phần "có trách nhiệm thực hiện nghĩa vụ tài sản trong phạm vi di sản do người chết để lại" là bộ phận nào?'
+  dap_an: Quy định
+  sai:
+  - chon: Chế tài
+    vi_sao: Chữ "trách nhiệm" dễ làm nhầm. Đây là việc buộc phải làm trong hoàn cảnh bình thường, không phải hậu quả bất lợi vì vi phạm.
+  - chon: Giả định
+    vi_sao: Giả định là "những người hưởng thừa kế", tức chủ thể; phần được hỏi nêu cách xử sự.
+  - chon: Giả định và chế tài
+    vi_sao: Phần này không nêu chủ thể hay hoàn cảnh, cũng không nêu hậu quả bất lợi.
+  giai_thich: 'Phần được hỏi trả lời câu hỏi nào: ai, làm gì, hay bị gì? Nó trả lời "phải làm gì": thực hiện nghĩa vụ tài sản trong phạm vi di sản. Có phải hậu quả bất lợi vì làm sai không? Không. Vậy đó là quy định (cách xử sự buộc phải làm).'
+- id: c1-tt-dg-dac-xa-dai-xa
+  nhom: thi-thu
+  dang: khai-niem
+  the: c1-chu-tich-nuoc
+  muc: '1.3'
+  nguon: *id001
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 88
+    khoan: 3
+    trich: quyết định đặc xá; căn cứ vào nghị quyết của Quốc hội, công bố quyết định đại xá;
+  - van_ban: hien-phap
+    dieu: 70
+    khoan: 11
+    trich: Quyết định đại xá;
+  de: Theo Hiến pháp năm 2013, Chủ tịch nước có quyền nào sau đây?
+  dap_an: Quyết định đặc xá
+  sai:
+  - chon: Quyết định đại xá
+    vi_sao: Đại xá do Quốc hội quyết định (khoản 11 Điều 70); Chủ tịch nước chỉ công bố quyết định đại xá.
+  - chon: Bầu Chánh án Tòa án nhân dân tối cao
+    vi_sao: Quốc hội bầu; Chủ tịch nước chỉ đề nghị Quốc hội bầu (khoản 3 Điều 88).
+  - chon: Ban hành nghị định
+    vi_sao: Nghị định do Chính phủ ban hành, không phải Chủ tịch nước.
+  giai_thich: Đặc xá và đại xá khác nhau ở ai quyết định? Đặc xá do Chủ tịch nước quyết định; đại xá do Quốc hội quyết định, Chủ tịch nước chỉ công bố (khoản 3 Điều 88, khoản 11 Điều 70). Vậy quyền của Chủ tịch nước là quyết định đặc xá.
