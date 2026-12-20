@@ -228,6 +228,9 @@ export function kiemCau(c, noi, ch, loi, ctx, tuy = {}) {
     for (const p of pa)
       if (CAM_PHUONG_AN.some((r) => r.test(p.replace(/\[\[[A-D]\]\]/g, '#'))))
         loi.them(noi, `phương án "${p}" nhắc phương án khác bằng chữ cái: viết chữ cái gốc trong [[ ]] (vd "[[A]] và [[B]] đúng") để trang đổi đúng chữ sau khi xáo`);
+    for (const s of moiChu([c.sai?.map?.((x) => x?.vi_sao), c.giai_thich]))
+      if (/(?<![\p{L}\p{N}])((phương án|đáp án|câu|Phương án|Đáp án|Câu) [A-D])(?![\p{L}\p{N}])|(?<![\p{L}\p{N}])[A-D]((,| và) ?[A-D])+ (đều )?(đúng|sai)/u.test(String(s).replace(/\[\[[A-D]\]\]/g, '#')))
+        loi.them(noi, `lời giải nhắc phương án bằng chữ cái trần: viết [[A]]…[[D]] (chữ cái gốc) để trang đổi đúng chữ sau khi xáo`);
     for (const s of moiChu([c.de, c.dap_an, c.sai, c.giai_thich]))
       for (const m of String(s).matchAll(/\[\[([^\]]*)\]\]/g)) if (!/^[A-D]$/.test(m[1])) loi.them(noi, `"[[${m[1]}]]": trong [[ ]] chỉ được ghi một chữ cái A, B, C hoặc D`);
   } else if (moiChu([c.de, c.dap_an, c.sai, c.giai_thich]).some((s) => /\[\[/.test(String(s)))) loi.them(noi, '[[A]]…[[D]] chỉ dùng trong đề các năm trước');
