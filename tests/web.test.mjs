@@ -49,3 +49,49 @@ test('chonLuot: câu sai quay lại trước', () => {
   const r = chonLuot(ds, (id) => (id === 'c2-7' ? { sai_gan: true } : null), 3);
   assert.ok(r.some((c) => c.id === 'c2-7'));
 });
+
+import { xepLuot, thayChuGoc, xaoKhacViTri } from '../src/core/luot-thi.js';
+import { laPhuongAnCuoi } from '../tools/lib/de-cu.mjs';
+
+// Đề giả: 40 câu, câu chẵn có 3 biến thể, mỗi biến thể 4 phương án (câu chia hết cho 5 có "Đáp án khác" sai ở cuối).
+const deGia = Array.from({ length: 40 }, (_, i) => ({
+  id: `c${i}`,
+  bt: Array.from({ length: i % 2 ? 1 : 3 }, () => ({
+    pa: [{ chon: 'đúng', dung: true }, { chon: 's1' }, { chon: 's2' }, i % 5 ? { chon: 's3' } : { chon: 'Đáp án khác', cuoi: true }],
+  })),
+}));
+const tim = (id) => deGia.find((c) => c.id === id);
+
+test('xepLuot: lượt sau không câu nào trùng vị trí, trùng biến thể hay trùng chữ cái đáp án với lượt trước', () => {
+  let truoc = {};
+  for (let lan = 0; lan < 30; lan++) {
+    const x = xepLuot(deGia.map((c) => c.id), tim, truoc);
+    assert.equal(new Set(x.thuTu).size, 40);
+    for (const [id, v] of Object.entries(x.dauVet)) {
+      const cu = truoc[id];
+      const pa = tim(id).bt[x.bt[id]].pa;
+      assert.equal(pa[x.thuTuPa[id].at(-1)].cuoi ?? false, pa.some((p) => p.cuoi), 'phương án cuối vẫn ở cuối');
+      if (!cu) continue;
+      assert.notEqual(v.vt, cu.vt, `${id} đứng lại chỗ cũ`);
+      if (tim(id).bt.length > 1) assert.notEqual(v.bt, cu.bt, `${id} dùng lại số cũ`);
+      assert.notEqual(v.dung, cu.dung, `${id} đáp án lại ở chữ cũ`);
+    }
+    truoc = x.dauVet;
+  }
+});
+
+test('xaoKhacViTri: 2 câu thì đổi chỗ nhau', () => {
+  assert.deepEqual(xaoKhacViTri(['a', 'b'], { a: 0, b: 1 }), ['b', 'a']);
+});
+
+test('thayChuGoc: [[A]] đổi theo chữ cái đang hiện', () => {
+  const pa = [{ goc: 'A' }, { goc: 'B' }, { goc: 'C' }, { goc: 'D', cuoi: true }];
+  assert.equal(thayChuGoc('[[A]] và [[C]] đều đúng.', pa, [2, 0, 1, 3]), 'A và B đều đúng.');
+  assert.equal(thayChuGoc('Phương án [[C]] đúng, [[A]], [[B]] sai.', pa, [2, 0, 1, 3]), 'Phương án A đúng, B, C sai.');
+  assert.equal(thayChuGoc('Anh A gặp B', pa, [2, 0, 1, 3]), 'Anh A gặp B');
+});
+
+test('laPhuongAnCuoi: phương án nhắc phương án khác, "Tất cả đều đúng", "Đáp án khác"', () => {
+  for (const s of ['Đáp án khác', '[[A]], [[B]] đúng.', 'Tất cả đều đúng.', 'Tất cả đều sai']) assert.ok(laPhuongAnCuoi(s), s);
+  for (const s of ['Bình được 400 triệu.', 'Tất cả giao dịch đều vô hiệu vì A chưa đủ tuổi.']) assert.ok(!laPhuongAnCuoi(s), s);
+});

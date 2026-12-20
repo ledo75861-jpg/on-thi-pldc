@@ -13,7 +13,7 @@ import * as yaml from 'js-yaml';
 import { docNoiDung, moRongCau, DAP_AN_KHAC } from './lib/noi-dung.mjs';
 import { docVanBan } from './lib/van-ban.mjs';
 import { ghepDe } from './lib/ghep-de.mjs';
-import { docDeCu, thuTuGoc } from './lib/de-cu.mjs';
+import { docDeCu, thuTuGoc, laPhuongAnCuoi } from './lib/de-cu.mjs';
 import { banSang, banToi, tenBanToi } from './lib/hinh.mjs';
 
 const args = process.argv.slice(2);
@@ -143,11 +143,13 @@ const tt = cauHinh.thi_thu;
 const ghep = ghepDe(kho, tt);
 console.log(`Thi thử: ${ghep.de.length} đề.${ghep.gioiHan.length ? ' Phần giới hạn số đề: ' + ghep.gioiHan.join('; ') + '.' : ''}`);
 const dung = new Set(ghep.de.flatMap((d) => d.cau));
-// Đề các năm trước: giữ thứ tự câu và thứ tự phương án của đề gốc.
+// Đề các năm trước: pa theo thứ tự đề gốc, ghi chữ cái gốc (goc) để thay [[A]]…[[D]] sau khi xáo; phương án nhắc
+// phương án khác hay "Tất cả đều..." giữ cuối (laPhuongAnCuoi).
 const cauDeCu = deCu.flatMap((d) =>
   d.cau.map((c) => {
     const x = xuatCau(c);
-    return { ...x, giu_thu_tu: true, sua_de: c.sua_de ?? null, bt: x.bt.map((b) => ({ ...b, pa: thuTuGoc(c, b.pa) })) };
+    const pa = (b) => thuTuGoc(c, b.pa).map((p, i) => ({ ...p, goc: 'ABCD'[i], ...(laPhuongAnCuoi(p.chon) ? { cuoi: true } : {}) }));
+    return { ...x, de_cu: true, sua_de: c.sua_de ?? null, bt: x.bt.map((b) => ({ ...b, pa: pa(b) })) };
   }),
 );
 writeFileSync(

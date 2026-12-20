@@ -136,19 +136,21 @@ cau:
       - { van_ban: blhs, dieu: 55, khoan: 1, diem: b, trich: "hình phạt cải tạo không giam giữ được chuyển đổi thành hình phạt tù theo tỷ lệ cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù" }
     tinh: tinh/243-07-an-treo-hai-toi.py
     bien_the:
-      - { treo: 30, ctkgg: 24, tu: 36, chung: "6 năm 2 tháng tù" }
+      - { treo: 30, tt: 60, da: 48, ctkgg: 24, tu: 36, treo0: "02 năm 06 tháng", tt0: "05 năm", da0: "04 năm", ct0: "02 năm", tu0: "03 năm", treo_t: "2 năm 6 tháng", da_t: "4 năm", ct_t: "2 năm", tu_t: "3 năm", doi: "8 tháng", chung: "6 năm 2 tháng", doi_sai: "10 tháng", sai_ti_le: "6 năm 4 tháng", bo_treo: "3 năm 8 tháng", cong_thang: "7 năm 6 tháng" }
+      - { treo: 24, tt: 48, da: 36, ctkgg: 36, tu: 48, treo0: "02 năm", tt0: "04 năm", da0: "03 năm", ct0: "03 năm", tu0: "04 năm", treo_t: "2 năm", da_t: "3 năm", ct_t: "3 năm", tu_t: "4 năm", doi: "1 năm", chung: "7 năm", doi_sai: "1 năm 3 tháng", sai_ti_le: "7 năm 3 tháng", bo_treo: "5 năm", cong_thang: "9 năm" }
+      - { treo: 18, tt: 36, da: 24, ctkgg: 12, tu: 30, treo0: "01 năm 06 tháng", tt0: "03 năm", da0: "02 năm", ct0: "01 năm", tu0: "02 năm 06 tháng", treo_t: "1 năm 6 tháng", da_t: "2 năm", ct_t: "1 năm", tu_t: "2 năm 6 tháng", doi: "4 tháng", chung: "4 năm 4 tháng", doi_sai: "5 tháng", sai_ti_le: "4 năm 5 tháng", bo_treo: "2 năm 10 tháng", cong_thang: "5 năm" }
     sua_de: Bản chép không nhớ chữ sau "nhưng cho", tên hai tội sau và phương án D. Sửa thành "cho hưởng án treo", hai tội thực hiện trước bản án đầu, gọi là tội thứ hai, tội thứ ba; phương án D ghi 7 năm 6 tháng tù. Bỏ tên tội để mức án không phải đối chiếu khung.
-    de: Ông A phạm tội và bị Tòa án tuyên 02 năm 06 tháng tù nhưng cho hưởng án treo, thời gian thử thách 05 năm. Chấp hành được 04 năm thử thách thì A bị đưa ra xét xử về hai tội khác thực hiện trước bản án đó; Tòa tuyên 02 năm cải tạo không giam giữ cho tội thứ hai và 03 năm tù cho tội thứ ba. Hình phạt chung của ông A là
+    de: "Ông A phạm tội và bị Tòa án tuyên {{treo0}} tù nhưng cho hưởng án treo, thời gian thử thách {{tt0}}. Chấp hành được {{da0}} thử thách thì A bị đưa ra xét xử về hai tội khác thực hiện trước bản án đó; Tòa tuyên {{ct0}} cải tạo không giam giữ cho tội thứ hai và {{tu0}} tù cho tội thứ ba. Hình phạt chung của ông A là"
     vi_tri: B
-    dap_an: 6 năm 2 tháng tù
+    dap_an: "{{chung}} tù"
     sai:
-      - chon: "6 năm 4 tháng tù"
-        vi_sao: "Đổi 2 năm cải tạo không giam giữ ra 10 tháng tù; tỉ lệ đúng là 3 ngày cải tạo bằng 1 ngày tù, tức 8 tháng."
-      - chon: "4 năm 8 tháng tù"
-        vi_sao: "Bỏ 2 năm 6 tháng tù của bản án treo; người đang hưởng án treo bị xử thêm tội phạm trước đó phải chấp hành hình phạt tù của bản án treo."
-      - chon: "7 năm 6 tháng tù"
-        vi_sao: "Cộng thẳng 2 năm cải tạo như 2 năm tù."
-    giai_thich: Hai tội bị xử sau thực hiện trước hay sau bản án treo? Trước, nên tổng hợp theo khoản 1 Điều 56. A có còn được giữ án treo không? Không, phải chấp hành 2 năm 6 tháng tù; 4 năm thử thách không được trừ. 2 năm cải tạo đổi ra tù là bao nhiêu? 8 tháng. Hình phạt chung là 2 năm 6 tháng + 3 năm + 8 tháng = 6 năm 2 tháng tù.
+      - chon: "{{sai_ti_le}} tù"
+        vi_sao: "Đổi {{ct_t}} cải tạo không giam giữ ra {{doi_sai}} tù; tỉ lệ đúng là 3 ngày cải tạo bằng 1 ngày tù, tức {{doi}}."
+      - chon: "{{bo_treo}} tù"
+        vi_sao: "Bỏ {{treo_t}} tù của bản án treo; người đang hưởng án treo bị xử thêm tội phạm trước đó phải chấp hành hình phạt tù của bản án treo."
+      - chon: "{{cong_thang}} tù"
+        vi_sao: "Cộng thẳng {{ct_t}} cải tạo như {{ct_t}} tù."
+    giai_thich: "Hai tội bị xử sau thực hiện trước hay sau bản án treo? Trước, nên tổng hợp theo khoản 1 Điều 56. A có còn được giữ án treo không? Không, phải chấp hành {{treo_t}} tù; {{da_t}} thử thách không được trừ. {{ct_t}} cải tạo đổi ra tù là bao nhiêu? {{doi}}. Hình phạt chung là {{treo_t}} + {{tu_t}} + {{doi}} = {{chung}} tù."
 
   - id: c4-dc243-08-cham-dut-trai-luat-giam-doc
     dang: khai-niem
@@ -239,19 +241,21 @@ cau:
       - { van_ban: blds, dieu: 652, trich: "Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống" }
     tinh: tinh/243-12-chau-yen.py
     bien_the:
-      - { C_nam: 600, C_khanh: 200, khanh_nhan: 110, ds_khanh: 210, yen: 52.5 }
-    sua_de: Bản chép không nói Huy và ông Nam chết cùng lúc hay ai trước; hiểu là chết cùng thời điểm trong một tai nạn. Đề không nhắc cha mẹ ông Nam nên coi như đã mất.
-    de: Vợ chồng ông Nam và bà Hiền có 2 người con là Khánh và Huy (đều thành niên). Khánh có vợ là Mi, có 2 người con là Xuân và Yến; Huy có vợ là Uyên và con là Oanh. Ông Nam lập di chúc cho bà Hiền 90 triệu đồng, cho Khánh 60 triệu đồng và cho Huy 60 triệu đồng. Tháng 1/2020, Huy và ông Nam cùng tử vong trong một tai nạn (chết cùng thời điểm). Tháng 3/2022, Khánh qua đời không để lại di chúc. Biết tài sản chung của ông Nam và bà Hiền là 600 triệu đồng, tài sản chung của Khánh và Mi là 200 triệu đồng. Nếu có tranh chấp, cháu Yến được hưởng bao nhiêu từ di sản của Khánh?
+      - { C_nam: 600, C_khanh: 200, C_nam_t: "600", C_k_t: "200", ds_nam: "300", theo_pl: "150", chua_dinh_doat: "90", suat: "50", khanh_nhan: "110", nua_k: "100", ds_khanh: "210", yen: "52,5", chia_ba: "70", quen_the_vi: "58,75" }
+      - { C_nam: 720, C_khanh: 300, C_nam_t: "720", C_k_t: "300", ds_nam: "360", theo_pl: "210", chua_dinh_doat: "150", suat: "70", khanh_nhan: "130", nua_k: "150", ds_khanh: "280", yen: "70", chia_ba: "93,3", quen_the_vi: "78,75" }
+      - { C_nam: 840, C_khanh: 160, C_nam_t: "840", C_k_t: "160", ds_nam: "420", theo_pl: "270", chua_dinh_doat: "210", suat: "90", khanh_nhan: "150", nua_k: "80", ds_khanh: "230", yen: "57,5", chia_ba: "76,7", quen_the_vi: "68,75" }
+    sua_de: "Bản chép không nói Huy và ông Nam chết cùng lúc hay ai trước; hiểu là chết cùng thời điểm trong một tai nạn. Đề không nhắc cha mẹ ông Nam nên coi như đã mất. Phương án \"93,3 triệu đồng\" của đề gốc không ra từ cách tính nào, thay bằng phương án ứng với lỗi quên Oanh thế vị để đổi số được."
+    de: "Vợ chồng ông Nam và bà Hiền có 2 người con là Khánh và Huy (đều thành niên). Khánh có vợ là Mi, có 2 người con là Xuân và Yến; Huy có vợ là Uyên và con là Oanh. Ông Nam lập di chúc cho bà Hiền 90 triệu đồng, cho Khánh 60 triệu đồng và cho Huy 60 triệu đồng. Tháng 1/2020, Huy và ông Nam cùng tử vong trong một tai nạn (chết cùng thời điểm). Tháng 3/2022, Khánh qua đời không để lại di chúc. Biết tài sản chung của ông Nam và bà Hiền là {{C_nam_t}} triệu đồng, tài sản chung của Khánh và Mi là {{C_k_t}} triệu đồng. Nếu có tranh chấp, cháu Yến được hưởng bao nhiêu từ di sản của Khánh?"
     vi_tri: A
-    dap_an: 52,5 triệu đồng.
+    dap_an: "{{yen}} triệu đồng."
     sai:
-      - chon: "93,3 triệu đồng."
-        vi_sao: "Không ra từ cách tính đúng nào; thường do chia di sản của Khánh cho 3 người mà quên bà Hiền (mẹ) cũng ở hàng thứ nhất."
-      - chon: "70 triệu đồng."
-        vi_sao: "Chia 210 triệu cho 3 người (Mi, Xuân, Yến) mà bỏ sót bà Hiền."
+      - chon: "{{quen_the_vi}} triệu đồng."
+        vi_sao: "Quên Oanh thế vị Huy, chia {{theo_pl}} triệu theo pháp luật cho 2 người (bà Hiền, Khánh); Huy chết cùng lúc ông Nam thì Oanh hưởng phần của Huy (Điều 652)."
+      - chon: "{{chia_ba}} triệu đồng."
+        vi_sao: "Chia {{ds_khanh}} triệu cho 3 người (Mi, Xuân, Yến) mà bỏ sót bà Hiền."
       - chon: "60 triệu đồng."
         vi_sao: "Coi di sản của Khánh chỉ có 60 triệu theo di chúc, hoặc bỏ phần chia theo pháp luật từ ông Nam."
-    giai_thich: Di sản ông Nam là bao nhiêu? 600/2 = 300 triệu. Phần nào chia theo pháp luật? 60 triệu của Huy (chết cùng lúc) và 90 triệu chưa định đoạt, tổng 150 triệu, chia cho bà Hiền, Khánh và Oanh (thế vị Huy), mỗi suất 50 triệu. Khánh nhận 60 + 50 = 110 triệu (tài sản riêng). Năm 2022 di sản Khánh là 110 + 200/2 = 210 triệu. Hàng thứ nhất của Khánh có ai? Mi, Xuân, Yến và bà Hiền (mẹ), 4 người, nên Yến được 52,5 triệu.
+    giai_thich: "Di sản ông Nam là bao nhiêu? {{C_nam_t}}/2 = {{ds_nam}} triệu. Phần nào chia theo pháp luật? 60 triệu của Huy (chết cùng lúc) và {{chua_dinh_doat}} triệu chưa định đoạt, tổng {{theo_pl}} triệu, chia cho bà Hiền, Khánh và Oanh (thế vị Huy), mỗi suất {{suat}} triệu. Khánh nhận 60 + {{suat}} = {{khanh_nhan}} triệu (tài sản riêng). Năm 2022 di sản Khánh là {{khanh_nhan}} + {{C_k_t}}/2 = {{ds_khanh}} triệu. Hàng thứ nhất của Khánh có ai? Mi, Xuân, Yến và bà Hiền (mẹ), 4 người, nên Yến được {{yen}} triệu."
 
   - id: c3-dc243-13-bat-dong-san
     dang: khai-niem
@@ -455,19 +459,21 @@ cau:
       - { van_ban: blds, dieu: 652, trich: "Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống" }
     tinh: tinh/243-23-e-tu-z.py
     bien_the:
-      - { C_zb: 1460, C_ch: 800, tu_c: 80, ds_z: 810, e: 286.875 }
-    sua_de: Thứ tự phương án của bản chép để "Đáp án khác" ở B; trang đưa nó xuống cuối, các phương án khác giữ thứ tự. Đề không nhắc cha mẹ của ông Z và của anh C ngoài ông Z, bà B.
-    de: Vợ chồng ông Z và bà B có 3 người con chung là C, D, E (đều thành niên). Anh C có vợ là H, có con là X và Y (đều thành niên). Năm 2019, C chết không để lại di chúc. Năm 2020, ông Z lập di chúc hợp pháp để lại một nửa tài sản của mình cho D và E được hưởng. Năm 2023, ông Z và D cùng bị tai nạn giao thông, ông Z chết còn D bị thương. Biết tài sản chung của ông Z và bà B là 1 tỷ 460 triệu đồng; tài sản chung của C và H là 800 triệu đồng. Nếu có tranh chấp, E sẽ được hưởng phần di sản từ ông Z là bao nhiêu?
+      - { C_zb: 1460, C_ch: 800, C_zb_t: "1 tỷ 460 triệu", C_ch_t: "800", ds_c: "400", tu_c: "80", nua_zb: "730", ds_z: "810", dc: "202,5", pl: "405", suat_pl: "101,25", mot_suat: "202,5", hai_phan_ba: "135", thieu: "33,75", nua_thieu: "16,875", e: "286,875", quen_bu: "303,75", ganh_het: "270" }
+      - { C_zb: 1200, C_ch: 600, C_zb_t: "1 tỷ 200 triệu", C_ch_t: "600", ds_c: "300", tu_c: "60", nua_zb: "600", ds_z: "660", dc: "165", pl: "330", suat_pl: "82,5", mot_suat: "165", hai_phan_ba: "110", thieu: "27,5", nua_thieu: "13,75", e: "233,75", quen_bu: "247,5", ganh_het: "220" }
+      - { C_zb: 1600, C_ch: 1000, C_zb_t: "1 tỷ 600 triệu", C_ch_t: "1000", ds_c: "500", tu_c: "100", nua_zb: "800", ds_z: "900", dc: "225", pl: "450", suat_pl: "112,5", mot_suat: "225", hai_phan_ba: "150", thieu: "37,5", nua_thieu: "18,75", e: "318,75", quen_bu: "337,5", ganh_het: "300" }
+    sua_de: "Thứ tự phương án của bản chép để \"Đáp án khác\" ở B; trang đưa nó xuống cuối. Đề không nhắc cha mẹ của ông Z và của anh C ngoài ông Z, bà B. Hai phương án sai của đề gốc (185,625 và 165,325 triệu) không ra từ cách tính nào, thay bằng phương án ứng với lỗi tính cụ thể để đổi số được."
+    de: "Vợ chồng ông Z và bà B có 3 người con chung là C, D, E (đều thành niên). Anh C có vợ là H, có con là X và Y (đều thành niên). Năm 2019, C chết không để lại di chúc. Năm 2020, ông Z lập di chúc hợp pháp để lại một nửa tài sản của mình cho D và E được hưởng. Năm 2023, ông Z và D cùng bị tai nạn giao thông, ông Z chết còn D bị thương. Biết tài sản chung của ông Z và bà B là {{C_zb_t}} đồng; tài sản chung của C và H là {{C_ch_t}} triệu đồng. Nếu có tranh chấp, E sẽ được hưởng phần di sản từ ông Z là bao nhiêu?"
     vi_tri: B
-    dap_an: "286,875 triệu đồng."
+    dap_an: "{{e}} triệu đồng."
     sai:
-      - chon: "185,625 triệu đồng."
-        vi_sao: "Không ra từ cách tính đúng; thường do quên phần ông Z nhận từ anh C (80 triệu) hoặc chia sai phần theo di chúc."
-      - chon: "165,325 triệu đồng."
-        vi_sao: "Không ra từ cách tính đúng nào."
+      - chon: "{{quen_bu}} triệu đồng."
+        vi_sao: "Quên bù cho bà B: bà là vợ nên phải được ít nhất hai phần ba một suất; phần thiếu lấy từ phần di chúc của D và E."
+      - chon: "{{ganh_het}} triệu đồng."
+        vi_sao: "Bắt E gánh hết {{thieu}} triệu bù cho bà B; D và E cùng được cho theo di chúc nên chia đều phần phải bù."
       - chon: "Đáp án khác"
-        vi_sao: "Phương án B đúng."
-    giai_thich: "Ông Z có phần gì từ anh C không? Có: di sản C là 400 triệu, chia cho H, X, Y, ông Z, bà B, mỗi người 80 triệu. Di sản ông Z là 730 + 80 = 810 triệu. Theo di chúc D, E mỗi người 202,5 triệu; 405 triệu còn lại chia theo pháp luật cho bà B, C (X, Y thế vị), D, E, mỗi suất 101,25 triệu. Bà B có đủ hai phần ba suất không? Một suất tính trên cả di sản là 810/4 = 202,5 triệu, hai phần ba là 135 triệu; bà mới có 101,25 nên thiếu 33,75 triệu, lấy từ phần của D và E theo di chúc, mỗi người 16,875 triệu. E được 202,5 + 101,25 - 16,875 = 286,875 triệu."
+        vi_sao: "Phương án [[B]] đúng."
+    giai_thich: "Ông Z có phần gì từ anh C không? Có: di sản C là {{ds_c}} triệu, chia cho H, X, Y, ông Z, bà B, mỗi người {{tu_c}} triệu. Di sản ông Z là {{nua_zb}} + {{tu_c}} = {{ds_z}} triệu. Theo di chúc D, E mỗi người {{dc}} triệu; {{pl}} triệu còn lại chia theo pháp luật cho bà B, C (X, Y thế vị), D, E, mỗi suất {{suat_pl}} triệu. Bà B có đủ hai phần ba suất không? Một suất tính trên cả di sản là {{ds_z}}/4 = {{mot_suat}} triệu, hai phần ba là {{hai_phan_ba}} triệu; bà mới có {{suat_pl}} nên thiếu {{thieu}} triệu, lấy từ phần của D và E theo di chúc, mỗi người {{nua_thieu}} triệu. E được {{dc}} + {{suat_pl}} - {{nua_thieu}} = {{e}} triệu."
 
   - id: c1-dc243-24-chu-quyen-nhan-dan
     dang: khai-niem
@@ -499,19 +505,21 @@ cau:
       - { van_ban: blds, dieu: 644, khoan: 1, diem: a, trich: "Con chưa thành niên, cha, mẹ, vợ, chồng;" }
     tinh: tinh/243-25-huy-di-chuc.py
     bien_the:
-      - { D: 450, minh: 360, tuan: 90, hang: 100, tuan_con: 70 }
+      - { D: 450, minh: 360, tuan: 90, D_t: "450", minh_t: "360", tuan_t: "90", suat: "150", hang: "100", ti_le: "4:1", tru: "20", tuan_con: "70", bay: "52,5", tru_sai: "15", sau: "75" }
+      - { D: 540, minh: 360, tuan: 180, D_t: "540", minh_t: "360", tuan_t: "180", suat: "180", hang: "120", ti_le: "2:1", tru: "40", tuan_con: "140", bay: "63", tru_sai: "30", sau: "90" }
+      - { D: 720, minh: 450, tuan: 270, D_t: "720", minh_t: "450", tuan_t: "270", suat: "240", hang: "160", ti_le: "450:270", tru: "60", tuan_con: "210", bay: "84", tru_sai: "45", sau: "120" }
     sua_de: Đề không nhắc cha mẹ ông Xuân nên coi như đã mất.
-    de: Vợ chồng ông Xuân, bà Hằng có ba người con là Minh, Tuấn, Việt (đều đã thành niên). Di sản của ông Xuân là 450 triệu đồng. Ông Xuân lập di chúc hợp pháp cho Minh hưởng 360 triệu đồng và Tuấn hưởng 90 triệu đồng. Tháng 2/2021, ông Xuân qua đời. Sau khi công bố di chúc, Việt không đồng ý nên đã tiêu hủy di chúc. Nếu xảy ra tranh chấp, Tuấn được hưởng bao nhiêu?
+    de: "Vợ chồng ông Xuân, bà Hằng có ba người con là Minh, Tuấn, Việt (đều đã thành niên). Di sản của ông Xuân là {{D_t}} triệu đồng. Ông Xuân lập di chúc hợp pháp cho Minh hưởng {{minh_t}} triệu đồng và Tuấn hưởng {{tuan_t}} triệu đồng. Tháng 2/2021, ông Xuân qua đời. Sau khi công bố di chúc, Việt không đồng ý nên đã tiêu hủy di chúc. Nếu xảy ra tranh chấp, Tuấn được hưởng bao nhiêu?"
     vi_tri: D
-    dap_an: 70 triệu đồng.
+    dap_an: "{{tuan_con}} triệu đồng."
     sai:
-      - chon: "52,5 triệu đồng."
+      - chon: "{{bay}} triệu đồng."
         vi_sao: "Không ra từ cách tính đúng nào."
-      - chon: "15 triệu đồng."
+      - chon: "{{tru_sai}} triệu đồng."
         vi_sao: "Đây là phần Tuấn phải trích ra khi tính sai (Việt vẫn được tính một suất), không phải phần Tuấn được hưởng."
-      - chon: "75 triệu đồng."
-        vi_sao: "Vẫn tính Việt vào số suất (450 chia 4). Người không có quyền hưởng di sản không được tính suất."
-    giai_thich: Việt hủy di chúc thì còn quyền hưởng không? Không (điểm d khoản 1 Điều 621), và không được tính vào số suất. Bà Hằng là vợ, không được cho theo di chúc, được bao nhiêu? Hai phần ba của 450/3 = 150, tức 100 triệu. 100 triệu đó lấy từ Minh và Tuấn theo tỉ lệ di chúc 360:90, tức 4:1, nên Tuấn trích 20 triệu. Tuấn còn 90 - 20 = 70 triệu.
+      - chon: "{{sau}} triệu đồng."
+        vi_sao: "Vẫn tính Việt vào số suất ({{D_t}} chia 4, lấy hai phần ba). Người không có quyền hưởng di sản không được tính suất."
+    giai_thich: "Việt hủy di chúc thì còn quyền hưởng không? Không (điểm d khoản 1 Điều 621), và không được tính vào số suất. Bà Hằng là vợ, không được cho theo di chúc, được bao nhiêu? Hai phần ba của {{D_t}}/3 = {{suat}}, tức {{hang}} triệu. {{hang}} triệu đó lấy từ Minh và Tuấn theo tỉ lệ di chúc {{minh_t}}:{{tuan_t}}, tức {{ti_le}}, nên Tuấn trích {{tru}} triệu. Tuấn còn {{tuan_t}} - {{tru}} = {{tuan_con}} triệu."
 
   - id: c1-dc243-26-phap-lenh
     dang: khai-niem
@@ -660,19 +668,21 @@ cau:
       - { van_ban: blhs, dieu: 55, khoan: 1, diem: a, trich: "hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn" }
     tinh: tinh/243-33-toi-cu-tran.py
     bien_the:
-      - { cu: 20, da: 5, moi: 12, chung: 30, con: 25 }
+      - { cu: 20, da: 5, moi: 12, cu_t: 20, da_t: 5, moi_t: 12, tong: 32, chung: 30, con: 25, tong_tru: 27 }
+      - { cu: 20, da: 6, moi: 14, cu_t: 20, da_t: 6, moi_t: 14, tong: 34, chung: 30, con: 24, tong_tru: 28 }
+      - { cu: 19, da: 4, moi: 13, cu_t: 19, da_t: 4, moi_t: 13, tong: 32, chung: 30, con: 26, tong_tru: 28 }
     sua_de: Nói rõ câu hỏi là hình phạt chung.
-    de: Năm 2022, ông Q phạm tội giết người và bị Tòa tuyên phạt 20 năm tù theo Điều 123 Bộ luật Hình sự năm 2015. Đang chấp hành hình phạt tù được 5 năm thì ông Q bị đưa ra xét xử về tội mua bán trái phép chất ma túy (Điều 251 Bộ luật Hình sự năm 2015) thực hiện vào năm 2021 và bị tuyên phạt 12 năm tù. Hình phạt chung của hai bản án là
+    de: "Năm 2022, ông Q phạm tội giết người và bị Tòa tuyên phạt {{cu_t}} năm tù theo Điều 123 Bộ luật Hình sự năm 2015. Đang chấp hành hình phạt tù được {{da_t}} năm thì ông Q bị đưa ra xét xử về tội mua bán trái phép chất ma túy (Điều 251 Bộ luật Hình sự năm 2015) thực hiện vào năm 2021 và bị tuyên phạt {{moi_t}} năm tù. Hình phạt chung của hai bản án là"
     vi_tri: C
-    dap_an: 30 năm tù.
+    dap_an: "{{chung}} năm tù."
     sai:
-      - chon: "27 năm tù."
-        vi_sao: "Lấy 32 trừ 5; phải áp trần 30 năm trước, và 5 năm đã chấp hành chỉ trừ vào phần còn phải chấp hành, không trừ vào hình phạt chung."
-      - chon: "32 năm tù."
-        vi_sao: "Cộng 20 + 12 mà quên trần 30 năm."
-      - chon: "25 năm tù."
-        vi_sao: "Đây là phần còn phải chấp hành (30 - 5), không phải hình phạt chung."
-    giai_thich: Tội ma túy phạm trước hay sau bản án giết người? Trước (năm 2021), nên tổng hợp theo khoản 1 Điều 56. Cộng hai bản án được bao nhiêu? 32 năm, vượt trần 30 năm nên hình phạt chung là 30 năm tù. 5 năm đã chấp hành trừ vào thời hạn chấp hành, nên ông Q còn phải chấp hành 25 năm.
+      - chon: "{{tong_tru}} năm tù."
+        vi_sao: "Lấy {{tong}} trừ {{da_t}}; phải áp trần 30 năm trước, và {{da_t}} năm đã chấp hành chỉ trừ vào phần còn phải chấp hành, không trừ vào hình phạt chung."
+      - chon: "{{tong}} năm tù."
+        vi_sao: "Cộng {{cu_t}} + {{moi_t}} mà quên trần 30 năm."
+      - chon: "{{con}} năm tù."
+        vi_sao: "Đây là phần còn phải chấp hành (30 - {{da_t}}), không phải hình phạt chung."
+    giai_thich: "Tội ma túy phạm trước hay sau bản án giết người? Trước (năm 2021), nên tổng hợp theo khoản 1 Điều 56. Cộng hai bản án được bao nhiêu? {{tong}} năm, vượt trần 30 năm nên hình phạt chung là {{chung}} năm tù. {{da_t}} năm đã chấp hành trừ vào thời hạn chấp hành, nên ông Q còn phải chấp hành {{con}} năm."
 
   - id: c1-dc243-34-dai-dien-lap-phap
     dang: khai-niem
@@ -789,7 +799,7 @@ cau:
         vi_sao: "Truy tố thuộc chức năng thực hành quyền công tố, chức năng còn lại của Viện kiểm sát."
       - chon: "Điều tra và tiến hành khởi tố các vụ án hình sự ra trước Tòa án."
         vi_sao: "Điều tra là của cơ quan điều tra; khởi tố, truy tố gắn với quyền công tố."
-    giai_thich: Viện kiểm sát có hai chức năng (khoản 1 Điều 107 Hiến pháp; slide chương 1, tr. 61). Thực hành quyền công tố là buộc tội, truy tố. Kiểm sát hoạt động tư pháp là xem các cơ quan điều tra, xét xử, thi hành án có làm đúng pháp luật không. Phương án B gần nhất với nghĩa thứ hai.
+    giai_thich: Viện kiểm sát có hai chức năng (khoản 1 Điều 107 Hiến pháp; slide chương 1, tr. 61). Thực hành quyền công tố là buộc tội, truy tố. Kiểm sát hoạt động tư pháp là xem các cơ quan điều tra, xét xử, thi hành án có làm đúng pháp luật không. Phương án [[B]] gần nhất với nghĩa thứ hai.
 
   - id: c2-dc243-40-ctkgg-roi-lua-dao
     dang: tong-hop-hinh-phat
@@ -802,15 +812,18 @@ cau:
       - { van_ban: blhs, dieu: 55, khoan: 1, diem: b, trich: "hình phạt cải tạo không giam giữ được chuyển đổi thành hình phạt tù theo tỷ lệ cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù" }
     tinh: tinh/243-40-ctkgg-toi-moi.py
     bien_the:
-      - { ct: 27, da_ct: 6, tu: 36, tg: 6, con: 37 }
-    de: Ngày 03/04/2019, ông Quang bị khởi tố về tội trộm cắp tài sản nhưng được tại ngoại. Ngày 03/07/2019, Tòa tuyên ông Quang 27 tháng cải tạo không giam giữ. Ngày 03/01/2020, ông Quang phạm tội lừa đảo nên bị bắt tạm giam; ngày 03/07/2020, Tòa tuyên ông Quang 03 năm tù về tội lừa đảo chiếm đoạt tài sản. Kể từ ngày 03/07/2020, ông Quang còn phải chấp hành hình phạt là
+      - { ct: 27, da_ct: 6, tu: 36, tg: 6, ct_t: 27, tu_t: "03 năm", tu_thang: 36, d_pham: "03/01/2020", d_xu: "03/07/2020", da_t: 6, tg_t: 6, con_ct: 21, doi: 7, tong: 43, con: 37, quen_da: 39, doi_ca: 9, cong_thang: 51 }
+      - { ct: 30, da_ct: 9, tu: 48, tg: 4, ct_t: 30, tu_t: "04 năm", tu_thang: 48, d_pham: "03/04/2020", d_xu: "03/08/2020", da_t: 9, tg_t: 4, con_ct: 21, doi: 7, tong: 55, con: 51, quen_da: 54, doi_ca: 10, cong_thang: 65 }
+      - { ct: 24, da_ct: 3, tu: 30, tg: 5, ct_t: 24, tu_t: "02 năm 06 tháng", tu_thang: 30, d_pham: "03/10/2019", d_xu: "03/03/2020", da_t: 3, tg_t: 5, con_ct: 21, doi: 7, tong: 37, con: 32, quen_da: 33, doi_ca: 8, cong_thang: 46 }
+    sua_de: "Hai phương án sai của đề gốc (32 và 34 tháng) không ra từ cách tính nào, thay bằng phương án ứng với lỗi tính cụ thể để đổi số được."
+    de: "Ngày 03/04/2019, ông Quang bị khởi tố về tội trộm cắp tài sản nhưng được tại ngoại. Ngày 03/07/2019, Tòa tuyên ông Quang {{ct_t}} tháng cải tạo không giam giữ. Ngày {{d_pham}}, ông Quang phạm tội lừa đảo nên bị bắt tạm giam; ngày {{d_xu}}, Tòa tuyên ông Quang {{tu_t}} tù về tội lừa đảo chiếm đoạt tài sản. Kể từ ngày {{d_xu}}, ông Quang còn phải chấp hành hình phạt là"
     vi_tri: C
-    dap_an: 37 tháng tù giam
+    dap_an: "{{con}} tháng tù giam"
     sai:
-      - chon: "40 tháng tù giam"
-        vi_sao: "Đổi cả 27 tháng cải tạo ra 9 tháng tù mà quên 6 tháng đã chấp hành, rồi trừ tạm giam."
-      - chon: "32 tháng tù giam"
-        vi_sao: "Không ra từ cách tính đúng nào."
-      - chon: "34 tháng tù giam"
-        vi_sao: "Trừ tạm giam hai lần hoặc tính sai phần cải tạo còn lại."
-    giai_thich: Từ 03/7/2019 tới 03/01/2020, ông Quang đã chấp hành bao nhiêu? 6 tháng cải tạo, còn 21 tháng. Tội lừa đảo phạm khi đang chấp hành án nên tổng hợp theo khoản 2 Điều 56; 21 tháng cải tạo đổi ra 7 tháng tù, cộng 36 tháng được 43 tháng. Đã tạm giam bao lâu? 6 tháng (03/01 tới 03/7/2020). Vậy còn phải chấp hành 37 tháng tù.
+      - chon: "{{quen_da}} tháng tù giam"
+        vi_sao: "Đổi cả {{ct_t}} tháng cải tạo ra {{doi_ca}} tháng tù mà quên {{da_t}} tháng đã chấp hành, rồi trừ tạm giam."
+      - chon: "{{tong}} tháng tù giam"
+        vi_sao: "Đây là hình phạt chung; quên trừ {{tg_t}} tháng tạm giam (1 ngày tạm giam bằng 1 ngày tù)."
+      - chon: "{{cong_thang}} tháng tù giam"
+        vi_sao: "Cộng thẳng {{con_ct}} tháng cải tạo còn lại như tháng tù; phải đổi 3 ngày cải tạo bằng 1 ngày tù."
+    giai_thich: "Từ 03/7/2019 tới {{d_pham}}, ông Quang đã chấp hành bao nhiêu? {{da_t}} tháng cải tạo, còn {{con_ct}} tháng. Tội lừa đảo phạm khi đang chấp hành án nên tổng hợp theo khoản 2 Điều 56; {{con_ct}} tháng cải tạo đổi ra {{doi}} tháng tù, cộng {{tu_thang}} tháng được {{tong}} tháng. Đã tạm giam bao lâu? {{tg_t}} tháng ({{d_pham}} tới {{d_xu}}). Vậy còn phải chấp hành {{con}} tháng tù."

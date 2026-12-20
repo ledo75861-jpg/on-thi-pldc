@@ -232,7 +232,7 @@ cau:
     vi_sao: Đã có một bản án nên là tổng hợp nhiều bản án (khoản 1 Điều 56), dù cách cộng giống Điều 55.
   - chon: Người đã chấp hành xong hình phạt lại phạm tội mới và bị xét xử.
     vi_sao: Bản án cũ đã chấp hành xong nên không tổng hợp; đây là trường hợp có thể bị coi là tái phạm.
-  giai_thich: Điều 55 áp dụng khi nào? Khi xét xử cùng một lần một người phạm nhiều tội, chưa có bản án nào. Nếu người đó đã có một bản án đang chấp hành thì áp dụng Điều 56 (tổng hợp nhiều bản án). Chỉ phương án A chưa có bản án nào.
+  giai_thich: Điều 55 áp dụng khi nào? Khi xét xử cùng một lần một người phạm nhiều tội, chưa có bản án nào. Nếu người đó đã có một bản án đang chấp hành thì áp dụng Điều 56 (tổng hợp nhiều bản án). Chỉ phương án [[A]] chưa có bản án nào.
 - id: c2-dc211-11-con-phai-chap-hanh
   dang: tong-hop-hinh-phat
   tinh_huong: true
@@ -253,19 +253,50 @@ cau:
   - ctkgg: 36
     tu: 180
     tam_giam: 4
-    chung: 16 năm tù
-    con: 15 năm 8 tháng tù
-  de: 'Ngày 02/10/2017, ông Văn trộm cắp tài sản trị giá 45 triệu đồng của một người lạ nhưng không bị phát hiện. Ngày 05/10/2018, ông Văn phạm tội cướp tài sản, bị phát hiện và bị bắt tạm giam. Ngày 12/11/2019, Tòa án xét xử cùng lúc hai tội: tội trộm cắp tài sản 3 năm cải tạo không giam giữ, tội cướp tài sản 15 năm tù. Biết ông Văn đã bị tạm giam 4 tháng, ông Văn còn phải chấp hành bao nhiêu?'
+    ct_t: 3 năm
+    tu_t: 15 năm
+    tg_t: 4 tháng
+    doi: 1 năm
+    chung: 16 năm
+    con: 15 năm 8 tháng
+    tru: 12 năm
+    cong: 18 năm
+    cong_thang: 17 năm 8 tháng
+  - ctkgg: 30
+    tu: 132
+    tam_giam: 6
+    ct_t: 2 năm 6 tháng
+    tu_t: 11 năm
+    tg_t: 6 tháng
+    doi: 10 tháng
+    chung: 11 năm 10 tháng
+    con: 11 năm 4 tháng
+    tru: 8 năm 6 tháng
+    cong: 13 năm 6 tháng
+    cong_thang: 13 năm
+  - ctkgg: 12
+    tu: 96
+    tam_giam: 3
+    ct_t: 1 năm
+    tu_t: 8 năm
+    tg_t: 3 tháng
+    doi: 4 tháng
+    chung: 8 năm 4 tháng
+    con: 8 năm 1 tháng
+    tru: 7 năm
+    cong: 9 năm
+    cong_thang: 8 năm 9 tháng
+  de: 'Ngày 02/10/2017, ông Văn trộm cắp tài sản trị giá 45 triệu đồng của một người lạ nhưng không bị phát hiện. Ngày 05/10/2018, ông Văn phạm tội cướp tài sản, bị phát hiện và bị bắt tạm giam. Ngày 12/11/2019, Tòa án xét xử cùng lúc hai tội: tội trộm cắp tài sản {{ct_t}} cải tạo không giam giữ, tội cướp tài sản {{tu_t}} tù. Biết ông Văn đã bị tạm giam {{tg_t}}, ông Văn còn phải chấp hành bao nhiêu?'
   vi_tri: A
-  dap_an: 15 năm 8 tháng tù
+  dap_an: '{{con}} tù'
   sai:
-  - chon: 16 năm tù
-    vi_sao: Đây là hình phạt chung; quên trừ 4 tháng tạm giam.
-  - chon: 12 năm tù
-    vi_sao: Lấy 15 năm tù trừ 3 năm cải tạo không giam giữ; hai loại phải đổi ra tù rồi cộng, không trừ.
-  - chon: 17 năm 8 tháng tù
-    vi_sao: Cộng 3 năm cải tạo như 3 năm tù (18 năm) rồi trừ tạm giam; tỉ lệ đúng là 3 ngày cải tạo bằng 1 ngày tù.
-  giai_thich: 'Hai tội có bị xét xử cùng một lần không? Có, nên tổng hợp theo Điều 55. 3 năm cải tạo không giam giữ đổi ra tù là bao nhiêu? 1 năm (3 ngày cải tạo = 1 ngày tù). Hình phạt chung: 15 năm + 1 năm = 16 năm tù. Ông Văn đã bị tạm giam bao lâu? 4 tháng, được trừ (Điều 38). Còn phải chấp hành 15 năm 8 tháng tù.'
+  - chon: '{{chung}} tù'
+    vi_sao: Đây là hình phạt chung; quên trừ {{tg_t}} tạm giam.
+  - chon: '{{tru}} tù'
+    vi_sao: Lấy {{tu_t}} tù trừ {{ct_t}} cải tạo không giam giữ; hai loại phải đổi ra tù rồi cộng, không trừ.
+  - chon: '{{cong_thang}} tù'
+    vi_sao: Cộng {{ct_t}} cải tạo như {{ct_t}} tù ({{cong}}) rồi trừ tạm giam; tỉ lệ đúng là 3 ngày cải tạo bằng 1 ngày tù.
+  giai_thich: 'Hai tội có bị xét xử cùng một lần không? Có, nên tổng hợp theo Điều 55. {{ct_t}} cải tạo không giam giữ đổi ra tù là bao nhiêu? {{doi}} (3 ngày cải tạo = 1 ngày tù). Hình phạt chung: {{tu_t}} + {{doi}} = {{chung}} tù. Ông Văn đã bị tạm giam bao lâu? {{tg_t}}, được trừ (Điều 38). Còn phải chấp hành {{con}} tù.'
 - id: c2-dc211-12-toi-moi-tran-30
   dang: tong-hop-hinh-phat
   tinh_huong: true
@@ -287,20 +318,48 @@ cau:
   - cu: 20
     da: 3
     moi: 15
+    cu_t: 20
+    da_t: 3
+    moi_t: 15
+    con_cu: 17
     cong: 32
     chung: 30
+    tran_cong: 33
+    quen: 35
+  - cu: 19
+    da: 2
+    moi: 14
+    cu_t: 19
+    da_t: 2
+    moi_t: 14
+    con_cu: 17
+    cong: 31
+    chung: 30
+    tran_cong: 32
+    quen: 33
+  - cu: 20
+    da: 4
+    moi: 16
+    cu_t: 20
+    da_t: 4
+    moi_t: 16
+    con_cu: 16
+    cong: 32
+    chung: 30
+    tran_cong: 34
+    quen: 36
   sua_de: Bản đề ca sáng chỉ còn phương án A (30 năm tù); bốn phương án lấy theo bản ca 14h cùng ngày. Câu hỏi nói rõ là hình phạt chung.
-  de: Minh bị xử phạt 20 năm tù về tội cướp tài sản theo khoản 4 Điều 168 Bộ luật Hình sự. Sau 3 năm chấp hành án trong trại giam, Minh cố ý gây thương tích cho một bạn tù và bị xử phạt 15 năm tù về tội này. Hình phạt chung mà Minh phải chấp hành là
+  de: Minh bị xử phạt {{cu_t}} năm tù về tội cướp tài sản theo khoản 4 Điều 168 Bộ luật Hình sự. Sau {{da_t}} năm chấp hành án trong trại giam, Minh cố ý gây thương tích cho một bạn tù và bị xử phạt {{moi_t}} năm tù về tội này. Hình phạt chung mà Minh phải chấp hành là
   vi_tri: D
-  dap_an: 30 năm tù
+  dap_an: '{{chung}} năm tù'
   sai:
-  - chon: 33 năm tù
-    vi_sao: Lấy trần 30 năm rồi cộng thêm 3 năm đã chấp hành; trần áp dụng cho hình phạt chung, không cộng thêm.
-  - chon: 35 năm tù
-    vi_sao: Cộng cả 20 năm của bản án trước với 15 năm mà không trừ 3 năm đã chấp hành và không áp trần.
-  - chon: 32 năm tù
-    vi_sao: Đã lấy đúng phần chưa chấp hành (17 năm) cộng 15 năm nhưng quên trần 30 năm của tù có thời hạn.
-  giai_thich: Minh phạm tội khi nào? Trong lúc đang chấp hành bản án trước, nên là phạm tội mới (khoản 2 Điều 56). Phần chưa chấp hành của bản án trước còn bao nhiêu? 20 - 3 = 17 năm. Cộng với 15 năm được 32 năm, vượt trần 30 năm của tù có thời hạn (điểm a khoản 1 Điều 55), nên hình phạt chung là 30 năm tù.
+  - chon: '{{tran_cong}} năm tù'
+    vi_sao: Lấy trần 30 năm rồi cộng thêm {{da_t}} năm đã chấp hành; trần áp dụng cho hình phạt chung, không cộng thêm.
+  - chon: '{{quen}} năm tù'
+    vi_sao: Cộng cả {{cu_t}} năm của bản án trước với {{moi_t}} năm mà không trừ {{da_t}} năm đã chấp hành và không áp trần.
+  - chon: '{{cong}} năm tù'
+    vi_sao: Đã lấy đúng phần chưa chấp hành ({{con_cu}} năm) cộng {{moi_t}} năm nhưng quên trần 30 năm của tù có thời hạn.
+  giai_thich: Minh phạm tội khi nào? Trong lúc đang chấp hành bản án trước, nên là phạm tội mới (khoản 2 Điều 56). Phần chưa chấp hành của bản án trước còn bao nhiêu? {{cu_t}} - {{da_t}} = {{con_cu}} năm. Cộng với {{moi_t}} năm được {{cong}} năm, vượt trần 30 năm của tù có thời hạn (điểm a khoản 1 Điều 55), nên hình phạt chung là {{chung}} năm tù.
 - id: c2-dc211-13-an-treo-toi-truoc
   dang: tong-hop-hinh-phat
   tinh_huong: true
@@ -316,21 +375,46 @@ cau:
   bien_the:
   - treo: 2
     thu_thach: 4
+    da: 2
     tu: 3
+    treo_t: 2
+    tt_t: 4
+    da_t: 2
+    tu_t: 3
+    chung: 5
+    lay_thu_thach: 7
+  - treo: 3
+    thu_thach: 5
+    da: 1
+    tu: 6
+    treo_t: 3
+    tt_t: 5
+    da_t: 1
+    tu_t: 6
+    chung: 9
+    lay_thu_thach: 11
+  - treo: 1
+    thu_thach: 3
+    da: 2
+    tu: 4
+    treo_t: 1
+    tt_t: 3
+    da_t: 2
+    tu_t: 4
     chung: 5
     lay_thu_thach: 7
   sua_de: Lấy từ bản đề ca 14h cùng ngày (bản ca sáng thiếu câu 13 đến 18).
-  de: An phạm tội X, bị Tòa án tuyên 2 năm tù nhưng cho hưởng án treo, thời gian thử thách 4 năm. Sau 2 năm thử thách, An bị đưa ra xét xử về tội Y mà An đã thực hiện trước tội X, và bị tuyên 3 năm tù. Hình phạt chung An phải chịu là
+  de: An phạm tội X, bị Tòa án tuyên {{treo_t}} năm tù nhưng cho hưởng án treo, thời gian thử thách {{tt_t}} năm. Sau {{da_t}} năm thử thách, An bị đưa ra xét xử về tội Y mà An đã thực hiện trước tội X, và bị tuyên {{tu_t}} năm tù. Hình phạt chung An phải chịu là
   vi_tri: C
-  dap_an: 2 năm tù của tội X cộng 3 năm tù của tội Y, hình phạt chung là 5 năm tù.
+  dap_an: '{{treo_t}} năm tù của tội X cộng {{tu_t}} năm tù của tội Y, hình phạt chung là {{chung}} năm tù.'
   sai:
-  - chon: 4 năm tù của tội X cộng 3 năm tù của tội Y, hình phạt chung là 7 năm tù.
-    vi_sao: Lấy 4 năm thử thách làm hình phạt của tội X; thời gian thử thách không phải hình phạt.
-  - chon: 2 năm tù của tội Y cộng 3 năm tù của tội X, hình phạt chung là 5 năm tù.
-    vi_sao: 'Đảo hình phạt của hai tội: tội X là 2 năm (án treo), tội Y mới là 3 năm.'
+  - chon: '{{tt_t}} năm tù của tội X cộng {{tu_t}} năm tù của tội Y, hình phạt chung là {{lay_thu_thach}} năm tù.'
+    vi_sao: Lấy {{tt_t}} năm thử thách làm hình phạt của tội X; thời gian thử thách không phải hình phạt.
+  - chon: '{{treo_t}} năm tù của tội Y cộng {{tu_t}} năm tù của tội X, hình phạt chung là {{chung}} năm tù.'
+    vi_sao: 'Đảo hình phạt của hai tội: tội X là {{treo_t}} năm (án treo), tội Y mới là {{tu_t}} năm.'
   - chon: Không tổng hợp hình phạt của tội Y với bản án cho hưởng án treo của tội X.
     vi_sao: Đang có bản án mà bị xét xử về tội phạm trước đó thì phải tổng hợp (khoản 1 Điều 56).
-  giai_thich: 'Tội Y thực hiện trước hay sau bản án cho hưởng án treo? Trước, nên tổng hợp theo khoản 1 Điều 56. An có được giữ án treo không? Không, phải chấp hành 2 năm tù của bản án đó; 2 năm thử thách đã qua không được trừ vì đó không phải thời gian chấp hành án tù. Hình phạt chung: 2 + 3 = 5 năm tù.'
+  giai_thich: 'Tội Y thực hiện trước hay sau bản án cho hưởng án treo? Trước, nên tổng hợp theo khoản 1 Điều 56. An có được giữ án treo không? Không, phải chấp hành {{treo_t}} năm tù của bản án đó; {{da_t}} năm thử thách đã qua không được trừ vì đó không phải thời gian chấp hành án tù. Hình phạt chung: {{treo_t}} + {{tu_t}} = {{chung}} năm tù.'
 - id: c3-dc211-14-doi-tuong-dieu-chinh
   dang: khai-niem
   the: c3-doi-tuong-dieu-chinh
@@ -368,22 +452,59 @@ cau:
   tinh: tinh/211-15-hai-nguoi-chet-cung-luc.py
   bien_the:
   - C: 900
-    ngan: 450
-    linh: 50
-    tai: 200
-    tu: 200
+    C_t: '900'
+    phu: '450'
+    s1: '150'
+    quynh: '600'
+    s2: '300'
+    s2_nua: '150'
+    s3: '50'
+    ngan: '450'
+    linh: '50'
+    tai: '200'
+    ngan_quen: '750'
+    linh_sai: '100'
+    tai_sai: '175'
+  - C: 720
+    C_t: '720'
+    phu: '360'
+    s1: '120'
+    quynh: '480'
+    s2: '240'
+    s2_nua: '120'
+    s3: '40'
+    ngan: '360'
+    linh: '40'
+    tai: '160'
+    ngan_quen: '600'
+    linh_sai: '80'
+    tai_sai: '140'
+  - C: 540
+    C_t: '540'
+    phu: '270'
+    s1: '90'
+    quynh: '360'
+    s2: '180'
+    s2_nua: '90'
+    s3: '30'
+    ngan: '270'
+    linh: '30'
+    tai: '120'
+    ngan_quen: '450'
+    linh_sai: '60'
+    tai_sai: '105'
   sua_de: Lấy từ bản đề ca 14h. Bản chép mất ngày tháng; thêm rõ ông Phú chết trước, bà Quỳnh và Quý chết cùng thời điểm sau đó, không ai để lại di chúc, cha mẹ của ông Phú và bà Quỳnh đã mất, và Quý không có tài sản riêng nào khác.
-  de: Ông Phú và bà Quỳnh có hai con là Ngân và Quý (đều đã thành niên). Quý kết hôn với Linh, có hai con là Tài và Tú. Ông Phú bệnh qua đời; trong lúc làm tang lễ, bà Quỳnh và Quý bị tai nạn, chết cùng thời điểm. Tài sản chung của ông Phú và bà Quỳnh là 900 triệu đồng; không ai để lại di chúc; cha mẹ của ông Phú và bà Quỳnh đều đã mất; Quý không có tài sản nào khác. Nếu có tranh chấp, di sản được chia như thế nào?
+  de: Ông Phú và bà Quỳnh có hai con là Ngân và Quý (đều đã thành niên). Quý kết hôn với Linh, có hai con là Tài và Tú. Ông Phú bệnh qua đời; trong lúc làm tang lễ, bà Quỳnh và Quý bị tai nạn, chết cùng thời điểm. Tài sản chung của ông Phú và bà Quỳnh là {{C_t}} triệu đồng; không ai để lại di chúc; cha mẹ của ông Phú và bà Quỳnh đều đã mất; Quý không có tài sản nào khác. Nếu có tranh chấp, di sản được chia như thế nào?
   vi_tri: D
-  dap_an: Ngân 450 triệu, Linh 50 triệu, Tài 200 triệu, Tú 200 triệu.
+  dap_an: Ngân {{ngan}} triệu, Linh {{linh}} triệu, Tài {{tai}} triệu, Tú {{tai}} triệu.
   sai:
-  - chon: Ngân 900 triệu; Linh, Tài và Tú không được hưởng.
+  - chon: Ngân {{C_t}} triệu; Linh, Tài và Tú không được hưởng.
     vi_sao: Quên rằng Quý còn sống khi ông Phú chết nên được hưởng di sản của ông Phú, và Tài, Tú được thế vị Quý khi chia di sản của bà Quỳnh.
-  - chon: Ngân 750 triệu, Linh 50 triệu, Tài 50 triệu, Tú 50 triệu.
+  - chon: Ngân {{ngan_quen}} triệu, Linh {{linh}} triệu, Tài {{linh}} triệu, Tú {{linh}} triệu.
     vi_sao: 'Chia đúng di sản ông Phú nhưng quên thế vị: Quý chết cùng lúc bà Quỳnh thì Tài, Tú hưởng phần của Quý (Điều 652).'
-  - chon: Ngân 450 triệu, Linh 100 triệu, Tài 175 triệu, Tú 175 triệu.
-    vi_sao: 'Tổng vẫn 900 triệu nhưng chia sai di sản của Quý: Linh, Tài, Tú mỗi người một suất bằng nhau.'
-  giai_thich: 'Ai chết trước? Ông Phú. Di sản ông Phú 450 triệu chia cho bà Quỳnh, Ngân, Quý, mỗi người 150. Bà Quỳnh và Quý chết cùng thời điểm thì có thừa kế của nhau không? Không (Điều 619). Di sản bà Quỳnh 450 + 150 = 600 chia cho Ngân và Quý, phần của Quý do Tài, Tú thế vị: Ngân 300, Tài 150, Tú 150. Di sản của Quý là 150 nhận từ ông Phú, chia cho Linh, Tài, Tú mỗi người 50. Cộng lại: Ngân 450, Linh 50, Tài 200, Tú 200 triệu.'
+  - chon: Ngân {{ngan}} triệu, Linh {{linh_sai}} triệu, Tài {{tai_sai}} triệu, Tú {{tai_sai}} triệu.
+    vi_sao: 'Tổng vẫn {{C_t}} triệu nhưng chia sai di sản của Quý: Linh, Tài, Tú mỗi người một suất bằng nhau.'
+  giai_thich: 'Ai chết trước? Ông Phú. Di sản ông Phú {{phu}} triệu chia cho bà Quỳnh, Ngân, Quý, mỗi người {{s1}}. Bà Quỳnh và Quý chết cùng thời điểm thì có thừa kế của nhau không? Không (Điều 619). Di sản bà Quỳnh {{phu}} + {{s1}} = {{quynh}} chia cho Ngân và Quý, phần của Quý do Tài, Tú thế vị: Ngân {{s2}}, Tài {{s2_nua}}, Tú {{s2_nua}}. Di sản của Quý là {{s1}} nhận từ ông Phú, chia cho Linh, Tài, Tú mỗi người {{s3}}. Cộng lại: Ngân {{ngan}}, Linh {{linh}}, Tài {{tai}}, Tú {{tai}} triệu.'
 - id: c3-dc211-16-con-gay-thuong-tich
   dang: khai-niem
   tinh_huong: true
@@ -454,20 +575,45 @@ cau:
   - C: 600
     bich: 90
     yen: 30
-    sang_dc: 180
-    my_nhi: 45
+    C_t: '600'
+    ds: '300'
+    sang_dc: '180'
+    my_nhi: '45'
+    bay_tam: 157,5
+    chia_ba: '60'
+    C_bon: '150'
+  - C: 720
+    bich: 90
+    yen: 30
+    C_t: '720'
+    ds: '360'
+    sang_dc: '240'
+    my_nhi: '60'
+    bay_tam: '210'
+    chia_ba: '80'
+    C_bon: '180'
+  - C: 840
+    bich: 90
+    yen: 30
+    C_t: '840'
+    ds: '420'
+    sang_dc: '300'
+    my_nhi: '75'
+    bay_tam: 262,5
+    chia_ba: '100'
+    C_bon: '210'
   sua_de: Lấy từ bản đề ca 14h. Bản chép mất phần di chúc dành cho Sang và ngày tháng; sửa thành Sang được "phần còn lại" và nêu rõ cha mẹ ông Dũ đã mất. Với cách hiểu này đáp án khớp một phương án của đề gốc (45 triệu).
-  de: Ông Dũ và bà Bích là vợ chồng, có ba con chung là Sang, Yến, Vy (đều đã thành niên, có khả năng lao động). Sang có vợ là Hoa và hai con là My, Nhi. Tài sản chung của ông Dũ và bà Bích là 600 triệu đồng. Ông Dũ lập di chúc hợp pháp cho bà Bích 90 triệu, cho Yến 30 triệu, phần còn lại cho Sang. Sang bệnh chết trước ông Dũ. Sau đó ông Dũ qua đời; cha mẹ ông Dũ đã mất trước. Nếu có tranh chấp, hai cháu My và Nhi được hưởng chung bao nhiêu?
+  de: Ông Dũ và bà Bích là vợ chồng, có ba con chung là Sang, Yến, Vy (đều đã thành niên, có khả năng lao động). Sang có vợ là Hoa và hai con là My, Nhi. Tài sản chung của ông Dũ và bà Bích là {{C_t}} triệu đồng. Ông Dũ lập di chúc hợp pháp cho bà Bích 90 triệu, cho Yến 30 triệu, phần còn lại cho Sang. Sang bệnh chết trước ông Dũ. Sau đó ông Dũ qua đời; cha mẹ ông Dũ đã mất trước. Nếu có tranh chấp, hai cháu My và Nhi được hưởng chung bao nhiêu?
   vi_tri: D
-  dap_an: 45 triệu đồng.
+  dap_an: '{{my_nhi}} triệu đồng.'
   sai:
-  - chon: 157,5 triệu đồng.
+  - chon: '{{bay_tam}} triệu đồng.'
     vi_sao: Không ra từ cách tính đúng nào; phần di chúc cho Sang không chuyển nguyên cho các cháu.
-  - chon: 60 triệu đồng.
-    vi_sao: Chia 180 triệu cho 3 người (bà Bích, Sang, Yến) mà bỏ sót Vy; Vy không được cho theo di chúc nhưng vẫn ở hàng thứ nhất khi chia phần theo pháp luật.
-  - chon: 150 triệu đồng.
-    vi_sao: Lấy cả 600 triệu tài sản chung chia 4; phải chia đôi tài sản chung trước và chỉ chia phần 180 triệu của Sang.
-  giai_thich: 'Di sản ông Dũ là bao nhiêu? 600/2 = 300 triệu. Phần di chúc cho Sang là 300 - 90 - 30 = 180 triệu. Sang chết trước ông Dũ thì phần này đi đâu? Chia theo pháp luật (điểm c khoản 2 Điều 650) cho hàng thứ nhất: bà Bích, Sang, Yến, Vy, mỗi suất 45 triệu. Phần của Sang do My, Nhi thế vị (Điều 652), hai cháu hưởng chung 45 triệu. Thế vị chỉ áp dụng khi chia theo pháp luật, nên các cháu không nhận thay 180 triệu theo di chúc.'
+  - chon: '{{chia_ba}} triệu đồng.'
+    vi_sao: Chia {{sang_dc}} triệu cho 3 người (bà Bích, Sang, Yến) mà bỏ sót Vy; Vy không được cho theo di chúc nhưng vẫn ở hàng thứ nhất khi chia phần theo pháp luật.
+  - chon: '{{C_bon}} triệu đồng.'
+    vi_sao: Lấy cả {{C_t}} triệu tài sản chung chia 4; phải chia đôi tài sản chung trước và chỉ chia phần {{sang_dc}} triệu của Sang.
+  giai_thich: 'Di sản ông Dũ là bao nhiêu? {{C_t}}/2 = {{ds}} triệu. Phần di chúc cho Sang là {{ds}} - 90 - 30 = {{sang_dc}} triệu. Sang chết trước ông Dũ thì phần này đi đâu? Chia theo pháp luật (điểm c khoản 2 Điều 650) cho hàng thứ nhất: bà Bích, Sang, Yến, Vy, mỗi suất {{my_nhi}} triệu. Phần của Sang do My, Nhi thế vị (Điều 652), hai cháu hưởng chung {{my_nhi}} triệu. Thế vị chỉ áp dụng khi chia theo pháp luật, nên các cháu không nhận thay {{sang_dc}} triệu theo di chúc.'
 - id: c3-dc211-19-tu-cach-chu-the
   dang: khai-niem
   the: c3-nlpl-nlhv
@@ -485,7 +631,7 @@ cau:
     vi_sao: Chỉ năng lực hành vi dân sự phụ thuộc tuổi và nhận thức; năng lực pháp luật thì không.
   - chon: được xây dựng dựa trên các yếu tố chính trị, xã hội, kinh tế.
     vi_sao: Không phải cách luật dân sự xác định năng lực chủ thể.
-  giai_thich: Slide chương 3 phần 1 (tr. 16) ghi năng lực chủ thể của cá nhân gồm năng lực pháp luật dân sự (khả năng có quyền, nghĩa vụ, Điều 16) và năng lực hành vi dân sự (khả năng tự mình xác lập, thực hiện quyền, nghĩa vụ, Điều 19). Hai phương án B và C mỗi cái chỉ đúng với một nửa.
+  giai_thich: Slide chương 3 phần 1 (tr. 16) ghi năng lực chủ thể của cá nhân gồm năng lực pháp luật dân sự (khả năng có quyền, nghĩa vụ, Điều 16) và năng lực hành vi dân sự (khả năng tự mình xác lập, thực hiện quyền, nghĩa vụ, Điều 19). Hai phương án [[B]] và [[C]] mỗi cái chỉ đúng với một nửa.
 - id: c3-dc211-20-nguoi-thanh-nien
   dang: moc-thoi-han
   the: c3-nlpl-nlhv
@@ -511,7 +657,7 @@ cau:
     vi_sao: Lẫn với mốc 16 tuổi chịu trách nhiệm hình sự về mọi tội phạm.
   - chon: người luôn có năng lực hành vi dân sự đầy đủ.
     vi_sao: Người thành niên vẫn có thể bị mất, hạn chế năng lực hoặc khó khăn trong nhận thức (khoản 2 Điều 20).
-  giai_thich: 'Khoản 1 Điều 20 BLDS: người thành niên là người từ đủ 18 tuổi trở lên. Thành niên thì thường có năng lực hành vi đầy đủ, nhưng có ngoại lệ ở Điều 22, 23, 24, nên phương án D sai ở chữ "luôn".'
+  giai_thich: 'Khoản 1 Điều 20 BLDS: người thành niên là người từ đủ 18 tuổi trở lên. Thành niên thì thường có năng lực hành vi đầy đủ, nhưng có ngoại lệ ở Điều 22, 23, 24, nên phương án [[D]] sai ở chữ "luôn".'
 - id: c3-dc211-21-han-che-nang-luc
   dang: khai-niem
   the: c3-bay-chua-co-quyet-dinh
@@ -536,7 +682,7 @@ cau:
     vi_sao: Phải có quyết định của Tòa án tuyên bố mới là người bị hạn chế năng lực hành vi (khoản 1 Điều 24).
   - chon: Người mất năng lực hành vi dân sự vẫn có khả năng nhận thức, làm chủ hành vi.
     vi_sao: 'Ngược lại: họ không thể nhận thức, làm chủ hành vi (khoản 1 Điều 22).'
-  giai_thich: 'Người bị hạn chế năng lực hành vi muốn giao dịch liên quan tài sản phải có người đại diện đồng ý (khoản 2 Điều 24), nên năng lực hành vi của họ không đầy đủ. Bẫy ở phương án C: nghiện ma túy, phá tán tài sản mới là điều kiện; chỉ khi Tòa án ra quyết định thì người đó mới bị hạn chế năng lực.'
+  giai_thich: 'Người bị hạn chế năng lực hành vi muốn giao dịch liên quan tài sản phải có người đại diện đồng ý (khoản 2 Điều 24), nên năng lực hành vi của họ không đầy đủ. Bẫy ở phương án [[C]]: nghiện ma túy, phá tán tài sản mới là điều kiện; chỉ khi Tòa án ra quyết định thì người đó mới bị hạn chế năng lực.'
 - id: c3-dc211-22-phap-nhan
   dang: khai-niem
   the: c3-phap-nhan
@@ -619,24 +765,41 @@ cau:
     khoan: 1
     diem: a
     trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
-  tinh: tinh/211-don-gian.py
+  tinh: tinh/211-25-con-ngoai-gia-thu.py
   bien_the:
   - C_vo: 720
     n: 4
-    ds: 360
-    suat: 90
+    C_t: '720'
+    ds: '360'
+    suat: '90'
+    sai_nam: '100'
+    C_bon: '180'
+  - C_vo: 648
+    n: 4
+    C_t: '648'
+    ds: '324'
+    suat: '81'
+    sai_nam: '90'
+    C_bon: '162'
+  - C_vo: 576
+    n: 4
+    C_t: '576'
+    ds: '288'
+    suat: '72'
+    sai_nam: '80'
+    C_bon: '144'
   sua_de: Thêm "không để lại di chúc" và "cha mẹ ông Vinh đã mất trước" cho đủ dữ kiện.
-  de: Ông Vinh và bà Ngọc là vợ chồng, có hai con là Minh và Nga; tài sản chung của hai người là 720 triệu đồng. Từ năm 2017, ông Vinh chung sống với chị Ly và có một con chung là Bình. Ngày 01/5/2021, ông Vinh chết, không để lại di chúc; cha mẹ ông Vinh đã mất trước. Bình được hưởng bao nhiêu từ di sản của ông Vinh?
+  de: Ông Vinh và bà Ngọc là vợ chồng, có hai con là Minh và Nga; tài sản chung của hai người là {{C_t}} triệu đồng. Từ năm 2017, ông Vinh chung sống với chị Ly và có một con chung là Bình. Ngày 01/5/2021, ông Vinh chết, không để lại di chúc; cha mẹ ông Vinh đã mất trước. Bình được hưởng bao nhiêu từ di sản của ông Vinh?
   vi_tri: A
-  dap_an: Bình được hưởng 90 triệu đồng.
+  dap_an: Bình được hưởng {{suat}} triệu đồng.
   sai:
-  - chon: Bình được hưởng 100 triệu đồng.
+  - chon: Bình được hưởng {{sai_nam}} triệu đồng.
     vi_sao: Không ra từ cách tính đúng nào.
-  - chon: Bình được hưởng 180 triệu đồng.
-    vi_sao: Lấy cả 720 triệu chia 4; phải chia đôi tài sản chung trước, chỉ 360 triệu là di sản.
+  - chon: Bình được hưởng {{C_bon}} triệu đồng.
+    vi_sao: Lấy cả {{C_t}} triệu chia 4; phải chia đôi tài sản chung trước, chỉ {{ds}} triệu là di sản.
   - chon: Bình không được hưởng vì là con ngoài giá thú.
     vi_sao: Con ngoài giá thú vẫn là con đẻ, cùng hàng thứ nhất như con trong giá thú.
-  giai_thich: Di sản ông Vinh là bao nhiêu? Một nửa tài sản chung, 720/2 = 360 triệu. Hàng thứ nhất có ai? Bà Ngọc (vợ), Minh, Nga và Bình (con đẻ, dù sinh ngoài giá thú); chị Ly không phải vợ. Bốn người, mỗi suất 90 triệu.
+  giai_thich: Di sản ông Vinh là bao nhiêu? Một nửa tài sản chung, {{C_t}}/2 = {{ds}} triệu. Hàng thứ nhất có ai? Bà Ngọc (vợ), Minh, Nga và Bình (con đẻ, dù sinh ngoài giá thú); chị Ly không phải vợ. Bốn người, mỗi suất {{suat}} triệu.
 - id: c3-dc211-26-dang-xin-ly-hon
   dang: khai-niem
   tinh_huong: true
@@ -680,24 +843,41 @@ cau:
     khoan: 1
     diem: a
     trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
-  tinh: tinh/211-don-gian.py
+  tinh: tinh/211-27-vo-tai-hon.py
   bien_the:
   - C_vo: 810
     n: 3
-    ds: 405
-    suat: 135
+    C_t: '810'
+    ds: '405'
+    suat: '135'
+    chia_hai: 202,5
+    C_ba: '270'
+  - C_vo: 900
+    n: 3
+    C_t: '900'
+    ds: '450'
+    suat: '150'
+    chia_hai: '225'
+    C_ba: '300'
+  - C_vo: 720
+    n: 3
+    C_t: '720'
+    ds: '360'
+    suat: '120'
+    chia_hai: '180'
+    C_ba: '240'
   sua_de: Thêm "không để lại di chúc" và "cha mẹ ông Vinh đã mất trước".
-  de: Ông Vinh và bà Mỹ có một con là Thành; tài sản chung của hai người là 810 triệu đồng. Năm 2019, ông Vinh chung sống với bà Dậu và sinh ra Nguyệt. Ngày 20/01/2021, ông Vinh chết vì tai nạn, không để lại di chúc; cha mẹ ông Vinh đã mất trước. Sau đó bà Mỹ kết hôn với ông Văn. Tháng 8/2021, khi chia di sản của ông Vinh thì xảy ra tranh chấp. Thành được hưởng bao nhiêu?
+  de: Ông Vinh và bà Mỹ có một con là Thành; tài sản chung của hai người là {{C_t}} triệu đồng. Năm 2019, ông Vinh chung sống với bà Dậu và sinh ra Nguyệt. Ngày 20/01/2021, ông Vinh chết vì tai nạn, không để lại di chúc; cha mẹ ông Vinh đã mất trước. Sau đó bà Mỹ kết hôn với ông Văn. Tháng 8/2021, khi chia di sản của ông Vinh thì xảy ra tranh chấp. Thành được hưởng bao nhiêu?
   vi_tri: A
-  dap_an: 135 triệu đồng
+  dap_an: '{{suat}} triệu đồng'
   sai:
-  - chon: 405 triệu đồng
+  - chon: '{{ds}} triệu đồng'
     vi_sao: Đây là toàn bộ di sản của ông Vinh, chưa chia cho ai.
-  - chon: 202,5 triệu đồng
-    vi_sao: Chia 405 cho 2 người (bà Mỹ và Thành), bỏ sót Nguyệt.
-  - chon: 270 triệu đồng
-    vi_sao: Lấy cả 810 triệu chia 3; quên chia đôi tài sản chung.
-  giai_thich: Di sản ông Vinh là bao nhiêu? 810/2 = 405 triệu. Hàng thứ nhất có ai? Bà Mỹ (vợ lúc ông Vinh chết; kết hôn lại sau đó không làm mất quyền thừa kế), Thành và Nguyệt (con ngoài giá thú). Bà Dậu không phải vợ. Ba người, mỗi suất 135 triệu.
+  - chon: '{{chia_hai}} triệu đồng'
+    vi_sao: Chia {{ds}} cho 2 người (bà Mỹ và Thành), bỏ sót Nguyệt.
+  - chon: '{{C_ba}} triệu đồng'
+    vi_sao: Lấy cả {{C_t}} triệu chia 3; quên chia đôi tài sản chung.
+  giai_thich: Di sản ông Vinh là bao nhiêu? {{C_t}}/2 = {{ds}} triệu. Hàng thứ nhất có ai? Bà Mỹ (vợ lúc ông Vinh chết; kết hôn lại sau đó không làm mất quyền thừa kế), Thành và Nguyệt (con ngoài giá thú). Bà Dậu không phải vợ. Ba người, mỗi suất {{suat}} triệu.
 - id: c3-dc211-28-chet-noi-tiep
   dang: chia-thua-ke
   tinh_huong: true
@@ -713,20 +893,35 @@ cau:
   tinh: tinh/211-28-chet-noi-tiep.py
   bien_the:
   - D: 900
-    binh: 225
-    hoa: 56.25
+    D_t: '900'
+    binh: '225'
+    hoa: 56,25
+    chia_ba: '75'
+    chia_hai: 112,5
+  - D: 800
+    D_t: '800'
+    binh: '200'
+    hoa: '50'
+    chia_ba: 66,7
+    chia_hai: '100'
+  - D: 960
+    D_t: '960'
+    binh: '240'
+    hoa: '60'
+    chia_ba: '80'
+    chia_hai: '120'
   sua_de: Nói rõ Bình chết không để lại di chúc và không có tài sản nào khác ngoài phần nhận từ ông Nam; cha mẹ ông Nam đã mất trước.
-  de: Ông Nam và bà Linh có ba con là Bình, Chi, Mai. Anh Bình có vợ là Hoa và hai con là Duy, Duyên. Tháng 9/2017, ông Nam chết không để lại di chúc, di sản là 900 triệu đồng; cha mẹ ông Nam đã mất trước. Tháng 3/2021, anh Bình chết, không để lại di chúc và không có tài sản nào khác ngoài phần nhận từ ông Nam. Hoa được hưởng bao nhiêu?
+  de: Ông Nam và bà Linh có ba con là Bình, Chi, Mai. Anh Bình có vợ là Hoa và hai con là Duy, Duyên. Tháng 9/2017, ông Nam chết không để lại di chúc, di sản là {{D_t}} triệu đồng; cha mẹ ông Nam đã mất trước. Tháng 3/2021, anh Bình chết, không để lại di chúc và không có tài sản nào khác ngoài phần nhận từ ông Nam. Hoa được hưởng bao nhiêu?
   vi_tri: C
-  dap_an: 56,25 triệu đồng
+  dap_an: '{{hoa}} triệu đồng'
   sai:
-  - chon: 75 triệu đồng
+  - chon: '{{chia_ba}} triệu đồng'
     vi_sao: Chia di sản của Bình cho 3 người (Hoa, Duy, Duyên), bỏ sót bà Linh là mẹ của Bình.
-  - chon: 112,5 triệu đồng
-    vi_sao: Chia 225 cho 2 người; không có cách hiểu nào chỉ có 2 người thừa kế.
-  - chon: 225 triệu đồng
+  - chon: '{{chia_hai}} triệu đồng'
+    vi_sao: Chia {{binh}} cho 2 người; không có cách hiểu nào chỉ có 2 người thừa kế.
+  - chon: '{{binh}} triệu đồng'
     vi_sao: Đây là phần Bình nhận từ ông Nam, chưa chia tiếp cho những người thừa kế của Bình.
-  giai_thich: Ông Nam chết trước, di sản 900 triệu chia cho ai? Bà Linh, Bình, Chi, Mai, mỗi suất 225 triệu. Bình chết sau nên phần 225 triệu là di sản của Bình (tài sản thừa kế riêng). Hàng thứ nhất của Bình gồm ai? Hoa (vợ), Duy, Duyên (con) và bà Linh (mẹ), 4 người, nên Hoa được 225/4 = 56,25 triệu.
+  giai_thich: Ông Nam chết trước, di sản {{D_t}} triệu chia cho ai? Bà Linh, Bình, Chi, Mai, mỗi suất {{binh}} triệu. Bình chết sau nên phần {{binh}} triệu là di sản của Bình (tài sản thừa kế riêng). Hàng thứ nhất của Bình gồm ai? Hoa (vợ), Duy, Duyên (con) và bà Linh (mẹ), 4 người, nên Hoa được {{binh}}/4 = {{hoa}} triệu.
 - id: c3-dc211-29-con-nuoi-the-vi
   dang: chia-thua-ke
   tinh_huong: true
@@ -740,21 +935,35 @@ cau:
   tinh: tinh/211-29-con-nuoi-the-vi.py
   bien_the:
   - D: 300
-    suat: 100
-    chia_hai: 150
-    chia_bon: 75
+    D_t: '300'
+    suat: '100'
+    chia_hai: '150'
+    chia_bon: '75'
+    nua_suat: '50'
+  - D: 360
+    D_t: '360'
+    suat: '120'
+    chia_hai: '180'
+    chia_bon: '90'
+    nua_suat: '60'
+  - D: 240
+    D_t: '240'
+    suat: '80'
+    chia_hai: '120'
+    chia_bon: '60'
+    nua_suat: '40'
   sua_de: Thêm "vợ và cha mẹ ông Mao đã mất trước, ông không để lại di chúc" cho đủ dữ kiện.
-  de: Ông Mao có hai con là Sang và Duy; năm 2006, ông nhận Tân làm con nuôi hợp pháp. Năm 2019, Tân kết hôn với chị Xuyến và có con là My. Ngày 01/4/2021, ông Mao và Tân cùng chết tại chỗ trong một tai nạn giao thông. Vợ và cha mẹ ông Mao đã mất trước; ông không để lại di chúc; di sản là 300 triệu đồng. Di sản của ông Mao được chia thế nào?
+  de: Ông Mao có hai con là Sang và Duy; năm 2006, ông nhận Tân làm con nuôi hợp pháp. Năm 2019, Tân kết hôn với chị Xuyến và có con là My. Ngày 01/4/2021, ông Mao và Tân cùng chết tại chỗ trong một tai nạn giao thông. Vợ và cha mẹ ông Mao đã mất trước; ông không để lại di chúc; di sản là {{D_t}} triệu đồng. Di sản của ông Mao được chia thế nào?
   vi_tri: A
-  dap_an: Sang 100 triệu, Duy 100 triệu, My 100 triệu
+  dap_an: Sang {{suat}} triệu, Duy {{suat}} triệu, My {{suat}} triệu
   sai:
-  - chon: Sang 150 triệu, Duy 150 triệu
+  - chon: Sang {{chia_hai}} triệu, Duy {{chia_hai}} triệu
     vi_sao: Bỏ Tân vì đã chết; Tân chết cùng thời điểm thì My được thế vị.
-  - chon: Sang 100 triệu, Duy 100 triệu, My 50 triệu, Xuyến 50 triệu
+  - chon: Sang {{suat}} triệu, Duy {{suat}} triệu, My {{nua_suat}} triệu, Xuyến {{nua_suat}} triệu
     vi_sao: Xuyến là con dâu, không thuộc hàng thừa kế của ông Mao; thế vị chỉ dành cho cháu.
-  - chon: Sang 75 triệu, Duy 75 triệu, My 75 triệu, Xuyến 75 triệu
+  - chon: Sang {{chia_bon}} triệu, Duy {{chia_bon}} triệu, My {{chia_bon}} triệu, Xuyến {{chia_bon}} triệu
     vi_sao: Vừa tính Xuyến vừa tách My thành một suất riêng.
-  giai_thich: 'Tân là con nuôi hợp pháp nên thuộc hàng thứ nhất như con đẻ. Tân chết cùng thời điểm với ông Mao thì phần của Tân đi đâu? My (con của Tân) thế vị (Điều 652). Xuyến có được không? Không, con dâu không thuộc hàng thừa kế. Mỗi suất 300/3 = 100 triệu: Sang, Duy, My.'
+  giai_thich: 'Tân là con nuôi hợp pháp nên thuộc hàng thứ nhất như con đẻ. Tân chết cùng thời điểm với ông Mao thì phần của Tân đi đâu? My (con của Tân) thế vị (Điều 652). Xuyến có được không? Không, con dâu không thuộc hàng thừa kế. Mỗi suất {{D_t}}/3 = {{suat}} triệu: Sang, Duy, My.'
 - id: c3-dc211-30-vo-con-bo-me
   dang: chia-thua-ke
   tinh_huong: true
@@ -770,24 +979,44 @@ cau:
     khoan: 1
     diem: a
     trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
-  tinh: tinh/211-don-gian.py
+  tinh: tinh/211-30-vo-con-bo-me.py
   bien_the:
   - C_vo: 800
     n: 5
-    ds: 400
-    suat: 80
+    C_t: '800'
+    ds: '400'
+    suat: '80'
+    chia_ba: 133,3
+    cong_nua: '480'
+    sai_ba: '75'
+  - C_vo: 960
+    n: 5
+    C_t: '960'
+    ds: '480'
+    suat: '96'
+    chia_ba: '160'
+    cong_nua: '576'
+    sai_ba: '90'
+  - C_vo: 640
+    n: 5
+    C_t: '640'
+    ds: '320'
+    suat: '64'
+    chia_ba: 106,7
+    cong_nua: '384'
+    sai_ba: '60'
   sua_de: Thêm "không để lại di chúc khi ông M và bà N còn sống".
-  de: Ông M và bà N có hai con là H và K. H có vợ là P và hai con chung là X, Y. Tài sản chung của vợ chồng H và P là 800 triệu đồng. Nếu H chết không để lại di chúc khi ông M và bà N còn sống, P được hưởng thừa kế bao nhiêu?
+  de: Ông M và bà N có hai con là H và K. H có vợ là P và hai con chung là X, Y. Tài sản chung của vợ chồng H và P là {{C_t}} triệu đồng. Nếu H chết không để lại di chúc khi ông M và bà N còn sống, P được hưởng thừa kế bao nhiêu?
   vi_tri: A
-  dap_an: 80 triệu đồng
+  dap_an: '{{suat}} triệu đồng'
   sai:
-  - chon: 133,3 triệu đồng
-    vi_sao: Chia 400 cho 3 người (P, X, Y), quên ông M, bà N là cha mẹ của H.
-  - chon: 480 triệu đồng
-    vi_sao: Cộng cả 400 triệu là phần tài sản chung của chính P; phần đó không phải thừa kế.
-  - chon: 75 triệu đồng
+  - chon: '{{chia_ba}} triệu đồng'
+    vi_sao: Chia {{ds}} cho 3 người (P, X, Y), quên ông M, bà N là cha mẹ của H.
+  - chon: '{{cong_nua}} triệu đồng'
+    vi_sao: Cộng cả {{ds}} triệu là phần tài sản chung của chính P; phần đó không phải thừa kế.
+  - chon: '{{sai_ba}} triệu đồng'
     vi_sao: Không ra từ cách tính đúng nào.
-  giai_thich: Di sản của H là bao nhiêu? 800/2 = 400 triệu; nửa còn lại là tài sản của P. Hàng thứ nhất của H có ai? Ông M, bà N (cha mẹ), P (vợ), X, Y (con), 5 người. P được 400/5 = 80 triệu thừa kế.
+  giai_thich: Di sản của H là bao nhiêu? {{C_t}}/2 = {{ds}} triệu; nửa còn lại là tài sản của P. Hàng thứ nhất của H có ai? Ông M, bà N (cha mẹ), P (vợ), X, Y (con), 5 người. P được {{ds}}/5 = {{suat}} triệu thừa kế.
 - id: c3-dc211-31-bu-cho-cha
   dang: chia-thua-ke
   tinh_huong: true
@@ -804,21 +1033,57 @@ cau:
   - D: 360
     tu: 288
     duy: 72
-    man: 80
-    tru_tu: 64
-    tu_con: 224
+    D_t: '360'
+    tu_t: '288'
+    duy_t: '72'
+    suat: '120'
+    man: '80'
+    ti_le: '4:1'
+    tru_tu: '64'
+    tru_duy: '16'
+    tu_con: '224'
+    tru_nham: '272'
+    sai_bay: '140'
+  - D: 540
+    tu: 360
+    duy: 180
+    D_t: '540'
+    tu_t: '360'
+    duy_t: '180'
+    suat: '180'
+    man: '120'
+    ti_le: '2:1'
+    tru_tu: '80'
+    tru_duy: '40'
+    tu_con: '280'
+    tru_nham: '320'
+    sai_bay: '210'
+  - D: 720
+    tu: 540
+    duy: 180
+    D_t: '720'
+    tu_t: '540'
+    duy_t: '180'
+    suat: '240'
+    man: '160'
+    ti_le: '3:1'
+    tru_tu: '120'
+    tru_duy: '40'
+    tu_con: '420'
+    tru_nham: '500'
+    sai_bay: '280'
   sua_de: Thêm "ông Mẫn còn sống" và "di chúc hợp pháp".
-  de: Ông Mẫn có một con là ông Vỹ. Năm 2001, ông Vỹ kết hôn với bà Kim, có hai con là Tú và Duy (đều đã thành niên, có khả năng lao động). Năm 2019, bà Kim qua đời. Ông Vỹ lập di chúc hợp pháp cho Tú 288 triệu và Duy 72 triệu, đúng bằng toàn bộ di sản 360 triệu đồng. Tháng 2/2021, ông Vỹ chết vì tai nạn khi ông Mẫn còn sống. Nếu có tranh chấp, Tú được chia bao nhiêu?
+  de: Ông Mẫn có một con là ông Vỹ. Năm 2001, ông Vỹ kết hôn với bà Kim, có hai con là Tú và Duy (đều đã thành niên, có khả năng lao động). Năm 2019, bà Kim qua đời. Ông Vỹ lập di chúc hợp pháp cho Tú {{tu_t}} triệu và Duy {{duy_t}} triệu, đúng bằng toàn bộ di sản {{D_t}} triệu đồng. Tháng 2/2021, ông Vỹ chết vì tai nạn khi ông Mẫn còn sống. Nếu có tranh chấp, Tú được chia bao nhiêu?
   vi_tri: A
-  dap_an: 224 triệu đồng
+  dap_an: '{{tu_con}} triệu đồng'
   sai:
-  - chon: 64 triệu đồng
+  - chon: '{{tru_tu}} triệu đồng'
     vi_sao: Đây là phần Tú phải trích ra để bù cho ông Mẫn, không phải phần Tú còn lại.
-  - chon: 272 triệu đồng
-    vi_sao: Lấy 16 triệu (phần Duy phải trích) trừ vào phần của Tú.
-  - chon: 140 triệu đồng
+  - chon: '{{tru_nham}} triệu đồng'
+    vi_sao: Lấy {{tru_duy}} triệu (phần Duy phải trích) trừ vào phần của Tú.
+  - chon: '{{sai_bay}} triệu đồng'
     vi_sao: Không ra từ cách tính đúng nào.
-  giai_thich: Ai bị di chúc bỏ ra mà vẫn được bảo vệ? Ông Mẫn, cha của ông Vỹ (điểm a khoản 1 Điều 644). Nếu chia theo pháp luật thì một suất là bao nhiêu? Hàng thứ nhất có ông Mẫn, Tú, Duy (bà Kim đã mất), một suất 360/3 = 120 triệu, nên ông Mẫn được 2/3 × 120 = 80 triệu. Ai phải trích ra 80 triệu đó? Tú và Duy, theo tỉ lệ 288:72 = 4:1, nên Tú trích 64 triệu. Tú còn 288 - 64 = 224 triệu.
+  giai_thich: Ai bị di chúc bỏ ra mà vẫn được bảo vệ? Ông Mẫn, cha của ông Vỹ (điểm a khoản 1 Điều 644). Nếu chia theo pháp luật thì một suất là bao nhiêu? Hàng thứ nhất có ông Mẫn, Tú, Duy (bà Kim đã mất), một suất {{D_t}}/3 = {{suat}} triệu, nên ông Mẫn được 2/3 × {{suat}} = {{man}} triệu. Ai phải trích ra {{man}} triệu đó? Tú và Duy, theo tỉ lệ {{tu_t}}:{{duy_t}} = {{ti_le}}, nên Tú trích {{tru_tu}} triệu. Tú còn {{tu_t}} - {{tru_tu}} = {{tu_con}} triệu.
 - id: c3-dc211-32-hai-khoi-tai-san
   dang: chia-thua-ke
   tinh_huong: true
@@ -838,25 +1103,50 @@ cau:
     dieu: 33
     khoan: 1
     trich: Tài sản chung của vợ chồng gồm tài sản do vợ, chồng tạo ra, thu nhập do lao động, hoạt động sản xuất, kinh doanh, hoa lợi, lợi tức phát sinh từ tài sản riêng và thu nhập hợp pháp khác trong thời kỳ hôn nhân
-  tinh: tinh/211-don-gian.py
+  tinh: tinh/211-32-hai-khoi-tai-san.py
   bien_the:
   - C_vo: 320
     C_khac: 180
-    n: 1
-    ds: 205
-    suat: 205
+    Cv_t: '320'
+    Ck_t: '180'
+    nua_v: '160'
+    nua_k: '90'
+    tu_k: '45'
+    ds: '205'
+    cong_hai: '500'
+    nua_ca: '250'
+  - C_vo: 400
+    C_khac: 200
+    Cv_t: '400'
+    Ck_t: '200'
+    nua_v: '200'
+    nua_k: '100'
+    tu_k: '50'
+    ds: '250'
+    cong_hai: '600'
+    nua_ca: '300'
+  - C_vo: 360
+    C_khac: 240
+    Cv_t: '360'
+    Ck_t: '240'
+    nua_v: '180'
+    nua_k: '120'
+    tu_k: '60'
+    ds: '240'
+    cong_hai: '600'
+    nua_ca: '300'
   sua_de: Thêm "hai người góp ngang nhau, tạo ra trong thời gian ông An còn hôn nhân với bà Bích" để cách chia đôi không còn tranh luận.
-  de: Ông An và bà Bích là vợ chồng, có hai con là Hoa và Hồng. Năm 2019, ông An chung sống như vợ chồng với bà Lệ (không đăng ký kết hôn) và có con chung là Kim. Ngày 03/4/2021, ông An qua đời. Tài sản chung của ông An và bà Bích là 320 triệu đồng; tài sản chung của ông An và bà Lệ là 180 triệu đồng (hai người góp ngang nhau, tạo ra trong thời gian ông An vẫn còn hôn nhân với bà Bích). Di sản thừa kế ông An để lại là bao nhiêu?
+  de: Ông An và bà Bích là vợ chồng, có hai con là Hoa và Hồng. Năm 2019, ông An chung sống như vợ chồng với bà Lệ (không đăng ký kết hôn) và có con chung là Kim. Ngày 03/4/2021, ông An qua đời. Tài sản chung của ông An và bà Bích là {{Cv_t}} triệu đồng; tài sản chung của ông An và bà Lệ là {{Ck_t}} triệu đồng (hai người góp ngang nhau, tạo ra trong thời gian ông An vẫn còn hôn nhân với bà Bích). Di sản thừa kế ông An để lại là bao nhiêu?
   vi_tri: A
-  dap_an: 205 triệu đồng
+  dap_an: '{{ds}} triệu đồng'
   sai:
-  - chon: 160 triệu đồng
+  - chon: '{{nua_v}} triệu đồng'
     vi_sao: Chỉ tính phần trong tài sản chung với bà Bích, bỏ phần trong khối tài sản với bà Lệ.
-  - chon: 500 triệu đồng
+  - chon: '{{cong_hai}} triệu đồng'
     vi_sao: Cộng nguyên hai khối tài sản; phải tách phần của bà Bích và bà Lệ ra.
-  - chon: 250 triệu đồng
-    vi_sao: Lấy 160 + 90 mà quên rằng 90 triệu do ông An tạo ra trong thời kỳ hôn nhân là tài sản chung với bà Bích, phải chia đôi.
-  giai_thich: 'Phần của ông An trong tài sản chung với bà Bích là bao nhiêu? 320/2 = 160 triệu. Phần của ông An trong khối tài sản với bà Lệ là bao nhiêu? 180/2 = 90 triệu. 90 triệu này có thuộc riêng ông An không? Không, ông An có trong thời kỳ hôn nhân với bà Bích nên là tài sản chung của vợ chồng (khoản 1 Điều 33 Luật HN&GĐ), ông An chỉ có một nửa là 45 triệu. Di sản: 160 + 45 = 205 triệu.'
+  - chon: '{{nua_ca}} triệu đồng'
+    vi_sao: Lấy {{nua_v}} + {{nua_k}} mà quên rằng {{nua_k}} triệu do ông An tạo ra trong thời kỳ hôn nhân là tài sản chung với bà Bích, phải chia đôi.
+  giai_thich: 'Phần của ông An trong tài sản chung với bà Bích là bao nhiêu? {{Cv_t}}/2 = {{nua_v}} triệu. Phần của ông An trong khối tài sản với bà Lệ là bao nhiêu? {{Ck_t}}/2 = {{nua_k}} triệu. {{nua_k}} triệu này có thuộc riêng ông An không? Không, ông An có trong thời kỳ hôn nhân với bà Bích nên là tài sản chung của vợ chồng (khoản 1 Điều 33 Luật HN&GĐ), ông An chỉ có một nửa là {{tu_k}} triệu. Di sản: {{nua_v}} + {{tu_k}} = {{ds}} triệu.'
 - id: c3-dc211-33-di-san-cua-k
   dang: chia-thua-ke
   tinh_huong: true
@@ -882,21 +1172,78 @@ cau:
   - C_x: 600
     y: 90
     k: 60
+    h: 60
     C_k: 200
-    k_nhan: 110
-    ds_k: 210
+    C_x_t: '600'
+    C_k_t: '200'
+    y_t: '90'
+    k_t: '60'
+    h_t: '60'
+    ds: '300'
+    dinh_doat: '210'
+    chua: '90'
+    theo_pl: '150'
+    suat: '50'
+    k_nhan: '110'
+    nua_k: '100'
+    ds_k: '210'
+    k_dc: '160'
+    chi_h: '180'
+    h_ba: '20'
+  - C_x: 720
+    y: 90
+    k: 60
+    h: 60
+    C_k: 300
+    C_x_t: '720'
+    C_k_t: '300'
+    y_t: '90'
+    k_t: '60'
+    h_t: '60'
+    ds: '360'
+    dinh_doat: '210'
+    chua: '150'
+    theo_pl: '210'
+    suat: '70'
+    k_nhan: '130'
+    nua_k: '150'
+    ds_k: '280'
+    k_dc: '210'
+    chi_h: '230'
+    h_ba: '20'
+  - C_x: 840
+    y: 90
+    k: 60
+    h: 60
+    C_k: 160
+    C_x_t: '840'
+    C_k_t: '160'
+    y_t: '90'
+    k_t: '60'
+    h_t: '60'
+    ds: '420'
+    dinh_doat: '210'
+    chua: '210'
+    theo_pl: '270'
+    suat: '90'
+    k_nhan: '150'
+    nua_k: '80'
+    ds_k: '230'
+    k_dc: '140'
+    chi_h: '160'
+    h_ba: '20'
   sua_de: Bản chép mất năm K qua đời; thêm "năm 2022" và "cha mẹ ông X đã mất trước".
-  de: Vợ chồng ông X và bà Y có hai con là K và H. K có vợ là M; H có vợ là U và con là O. Ông X lập di chúc hợp pháp cho bà Y 90 triệu, K 60 triệu và H 60 triệu. Ngày 12/4/2020, H và ông X cùng chết tại chỗ trong một tai nạn; cha mẹ ông X đã mất trước. Tháng 2/2022, K qua đời. Biết tài sản chung của ông X và bà Y là 600 triệu đồng, tài sản chung của K và M là 200 triệu đồng. Di sản thừa kế của K là bao nhiêu?
+  de: Vợ chồng ông X và bà Y có hai con là K và H. K có vợ là M; H có vợ là U và con là O. Ông X lập di chúc hợp pháp cho bà Y {{y_t}} triệu, K {{k_t}} triệu và H {{h_t}} triệu. Ngày 12/4/2020, H và ông X cùng chết tại chỗ trong một tai nạn; cha mẹ ông X đã mất trước. Tháng 2/2022, K qua đời. Biết tài sản chung của ông X và bà Y là {{C_x_t}} triệu đồng, tài sản chung của K và M là {{C_k_t}} triệu đồng. Di sản thừa kế của K là bao nhiêu?
   vi_tri: A
-  dap_an: 210 triệu đồng
+  dap_an: '{{ds_k}} triệu đồng'
   sai:
-  - chon: 100 triệu đồng
+  - chon: '{{nua_k}} triệu đồng'
     vi_sao: Chỉ tính phần của K trong tài sản chung với M, bỏ phần K nhận từ ông X.
-  - chon: 160 triệu đồng
-    vi_sao: Cộng 100 với 60 theo di chúc, quên phần K được chia theo pháp luật.
-  - chon: 180 triệu đồng
-    vi_sao: Cộng 100 + 60 + 20 (phần của H chia lại), quên 90 triệu chưa được định đoạt cũng chia theo pháp luật.
-  giai_thich: Di sản ông X là bao nhiêu? 600/2 = 300 triệu; di chúc định đoạt 210, còn 90 triệu chưa định đoạt. H chết cùng lúc ông X thì phần 60 triệu của H đi đâu? Cũng chia theo pháp luật. Phần chia theo pháp luật là 150 triệu, cho bà Y, K, H (O thế vị), mỗi suất 50. K nhận 60 + 50 = 110 triệu. Khi K chết, di sản của K gồm 110 triệu đó và một nửa tài sản chung với M (100 triệu), tổng 210 triệu.
+  - chon: '{{k_dc}} triệu đồng'
+    vi_sao: Cộng {{nua_k}} với {{k_t}} theo di chúc, quên phần K được chia theo pháp luật.
+  - chon: '{{chi_h}} triệu đồng'
+    vi_sao: Cộng {{nua_k}} + {{k_t}} + {{h_ba}} (phần của H chia lại), quên {{chua}} triệu chưa được định đoạt cũng chia theo pháp luật.
+  giai_thich: Di sản ông X là bao nhiêu? {{C_x_t}}/2 = {{ds}} triệu; di chúc định đoạt {{dinh_doat}}, còn {{chua}} triệu chưa định đoạt. H chết cùng lúc ông X thì phần {{h_t}} triệu của H đi đâu? Cũng chia theo pháp luật. Phần chia theo pháp luật là {{theo_pl}} triệu, cho bà Y, K, H (O thế vị), mỗi suất {{suat}}. K nhận {{k_t}} + {{suat}} = {{k_nhan}} triệu. Khi K chết, di sản của K gồm {{k_nhan}} triệu đó và một nửa tài sản chung với M ({{nua_k}} triệu), tổng {{ds_k}} triệu.
 - id: c3-dc211-34-thua-ke-theo-di-chuc
   dang: khai-niem
   tinh_huong: true
@@ -944,20 +1291,57 @@ cau:
   - D: 450
     minh: 360
     tuan: 90
-    hang: 100
-    tuan_con: 70
+    D_t: '450'
+    minh_t: '360'
+    tuan_t: '90'
+    suat: '150'
+    hang: '100'
+    ti_le: '4:1'
+    tru: '20'
+    tuan_con: '70'
+    sau: '75'
+    tru_sai: '15'
+    bay: 52,5
+  - D: 540
+    minh: 360
+    tuan: 180
+    D_t: '540'
+    minh_t: '360'
+    tuan_t: '180'
+    suat: '180'
+    hang: '120'
+    ti_le: '2:1'
+    tru: '40'
+    tuan_con: '140'
+    sau: '90'
+    tru_sai: '30'
+    bay: '63'
+  - D: 720
+    minh: 450
+    tuan: 270
+    D_t: '720'
+    minh_t: '450'
+    tuan_t: '270'
+    suat: '240'
+    hang: '160'
+    ti_le: 1,7:1
+    tru: '60'
+    tuan_con: '210'
+    sau: '120'
+    tru_sai: '45'
+    bay: '84'
   sua_de: Thêm "di chúc hợp pháp", "cha mẹ ông Xuân đã mất trước", "bà Hằng còn sống".
-  de: Ông Xuân và bà Hằng có ba con là Minh, Tuấn, Việt (đều đã thành niên, có khả năng lao động). Ông Xuân lập di chúc hợp pháp cho Minh 360 triệu và Tuấn 90 triệu, đúng bằng toàn bộ di sản 450 triệu đồng. Tháng 2/2021, ông Xuân qua đời khi bà Hằng còn sống; cha mẹ ông đã mất trước. Sau khi di chúc được công bố, Việt không đồng ý nên đã hủy di chúc. Nếu có tranh chấp, Tuấn được hưởng bao nhiêu?
+  de: Ông Xuân và bà Hằng có ba con là Minh, Tuấn, Việt (đều đã thành niên, có khả năng lao động). Ông Xuân lập di chúc hợp pháp cho Minh {{minh_t}} triệu và Tuấn {{tuan_t}} triệu, đúng bằng toàn bộ di sản {{D_t}} triệu đồng. Tháng 2/2021, ông Xuân qua đời khi bà Hằng còn sống; cha mẹ ông đã mất trước. Sau khi di chúc được công bố, Việt không đồng ý nên đã hủy di chúc. Nếu có tranh chấp, Tuấn được hưởng bao nhiêu?
   vi_tri: A
-  dap_an: 70 triệu đồng
+  dap_an: '{{tuan_con}} triệu đồng'
   sai:
-  - chon: 75 triệu đồng
-    vi_sao: Vẫn tính Việt vào số suất (450 chia 4 rồi lấy 2/3); người không có quyền hưởng di sản không được tính suất.
-  - chon: 15 triệu đồng
+  - chon: '{{sau}} triệu đồng'
+    vi_sao: Vẫn tính Việt vào số suất ({{D_t}} chia 4 rồi lấy 2/3); người không có quyền hưởng di sản không được tính suất.
+  - chon: '{{tru_sai}} triệu đồng'
     vi_sao: Đây là phần Tuấn phải trích ra khi tính sai (Việt vẫn được tính một suất), không phải phần Tuấn được hưởng.
-  - chon: 52,5 triệu đồng
+  - chon: '{{bay}} triệu đồng'
     vi_sao: Không ra từ cách tính đúng nào.
-  giai_thich: Việt hủy di chúc thì còn quyền hưởng không? Không (điểm d khoản 1 Điều 621), và không được tính vào số suất. Di chúc bị hủy về vật chất nhưng nội dung đã công bố vẫn là ý chí của ông Xuân. Bà Hằng là vợ, không được cho theo di chúc, được bao nhiêu? Hai phần ba của 450/3 = 150, tức 100 triệu. 100 triệu lấy từ Minh và Tuấn theo tỉ lệ 360:90 = 4:1, nên Tuấn trích 20 triệu, còn 70 triệu.
+  giai_thich: Việt hủy di chúc thì còn quyền hưởng không? Không (điểm d khoản 1 Điều 621), và không được tính vào số suất. Di chúc bị hủy về vật chất nhưng nội dung đã công bố vẫn là ý chí của ông Xuân. Bà Hằng là vợ, không được cho theo di chúc, được bao nhiêu? Hai phần ba của {{D_t}}/3 = {{suat}}, tức {{hang}} triệu. {{hang}} triệu lấy từ Minh và Tuấn theo tỉ lệ {{minh_t}}:{{tuan_t}} = {{ti_le}}, nên Tuấn trích {{tru}} triệu, còn {{tuan_con}} triệu.
 - id: c3-dc211-36-ly-than
   dang: chia-thua-ke
   tinh_huong: true
@@ -977,25 +1361,47 @@ cau:
     dieu: 33
     khoan: 1
     trich: Tài sản chung của vợ chồng gồm tài sản do vợ, chồng tạo ra, thu nhập do lao động, hoạt động sản xuất, kinh doanh, hoa lợi, lợi tức phát sinh từ tài sản riêng và thu nhập hợp pháp khác trong thời kỳ hôn nhân
-  tinh: tinh/211-don-gian.py
+  tinh: tinh/211-36-ly-than.py
   bien_the:
   - C_vo: 360
     C_khac: 180
-    n: 1
-    ds: 225
-    suat: 225
+    Cv_t: '360'
+    Ck_t: '180'
+    nua_v: '180'
+    nua_k: '90'
+    tu_k: '45'
+    ds: '225'
+    nua_ca: '270'
+  - C_vo: 400
+    C_khac: 160
+    Cv_t: '400'
+    Ck_t: '160'
+    nua_v: '200'
+    nua_k: '80'
+    tu_k: '40'
+    ds: '240'
+    nua_ca: '280'
+  - C_vo: 300
+    C_khac: 240
+    Cv_t: '300'
+    Ck_t: '240'
+    nua_v: '150'
+    nua_k: '120'
+    tu_k: '60'
+    ds: '210'
+    nua_ca: '270'
   sua_de: Thêm "hai người góp ngang nhau, tạo ra trong thời gian ông Kỳ còn hôn nhân với bà Lý".
-  de: Ông Kỳ và bà Lý là vợ chồng, có hai con là Duyên và Duy; do bất đồng nên hai người ly thân. Năm 2016, ông Kỳ chung sống như vợ chồng với chị Mi (không đăng ký kết hôn) và có một con chung là Hoa. Ngày 05/5/2021, ông Kỳ qua đời, không để lại di chúc. Tài sản chung của ông Kỳ và bà Lý là 360 triệu đồng; tài sản chung của ông Kỳ và chị Mi là 180 triệu đồng (hai người góp ngang nhau, tạo ra trong thời gian ông Kỳ vẫn còn hôn nhân với bà Lý). Di sản thừa kế của ông Kỳ là bao nhiêu?
+  de: Ông Kỳ và bà Lý là vợ chồng, có hai con là Duyên và Duy; do bất đồng nên hai người ly thân. Năm 2016, ông Kỳ chung sống như vợ chồng với chị Mi (không đăng ký kết hôn) và có một con chung là Hoa. Ngày 05/5/2021, ông Kỳ qua đời, không để lại di chúc. Tài sản chung của ông Kỳ và bà Lý là {{Cv_t}} triệu đồng; tài sản chung của ông Kỳ và chị Mi là {{Ck_t}} triệu đồng (hai người góp ngang nhau, tạo ra trong thời gian ông Kỳ vẫn còn hôn nhân với bà Lý). Di sản thừa kế của ông Kỳ là bao nhiêu?
   vi_tri: A
-  dap_an: 225 triệu đồng
+  dap_an: '{{ds}} triệu đồng'
   sai:
-  - chon: 180 triệu đồng
+  - chon: '{{nua_v}} triệu đồng'
     vi_sao: Chỉ tính phần trong tài sản chung với bà Lý.
-  - chon: 270 triệu đồng
-    vi_sao: Lấy 180 + 90 mà quên 90 triệu tạo ra trong thời kỳ hôn nhân là tài sản chung với bà Lý, phải chia đôi.
-  - chon: 360 triệu đồng
+  - chon: '{{nua_ca}} triệu đồng'
+    vi_sao: Lấy {{nua_v}} + {{nua_k}} mà quên {{nua_k}} triệu tạo ra trong thời kỳ hôn nhân là tài sản chung với bà Lý, phải chia đôi.
+  - chon: '{{Cv_t}} triệu đồng'
     vi_sao: Lấy nguyên tài sản chung với bà Lý, không chia đôi.
-  giai_thich: 'Ly thân có làm chấm dứt hôn nhân không? Không, ông Kỳ và bà Lý vẫn là vợ chồng. Phần của ông Kỳ trong tài sản chung với bà Lý: 360/2 = 180 triệu. Phần của ông trong khối với chị Mi là của riêng ông không? Không hẳn: 180/2 = 90 triệu, có trong thời kỳ hôn nhân nên là tài sản chung với bà Lý (khoản 1 Điều 33 Luật HN&GĐ), ông chỉ có 45 triệu. Di sản: 180 + 45 = 225 triệu.'
+  giai_thich: 'Ly thân có làm chấm dứt hôn nhân không? Không, ông Kỳ và bà Lý vẫn là vợ chồng. Phần của ông Kỳ trong tài sản chung với bà Lý: {{Cv_t}}/2 = {{nua_v}} triệu. Phần của ông trong khối với chị Mi là của riêng ông không? Không hẳn: {{Ck_t}}/2 = {{nua_k}} triệu, có trong thời kỳ hôn nhân nên là tài sản chung với bà Lý (khoản 1 Điều 33 Luật HN&GĐ), ông chỉ có {{tu_k}} triệu. Di sản: {{nua_v}} + {{tu_k}} = {{ds}} triệu.'
 - id: c3-dc211-37-mat-nang-luc-lap-di-chuc
   dang: chia-thua-ke
   tinh_huong: true
@@ -1016,24 +1422,41 @@ cau:
     khoan: 1
     diem: a
     trich: Người lập di chúc minh mẫn, sáng suốt trong khi lập di chúc; không bị lừa dối, đe doạ, cưỡng ép;
-  tinh: tinh/211-don-gian.py
+  tinh: tinh/211-37-mat-nang-luc.py
   bien_the:
   - D: 300
     n: 3
-    ds: 300
-    suat: 100
+    D_t: '300'
+    suat: '100'
+    nua: '150'
+    bu_mot: 116,7
+    bu_hai: 233,3
+  - D: 360
+    n: 3
+    D_t: '360'
+    suat: '120'
+    nua: '180'
+    bu_mot: '140'
+    bu_hai: '280'
+  - D: 450
+    n: 3
+    D_t: '450'
+    suat: '150'
+    nua: '225'
+    bu_mot: '175'
+    bu_hai: '350'
   sua_de: Đề gốc ghi "trở thành người mất năng lực hành vi dân sự"; thêm "bị Tòa án tuyên bố" vì chỉ Tòa án mới tuyên bố được (Điều 22). Thêm "cha mẹ ông đã mất trước".
-  de: Ông Mỹ và bà Xuân là vợ chồng, có con là Yến (20 tuổi); do bất đồng nên hai người ly thân. Năm 2016, ông Mỹ chung sống với bà Hoa (không đăng ký kết hôn) và có con chung là Vũ. Năm 2018, ông Mỹ bị tai nạn và bị Tòa án tuyên bố mất năng lực hành vi dân sự. Tháng 2/2021, ông Mỹ lập di chúc để lại toàn bộ di sản 300 triệu đồng cho bà Hoa và Vũ, rồi qua đời; cha mẹ ông đã mất trước. Vũ được hưởng bao nhiêu?
+  de: Ông Mỹ và bà Xuân là vợ chồng, có con là Yến (20 tuổi); do bất đồng nên hai người ly thân. Năm 2016, ông Mỹ chung sống với bà Hoa (không đăng ký kết hôn) và có con chung là Vũ. Năm 2018, ông Mỹ bị tai nạn và bị Tòa án tuyên bố mất năng lực hành vi dân sự. Tháng 2/2021, ông Mỹ lập di chúc để lại toàn bộ di sản {{D_t}} triệu đồng cho bà Hoa và Vũ, rồi qua đời; cha mẹ ông đã mất trước. Vũ được hưởng bao nhiêu?
   vi_tri: A
-  dap_an: 100 triệu đồng
+  dap_an: '{{suat}} triệu đồng'
   sai:
-  - chon: 150 triệu đồng
+  - chon: '{{nua}} triệu đồng'
     vi_sao: Coi di chúc có hiệu lực và chia đôi cho bà Hoa, Vũ; người mất năng lực hành vi không minh mẫn nên di chúc không hợp pháp.
-  - chon: 116,7 triệu đồng
+  - chon: '{{bu_mot}} triệu đồng'
     vi_sao: Coi di chúc có hiệu lực rồi trích bù 2/3 suất cho bà Xuân; di chúc không hợp pháp nên phải chia hết theo pháp luật.
-  - chon: 233,3 triệu đồng
+  - chon: '{{bu_hai}} triệu đồng'
     vi_sao: Cộng phần của cả bà Hoa và Vũ theo cách tính có bù cho bà Xuân.
-  giai_thich: Di chúc của ông Mỹ có hợp pháp không? Không, người lập di chúc phải minh mẫn, sáng suốt (điểm a khoản 1 Điều 630), mà ông đã bị tuyên bố mất năng lực hành vi. Di chúc không hợp pháp thì chia theo pháp luật (điểm b khoản 1 Điều 650). Hàng thứ nhất gồm ai? Bà Xuân (vợ, ly thân vẫn là vợ), Yến, Vũ; bà Hoa không phải vợ. Mỗi suất 300/3 = 100 triệu.
+  giai_thich: Di chúc của ông Mỹ có hợp pháp không? Không, người lập di chúc phải minh mẫn, sáng suốt (điểm a khoản 1 Điều 630), mà ông đã bị tuyên bố mất năng lực hành vi. Di chúc không hợp pháp thì chia theo pháp luật (điểm b khoản 1 Điều 650). Hàng thứ nhất gồm ai? Bà Xuân (vợ, ly thân vẫn là vợ), Yến, Vũ; bà Hoa không phải vợ. Mỗi suất {{D_t}}/3 = {{suat}} triệu.
 - id: c3-dc211-38-di-chuc-mieng
   dang: chia-thua-ke
   tinh_huong: true
@@ -1053,21 +1476,40 @@ cau:
   bien_the:
   - C: 540
     tai_dc: 45
-    ds: 270
-    suat: 90
-    tai: 60
+    C_t: '540'
+    tai_dc_t: '45'
+    ds: '270'
+    suat: '90'
+    tai: '60'
+    hai_ba_c: '360'
+  - C: 720
+    tai_dc: 50
+    C_t: '720'
+    tai_dc_t: '50'
+    ds: '360'
+    suat: '120'
+    tai: '80'
+    hai_ba_c: '480'
+  - C: 630
+    tai_dc: 40
+    C_t: '630'
+    tai_dc_t: '40'
+    ds: '315'
+    suat: '105'
+    tai: '70'
+    hai_ba_c: '420'
   sua_de: Đề gốc cho bà Thủy lập di chúc miệng tháng 7/2020 và chết tháng 1/2021, tức hơn 3 tháng sau; nếu bà còn minh mẫn thì di chúc miệng đã mặc nhiên bị hủy (khoản 2 Điều 629) và đáp án thành 90 triệu. Sửa ngày mất thành tháng 8/2020 để di chúc miệng còn hiệu lực. Thêm "cha mẹ bà Thủy đã mất trước".
-  de: Bà Thủy và ông Tài là vợ chồng, tài sản chung 540 triệu đồng, có hai con là Hạ và Thu (đều đã thành niên, có khả năng lao động). Tháng 7/2020, bà Thủy bị tai nạn; trong lúc nguy kịch, bà lập di chúc miệng hợp pháp để lại cho ông Tài 45 triệu, phần còn lại cho em gái là My. Tháng 8/2020, bà Thủy qua đời; cha mẹ bà đã mất trước. Nếu có tranh chấp, ông Tài được hưởng bao nhiêu?
+  de: Bà Thủy và ông Tài là vợ chồng, tài sản chung {{C_t}} triệu đồng, có hai con là Hạ và Thu (đều đã thành niên, có khả năng lao động). Tháng 7/2020, bà Thủy bị tai nạn; trong lúc nguy kịch, bà lập di chúc miệng hợp pháp để lại cho ông Tài {{tai_dc_t}} triệu, phần còn lại cho em gái là My. Tháng 8/2020, bà Thủy qua đời; cha mẹ bà đã mất trước. Nếu có tranh chấp, ông Tài được hưởng bao nhiêu?
   vi_tri: B
-  dap_an: 60 triệu đồng
+  dap_an: '{{tai}} triệu đồng'
   sai:
-  - chon: 90 triệu đồng
-    vi_sao: Coi như chia theo pháp luật (270/3); di chúc miệng còn hiệu lực nên ông Tài chỉ được bù lên 2/3 suất.
-  - chon: 360 triệu đồng
-    vi_sao: Không ra từ cách tính đúng nào (bằng 2/3 của 540 triệu tài sản chung).
-  - chon: 270 triệu đồng
+  - chon: '{{suat}} triệu đồng'
+    vi_sao: Coi như chia theo pháp luật ({{ds}}/3); di chúc miệng còn hiệu lực nên ông Tài chỉ được bù lên 2/3 suất.
+  - chon: '{{hai_ba_c}} triệu đồng'
+    vi_sao: Không ra từ cách tính đúng nào (bằng 2/3 của {{C_t}} triệu tài sản chung).
+  - chon: '{{ds}} triệu đồng'
     vi_sao: Đây là toàn bộ di sản của bà Thủy.
-  giai_thich: Di sản bà Thủy là bao nhiêu? 540/2 = 270 triệu. Di chúc miệng còn hiệu lực không? Còn, bà chết trong vòng 3 tháng kể từ khi lập. Ông Tài là chồng, nếu chia theo pháp luật thì một suất là 270/3 = 90 triệu (ông Tài, Hạ, Thu). Di chúc chỉ cho ông 45 triệu, ít hơn 2/3 suất là 60 triệu, nên ông được bù đủ 60 triệu (điểm a khoản 1 Điều 644), phần bù lấy từ phần của My. Hạ, Thu đã thành niên, có khả năng lao động nên không được bảo vệ.
+  giai_thich: Di sản bà Thủy là bao nhiêu? {{C_t}}/2 = {{ds}} triệu. Di chúc miệng còn hiệu lực không? Còn, bà chết trong vòng 3 tháng kể từ khi lập. Ông Tài là chồng, nếu chia theo pháp luật thì một suất là {{ds}}/3 = {{suat}} triệu (ông Tài, Hạ, Thu). Di chúc chỉ cho ông {{tai_dc_t}} triệu, ít hơn 2/3 suất là {{tai}} triệu, nên ông được bù đủ {{tai}} triệu (điểm a khoản 1 Điều 644), phần bù lấy từ phần của My. Hạ, Thu đã thành niên, có khả năng lao động nên không được bảo vệ.
 - id: c3-dc211-39-may-anh-tang-cho
   dang: khai-niem
   tinh_huong: true
