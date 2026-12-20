@@ -11,6 +11,13 @@ import { trangTienDo } from './views/tien-do.js';
 const main = document.getElementById('noi-dung');
 const dau = document.getElementById('dau');
 let donDep = null;
+
+// Ghi chiều cao thanh trên vào --cao-dau để thanh thời gian thi thử dính ngay dưới nó.
+function ghiCaoDau() {
+  document.documentElement.style.setProperty('--cao-dau', `${dau.offsetHeight}px`);
+}
+if (typeof ResizeObserver === 'function') new ResizeObserver(ghiCaoDau).observe(dau);
+ghiCaoDau();
 let index = null;
 
 const PHAN = [
