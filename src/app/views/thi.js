@@ -5,10 +5,12 @@ import { md, mdDong } from '../md.js';
 import { layThiThu } from '../du-lieu.js';
 import { ghiThi, layTienDo } from '../tien-do.js';
 import { CHU, deCau, danhDau } from '../cau-hoi.js';
-import { thuTuPhuongAn } from '../chon-luot.js';
+import { xepLuot, thayChuGoc } from '../../core/luot-thi.js';
 import { moTheTrongHop, moLuatTrongHop, nutBaoLoi, dongNguon } from '../hop-the.js';
 
 const KHOA_DANG_LAM = 'pldc-thi-dang-lam';
+// Cách xếp lượt gần nhất của từng đề (vị trí câu, biến thể, chữ cái đáp án đúng), để lượt sau xếp khác đi.
+const KHOA_LUOT_TRUOC = 'pldc-thi-luot-truoc';
 
 export async function dsThi(main, { index }) {
   const thi = await layThiThu();
@@ -22,7 +24,7 @@ export async function dsThi(main, { index }) {
       'div.doc',
       h('h1', 'Thi thử'),
       h('p', `Mỗi đề ${soCau} câu trắc nghiệm, làm trong ${tt.thoi_gian_phut} phút, chấm thang ${tt.thang_diem} điểm. Số câu mỗi chương: ${Object.entries(tt.theo_chuong).map(([m, n]) => `${m.toUpperCase()} ${n}`).join(', ')} (C1 có ${tt.kien_thuc_chung} câu kiến thức chung).`),
-      h('ul', h('li', 'Nộp bài (hoặc hết giờ) mới chấm. Sau khi nộp, trang hiện đáp án, lời giải, điều luật của từng câu.'), h('li', 'Câu trong đề thi thử không xuất hiện ở phần luyện tập, và các đề không trùng câu nhau.')),
+      h('ul', h('li', 'Nộp bài (hoặc hết giờ) mới chấm. Sau khi nộp, trang hiện đáp án, lời giải, điều luật của từng câu.'), h('li', 'Mỗi lần làm lại, thứ tự câu, thứ tự phương án và số trong câu tính toán đều đổi: không câu nào đứng lại đúng chỗ cũ với cùng số và cùng chữ cái đáp án.'), h('li', 'Câu trong đề thi thử không xuất hiện ở phần luyện tập, và các đề không trùng câu nhau.')),
       dangLam ? h('p.thong-bao.canh', `Bạn đang làm dở đề ${dangLam.so}. `, h('a', { href: `#/thi/${dangLam.so}` }, 'Làm tiếp')) : null,
       thi.de.length ? null : h('p.thong-bao', 'Chưa đủ câu để ghép đề thi thử. Đề sẽ có khi các chương soạn xong phần câu để riêng.'),
     ),
@@ -31,7 +33,7 @@ export async function dsThi(main, { index }) {
       ? h(
           'div.doc',
           h('h2', 'Đề thi các năm trước'),
-          h('p', 'Đề thật của môn, giữ nguyên thứ tự câu và thứ tự phương án như đề gốc. Đề gốc không kèm đáp án: đáp án và lời giải theo luật có hiệu lực vào ngày thi của bạn. Câu nào đề gốc ghi sai hoặc thiếu dữ kiện thì đã sửa, lời giải ghi rõ sửa gì.'),
+          h('p', 'Đề thật của môn, cùng bộ câu với đề gốc nhưng mỗi lần làm được xáo thứ tự câu, thứ tự phương án và đổi số như đề thi thử (sau khi nộp, mỗi câu ghi số câu trong đề gốc). Đề gốc không kèm đáp án: đáp án và lời giải theo luật có hiệu lực vào ngày thi của bạn. Câu nào đề gốc ghi sai hoặc thiếu dữ kiện thì đã sửa, lời giải ghi rõ sửa gì.'),
         )
       : null,
     deCu.length ? h('div.luoi', deCu.map((d) => oDe(d, d.ten, d.mo_ta))) : null,
@@ -70,13 +72,12 @@ export async function lamThi(main, { index }, so) {
       location.hash = `#/thi/${bl.so}`;
       return;
     }
-    bl = { so, batDau: Date.now(), bt: {}, thuTuPa: {}, tl: {} };
-    for (const id of de.cau) {
-      const c = timCau(id);
-      bl.bt[id] = Math.floor(Math.random() * c.bt.length);
-      // Đề các năm trước giữ thứ tự phương án như đề gốc; đề thi thử thì xáo.
-      bl.thuTuPa[id] = c.giu_thu_tu ? c.bt[bl.bt[id]].pa.map((_, i) => i) : thuTuPhuongAn(c.bt[bl.bt[id]].pa);
-    }
+    // Mỗi lượt xáo thứ tự câu, đổi bộ số (biến thể), xáo phương án; câu nào cũng khác lượt trước ở cả ba chỗ.
+    const luotTruoc = JSON.parse(localStorage.getItem(KHOA_LUOT_TRUOC) || '{}');
+    const x = xepLuot(de.cau, timCau, luotTruoc[so] ?? {});
+    luotTruoc[so] = x.dauVet;
+    localStorage.setItem(KHOA_LUOT_TRUOC, JSON.stringify(luotTruoc));
+    bl = { so, batDau: Date.now(), thuTu: x.thuTu, bt: x.bt, thuTuPa: x.thuTuPa, tl: {} };
   }
   const luu = () => localStorage.setItem(KHOA_DANG_LAM, JSON.stringify(bl));
   luu();
@@ -88,10 +89,15 @@ export async function lamThi(main, { index }, so) {
   let daNop = false;
   const capNhatDem = () => (daTraLoi.textContent = `${Object.keys(bl.tl).length}/${de.cau.length} câu`);
 
-  const phan = de.cau.map((id, k) => {
+  const thuTu = bl.thuTu ?? de.cau; // bài làm dở từ bản trước chưa có thuTu
+  const phan = thuTu.map((id, k) => {
     const c = timCau(id);
-    const bt = c.bt[bl.bt[id]];
-    const ds = bl.thuTuPa[id].map((i) => bt.pa[i]);
+    const goc = c.bt[bl.bt[id]];
+    // Đề các năm trước: [[A]] trong chữ là chữ cái của đề gốc, đổi sang chữ cái đang hiện.
+    const doi = (s) => thayChuGoc(s, goc.pa, bl.thuTuPa[id]);
+    const bt = { ...goc, de: doi(goc.de), giai_thich: doi(goc.giai_thich) };
+    const ds = bl.thuTuPa[id].map((i) => ({ ...goc.pa[i], chon: doi(goc.pa[i].chon), vi_sao: doi(goc.pa[i].vi_sao) }));
+    const soGoc = de.cau.indexOf(id) + 1;
     const nut = ds.map((p, i) =>
       h(
         'button.pa',
@@ -116,7 +122,7 @@ export async function lamThi(main, { index }, so) {
         h('span.dau-kq', { 'aria-hidden': 'true' }, bl.tl[id] === i ? '●' : ''),
       ),
     );
-    return { c, bt, ds, nut, el: h('div.cau-thi', { id: 'cau-' + (k + 1) }, h('div.cau-thi-so', `Câu ${k + 1}`), deCau(bt), h('div.phuong-an', nut)) };
+    return { c, bt, ds, nut, soGoc, el: h('div.cau-thi', { id: 'cau-' + (k + 1) }, h('div.cau-thi-so', `Câu ${k + 1}`), deCau(bt), h('div.phuong-an', nut)) };
   });
 
   const vungKq = h('div');
@@ -164,7 +170,7 @@ export async function lamThi(main, { index }, so) {
       chiTiet.push({ id: p.c.id, dung });
       danhDau(p.nut, p.ds, chon);
       p.el.append(
-        h('div.ket-qua', { class: dung ? 'dung' : 'sai' }, h('div.ket-qua-dau', dung ? '✓ Đúng' : chon == null ? '✗ Chưa trả lời' : '✗ Sai'), h('div', { html: md(p.bt.giai_thich) }), p.c.sua_de ? h('p.nho', h('strong', 'Sửa so với đề gốc: '), p.c.sua_de) : null),
+        h('div.ket-qua', { class: dung ? 'dung' : 'sai' }, h('div.ket-qua-dau', dung ? '✓ Đúng' : chon == null ? '✗ Chưa trả lời' : '✗ Sai'), h('div', { html: md(p.bt.giai_thich) }), p.c.de_cu ? h('p.nho', `Câu ${p.soGoc} trong đề gốc.`) : null, p.c.sua_de ? h('p.nho', h('strong', 'Sửa so với đề gốc: '), p.c.sua_de) : null),
         h(
           'div.hang-nut',
           p.c.luat.length ? h('button.nut', { type: 'button', onclick: () => moLuatTrongHop(p.c.luat) }, 'Xem điều luật') : null,

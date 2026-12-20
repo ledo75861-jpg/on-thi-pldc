@@ -212,9 +212,10 @@ function kiemNguon(c, noi, loi, ctx) {
   }
 }
 
-// tuy.deCu: câu của đề thi các năm trước (content/_de-cu/, xem tools/lib/de-cu.mjs). Giữ nguyên thứ tự phương án như
-// đề gốc (vi_tri là chữ cái của đáp án đúng), nên được dùng phương án nhắc tới phương án khác ("A và B đúng"),
-// và câu tính số chỉ cần 1 biến thể (số của đề gốc).
+// tuy.deCu: câu của đề thi các năm trước (content/_de-cu/, xem tools/lib/de-cu.mjs). vi_tri là chữ cái của đáp án đúng
+// trong đề gốc. Trang xáo câu và phương án mỗi lượt, nên chỗ nhắc tới phương án khác phải viết chữ cái gốc trong
+// [[ ]] ("[[A]] và [[B]] đúng"); phương án như vậy (và "Tất cả đều đúng") giữ ở cuối. Câu tính số cần 3 biến thể như câu
+// thường, biến thể đầu là số của đề gốc.
 export function kiemCau(c, noi, ch, loi, ctx, tuy = {}) {
   const truong = tuy.deCu ? { batBuoc: [...TRUONG_CAU.batBuoc, 'vi_tri'], tuyChon: [...TRUONG_CAU.tuyChon.filter((k) => !['nhom', 'bien_the'].includes(k)), 'bien_the', 'sua_de'] } : TRUONG_CAU;
   if (!kiemTruong(c, truong.batBuoc, truong.tuyChon, noi, loi)) return;
@@ -223,7 +224,16 @@ export function kiemCau(c, noi, ch, loi, ctx, tuy = {}) {
     const khac = (c.sai ?? []).findIndex((s) => String(s?.chon ?? '').trim() === DAP_AN_KHAC);
     if (khac >= 0 && (khac !== 2 || c.vi_tri === 'D')) loi.them(noi, `"${DAP_AN_KHAC}" phải là phương án cuối (D): đặt cuối danh sách sai và vi_tri khác D`);
     if (c.sua_de !== undefined && !laChuoi(c.sua_de)) loi.them(noi, 'sua_de phải là một đoạn chữ nói đã sửa gì so với đề gốc');
-  }
+    const pa = [String(c.dap_an ?? ''), ...(c.sai ?? []).map((s) => String(s?.chon ?? ''))];
+    for (const p of pa)
+      if (CAM_PHUONG_AN.some((r) => r.test(p.replace(/\[\[[A-D]\]\]/g, '#'))))
+        loi.them(noi, `phương án "${p}" nhắc phương án khác bằng chữ cái: viết chữ cái gốc trong [[ ]] (vd "[[A]] và [[B]] đúng") để trang đổi đúng chữ sau khi xáo`);
+    for (const s of moiChu([c.sai?.map?.((x) => x?.vi_sao), c.giai_thich]))
+      if (/(?<![\p{L}\p{N}])((phương án|đáp án|câu|Phương án|Đáp án|Câu) [A-D])(?![\p{L}\p{N}])|(?<![\p{L}\p{N}])[A-D]((,| và) ?[A-D])+ (đều )?(đúng|sai)/u.test(String(s).replace(/\[\[[A-D]\]\]/g, '#')))
+        loi.them(noi, `lời giải nhắc phương án bằng chữ cái trần: viết [[A]]…[[D]] (chữ cái gốc) để trang đổi đúng chữ sau khi xáo`);
+    for (const s of moiChu([c.de, c.dap_an, c.sai, c.giai_thich]))
+      for (const m of String(s).matchAll(/\[\[([^\]]*)\]\]/g)) if (!/^[A-D]$/.test(m[1])) loi.them(noi, `"[[${m[1]}]]": trong [[ ]] chỉ được ghi một chữ cái A, B, C hoặc D`);
+  } else if (moiChu([c.de, c.dap_an, c.sai, c.giai_thich]).some((s) => /\[\[/.test(String(s)))) loi.them(noi, '[[A]]…[[D]] chỉ dùng trong đề các năm trước');
   if (c.nhom !== undefined && !NHOM.includes(c.nhom)) loi.them(noi, `nhom phải là ${NHOM.join(' hoặc ')}`);
   if (!DANG.includes(c.dang)) loi.them(noi, `dang phải là một trong: ${DANG.join(', ')}`);
   if (c.do_kho !== undefined && ![1, 2, 3].includes(c.do_kho)) loi.them(noi, 'do_kho phải là 1, 2 hoặc 3');
@@ -257,7 +267,7 @@ export function kiemCau(c, noi, ch, loi, ctx, tuy = {}) {
   for (const s of moiChu([c.de, c.dap_an, c.sai, c.giai_thich])) for (const b of timBien(s)) bien.add(b);
   if (c.tinh !== undefined) {
     if (!laChuoi(c.tinh) || !existsSync(join(ch.dir, c.tinh))) loi.them(noi, `không thấy script tính "${c.tinh}" trong thư mục chương`);
-    const itNhat = tuy.deCu ? 1 : 3;
+    const itNhat = 3;
     if (!Array.isArray(c.bien_the) || c.bien_the.length < itNhat) loi.them(noi, `câu tính số cần ít nhất ${itNhat} biến thể trong "bien_the"`);
     else ctx.viecTinh.push({ noi, script: join(ch.dir, c.tinh), bien_the: c.bien_the });
   } else if (['chia-thua-ke', 'tong-hop-hinh-phat'].includes(c.dang)) loi.them(noi, `câu dạng ${c.dang} là câu tính số: cần "tinh" (script Python) và "bien_the"`);

@@ -120,7 +120,7 @@ Tạo lại: `python3 tools/van-ban/tao.py` (cần curl, libreoffice, pdftotext,
 
 ## 6. Đề thi các năm trước (`content/_de-cu/de-<so>.yaml`)
 
-Đề thật sinh viên chép lại, giữ nguyên thứ tự câu và thứ tự phương án của đề gốc (trang không xáo).
+Đề thật sinh viên chép lại. File ghi theo thứ tự câu và phương án của đề gốc; trang xáo câu, phương án và đổi biến thể mỗi lượt như đề thi thử (sau khi nộp ghi số câu trong đề gốc).
 
 ```yaml
 so: 232                      # số nguyên ≥ 100, không trùng
@@ -134,8 +134,8 @@ cau:
 ```
 
 - "Đáp án khác" nếu có phải là phương án sai cuối cùng và `vi_tri` khác D.
-- Được dùng phương án kiểu "A và B đúng" như đề gốc.
-- Script tính đặt trong `content/_de-cu/tinh/`, đường dẫn `tinh` tính từ `content/_de-cu/`; cần ít nhất 1 biến thể.
+- Phương án nhắc phương án khác viết chữ cái gốc trong `[[ ]]`: `"[[A]] và [[B]] đúng."` (cả trong `vi_sao`, `giai_thich`). Trang đổi sang chữ cái đang hiện và giữ phương án đó ở cuối, cũng như "Tất cả đều đúng/sai" và "Đáp án khác". Viết chữ cái trần ("A và B đúng") thì `kiem-tra` báo lỗi.
+- Script tính đặt trong `content/_de-cu/tinh/`, đường dẫn `tinh` tính từ `content/_de-cu/`; cần ít nhất 3 biến thể, biến thể đầu là số của đề gốc, script trả về cả giá trị của các phương án sai.
 - Kiểm bằng `npm run kiem-tra`; build ghi vào `thi-thu.json` (khóa `de_cu`).
 
 ## Trang web
@@ -143,3 +143,6 @@ cau:
 - Cấu hình trang và đề thi thử (40 câu, 50 phút, số câu mỗi chương) ở `config/site.yaml`; sửa số ở đó, không sửa code. Từ 19/12: 2 đề, C1 12 (1 câu kiến thức chung), C2 9, C3 11, C4 8; C5, C6 và phần Đọc thêm không vào thi thử. Câu `nhom: thi-thu` được ghép thành tối đa 2 đề không trùng nhau.
 - Nút "Báo lỗi câu này": điền `bao_loi.form_url` (và `truong_ma_cau`) trong `config/site.yaml` để dùng Google Form; để trống thì mở issue GitHub có sẵn mã câu.
 - GitHub Pages: Settings → Pages → Source = GitHub Actions.
+
+## Thi thử: mỗi lượt một cách xếp
+`src/core/luot-thi.js` (`xepLuot`): mỗi lần bắt đầu một đề (thi thử và đề các năm trước), trang xáo thứ tự câu, chọn biến thể, xáo phương án. So với lượt trước của cùng đề (lưu ở `localStorage` khóa `pldc-thi-luot-truoc`), mỗi câu không đứng lại số câu cũ, không dùng lại biến thể cũ (nếu có từ 2 biến thể), đáp án đúng không nằm lại chữ cái cũ (trừ khi đáp án đúng là phương án giữ cuối).

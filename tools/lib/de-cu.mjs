@@ -1,5 +1,6 @@
-// Đề thi các năm trước (content/_de-cu/de-<số>.yaml): đề thật, giữ thứ tự câu và thứ tự phương án như đề gốc,
-// đáp án và lời giải soạn theo luật có hiệu lực vào ngày thi. Trang hiện ở mục Thi thử, tách khỏi đề thi thử ghép.
+// Đề thi các năm trước (content/_de-cu/de-<số>.yaml): đề thật, ghi theo thứ tự câu và phương án của đề gốc
+// (vi_tri), đáp án và lời giải soạn theo luật có hiệu lực vào ngày thi. Trang hiện ở mục Thi thử, tách khỏi đề thi
+// thử ghép; mỗi lượt làm, trang xáo câu, phương án và đổi biến thể như đề thi thử (src/core/luot-thi.js).
 //
 // Mỗi câu kiểm như câu thường (kiemCau, tuy.deCu): mã cX-dc<số đề>-..., thuộc chương cX, gắn thẻ của chương đó.
 import { readdirSync, existsSync } from 'node:fs';
@@ -62,4 +63,10 @@ export function thuTuGoc(c, pa) {
   const [dung, ...sai] = pa;
   const k = Math.max(0, CHU.indexOf(c.vi_tri));
   return [...sai.slice(0, k), dung, ...sai.slice(k)];
+}
+
+/** Phương án phải giữ ở cuối khi xáo: "Đáp án khác", phương án nhắc phương án khác ([[A]]), "Tất cả đều đúng/sai". */
+export function laPhuongAnCuoi(chon) {
+  const s = String(chon ?? '').trim();
+  return s === 'Đáp án khác' || /\[\[[A-D]\]\]/.test(s) || /^(tất cả|cả ba|cả bốn)( (các )?(phương án|đáp án)( trên)?)? đều (đúng|sai)\.?$/i.test(s);
 }
