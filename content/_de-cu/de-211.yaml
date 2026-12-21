@@ -126,19 +126,19 @@ cau:
   muc: '1.5'
   nguon:
     loai: slide
-    chi_tiet: Slide chương 1 phần 2 (pháp luật), tr. 26-33
-  sua_de: Phương án D gốc là "phải chấm dứt quan hệ như vợ chồng", gần như trùng phương án đúng (chỉ bớt chữ "thì hai bên kết hôn") nên dễ cãi; đổi thành "hai bên kết hôn" để chỉ còn một đáp án.
+    chi_tiet: Slide chương 1 phần 2 (pháp luật), tr. 27, 30
+  sua_de: Giữ bốn phương án như đề gốc. Đáp án theo slide của lớp, giả định trả lời "chủ thể nào, trong tình huống nào", nên "hai bên kết hôn" thuộc giả định.
   de: 'Khoản 1 Điều 12 Luật Hôn nhân và gia đình năm 2014 quy định: “Khi việc kết hôn trái pháp luật bị hủy thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng”. Bộ phận quy định của quy phạm này là'
-  vi_tri: A
-  dap_an: thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng.
+  vi_tri: D
+  dap_an: phải chấm dứt quan hệ như vợ chồng.
   sai:
+  - chon: thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng.
+    vi_sao: Gộp cả chủ thể "hai bên kết hôn" vào quy định. Theo slide, chủ thể ở vào hoàn cảnh đó thuộc bộ phận giả định.
   - chon: khi việc kết hôn trái pháp luật bị hủy.
-    vi_sao: Đây là hoàn cảnh, điều kiện áp dụng, tức bộ phận giả định.
+    vi_sao: Đây là hoàn cảnh, điều kiện áp dụng, tức một phần của bộ phận giả định.
   - chon: quy phạm trên không có bộ phận quy định.
     vi_sao: 'Có: câu nêu rõ cách xử sự buộc phải làm ("phải chấm dứt").'
-  - chon: hai bên kết hôn.
-    vi_sao: Chỉ nêu chủ thể, chưa nói chủ thể phải làm gì nên chưa phải cách xử sự.
-  giai_thich: Quy phạm áp dụng khi nào? Khi việc kết hôn trái pháp luật bị hủy, đó là giả định. Khi đó Nhà nước buộc ai làm gì? Hai bên kết hôn phải chấm dứt quan hệ như vợ chồng, đó là quy định (cách xử sự buộc phải làm). Câu không nói làm trái thì bị xử lý thế nào nên ẩn chế tài.
+  giai_thich: 'Slide định nghĩa giả định là phần nêu hoàn cảnh, điều kiện mà cá nhân hay tổ chức sẽ gặp, trả lời câu hỏi "Chủ thể nào? Trong tình huống nào thì sẽ áp dụng quy phạm pháp luật đó?" (tr. 27); quy định nêu cách thức xử sự mà cá nhân hay tổ chức ở vào hoàn cảnh đã nêu trong giả định được phép hoặc buộc phải thực hiện (tr. 30). Quy phạm áp dụng cho ai, khi nào? Cho hai bên kết hôn, khi việc kết hôn trái pháp luật bị hủy: cả chủ thể và hoàn cảnh đều thuộc giả định. Họ buộc phải làm gì? "Phải chấm dứt quan hệ như vợ chồng", đó là quy định. Câu không nói làm trái thì bị xử lý thế nào nên ẩn chế tài.'
 - id: c1-dc211-07-hien-phap-phap-luat
   dang: khai-niem
   the: c1-nguyen-tac-hien-phap-phap-luat
@@ -371,6 +371,10 @@ cau:
     dieu: 56
     khoan: 1
     trich: Trong trường hợp một người đang phải chấp hành một bản án mà lại bị xét xử về tội đã phạm trước khi có bản án này, thì Tòa án quyết định hình phạt đối với tội đang bị xét xử, sau đó quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này.
+  - van_ban: blhs
+    dieu: 65
+    khoan: 5
+    trich: Trường hợp thực hiện hành vi phạm tội mới thì Tòa án buộc người đó phải chấp hành hình phạt của bản án trước và tổng hợp với hình phạt của bản án mới theo quy định tại Điều 56 của Bộ luật này.
   tinh: tinh/211-13-an-treo-toi-truoc.py
   bien_the:
   - treo: 2
@@ -403,18 +407,18 @@ cau:
     tu_t: 4
     chung: 5
     lay_thu_thach: 7
-  sua_de: Lấy từ bản đề ca 14h cùng ngày (bản ca sáng thiếu câu 13 đến 18).
+  sua_de: Lấy từ bản đề ca 14h cùng ngày (bản ca sáng thiếu câu 13 đến 18). Câu còn tranh cãi, thầy chấp nhận cả hai cách; trang chỉ chấm một đáp án nên đặt theo hướng dẫn của TANDTC (không tổng hợp), [[C]] cũng được chấp nhận.
   de: An phạm tội X, bị Tòa án tuyên {{treo_t}} năm tù nhưng cho hưởng án treo, thời gian thử thách {{tt_t}} năm. Sau {{da_t}} năm thử thách, An bị đưa ra xét xử về tội Y mà An đã thực hiện trước tội X, và bị tuyên {{tu_t}} năm tù. Hình phạt chung An phải chịu là
-  vi_tri: C
-  dap_an: '{{treo_t}} năm tù của tội X cộng {{tu_t}} năm tù của tội Y, hình phạt chung là {{chung}} năm tù.'
+  vi_tri: D
+  dap_an: Không tổng hợp hình phạt của tội Y với bản án cho hưởng án treo của tội X.
   sai:
   - chon: '{{tt_t}} năm tù của tội X cộng {{tu_t}} năm tù của tội Y, hình phạt chung là {{lay_thu_thach}} năm tù.'
     vi_sao: Lấy {{tt_t}} năm thử thách làm hình phạt của tội X; thời gian thử thách không phải hình phạt.
   - chon: '{{treo_t}} năm tù của tội Y cộng {{tu_t}} năm tù của tội X, hình phạt chung là {{chung}} năm tù.'
     vi_sao: 'Đảo hình phạt của hai tội: tội X là {{treo_t}} năm (án treo), tội Y mới là {{tu_t}} năm.'
-  - chon: Không tổng hợp hình phạt của tội Y với bản án cho hưởng án treo của tội X.
-    vi_sao: Đang có bản án mà bị xét xử về tội phạm trước đó thì phải tổng hợp (khoản 1 Điều 56).
-  giai_thich: 'Tội Y thực hiện trước hay sau bản án cho hưởng án treo? Trước, nên tổng hợp theo khoản 1 Điều 56. An có được giữ án treo không? Không, phải chấp hành {{treo_t}} năm tù của bản án đó; {{da_t}} năm thử thách đã qua không được trừ vì đó không phải thời gian chấp hành án tù. Hình phạt chung: {{treo_t}} + {{tu_t}} = {{chung}} năm tù.'
+  - chon: '{{treo_t}} năm tù của tội X cộng {{tu_t}} năm tù của tội Y, hình phạt chung là {{chung}} năm tù.'
+    vi_sao: Cũng được chấp nhận. Đây là quan điểm áp khoản 1 Điều 56 (đang có bản án mà bị xét xử về tội phạm trước đó thì tổng hợp); thầy cho phép chọn cả hai.
+  giai_thich: 'Câu này còn tranh cãi. Tội Y An thực hiện trước hay sau khi được hưởng án treo? Trước. An có vi phạm điều kiện của án treo không? Không, vì án treo chỉ bị tổng hợp khi người đó phạm tội mới trong thời gian thử thách (khoản 5 Điều 65). Theo hướng dẫn của TANDTC (khoản 2 Điều 7 Nghị quyết 02/2018/NQ-HĐTP) thì không tổng hợp: tội Y xử riêng, An ở tù {{tu_t}} năm, án treo của tội X vẫn tiếp tục, tổng cộng An ở tù {{tu_t}} năm. Có quan điểm khác cho rằng nên tổng hợp theo khoản 1 Điều 56 thành {{chung}} năm tù. Thầy cho phép chọn cả hai.'
 - id: c3-dc211-14-doi-tuong-dieu-chinh
   dang: khai-niem
   the: c3-doi-tuong-dieu-chinh

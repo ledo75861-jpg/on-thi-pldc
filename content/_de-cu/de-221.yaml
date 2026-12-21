@@ -1,0 +1,1512 @@
+# Đề "HK221" (bản có đáp án, gạch dưới chữ cái). Trùng ca sáng Đề 211 ở câu 1-12, 19-40; câu 13-18 khác.
+# Giữ thứ tự câu và phương án gốc; vi_tri là chữ cái đáp án đúng. Chỗ sửa so với đề gốc ghi ở sua_de.
+so: 221
+ten: Đề 221
+mo_ta: Bản đề "HK221" có kèm đáp án mà bạn học gửi; nội dung trùng ca sáng của Đề 211 (34 câu giống), câu 13-18 khác. Đáp án đã kiểm theo luật hiện hành và chốt lại ngày 21/12/2026; chỗ khác đáp án gốc hoặc còn tranh cãi ghi ở từng câu.
+cau:
+- id: c1-dc221-01-cong-van
+  dang: khai-niem
+  the: c1-van-ban-qppl-khai-niem
+  muc: '1.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Lệnh, quyết định của Chủ tịch nước.
+  - van_ban: vbqppl-sua
+    dieu: 1
+    trich: Nghị định, nghị quyết của Chính phủ; nghị quyết liên tịch giữa Chính phủ với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.
+  de: Văn bản nào dưới đây KHÔNG phải là văn bản quy phạm pháp luật?
+  vi_tri: A
+  dap_an: Công văn của Ủy ban nhân dân
+  sai:
+  - chon: Nghị quyết của Hội đồng nhân dân
+    vi_sao: Nghị quyết của Hội đồng nhân dân cấp tỉnh, cấp xã có trong danh mục văn bản quy phạm pháp luật (Điều 4 Luật Ban hành VBQPPL, đã sửa năm 2025).
+  - chon: Lệnh của Chủ tịch nước
+    vi_sao: Lệnh, quyết định của Chủ tịch nước là văn bản quy phạm pháp luật.
+  - chon: Nghị định của Chính phủ
+    vi_sao: Nghị định của Chính phủ là văn bản quy phạm pháp luật.
+  giai_thich: Danh mục văn bản quy phạm pháp luật (Điều 4 Luật Ban hành VBQPPL 2025, đã sửa bởi Luật 87/2025/QH15) có lệnh của Chủ tịch nước, nghị định của Chính phủ, nghị quyết của Hội đồng nhân dân. Công văn chỉ dùng để trao đổi, hướng dẫn công việc, không chứa quy tắc xử sự chung nên không có trong danh mục.
+- id: c1-dc221-02-ubnd
+  dang: khai-niem
+  the: c1-uy-ban-nhan-dan
+  muc: '1.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 114
+    khoan: 1
+    trich: Ủy ban nhân dân ở cấp chính quyền địa phương do Hội đồng nhân dân cùng cấp bầu là cơ quan chấp hành của Hội đồng nhân dân, cơ quan hành chính nhà nước ở địa phương
+  de: Trong bộ máy nhà nước Việt Nam, Ủy ban nhân dân là
+  vi_tri: A
+  dap_an: cơ quan hành chính nhà nước ở địa phương.
+  sai:
+  - chon: cơ quan quyền lực nhà nước ở địa phương.
+    vi_sao: Đó là Hội đồng nhân dân (khoản 1 Điều 113 Hiến pháp).
+  - chon: cơ quan đại diện cho ý chí của Nhân dân địa phương.
+    vi_sao: Đại diện cho ý chí, nguyện vọng của Nhân dân địa phương là Hội đồng nhân dân.
+  - chon: cơ quan đại diện quyền làm chủ của Nhân dân địa phương.
+    vi_sao: Cũng là Hội đồng nhân dân; Ủy ban nhân dân do Hội đồng nhân dân bầu, là cơ quan chấp hành của Hội đồng nhân dân.
+  giai_thich: 'Khoản 1 Điều 114 Hiến pháp: Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu, là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương. Ba phương án còn lại mô tả Hội đồng nhân dân.'
+- id: c1-dc221-03-hdnd
+  dang: khai-niem
+  the: c1-hoi-dong-nhan-dan
+  muc: '1.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 113
+    khoan: 1
+    trich: Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân, do Nhân dân địa phương bầu ra
+  de: Nhận định nào sau đây ĐÚNG về chức năng của các cơ quan trong bộ máy nhà nước Việt Nam hiện nay?
+  vi_tri: A
+  dap_an: Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương.
+  sai:
+  - chon: Chính phủ có quyền giám sát toàn bộ hoạt động của Nhà nước.
+    vi_sao: Quyền giám sát tối cao thuộc Quốc hội; Chính phủ là cơ quan hành chính nhà nước cao nhất, chịu sự giám sát của Quốc hội.
+  - chon: 'Quốc hội là cơ quan thực hiện cả ba quyền: lập pháp, hành pháp và tư pháp.'
+    vi_sao: Quốc hội thực hiện quyền lập hiến, lập pháp; hành pháp là Chính phủ, tư pháp là Tòa án.
+  - chon: Ủy ban nhân dân do Nhân dân trực tiếp bầu ra.
+    vi_sao: Ủy ban nhân dân do Hội đồng nhân dân cùng cấp bầu (khoản 1 Điều 114).
+  giai_thich: Khoản 1 Điều 113 Hiến pháp ghi Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do Nhân dân địa phương bầu ra. Nhân dân bầu trực tiếp Hội đồng nhân dân, còn Ủy ban nhân dân do Hội đồng nhân dân bầu.
+- id: c2-dc221-04-trai-dao-duc
+  dang: khai-niem
+  the: c2-dau-hieu-toi-pham
+  muc: '2.1'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 8
+    khoan: 1
+    trich: Tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự, do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý
+  de: Theo Bộ luật Hình sự năm 2015, đặc điểm nào sau đây KHÔNG PHẢI là dấu hiệu của tội phạm?
+  vi_tri: A
+  dap_an: Tính trái đạo đức.
+  sai:
+  - chon: Tính có lỗi.
+    vi_sao: Tội phạm được thực hiện "một cách cố ý hoặc vô ý", tức phải có lỗi.
+  - chon: Tính trái pháp luật hình sự.
+    vi_sao: Hành vi phải "được quy định trong Bộ luật Hình sự".
+  - chon: Tính nguy hiểm cho xã hội.
+    vi_sao: Đây là dấu hiệu đầu tiên trong định nghĩa ở khoản 1 Điều 8.
+  giai_thich: 'Khoản 1 Điều 8 nêu các dấu hiệu: nguy hiểm cho xã hội, được quy định trong Bộ luật Hình sự (trái pháp luật hình sự), do người có năng lực trách nhiệm hình sự thực hiện, có lỗi (cố ý hoặc vô ý); slide còn nêu tính phải chịu hình phạt. Nhiều hành vi trái đạo đức (vd nói dối) không phải là tội phạm, nên trái đạo đức không phải dấu hiệu của tội phạm.'
+- id: c4-dc221-05-tra-luong-tre
+  dang: khai-niem
+  tinh_huong: true
+  the: c4-nld-khong-bao-truoc
+  muc: '4.4'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blld
+    dieu: 35
+    khoan: 2
+    trich: 'Người lao động có quyền đơn phương chấm dứt hợp đồng lao động không cần báo trước trong trường hợp sau đây:'
+  - van_ban: blld
+    dieu: 35
+    khoan: 2
+    diem: b
+    trich: Không được trả đủ lương hoặc trả lương không đúng thời hạn, trừ trường hợp quy định tại khoản 4 Điều 97 của Bộ luật này;
+  sua_de: Thêm "không vì lý do bất khả kháng" để loại trường hợp khoản 4 Điều 97.
+  de: Anh Hải làm việc cho công ty DD theo hợp đồng lao động thời hạn 1 năm. Trong 5 tháng đầu, có 4 tháng công ty trả lương trễ hạn (không vì lý do bất khả kháng). Anh Hải có quyền đơn phương chấm dứt hợp đồng lao động không?
+  vi_tri: A
+  dap_an: Được quyền và không cần báo trước cho công ty.
+  sai:
+  - chon: Được quyền nhưng phải báo trước cho công ty ít nhất 30 ngày.
+    vi_sao: Đây là thời hạn báo trước chung cho hợp đồng từ 12 đến 36 tháng (khoản 1 Điều 35); trả lương trễ thuộc trường hợp không cần báo trước.
+  - chon: Được quyền nhưng phải báo trước cho công ty ít nhất 45 ngày.
+    vi_sao: 45 ngày là mức cho hợp đồng không xác định thời hạn, và vẫn không áp dụng khi bị trả lương trễ.
+  - chon: Được quyền nhưng phải báo trước cho công ty ít nhất 03 ngày.
+    vi_sao: Lẫn với mốc 3 ngày làm việc của hợp đồng dưới 12 tháng; hợp đồng 1 năm là 12 tháng và trường hợp này không cần báo trước.
+  giai_thich: Anh Hải có bị trả lương không đúng thời hạn không? Có, 4 tháng. Luật cho người lao động nghỉ ngay không cần báo trước trong trường hợp nào? Điểm b khoản 2 Điều 35 có trường hợp không được trả đủ lương hoặc trả lương không đúng thời hạn. Vậy anh Hải được chấm dứt hợp đồng mà không cần báo trước, vì công ty vi phạm trước nên anh không phải chờ.
+- id: c1-dc221-06-bo-phan-quy-dinh
+  dang: tach-qppl
+  the: c1-qppl-quy-dinh
+  muc: '1.5'
+  nguon:
+    loai: slide
+    chi_tiet: Slide chương 1 phần 2 (pháp luật), tr. 27, 30
+  sua_de: 'Đề gốc không đánh dấu đáp án câu này. Đáp án theo slide của lớp: giả định trả lời "chủ thể nào, trong tình huống nào", nên "hai bên kết hôn" thuộc giả định.'
+  de: 'Khoản 1 Điều 12 Luật Hôn nhân và gia đình năm 2014 quy định: “Khi việc kết hôn trái pháp luật bị hủy thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng”. Bộ phận quy định của quy phạm này là'
+  vi_tri: D
+  dap_an: phải chấm dứt quan hệ như vợ chồng.
+  sai:
+  - chon: thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng.
+    vi_sao: Gộp cả chủ thể "hai bên kết hôn" vào quy định. Theo slide, chủ thể ở vào hoàn cảnh đó thuộc bộ phận giả định.
+  - chon: khi việc kết hôn trái pháp luật bị hủy.
+    vi_sao: Đây là hoàn cảnh, điều kiện áp dụng, tức một phần của bộ phận giả định.
+  - chon: quy phạm trên không có bộ phận quy định.
+    vi_sao: 'Có: câu nêu rõ cách xử sự buộc phải làm ("phải chấm dứt").'
+  giai_thich: 'Slide định nghĩa giả định là phần nêu hoàn cảnh, điều kiện mà cá nhân hay tổ chức sẽ gặp, trả lời câu hỏi "Chủ thể nào? Trong tình huống nào thì sẽ áp dụng quy phạm pháp luật đó?" (tr. 27); quy định nêu cách thức xử sự mà cá nhân hay tổ chức ở vào hoàn cảnh đã nêu trong giả định được phép hoặc buộc phải thực hiện (tr. 30). Quy phạm áp dụng cho ai, khi nào? Cho hai bên kết hôn, khi việc kết hôn trái pháp luật bị hủy: cả chủ thể và hoàn cảnh đều thuộc giả định. Họ buộc phải làm gì? "Phải chấm dứt quan hệ như vợ chồng", đó là quy định. Câu không nói làm trái thì bị xử lý thế nào nên ẩn chế tài.'
+- id: c1-dc221-07-hien-phap-phap-luat
+  dang: khai-niem
+  the: c1-nguyen-tac-hien-phap-phap-luat
+  muc: '1.3'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: hien-phap
+    dieu: 8
+    khoan: 1
+    trich: Nhà nước được tổ chức và hoạt động theo Hiến pháp và pháp luật, quản lý xã hội bằng Hiến pháp và pháp luật, thực hiện nguyên tắc tập trung dân chủ.
+  de: 'Bản “Yêu sách của nhân dân An Nam” gửi Hội nghị Versailles năm 1919, khi Nguyễn Ái Quốc chuyển thành văn vần tiếng Việt, có hai câu: “Bảy xin hiến pháp ban hành / Trăm điều phải có thần linh pháp quyền”. Hai câu này đề cao đặc điểm nào của Nhà nước?'
+  vi_tri: A
+  dap_an: Nhà nước được tổ chức và hoạt động trên cơ sở Hiến pháp và pháp luật.
+  sai:
+  - chon: Nhà nước do thần linh, thượng đế tối cao tạo ra.
+    vi_sao: Hiểu "thần linh" theo nghĩa đen; ý câu là pháp luật phải có uy lực tối cao ("thần linh pháp quyền").
+  - chon: Nhà nước do Nhân dân lập nên, phục vụ lợi ích của Nhân dân.
+    vi_sao: Đúng với bản chất nhà nước ta nhưng không phải điều hai câu thơ đòi hỏi; câu thơ nói về hiến pháp và pháp quyền.
+  - chon: Nhà nước phải đặt dưới sự tổ chức và lãnh đạo của Đảng.
+    vi_sao: Câu thơ không nhắc đến sự lãnh đạo của Đảng.
+  giai_thich: Câu thơ đòi gì? Ban hành hiến pháp và để pháp luật có uy lực tối cao ("thần linh pháp quyền"). Điều đó ứng với nguyên tắc Nhà nước được tổ chức và hoạt động theo Hiến pháp và pháp luật, quản lý xã hội bằng Hiến pháp và pháp luật (khoản 1 Điều 8 Hiến pháp).
+- id: c2-dc221-08-tuoi-toi-thieu
+  dang: moc-thoi-han
+  the: c2-tuoi-chiu-trach-nhiem
+  muc: '2.1'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 12
+    khoan: 2
+    trich: Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội phạm đặc biệt nghiêm trọng
+  de: Theo Bộ luật Hình sự năm 2015, độ tuổi thấp nhất phải chịu trách nhiệm hình sự là
+  vi_tri: A
+  dap_an: đủ 14 tuổi.
+  sai:
+  - chon: đủ 15 tuổi.
+    vi_sao: Không có mốc 15 tuổi trong Điều 12.
+  - chon: đủ 16 tuổi.
+    vi_sao: Đủ 16 tuổi là mốc chịu trách nhiệm về mọi tội phạm (khoản 1), không phải mốc thấp nhất.
+  - chon: đủ 18 tuổi.
+    vi_sao: Đủ 18 tuổi là tuổi thành niên trong dân sự, không phải mốc chịu trách nhiệm hình sự.
+  giai_thich: 'Khoản 2 Điều 12: người từ đủ 14 tuổi đến dưới 16 tuổi đã phải chịu trách nhiệm hình sự, nhưng chỉ với tội rất nghiêm trọng, đặc biệt nghiêm trọng thuộc các điều được liệt kê. Ở tuổi này đã nhận thức được hành vi rất nguy hiểm như giết người, cướp tài sản. Từ đủ 16 tuổi mới chịu trách nhiệm về mọi tội.'
+- id: c2-dc221-09-chinh-va-bo-sung
+  dang: khai-niem
+  the: c2-phat-tien-chinh-hay-bo-sung
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 32
+    khoan: 2
+    diem: e
+    trich: Phạt tiền, khi không áp dụng là hình phạt chính;
+  - van_ban: blhs
+    dieu: 32
+    khoan: 2
+    diem: g
+    trich: Trục xuất, khi không áp dụng là hình phạt chính.
+  de: Những hình phạt nào sau đây vừa có thể là hình phạt chính, vừa có thể là hình phạt bổ sung?
+  vi_tri: A
+  dap_an: Phạt tiền, trục xuất
+  sai:
+  - chon: Phạt tiền, phạt tù
+    vi_sao: Tù có thời hạn chỉ là hình phạt chính.
+  - chon: Trục xuất, phạt tù
+    vi_sao: Tù có thời hạn chỉ là hình phạt chính.
+  - chon: Trục xuất, quản chế
+    vi_sao: Quản chế chỉ là hình phạt bổ sung (điểm c khoản 2 Điều 32).
+  giai_thich: 'Điều 32 có hai danh sách: hình phạt chính (khoản 1) và hình phạt bổ sung (khoản 2). Chỉ phạt tiền và trục xuất xuất hiện ở cả hai, với điều kiện "khi không áp dụng là hình phạt chính" (điểm e, g khoản 2).'
+- id: c2-dc221-10-pham-nhieu-toi
+  dang: khai-niem
+  the: c2-tong-hop-nhieu-toi
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 55
+    trich: 'Khi xét xử cùng 01 lần một người phạm nhiều tội, Tòa án quyết định hình phạt đối với từng tội và tổng hợp hình phạt theo quy định sau đây:'
+  - van_ban: blhs
+    dieu: 56
+    khoan: 1
+    trich: Trong trường hợp một người đang phải chấp hành một bản án mà lại bị xét xử về tội đã phạm trước khi có bản án này, thì Tòa án quyết định hình phạt đối với tội đang bị xét xử, sau đó quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này.
+  sua_de: Đề gốc hỏi "trường hợp nào được xem là phạm nhiều tội"; phương án C (đang chấp hành án bị xét xử tội đã phạm trước) cũng là người phạm nhiều tội theo nghĩa thường. Sửa câu hỏi cho rõ là tổng hợp theo Điều 55.
+  de: Trường hợp nào sau đây Tòa án tổng hợp hình phạt theo quy định về phạm nhiều tội (Điều 55 Bộ luật Hình sự), không phải tổng hợp hình phạt của nhiều bản án?
+  vi_tri: A
+  dap_an: Một người phạm nhiều tội, chưa tội nào bị xét xử, nay bị đưa ra xét xử cùng một lần.
+  sai:
+  - chon: Người đang chấp hành án phạt tù bị xét xử về tội phạm trong thời gian chấp hành án.
+    vi_sao: Phạm tội mới khi đang chấp hành án là tổng hợp nhiều bản án (khoản 2 Điều 56).
+  - chon: Người đang chấp hành án phạt tù bị xét xử về tội đã phạm trước khi có bản án đó.
+    vi_sao: Đã có một bản án nên là tổng hợp nhiều bản án (khoản 1 Điều 56), dù cách cộng giống Điều 55.
+  - chon: Người đã chấp hành xong hình phạt lại phạm tội mới và bị xét xử.
+    vi_sao: Bản án cũ đã chấp hành xong nên không tổng hợp; đây là trường hợp có thể bị coi là tái phạm.
+  giai_thich: Điều 55 áp dụng khi nào? Khi xét xử cùng một lần một người phạm nhiều tội, chưa có bản án nào. Nếu người đó đã có một bản án đang chấp hành thì áp dụng Điều 56 (tổng hợp nhiều bản án). Chỉ phương án [[A]] chưa có bản án nào.
+- id: c2-dc221-11-con-phai-chap-hanh
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tam-giam-tru-vao-an
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 55
+    khoan: 1
+    diem: b
+    trich: Nếu các hình phạt đã tuyên là cải tạo không giam giữ, tù có thời hạn, thì hình phạt cải tạo không giam giữ được chuyển đổi thành hình phạt tù theo tỷ lệ cứ 03 ngày cải tạo không giam giữ được chuyển đổi thành 01 ngày tù
+  - van_ban: blhs
+    dieu: 38
+    trich: Thời gian tạm giữ, tạm giam được trừ vào thời hạn chấp hành hình phạt tù, cứ 01 ngày tạm giữ, tạm giam bằng 01 ngày tù.
+  tinh: tinh/211-11-con-phai-chap-hanh.py
+  bien_the:
+  - ctkgg: 36
+    tu: 180
+    tam_giam: 4
+    ct_t: 3 năm
+    tu_t: 15 năm
+    tg_t: 4 tháng
+    doi: 1 năm
+    chung: 16 năm
+    con: 15 năm 8 tháng
+    tru: 12 năm
+    cong: 18 năm
+    cong_thang: 17 năm 8 tháng
+  - ctkgg: 30
+    tu: 132
+    tam_giam: 6
+    ct_t: 2 năm 6 tháng
+    tu_t: 11 năm
+    tg_t: 6 tháng
+    doi: 10 tháng
+    chung: 11 năm 10 tháng
+    con: 11 năm 4 tháng
+    tru: 8 năm 6 tháng
+    cong: 13 năm 6 tháng
+    cong_thang: 13 năm
+  - ctkgg: 12
+    tu: 96
+    tam_giam: 3
+    ct_t: 1 năm
+    tu_t: 8 năm
+    tg_t: 3 tháng
+    doi: 4 tháng
+    chung: 8 năm 4 tháng
+    con: 8 năm 1 tháng
+    tru: 7 năm
+    cong: 9 năm
+    cong_thang: 8 năm 9 tháng
+  de: 'Ngày 02/10/2017, ông Văn trộm cắp tài sản trị giá 45 triệu đồng của một người lạ nhưng không bị phát hiện. Ngày 05/10/2018, ông Văn phạm tội cướp tài sản, bị phát hiện và bị bắt tạm giam. Ngày 12/11/2019, Tòa án xét xử cùng lúc hai tội: tội trộm cắp tài sản {{ct_t}} cải tạo không giam giữ, tội cướp tài sản {{tu_t}} tù. Biết ông Văn đã bị tạm giam {{tg_t}}, ông Văn còn phải chấp hành bao nhiêu?'
+  vi_tri: A
+  dap_an: '{{con}} tù'
+  sai:
+  - chon: '{{chung}} tù'
+    vi_sao: Đây là hình phạt chung; quên trừ {{tg_t}} tạm giam.
+  - chon: '{{tru}} tù'
+    vi_sao: Lấy {{tu_t}} tù trừ {{ct_t}} cải tạo không giam giữ; hai loại phải đổi ra tù rồi cộng, không trừ.
+  - chon: '{{cong_thang}} tù'
+    vi_sao: Cộng {{ct_t}} cải tạo như {{ct_t}} tù ({{cong}}) rồi trừ tạm giam; tỉ lệ đúng là 3 ngày cải tạo bằng 1 ngày tù.
+  giai_thich: 'Hai tội có bị xét xử cùng một lần không? Có, nên tổng hợp theo Điều 55. {{ct_t}} cải tạo không giam giữ đổi ra tù là bao nhiêu? {{doi}} (3 ngày cải tạo = 1 ngày tù). Hình phạt chung: {{tu_t}} + {{doi}} = {{chung}} tù. Ông Văn đã bị tạm giam bao lâu? {{tg_t}}, được trừ (Điều 38). Còn phải chấp hành {{con}} tù.'
+- id: c2-dc221-12-toi-moi-tran-30
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-tong-hop-toi-moi
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 56
+    khoan: 2
+    trich: Khi xét xử một người đang phải chấp hành một bản án mà lại thực hiện hành vi phạm tội mới, Tòa án quyết định hình phạt đối với tội mới, sau đó tổng hợp với phần hình phạt chưa chấp hành của bản án trước rồi quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này.
+  - van_ban: blhs
+    dieu: 55
+    khoan: 1
+    diem: a
+    trich: hình phạt chung không được vượt quá 03 năm đối với hình phạt cải tạo không giam giữ, 30 năm đối với hình phạt tù có thời hạn
+  tinh: tinh/211-12-toi-moi-tran.py
+  bien_the:
+  - cu: 20
+    da: 3
+    moi: 15
+    cu_t: 20
+    da_t: 3
+    moi_t: 15
+    con_cu: 17
+    cong: 32
+    chung: 30
+    tran_cong: 33
+    quen: 35
+  - cu: 19
+    da: 2
+    moi: 14
+    cu_t: 19
+    da_t: 2
+    moi_t: 14
+    con_cu: 17
+    cong: 31
+    chung: 30
+    tran_cong: 32
+    quen: 33
+  - cu: 20
+    da: 4
+    moi: 16
+    cu_t: 20
+    da_t: 4
+    moi_t: 16
+    con_cu: 16
+    cong: 32
+    chung: 30
+    tran_cong: 34
+    quen: 36
+  sua_de: Câu hỏi nói rõ là hình phạt chung.
+  de: Minh bị xử phạt {{cu_t}} năm tù về tội cướp tài sản theo khoản 4 Điều 168 Bộ luật Hình sự. Sau {{da_t}} năm chấp hành án trong trại giam, Minh cố ý gây thương tích cho một bạn tù và bị xử phạt {{moi_t}} năm tù về tội này. Hình phạt chung mà Minh phải chấp hành là
+  vi_tri: A
+  dap_an: '{{chung}} năm tù'
+  sai:
+  - chon: '{{quen}} năm tù'
+    vi_sao: Cộng cả {{cu_t}} năm của bản án trước với {{moi_t}} năm mà không trừ {{da_t}} năm đã chấp hành và không áp trần.
+  - chon: '{{cong}} năm tù'
+    vi_sao: Đã lấy đúng phần chưa chấp hành ({{con_cu}} năm) cộng {{moi_t}} năm nhưng quên trần 30 năm của tù có thời hạn.
+  - chon: '{{tran_cong}} năm tù'
+    vi_sao: Lấy trần 30 năm rồi cộng thêm {{da_t}} năm đã chấp hành; trần áp dụng cho hình phạt chung, không cộng thêm.
+  giai_thich: Minh phạm tội khi nào? Trong lúc đang chấp hành bản án trước, nên là phạm tội mới (khoản 2 Điều 56). Phần chưa chấp hành của bản án trước còn bao nhiêu? {{cu_t}} - {{da_t}} = {{con_cu}} năm. Cộng với {{moi_t}} năm được {{cong}} năm, vượt trần 30 năm của tù có thời hạn (điểm a khoản 1 Điều 55), nên hình phạt chung là {{chung}} năm tù.
+- id: c2-dc221-13-loai-toi-lua-dao
+  dang: khai-niem
+  the: c2-phan-loai-toi-pham
+  muc: '2.1'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 9
+    khoan: 1
+    diem: a
+    trich: Tội phạm ít nghiêm trọng là tội phạm có tính chất và mức độ nguy hiểm cho xã hội không lớn mà mức cao nhất của khung hình phạt do Bộ luật này quy định đối với tội ấy là phạt tiền, phạt cải tạo không giam giữ hoặc phạt tù đến 03 năm;
+  de: 'Quý lừa đảo chiếm đoạt tài sản của ông Tài. Hành vi của Quý thuộc khoản 1 Điều 174 Bộ luật Hình sự: “Người nào bằng thủ đoạn gian dối chiếm đoạt tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng ... thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm”. Tội phạm của Quý thuộc loại nào?'
+  vi_tri: A
+  dap_an: Tội phạm ít nghiêm trọng.
+  sai:
+  - chon: Tội phạm nghiêm trọng.
+    vi_sao: Tội phạm nghiêm trọng có mức cao nhất của khung từ trên 03 năm đến 07 năm tù; khung này cao nhất chỉ 03 năm.
+  - chon: Tội phạm rất nghiêm trọng.
+    vi_sao: Mức cao nhất của khung phải từ trên 07 năm đến 15 năm tù.
+  - chon: Tội phạm đặc biệt nghiêm trọng.
+    vi_sao: Mức cao nhất của khung phải từ trên 15 năm đến 20 năm tù, tù chung thân.
+  giai_thich: Luật xếp loại tội theo mức nào? Mức cao nhất của khung hình phạt mà Bộ luật quy định, không theo mức Tòa án tuyên. Mức cao nhất của khung này là bao nhiêu? Phạt tù 03 năm, nằm trong khoảng "đến 03 năm" của điểm a khoản 1 Điều 9, nên là tội phạm ít nghiêm trọng.
+- id: c2-dc221-14-bac-si-ke-toa
+  dang: xac-dinh-loi
+  tinh_huong: true
+  the: c2-bat-ngo-hay-cau-tha
+  muc: '2.1'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 11
+    khoan: 2
+    trich: Người phạm tội không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.
+  - van_ban: blhs
+    dieu: 11
+    khoan: 1
+    trich: Người phạm tội tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được;
+  de: Tuấn là bác sĩ đa khoa, có phòng mạch riêng. Khi khám cho bé Trung (3 tuổi), Tuấn kê thuốc theo liều của người lớn. Do sơ suất, Tuấn không kiểm tra lại toa trước khi đưa cho người nhà bé Trung. Hoa bán thuốc theo đúng toa dù toa ghi bệnh nhân 3 tuổi. Bé Trung uống thuốc quá liều và tử vong. Lỗi của Tuấn là
+  vi_tri: A
+  dap_an: Vô ý do cẩu thả
+  sai:
+  - chon: Vô ý vì quá tự tin
+    vi_sao: Quá tự tin là đã thấy trước hậu quả nhưng tin nó sẽ không xảy ra. Tuấn không hề nghĩ tới việc kê nhầm liều.
+  - chon: Cố ý trực tiếp
+    vi_sao: Cố ý cần thấy trước hậu quả. Tuấn không biết mình kê quá liều, càng không muốn bé chết.
+  - chon: Cố ý gián tiếp
+    vi_sao: Cố ý gián tiếp là thấy trước hậu quả rồi để mặc. Tuấn không thấy trước nên không có gì để mặc.
+  giai_thich: 'Tuấn có thấy trước việc kê liều người lớn cho trẻ 3 tuổi sẽ gây hậu quả không? Không, vì sơ suất nên không kiểm tra lại toa. Tuấn có phải thấy trước và có thể thấy trước không? Có: là bác sĩ, kê thuốc đúng liều theo tuổi là việc nghề nghiệp buộc phải làm, và chỉ cần kiểm tra lại là thấy. Không thấy trước dù phải thấy và có thể thấy là vô ý do cẩu thả (khoản 2 Điều 11).'
+- id: c2-dc221-15-an-treo-toi-truoc
+  dang: tong-hop-hinh-phat
+  tinh_huong: true
+  the: c2-an-treo-pham-toi-moi
+  muc: '2.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blhs
+    dieu: 56
+    khoan: 1
+    trich: Trong trường hợp một người đang phải chấp hành một bản án mà lại bị xét xử về tội đã phạm trước khi có bản án này, thì Tòa án quyết định hình phạt đối với tội đang bị xét xử, sau đó quyết định hình phạt chung theo quy định tại Điều 55 của Bộ luật này.
+  - van_ban: blhs
+    dieu: 65
+    khoan: 5
+    trich: Trường hợp thực hiện hành vi phạm tội mới thì Tòa án buộc người đó phải chấp hành hình phạt của bản án trước và tổng hợp với hình phạt của bản án mới theo quy định tại Điều 56 của Bộ luật này.
+  tinh: tinh/211-13-an-treo-toi-truoc.py
+  bien_the:
+  - treo: 2
+    thu_thach: 4
+    da: 2
+    tu: 3
+    treo_t: 2
+    tt_t: 4
+    da_t: 2
+    tu_t: 3
+    chung: 5
+    lay_thu_thach: 7
+  - treo: 3
+    thu_thach: 5
+    da: 1
+    tu: 6
+    treo_t: 3
+    tt_t: 5
+    da_t: 1
+    tu_t: 6
+    chung: 9
+    lay_thu_thach: 11
+  - treo: 1
+    thu_thach: 3
+    da: 2
+    tu: 4
+    treo_t: 1
+    tt_t: 3
+    da_t: 2
+    tu_t: 4
+    chung: 5
+    lay_thu_thach: 7
+  sua_de: Câu còn tranh cãi, thầy chấp nhận cả hai cách; trang chỉ chấm một đáp án nên đặt theo hướng dẫn của TANDTC (không tổng hợp), [[B]] cũng được chấp nhận. Đề gốc dùng chữ "tổng hợp hình phạt chung"; viết lại thành "hình phạt chung".
+  de: An phạm tội X, bị Tòa án tuyên {{treo_t}} năm tù nhưng cho hưởng án treo, thời gian thử thách {{tt_t}} năm. Sau {{da_t}} năm thử thách, An bị đưa ra xét xử về tội Y mà An đã thực hiện trước tội X, và bị tuyên {{tu_t}} năm tù. Hình phạt chung An phải chịu là
+  vi_tri: A
+  dap_an: Không tổng hợp hình phạt của tội Y với bản án cho hưởng án treo của tội X.
+  sai:
+  - chon: '{{treo_t}} năm tù của tội X cộng {{tu_t}} năm tù của tội Y, hình phạt chung là {{chung}} năm tù.'
+    vi_sao: Cũng được chấp nhận. Đây là quan điểm áp khoản 1 Điều 56 (đang có bản án mà bị xét xử về tội phạm trước đó thì tổng hợp); thầy cho phép chọn cả hai.
+  - chon: '{{tt_t}} năm tù của tội X cộng {{tu_t}} năm tù của tội Y, hình phạt chung là {{lay_thu_thach}} năm tù.'
+    vi_sao: Lấy {{tt_t}} năm thử thách làm hình phạt của tội X; thời gian thử thách không phải hình phạt.
+  - chon: '{{treo_t}} năm tù của tội Y cộng {{tu_t}} năm tù của tội X, hình phạt chung là {{chung}} năm tù.'
+    vi_sao: 'Đảo hình phạt của hai tội: tội X là {{treo_t}} năm (án treo), tội Y mới là {{tu_t}} năm.'
+  giai_thich: 'Câu này còn tranh cãi. Tội Y An thực hiện trước hay sau khi được hưởng án treo? Trước. An có vi phạm điều kiện của án treo không? Không, vì án treo chỉ bị tổng hợp khi người đó phạm tội mới trong thời gian thử thách (khoản 5 Điều 65). Theo hướng dẫn của TANDTC (khoản 2 Điều 7 Nghị quyết 02/2018/NQ-HĐTP) thì không tổng hợp: tội Y xử riêng, An ở tù {{tu_t}} năm, án treo của tội X vẫn tiếp tục, tổng cộng An ở tù {{tu_t}} năm. Có quan điểm khác cho rằng nên tổng hợp theo khoản 1 Điều 56 thành {{chung}} năm tù. Thầy cho phép chọn cả hai.'
+- id: c3-dc221-16-doi-tuong-dieu-chinh
+  dang: khai-niem
+  the: c3-doi-tuong-dieu-chinh
+  muc: '3.1'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 1
+    trich: Bộ luật này quy định địa vị pháp lý, chuẩn mực pháp lý về cách ứng xử của cá nhân, pháp nhân; quyền, nghĩa vụ về nhân thân và tài sản của cá nhân, pháp nhân trong các quan hệ được hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm (sau đây gọi chung là quan hệ dân sự).
+  de: Đối tượng điều chỉnh của ngành luật dân sự Việt Nam là
+  vi_tri: A
+  dap_an: quan hệ tài sản và quan hệ nhân thân.
+  sai:
+  - chon: quan hệ dân sự và quan hệ tố tụng dân sự.
+    vi_sao: Cũng gộp nhầm tố tụng dân sự vào luật dân sự.
+  - chon: quan hệ lao động cá nhân và quan hệ lao động tập thể.
+    vi_sao: Đó là đối tượng của luật lao động.
+  - chon: quan hệ tài sản, quan hệ nhân thân và quan hệ tố tụng dân sự.
+    vi_sao: Quan hệ tố tụng dân sự thuộc luật tố tụng dân sự, một ngành luật riêng.
+  giai_thich: 'Điều 1 BLDS: Bộ luật điều chỉnh quyền, nghĩa vụ về nhân thân và tài sản trong các quan hệ hình thành trên cơ sở bình đẳng, tự do ý chí, gọi chung là quan hệ dân sự. Việc giải quyết tranh chấp tại Tòa án (tố tụng) do Bộ luật Tố tụng dân sự điều chỉnh.'
+- id: c3-dc221-17-xin-so-do
+  dang: khai-niem
+  the: c3-doi-tuong-dieu-chinh
+  muc: '3.1'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 1
+    trich: Bộ luật này quy định địa vị pháp lý, chuẩn mực pháp lý về cách ứng xử của cá nhân, pháp nhân; quyền, nghĩa vụ về nhân thân và tài sản của cá nhân, pháp nhân trong các quan hệ được hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm (sau đây gọi chung là quan hệ dân sự).
+  de: Theo pháp luật dân sự Việt Nam, trường hợp nào KHÔNG PHẢI là quan hệ tài sản thuộc đối tượng điều chỉnh của luật dân sự?
+  vi_tri: A
+  dap_an: Cá nhân đến Ủy ban nhân dân yêu cầu cấp giấy chứng nhận quyền sử dụng đất.
+  sai:
+  - chon: Cá nhân thuê một mảnh đất làm nhà xưởng để sản xuất kinh doanh.
+    vi_sao: Thuê đất là hợp đồng giữa hai bên bình đẳng, tự thỏa thuận, nên là quan hệ dân sự.
+  - chon: Cá nhân lập di chúc để lại một mảnh đất cho người khác.
+    vi_sao: Để lại di sản theo di chúc là quan hệ thừa kế, một quan hệ tài sản của luật dân sự.
+  - chon: Cá nhân lập hợp đồng tặng cho con trai một mảnh đất.
+    vi_sao: Tặng cho là hợp đồng dân sự, hai bên bình đẳng và tự nguyện.
+  giai_thich: 'Quan hệ dân sự hình thành trên cơ sở gì? Bình đẳng, tự do ý chí, độc lập về tài sản (Điều 1 BLDS). Khi xin cấp giấy chứng nhận quyền sử dụng đất, cá nhân và Ủy ban nhân dân có bình đẳng không? Không: Ủy ban nhân dân dùng quyền lực nhà nước để xem xét, quyết định, cá nhân phải chấp hành. Đó là quan hệ hành chính. Ba trường hợp còn lại là thuê, thừa kế, tặng cho, đều giữa các bên bình đẳng.'
+- id: c3-dc221-18-han-che-nlpl
+  dang: khai-niem
+  the: c3-nlpl-nlhv
+  muc: '3.1'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 18
+    trich: Năng lực pháp luật dân sự của cá nhân không bị hạn chế, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác.
+  - van_ban: blds
+    dieu: 16
+    khoan: 2
+    trich: Mọi cá nhân đều có năng lực pháp luật dân sự như nhau.
+  de: Theo pháp luật dân sự, nhận định nào KHÔNG ĐÚNG về năng lực pháp luật dân sự của cá nhân?
+  vi_tri: A
+  dap_an: Năng lực pháp luật dân sự có thể bị hạn chế bởi văn bản pháp luật.
+  sai:
+  - chon: Năng lực pháp luật dân sự chỉ được quy định trong văn bản pháp luật.
+    vi_sao: 'Đúng: năng lực pháp luật dân sự do Nhà nước quy định qua pháp luật, không tự có theo ý muốn của cá nhân.'
+  - chon: Năng lực pháp luật dân sự là như nhau giữa mọi cá nhân.
+    vi_sao: 'Đúng nguyên văn khoản 2 Điều 16: "Mọi cá nhân đều có năng lực pháp luật dân sự như nhau."'
+  - chon: Năng lực pháp luật dân sự được Nhà nước quy định.
+    vi_sao: 'Đúng: Nhà nước ghi nhận năng lực pháp luật dân sự trong Bộ luật Dân sự.'
+  giai_thich: Điều 18 BLDS cho phép hạn chế năng lực pháp luật dân sự bằng văn bản nào? Chỉ "Bộ luật này, luật khác có liên quan", tức văn bản luật do Quốc hội ban hành. Nghị định, thông tư cũng là văn bản pháp luật nhưng không được hạn chế. Nói "bởi văn bản pháp luật" là rộng hơn luật cho phép, nên nhận định này không đúng.
+- id: c3-dc221-19-tu-cach-chu-the
+  dang: khai-niem
+  the: c3-nlpl-nlhv
+  muc: '3.2'
+  nguon:
+    loai: slide
+    chi_tiet: Slide chương 3 phần 1, tr. 16-20
+  de: Theo pháp luật dân sự, tư cách chủ thể (năng lực chủ thể) của cá nhân
+  vi_tri: A
+  dap_an: gồm năng lực pháp luật dân sự và năng lực hành vi dân sự.
+  sai:
+  - chon: được Nhà nước ghi nhận giống nhau giữa mọi cá nhân.
+    vi_sao: Chỉ năng lực pháp luật dân sự mới như nhau (khoản 2 Điều 16); năng lực hành vi thì khác nhau.
+  - chon: phụ thuộc vào khả năng nhận thức và độ tuổi của cá nhân.
+    vi_sao: Chỉ năng lực hành vi dân sự phụ thuộc tuổi và nhận thức; năng lực pháp luật thì không.
+  - chon: được xây dựng dựa trên các yếu tố chính trị, xã hội, kinh tế.
+    vi_sao: Không phải cách luật dân sự xác định năng lực chủ thể.
+  giai_thich: Slide chương 3 phần 1 (tr. 16) ghi năng lực chủ thể của cá nhân gồm năng lực pháp luật dân sự (khả năng có quyền, nghĩa vụ, Điều 16) và năng lực hành vi dân sự (khả năng tự mình xác lập, thực hiện quyền, nghĩa vụ, Điều 19). Hai phương án [[B]] và [[C]] mỗi cái chỉ đúng với một nửa.
+- id: c3-dc221-20-nguoi-thanh-nien
+  dang: moc-thoi-han
+  the: c3-nlpl-nlhv
+  muc: '3.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 20
+    khoan: 1
+    trich: Người thành niên là người từ đủ mười tám tuổi trở lên.
+  - van_ban: blds
+    dieu: 20
+    khoan: 2
+    trich: Người thành niên có năng lực hành vi dân sự đầy đủ, trừ trường hợp quy định tại các điều 22, 23 và 24 của Bộ luật này.
+  sua_de: Phương án A gốc là "chủ thể quan hệ pháp luật dân sự", cũng đúng với người thành niên nên dễ cãi; đổi thành "người từ đủ 15 tuổi trở lên". Phương án B gốc ghi "từ 18 tuổi", viết đủ theo luật là "từ đủ 18 tuổi".
+  de: Theo Bộ luật Dân sự năm 2015, người thành niên là
+  vi_tri: B
+  dap_an: người từ đủ 18 tuổi trở lên.
+  sai:
+  - chon: người từ đủ 15 tuổi trở lên.
+    vi_sao: Lẫn với mốc 15 tuổi của người lao động (Bộ luật Lao động).
+  - chon: người từ đủ 16 tuổi trở lên.
+    vi_sao: Lẫn với mốc 16 tuổi chịu trách nhiệm hình sự về mọi tội phạm.
+  - chon: người luôn có năng lực hành vi dân sự đầy đủ.
+    vi_sao: Người thành niên vẫn có thể bị mất, hạn chế năng lực hoặc khó khăn trong nhận thức (khoản 2 Điều 20).
+  giai_thich: 'Khoản 1 Điều 20 BLDS: người thành niên là người từ đủ 18 tuổi trở lên. Thành niên thì thường có năng lực hành vi đầy đủ, nhưng có ngoại lệ ở Điều 22, 23, 24, nên phương án [[D]] sai ở chữ "luôn".'
+- id: c3-dc221-21-han-che-nang-luc
+  dang: khai-niem
+  the: c3-bay-chua-co-quyet-dinh
+  muc: '3.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 24
+    khoan: 1
+    trich: Người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan hoặc của cơ quan, tổ chức hữu quan, Tòa án có thể ra quyết định tuyên bố người này là người bị hạn chế năng lực hành vi dân sự.
+  - van_ban: blds
+    dieu: 22
+    khoan: 2
+    trich: Giao dịch dân sự của người mất năng lực hành vi dân sự phải do người đại diện theo pháp luật xác lập, thực hiện.
+  de: Theo pháp luật dân sự, nhận định nào ĐÚNG về năng lực chủ thể của cá nhân?
+  vi_tri: A
+  dap_an: Người bị hạn chế năng lực hành vi dân sự thì năng lực hành vi dân sự không đầy đủ.
+  sai:
+  - chon: Người mất năng lực hành vi dân sự không được xác lập, thực hiện bất kỳ giao dịch nào.
+    vi_sao: Giao dịch của họ vẫn được xác lập, thực hiện, nhưng do người đại diện theo pháp luật làm (khoản 2 Điều 22).
+  - chon: Người nghiện ma túy, phá tán tài sản gia đình là người bị hạn chế năng lực hành vi dân sự.
+    vi_sao: Phải có quyết định của Tòa án tuyên bố mới là người bị hạn chế năng lực hành vi (khoản 1 Điều 24).
+  - chon: Người mất năng lực hành vi dân sự vẫn có khả năng nhận thức, làm chủ hành vi.
+    vi_sao: 'Ngược lại: họ không thể nhận thức, làm chủ hành vi (khoản 1 Điều 22).'
+  giai_thich: 'Người bị hạn chế năng lực hành vi muốn giao dịch liên quan tài sản phải có người đại diện đồng ý (khoản 2 Điều 24), nên năng lực hành vi của họ không đầy đủ. Bẫy ở phương án [[C]]: nghiện ma túy, phá tán tài sản mới là điều kiện; chỉ khi Tòa án ra quyết định thì người đó mới bị hạn chế năng lực.'
+- id: c3-dc221-22-phap-nhan
+  dang: khai-niem
+  the: c3-phap-nhan
+  muc: '3.2'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 74
+    khoan: 1
+    diem: c
+    trich: Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình;
+  de: Theo Bộ luật Dân sự năm 2015, chủ thể nào sau đây có tư cách pháp nhân?
+  vi_tri: A
+  dap_an: Các bộ, cơ quan ngang bộ
+  sai:
+  - chon: Doanh nghiệp tư nhân
+    vi_sao: Tài sản của doanh nghiệp tư nhân không tách khỏi tài sản của chủ; chủ chịu trách nhiệm bằng toàn bộ tài sản của mình, nên thiếu điều kiện tài sản độc lập.
+  - chon: Văn phòng luật sư tổ chức theo loại hình doanh nghiệp tư nhân
+    vi_sao: Cũng là doanh nghiệp tư nhân, không có tài sản độc lập với chủ.
+  - chon: Hộ kinh doanh
+    vi_sao: Hộ kinh doanh không có tài sản độc lập; các thành viên chịu trách nhiệm bằng tài sản của mình.
+  giai_thich: Muốn là pháp nhân phải đủ bốn điều kiện ở khoản 1 Điều 74, trong đó có tài sản độc lập và tự chịu trách nhiệm bằng tài sản đó. Bộ, cơ quan ngang bộ là cơ quan nhà nước, được thành lập theo luật, có cơ cấu tổ chức và tài sản riêng, là pháp nhân phi thương mại. Doanh nghiệp tư nhân và hộ kinh doanh không có tài sản tách khỏi chủ.
+- id: c3-dc221-23-cap-xet-xu
+  dang: khai-niem
+  the: c3-tham-quyen-cap
+  muc: '3.7'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: bltds
+    dieu: 17
+    khoan: 1
+    trich: Chế độ xét xử sơ thẩm, phúc thẩm được bảo đảm.
+  - van_ban: bltds
+    dieu: 17
+    khoan: 2
+    trich: Bản án, quyết định của Tòa án đã có hiệu lực pháp luật mà phát hiện có vi phạm pháp luật hoặc có tình tiết mới theo quy định của Bộ luật này thì được xem xét lại theo thủ tục giám đốc thẩm hoặc tái thẩm.
+  de: Theo pháp luật tố tụng dân sự Việt Nam, Tòa án có bao nhiêu cấp xét xử?
+  vi_tri: A
+  dap_an: 'Hai cấp: sơ thẩm và phúc thẩm'
+  sai:
+  - chon: 'Bốn cấp: sơ thẩm, phúc thẩm, giám đốc thẩm và tái thẩm'
+    vi_sao: Giám đốc thẩm, tái thẩm là thủ tục đặc biệt xem lại bản án đã có hiệu lực, không phải cấp xét xử.
+  - chon: 'Ba cấp: sơ thẩm, phúc thẩm và thủ tục tố tụng đặc biệt'
+    vi_sao: Thủ tục đặc biệt không phải một cấp xét xử.
+  - chon: 'Bốn cấp: Tòa án tối cao, Tòa án cấp cao, Tòa án cấp tỉnh và Tòa án cấp huyện'
+    vi_sao: Đây là các cấp Tòa án theo tổ chức (và từ 2025 không còn Tòa án cấp huyện), không phải cấp xét xử.
+  giai_thich: 'Điều 17 BLTTDS bảo đảm chế độ hai cấp xét xử: sơ thẩm và phúc thẩm; bản án phúc thẩm có hiệu lực ngay. Giám đốc thẩm, tái thẩm chỉ xem xét lại bản án đã có hiệu lực khi có vi phạm hoặc tình tiết mới (khoản 2), nên không tính là cấp xét xử.'
+- id: c3-dc221-24-hdxx-phuc-tham
+  dang: khai-niem
+  the: c3-tham-quyen-cap
+  muc: '3.7'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: bltds
+    dieu: 64
+    trich: Hội đồng xét xử phúc thẩm vụ án dân sự gồm ba Thẩm phán, trừ trường hợp quy định tại Điều 65 của Bộ luật này.
+  de: Theo Bộ luật Tố tụng dân sự năm 2015, Hội đồng xét xử phúc thẩm vụ án dân sự có nhiều nhất bao nhiêu người?
+  vi_tri: A
+  dap_an: Ba Thẩm phán
+  sai:
+  - chon: Một Thẩm phán và hai Hội thẩm nhân dân
+    vi_sao: Đây là thành phần Hội đồng xét xử sơ thẩm thông thường.
+  - chon: Hai Thẩm phán và ba Hội thẩm nhân dân
+    vi_sao: Lẫn với Hội đồng xét xử sơ thẩm vụ án phức tạp; phúc thẩm dân sự không có Hội thẩm.
+  - chon: Một Thẩm phán theo thủ tục rút gọn
+    vi_sao: Đó là trường hợp ít người nhất (Điều 65), không phải nhiều nhất.
+  giai_thich: 'Điều 64 BLTTDS: Hội đồng xét xử phúc thẩm gồm ba Thẩm phán; riêng thủ tục rút gọn chỉ một Thẩm phán (Điều 65). Vậy nhiều nhất là ba Thẩm phán, không có Hội thẩm nhân dân.'
+- id: c3-dc221-25-con-ngoai-gia-thu
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-hang-thua-ke
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 612
+    trich: Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác.
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  tinh: tinh/211-25-con-ngoai-gia-thu.py
+  bien_the:
+  - C_vo: 720
+    n: 4
+    C_t: '720'
+    ds: '360'
+    suat: '90'
+    sai_nam: '100'
+    C_bon: '180'
+  - C_vo: 648
+    n: 4
+    C_t: '648'
+    ds: '324'
+    suat: '81'
+    sai_nam: '90'
+    C_bon: '162'
+  - C_vo: 576
+    n: 4
+    C_t: '576'
+    ds: '288'
+    suat: '72'
+    sai_nam: '80'
+    C_bon: '144'
+  sua_de: Thêm "không để lại di chúc" và "cha mẹ ông Vinh đã mất trước" cho đủ dữ kiện.
+  de: Ông Vinh và bà Ngọc là vợ chồng, có hai con là Minh và Nga; tài sản chung của hai người là {{C_t}} triệu đồng. Từ năm 2017, ông Vinh chung sống với chị Ly và có một con chung là Bình. Ngày 01/5/2021, ông Vinh chết, không để lại di chúc; cha mẹ ông Vinh đã mất trước. Bình được hưởng bao nhiêu từ di sản của ông Vinh?
+  vi_tri: A
+  dap_an: Bình được hưởng {{suat}} triệu đồng.
+  sai:
+  - chon: Bình được hưởng {{sai_nam}} triệu đồng.
+    vi_sao: Không ra từ cách tính đúng nào.
+  - chon: Bình được hưởng {{C_bon}} triệu đồng.
+    vi_sao: Lấy cả {{C_t}} triệu chia 4; phải chia đôi tài sản chung trước, chỉ {{ds}} triệu là di sản.
+  - chon: Bình không được hưởng vì là con ngoài giá thú.
+    vi_sao: Con ngoài giá thú vẫn là con đẻ, cùng hàng thứ nhất như con trong giá thú.
+  giai_thich: Di sản ông Vinh là bao nhiêu? Một nửa tài sản chung, {{C_t}}/2 = {{ds}} triệu. Hàng thứ nhất có ai? Bà Ngọc (vợ), Minh, Nga và Bình (con đẻ, dù sinh ngoài giá thú); chị Ly không phải vợ. Bốn người, mỗi suất {{suat}} triệu.
+- id: c3-dc221-26-dang-xin-ly-hon
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-bay-vo-chong-ly-hon
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  - van_ban: hngd
+    dieu: 57
+    khoan: 1
+    trich: Quan hệ hôn nhân chấm dứt kể từ ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật.
+  sua_de: Thêm "cha mẹ ông Kha đã mất trước" cho đủ dữ kiện.
+  de: Ông Kha và bà Hoa là vợ chồng, có hai con là Hạ và Thu. Năm 2016, hai ông bà nhận cháu Hòa làm con nuôi hợp pháp. Năm 2019, ông Kha chung sống với bà Dậu và sinh ra Nguyệt. Bà Hoa biết chuyện nên nộp đơn ly hôn; khi Tòa án đang giải quyết thì ngày 01/02/2021 ông Kha chết vì tai nạn. Cha mẹ ông Kha đã mất trước. Nếu chia di sản theo pháp luật, hàng thừa kế thứ nhất của ông Kha gồm những ai?
+  vi_tri: A
+  dap_an: Bà Hoa, Hạ, Thu, Hòa, Nguyệt
+  sai:
+  - chon: Bà Hoa, Hạ, Thu, Hòa
+    vi_sao: Bỏ sót Nguyệt; con ngoài giá thú vẫn là con đẻ, thuộc hàng thứ nhất.
+  - chon: Hạ, Thu, Hòa, Nguyệt
+    vi_sao: Bỏ sót bà Hoa; đang xin ly hôn nhưng chưa có bản án có hiệu lực thì vẫn là vợ.
+  - chon: Bà Dậu, Hạ, Thu, Hòa, Nguyệt
+    vi_sao: Bà Dậu chỉ chung sống, không đăng ký kết hôn nên không phải vợ; vợ là bà Hoa.
+  giai_thich: 'Khi ông Kha chết, bà Hoa còn là vợ không? Còn, vì hôn nhân chỉ chấm dứt khi bản án ly hôn có hiệu lực (khoản 1 Điều 57 Luật HN&GĐ). Con của ông Kha gồm ai? Hạ, Thu (con đẻ), Hòa (con nuôi), Nguyệt (con đẻ ngoài giá thú). Bà Dậu không phải vợ. Hàng thứ nhất: bà Hoa, Hạ, Thu, Hòa, Nguyệt.'
+- id: c3-dc221-27-vo-tai-hon
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-hang-thua-ke
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 612
+    trich: Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác.
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  tinh: tinh/211-27-vo-tai-hon.py
+  bien_the:
+  - C_vo: 810
+    n: 3
+    C_t: '810'
+    ds: '405'
+    suat: '135'
+    chia_hai: 202,5
+    C_ba: '270'
+  - C_vo: 900
+    n: 3
+    C_t: '900'
+    ds: '450'
+    suat: '150'
+    chia_hai: '225'
+    C_ba: '300'
+  - C_vo: 720
+    n: 3
+    C_t: '720'
+    ds: '360'
+    suat: '120'
+    chia_hai: '180'
+    C_ba: '240'
+  sua_de: Thêm "không để lại di chúc" và "cha mẹ ông Vinh đã mất trước".
+  de: Ông Vinh và bà Mỹ có một con là Thành; tài sản chung của hai người là {{C_t}} triệu đồng. Năm 2019, ông Vinh chung sống với bà Dậu và sinh ra Nguyệt. Ngày 20/01/2021, ông Vinh chết vì tai nạn, không để lại di chúc; cha mẹ ông Vinh đã mất trước. Sau đó bà Mỹ kết hôn với ông Văn. Tháng 8/2021, khi chia di sản của ông Vinh thì xảy ra tranh chấp. Thành được hưởng bao nhiêu?
+  vi_tri: A
+  dap_an: '{{suat}} triệu đồng'
+  sai:
+  - chon: '{{ds}} triệu đồng'
+    vi_sao: Đây là toàn bộ di sản của ông Vinh, chưa chia cho ai.
+  - chon: '{{chia_hai}} triệu đồng'
+    vi_sao: Chia {{ds}} cho 2 người (bà Mỹ và Thành), bỏ sót Nguyệt.
+  - chon: '{{C_ba}} triệu đồng'
+    vi_sao: Lấy cả {{C_t}} triệu chia 3; quên chia đôi tài sản chung.
+  giai_thich: Di sản ông Vinh là bao nhiêu? {{C_t}}/2 = {{ds}} triệu. Hàng thứ nhất có ai? Bà Mỹ (vợ lúc ông Vinh chết; kết hôn lại sau đó không làm mất quyền thừa kế), Thành và Nguyệt (con ngoài giá thú). Bà Dậu không phải vợ. Ba người, mỗi suất {{suat}} triệu.
+- id: c3-dc221-28-chet-noi-tiep
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-hang-thua-ke
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  tinh: tinh/211-28-chet-noi-tiep.py
+  bien_the:
+  - D: 900
+    D_t: '900'
+    binh: '225'
+    hoa: 56,25
+    chia_ba: '75'
+    chia_hai: 112,5
+  - D: 800
+    D_t: '800'
+    binh: '200'
+    hoa: '50'
+    chia_ba: 66,7
+    chia_hai: '100'
+  - D: 960
+    D_t: '960'
+    binh: '240'
+    hoa: '60'
+    chia_ba: '80'
+    chia_hai: '120'
+  sua_de: Nói rõ Bình chết không để lại di chúc và không có tài sản nào khác ngoài phần nhận từ ông Nam; cha mẹ ông Nam đã mất trước.
+  de: Ông Nam và bà Linh có ba con là Bình, Chi, Mai. Anh Bình có vợ là Hoa và hai con là Duy, Duyên. Tháng 9/2017, ông Nam chết không để lại di chúc, di sản là {{D_t}} triệu đồng; cha mẹ ông Nam đã mất trước. Tháng 3/2021, anh Bình chết, không để lại di chúc và không có tài sản nào khác ngoài phần nhận từ ông Nam. Hoa được hưởng bao nhiêu?
+  vi_tri: C
+  dap_an: '{{hoa}} triệu đồng'
+  sai:
+  - chon: '{{chia_ba}} triệu đồng'
+    vi_sao: Chia di sản của Bình cho 3 người (Hoa, Duy, Duyên), bỏ sót bà Linh là mẹ của Bình.
+  - chon: '{{chia_hai}} triệu đồng'
+    vi_sao: Chia {{binh}} cho 2 người; không có cách hiểu nào chỉ có 2 người thừa kế.
+  - chon: '{{binh}} triệu đồng'
+    vi_sao: Đây là phần Bình nhận từ ông Nam, chưa chia tiếp cho những người thừa kế của Bình.
+  giai_thich: Ông Nam chết trước, di sản {{D_t}} triệu chia cho ai? Bà Linh, Bình, Chi, Mai, mỗi suất {{binh}} triệu. Bình chết sau nên phần {{binh}} triệu là di sản của Bình (tài sản thừa kế riêng). Hàng thứ nhất của Bình gồm ai? Hoa (vợ), Duy, Duyên (con) và bà Linh (mẹ), 4 người, nên Hoa được {{binh}}/4 = {{hoa}} triệu.
+- id: c3-dc221-29-con-nuoi-the-vi
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-the-vi
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 652
+    trich: Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống
+  tinh: tinh/211-29-con-nuoi-the-vi.py
+  bien_the:
+  - D: 300
+    D_t: '300'
+    suat: '100'
+    chia_hai: '150'
+    chia_bon: '75'
+    nua_suat: '50'
+  - D: 360
+    D_t: '360'
+    suat: '120'
+    chia_hai: '180'
+    chia_bon: '90'
+    nua_suat: '60'
+  - D: 240
+    D_t: '240'
+    suat: '80'
+    chia_hai: '120'
+    chia_bon: '60'
+    nua_suat: '40'
+  sua_de: Thêm "vợ và cha mẹ ông Mao đã mất trước, ông không để lại di chúc" cho đủ dữ kiện.
+  de: Ông Mao có hai con là Sang và Duy; năm 2006, ông nhận Tân làm con nuôi hợp pháp. Năm 2019, Tân kết hôn với chị Xuyến và có con là My. Ngày 01/4/2021, ông Mao và Tân cùng chết tại chỗ trong một tai nạn giao thông. Vợ và cha mẹ ông Mao đã mất trước; ông không để lại di chúc; di sản là {{D_t}} triệu đồng. Di sản của ông Mao được chia thế nào?
+  vi_tri: A
+  dap_an: Sang {{suat}} triệu, Duy {{suat}} triệu, My {{suat}} triệu
+  sai:
+  - chon: Sang {{chia_hai}} triệu, Duy {{chia_hai}} triệu
+    vi_sao: Bỏ Tân vì đã chết; Tân chết cùng thời điểm thì My được thế vị.
+  - chon: Sang {{suat}} triệu, Duy {{suat}} triệu, My {{nua_suat}} triệu, Xuyến {{nua_suat}} triệu
+    vi_sao: Xuyến là con dâu, không thuộc hàng thừa kế của ông Mao; thế vị chỉ dành cho cháu.
+  - chon: Sang {{chia_bon}} triệu, Duy {{chia_bon}} triệu, My {{chia_bon}} triệu, Xuyến {{chia_bon}} triệu
+    vi_sao: Vừa tính Xuyến vừa tách My thành một suất riêng.
+  giai_thich: 'Tân là con nuôi hợp pháp nên thuộc hàng thứ nhất như con đẻ. Tân chết cùng thời điểm với ông Mao thì phần của Tân đi đâu? My (con của Tân) thế vị (Điều 652). Xuyến có được không? Không, con dâu không thuộc hàng thừa kế. Mỗi suất {{D_t}}/3 = {{suat}} triệu: Sang, Duy, My.'
+- id: c3-dc221-30-vo-con-bo-me
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-hang-thua-ke
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 612
+    trich: Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác.
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  tinh: tinh/211-30-vo-con-bo-me.py
+  bien_the:
+  - C_vo: 800
+    n: 5
+    C_t: '800'
+    ds: '400'
+    suat: '80'
+    chia_ba: 133,3
+    cong_nua: '480'
+    sai_ba: '75'
+  - C_vo: 960
+    n: 5
+    C_t: '960'
+    ds: '480'
+    suat: '96'
+    chia_ba: '160'
+    cong_nua: '576'
+    sai_ba: '90'
+  - C_vo: 640
+    n: 5
+    C_t: '640'
+    ds: '320'
+    suat: '64'
+    chia_ba: 106,7
+    cong_nua: '384'
+    sai_ba: '60'
+  sua_de: Thêm "không để lại di chúc khi ông M và bà N còn sống".
+  de: Ông M và bà N có hai con là H và K. H có vợ là P và hai con chung là X, Y. Tài sản chung của vợ chồng H và P là {{C_t}} triệu đồng. Nếu H chết không để lại di chúc khi ông M và bà N còn sống, P được hưởng thừa kế bao nhiêu?
+  vi_tri: A
+  dap_an: '{{suat}} triệu đồng'
+  sai:
+  - chon: '{{chia_ba}} triệu đồng'
+    vi_sao: Chia {{ds}} cho 3 người (P, X, Y), quên ông M, bà N là cha mẹ của H.
+  - chon: '{{cong_nua}} triệu đồng'
+    vi_sao: Cộng cả {{ds}} triệu là phần tài sản chung của chính P; phần đó không phải thừa kế.
+  - chon: '{{sai_ba}} triệu đồng'
+    vi_sao: Không ra từ cách tính đúng nào.
+  giai_thich: Di sản của H là bao nhiêu? {{C_t}}/2 = {{ds}} triệu; nửa còn lại là tài sản của P. Hàng thứ nhất của H có ai? Ông M, bà N (cha mẹ), P (vợ), X, Y (con), 5 người. P được {{ds}}/5 = {{suat}} triệu thừa kế.
+- id: c3-dc221-31-bu-cho-cha
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-khong-phu-thuoc-di-chuc
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 644
+    khoan: 1
+    trich: 'Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật, trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít hơn hai phần ba suất đó: a) Con chưa thành niên, cha, mẹ, vợ, chồng;'
+  tinh: tinh/211-31-bu-cho-cha.py
+  bien_the:
+  - D: 360
+    tu: 288
+    duy: 72
+    D_t: '360'
+    tu_t: '288'
+    duy_t: '72'
+    suat: '120'
+    man: '80'
+    ti_le: '4:1'
+    tru_tu: '64'
+    tru_duy: '16'
+    tu_con: '224'
+    tru_nham: '272'
+    sai_bay: '140'
+  - D: 540
+    tu: 360
+    duy: 180
+    D_t: '540'
+    tu_t: '360'
+    duy_t: '180'
+    suat: '180'
+    man: '120'
+    ti_le: '2:1'
+    tru_tu: '80'
+    tru_duy: '40'
+    tu_con: '280'
+    tru_nham: '320'
+    sai_bay: '210'
+  - D: 720
+    tu: 540
+    duy: 180
+    D_t: '720'
+    tu_t: '540'
+    duy_t: '180'
+    suat: '240'
+    man: '160'
+    ti_le: '3:1'
+    tru_tu: '120'
+    tru_duy: '40'
+    tu_con: '420'
+    tru_nham: '500'
+    sai_bay: '280'
+  sua_de: Thêm "ông Mẫn còn sống" và "di chúc hợp pháp".
+  de: Ông Mẫn có một con là ông Vỹ. Năm 2001, ông Vỹ kết hôn với bà Kim, có hai con là Tú và Duy (đều đã thành niên, có khả năng lao động). Năm 2019, bà Kim qua đời. Ông Vỹ lập di chúc hợp pháp cho Tú {{tu_t}} triệu và Duy {{duy_t}} triệu, đúng bằng toàn bộ di sản {{D_t}} triệu đồng. Tháng 2/2021, ông Vỹ chết vì tai nạn khi ông Mẫn còn sống. Nếu có tranh chấp, Tú được chia bao nhiêu?
+  vi_tri: A
+  dap_an: '{{tu_con}} triệu đồng'
+  sai:
+  - chon: '{{tru_tu}} triệu đồng'
+    vi_sao: Đây là phần Tú phải trích ra để bù cho ông Mẫn, không phải phần Tú còn lại.
+  - chon: '{{tru_nham}} triệu đồng'
+    vi_sao: Lấy {{tru_duy}} triệu (phần Duy phải trích) trừ vào phần của Tú.
+  - chon: '{{sai_bay}} triệu đồng'
+    vi_sao: Không ra từ cách tính đúng nào.
+  giai_thich: Ai bị di chúc bỏ ra mà vẫn được bảo vệ? Ông Mẫn, cha của ông Vỹ (điểm a khoản 1 Điều 644). Nếu chia theo pháp luật thì một suất là bao nhiêu? Hàng thứ nhất có ông Mẫn, Tú, Duy (bà Kim đã mất), một suất {{D_t}}/3 = {{suat}} triệu, nên ông Mẫn được 2/3 × {{suat}} = {{man}} triệu. Ai phải trích ra {{man}} triệu đó? Tú và Duy, theo tỉ lệ {{tu_t}}:{{duy_t}} = {{ti_le}}, nên Tú trích {{tru_tu}} triệu. Tú còn {{tu_t}} - {{tru_tu}} = {{tu_con}} triệu.
+- id: c3-dc221-32-hai-khoi-tai-san
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 612
+    trich: Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác.
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  - van_ban: hngd
+    dieu: 33
+    khoan: 1
+    trich: Tài sản chung của vợ chồng gồm tài sản do vợ, chồng tạo ra, thu nhập do lao động, hoạt động sản xuất, kinh doanh, hoa lợi, lợi tức phát sinh từ tài sản riêng và thu nhập hợp pháp khác trong thời kỳ hôn nhân
+  tinh: tinh/211-32-hai-khoi-tai-san.py
+  bien_the:
+  - C_vo: 320
+    C_khac: 180
+    Cv_t: '320'
+    Ck_t: '180'
+    nua_v: '160'
+    nua_k: '90'
+    tu_k: '45'
+    ds: '205'
+    cong_hai: '500'
+    nua_ca: '250'
+  - C_vo: 400
+    C_khac: 200
+    Cv_t: '400'
+    Ck_t: '200'
+    nua_v: '200'
+    nua_k: '100'
+    tu_k: '50'
+    ds: '250'
+    cong_hai: '600'
+    nua_ca: '300'
+  - C_vo: 360
+    C_khac: 240
+    Cv_t: '360'
+    Ck_t: '240'
+    nua_v: '180'
+    nua_k: '120'
+    tu_k: '60'
+    ds: '240'
+    cong_hai: '600'
+    nua_ca: '300'
+  sua_de: Thêm "hai người góp ngang nhau, tạo ra trong thời gian ông An còn hôn nhân với bà Bích" để cách chia đôi không còn tranh luận.
+  de: Ông An và bà Bích là vợ chồng, có hai con là Hoa và Hồng. Năm 2019, ông An chung sống như vợ chồng với bà Lệ (không đăng ký kết hôn) và có con chung là Kim. Ngày 03/4/2021, ông An qua đời. Tài sản chung của ông An và bà Bích là {{Cv_t}} triệu đồng; tài sản chung của ông An và bà Lệ là {{Ck_t}} triệu đồng (hai người góp ngang nhau, tạo ra trong thời gian ông An vẫn còn hôn nhân với bà Bích). Di sản thừa kế ông An để lại là bao nhiêu?
+  vi_tri: A
+  dap_an: '{{ds}} triệu đồng'
+  sai:
+  - chon: '{{nua_v}} triệu đồng'
+    vi_sao: Chỉ tính phần trong tài sản chung với bà Bích, bỏ phần trong khối tài sản với bà Lệ.
+  - chon: '{{cong_hai}} triệu đồng'
+    vi_sao: Cộng nguyên hai khối tài sản; phải tách phần của bà Bích và bà Lệ ra.
+  - chon: '{{nua_ca}} triệu đồng'
+    vi_sao: Lấy {{nua_v}} + {{nua_k}} mà quên rằng {{nua_k}} triệu do ông An tạo ra trong thời kỳ hôn nhân là tài sản chung với bà Bích, phải chia đôi.
+  giai_thich: 'Phần của ông An trong tài sản chung với bà Bích là bao nhiêu? {{Cv_t}}/2 = {{nua_v}} triệu. Phần của ông An trong khối tài sản với bà Lệ là bao nhiêu? {{Ck_t}}/2 = {{nua_k}} triệu. {{nua_k}} triệu này có thuộc riêng ông An không? Không, ông An có trong thời kỳ hôn nhân với bà Bích nên là tài sản chung của vợ chồng (khoản 1 Điều 33 Luật HN&GĐ), ông An chỉ có một nửa là {{tu_k}} triệu. Di sản: {{nua_v}} + {{tu_k}} = {{ds}} triệu.'
+- id: c3-dc221-33-di-san-cua-k
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-the-vi
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 650
+    khoan: 2
+    diem: c
+    trich: Phần di sản có liên quan đến người được thừa kế theo di chúc nhưng họ không có quyền hưởng di sản, từ chối nhận di sản, chết trước hoặc chết cùng thời điểm với người lập di chúc
+  - van_ban: blds
+    dieu: 650
+    khoan: 2
+    diem: a
+    trich: Phần di sản không được định đoạt trong di chúc;
+  - van_ban: blds
+    dieu: 652
+    trich: Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống
+  tinh: tinh/211-33-di-san-con.py
+  bien_the:
+  - C_x: 600
+    y: 90
+    k: 60
+    h: 60
+    C_k: 200
+    C_x_t: '600'
+    C_k_t: '200'
+    y_t: '90'
+    k_t: '60'
+    h_t: '60'
+    ds: '300'
+    dinh_doat: '210'
+    chua: '90'
+    theo_pl: '150'
+    suat: '50'
+    k_nhan: '110'
+    nua_k: '100'
+    ds_k: '210'
+    k_dc: '160'
+    chi_h: '180'
+    h_ba: '20'
+  - C_x: 720
+    y: 90
+    k: 60
+    h: 60
+    C_k: 300
+    C_x_t: '720'
+    C_k_t: '300'
+    y_t: '90'
+    k_t: '60'
+    h_t: '60'
+    ds: '360'
+    dinh_doat: '210'
+    chua: '150'
+    theo_pl: '210'
+    suat: '70'
+    k_nhan: '130'
+    nua_k: '150'
+    ds_k: '280'
+    k_dc: '210'
+    chi_h: '230'
+    h_ba: '20'
+  - C_x: 840
+    y: 90
+    k: 60
+    h: 60
+    C_k: 160
+    C_x_t: '840'
+    C_k_t: '160'
+    y_t: '90'
+    k_t: '60'
+    h_t: '60'
+    ds: '420'
+    dinh_doat: '210'
+    chua: '210'
+    theo_pl: '270'
+    suat: '90'
+    k_nhan: '150'
+    nua_k: '80'
+    ds_k: '230'
+    k_dc: '140'
+    chi_h: '160'
+    h_ba: '20'
+  sua_de: Bản chép mất năm K qua đời; thêm "năm 2022" và "cha mẹ ông X đã mất trước".
+  de: Vợ chồng ông X và bà Y có hai con là K và H. K có vợ là M; H có vợ là U và con là O. Ông X lập di chúc hợp pháp cho bà Y {{y_t}} triệu, K {{k_t}} triệu và H {{h_t}} triệu. Ngày 12/4/2020, H và ông X cùng chết tại chỗ trong một tai nạn; cha mẹ ông X đã mất trước. Tháng 2/2022, K qua đời. Biết tài sản chung của ông X và bà Y là {{C_x_t}} triệu đồng, tài sản chung của K và M là {{C_k_t}} triệu đồng. Di sản thừa kế của K là bao nhiêu?
+  vi_tri: A
+  dap_an: '{{ds_k}} triệu đồng'
+  sai:
+  - chon: '{{nua_k}} triệu đồng'
+    vi_sao: Chỉ tính phần của K trong tài sản chung với M, bỏ phần K nhận từ ông X.
+  - chon: '{{k_dc}} triệu đồng'
+    vi_sao: Cộng {{nua_k}} với {{k_t}} theo di chúc, quên phần K được chia theo pháp luật.
+  - chon: '{{chi_h}} triệu đồng'
+    vi_sao: Cộng {{nua_k}} + {{k_t}} + {{h_ba}} (phần của H chia lại), quên {{chua}} triệu chưa được định đoạt cũng chia theo pháp luật.
+  giai_thich: Di sản ông X là bao nhiêu? {{C_x_t}}/2 = {{ds}} triệu; di chúc định đoạt {{dinh_doat}}, còn {{chua}} triệu chưa định đoạt. H chết cùng lúc ông X thì phần {{h_t}} triệu của H đi đâu? Cũng chia theo pháp luật. Phần chia theo pháp luật là {{theo_pl}} triệu, cho bà Y, K, H (O thế vị), mỗi suất {{suat}}. K nhận {{k_t}} + {{suat}} = {{k_nhan}} triệu. Khi K chết, di sản của K gồm {{k_nhan}} triệu đó và một nửa tài sản chung với M ({{nua_k}} triệu), tổng {{ds_k}} triệu.
+- id: c3-dc221-34-thua-ke-theo-di-chuc
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-the-vi
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 650
+    khoan: 1
+    diem: c
+    trich: Những người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc; cơ quan, tổ chức được hưởng thừa kế theo di chúc không còn tồn tại vào thời điểm mở thừa kế;
+  - van_ban: blds
+    dieu: 652
+    trich: Trường hợp con của người để lại di sản chết trước hoặc cùng một thời điểm với người để lại di sản thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống
+  de: Vợ chồng ông X và bà Y có hai con là E và F. E có vợ là N; F có vợ là M và con là O. Ông X lập di chúc hợp pháp cho bà Y 90 triệu, E 60 triệu và F 60 triệu. Ngày 12/4/2020, F và ông X cùng chết tại chỗ trong một tai nạn. Những ai thừa kế di sản của ông X theo di chúc?
+  vi_tri: A
+  dap_an: Bà Y và E
+  sai:
+  - chon: Bà Y, E và O (thế vị F)
+    vi_sao: Thế vị chỉ có khi chia theo pháp luật; O chỉ hưởng phần của F khi phần đó được chia theo pháp luật, không phải theo di chúc.
+  - chon: Bà Y, E và F
+    vi_sao: F chết cùng thời điểm với ông X nên phần di chúc cho F không có hiệu lực.
+  - chon: Bà Y, E, M và N
+    vi_sao: M, N là con dâu, không được nhắc trong di chúc.
+  giai_thich: Ai còn sống khi ông X chết để nhận theo di chúc? Bà Y và E. F chết cùng lúc thì phần di chúc cho F đi đâu? Chia theo pháp luật (Điều 650), và khi đó O mới được thế vị F (Điều 652). Vậy theo di chúc chỉ có bà Y và E.
+- id: c3-dc221-35-huy-di-chuc
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-khong-duoc-huong-di-san
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 621
+    khoan: 1
+    diem: d
+    trich: Người có hành vi lừa dối, cưỡng ép hoặc ngăn cản người để lại di sản trong việc lập di chúc; giả mạo di chúc, sửa chữa di chúc, hủy di chúc, che giấu di chúc nhằm hưởng một phần hoặc toàn bộ di sản trái với ý chí của người để lại di sản.
+  - van_ban: blds
+    dieu: 644
+    khoan: 1
+    trich: 'Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật, trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít hơn hai phần ba suất đó: a) Con chưa thành niên, cha, mẹ, vợ, chồng;'
+  tinh: tinh/211-35-huy-di-chuc.py
+  bien_the:
+  - D: 450
+    minh: 360
+    tuan: 90
+    D_t: '450'
+    minh_t: '360'
+    tuan_t: '90'
+    suat: '150'
+    hang: '100'
+    ti_le: '4:1'
+    tru: '20'
+    tuan_con: '70'
+    sau: '75'
+    tru_sai: '15'
+    bay: 52,5
+  - D: 540
+    minh: 360
+    tuan: 180
+    D_t: '540'
+    minh_t: '360'
+    tuan_t: '180'
+    suat: '180'
+    hang: '120'
+    ti_le: '2:1'
+    tru: '40'
+    tuan_con: '140'
+    sau: '90'
+    tru_sai: '30'
+    bay: '63'
+  - D: 720
+    minh: 450
+    tuan: 270
+    D_t: '720'
+    minh_t: '450'
+    tuan_t: '270'
+    suat: '240'
+    hang: '160'
+    ti_le: 1,7:1
+    tru: '60'
+    tuan_con: '210'
+    sau: '120'
+    tru_sai: '45'
+    bay: '84'
+  sua_de: 'Thêm "di chúc hợp pháp", "cha mẹ ông Xuân đã mất trước", "bà Hằng còn sống". Câu còn tranh cãi: đáp án không tính Việt khi chia suất; tính cả Việt thì ra [[B]].'
+  de: Ông Xuân và bà Hằng có ba con là Minh, Tuấn, Việt (đều đã thành niên, có khả năng lao động). Ông Xuân lập di chúc hợp pháp cho Minh {{minh_t}} triệu và Tuấn {{tuan_t}} triệu, đúng bằng toàn bộ di sản {{D_t}} triệu đồng. Tháng 2/2021, ông Xuân qua đời khi bà Hằng còn sống; cha mẹ ông đã mất trước. Sau khi di chúc được công bố, Việt không đồng ý nên đã hủy di chúc. Nếu có tranh chấp, Tuấn được hưởng bao nhiêu?
+  vi_tri: A
+  dap_an: '{{tuan_con}} triệu đồng'
+  sai:
+  - chon: '{{sau}} triệu đồng'
+    vi_sao: 'Vẫn tính Việt vào số suất ({{D_t}} chia 4 rồi lấy 2/3). Câu này còn tranh cãi: cách tính đúng là không tính Việt, vì Việt hủy di chúc nên không có quyền hưởng di sản (điểm d khoản 1 Điều 621); nếu vẫn tính Việt thì ra {{sau}} triệu.'
+  - chon: '{{tru_sai}} triệu đồng'
+    vi_sao: Đây là phần Tuấn phải trích ra khi tính sai (Việt vẫn được tính một suất), không phải phần Tuấn được hưởng.
+  - chon: '{{bay}} triệu đồng'
+    vi_sao: Không ra từ cách tính đúng nào.
+  giai_thich: Việt hủy di chúc thì còn quyền hưởng không? Không (điểm d khoản 1 Điều 621), và không được tính vào số suất. Di chúc bị hủy về vật chất nhưng nội dung đã công bố vẫn là ý chí của ông Xuân. Bà Hằng là vợ, không được cho theo di chúc, được bao nhiêu? Hai phần ba của {{D_t}}/3 = {{suat}}, tức {{hang}} triệu. {{hang}} triệu lấy từ Minh và Tuấn theo tỉ lệ {{minh_t}}:{{tuan_t}} = {{ti_le}}, nên Tuấn trích {{tru}} triệu, còn {{tuan_con}} triệu.
+- id: c3-dc221-36-ly-than
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-chia-doi-tai-san-chung
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 612
+    trich: Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác.
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  - van_ban: hngd
+    dieu: 33
+    khoan: 1
+    trich: Tài sản chung của vợ chồng gồm tài sản do vợ, chồng tạo ra, thu nhập do lao động, hoạt động sản xuất, kinh doanh, hoa lợi, lợi tức phát sinh từ tài sản riêng và thu nhập hợp pháp khác trong thời kỳ hôn nhân
+  tinh: tinh/211-36-ly-than.py
+  bien_the:
+  - C_vo: 360
+    C_khac: 180
+    Cv_t: '360'
+    Ck_t: '180'
+    nua_v: '180'
+    nua_k: '90'
+    tu_k: '45'
+    ds: '225'
+    nua_ca: '270'
+  - C_vo: 400
+    C_khac: 160
+    Cv_t: '400'
+    Ck_t: '160'
+    nua_v: '200'
+    nua_k: '80'
+    tu_k: '40'
+    ds: '240'
+    nua_ca: '280'
+  - C_vo: 300
+    C_khac: 240
+    Cv_t: '300'
+    Ck_t: '240'
+    nua_v: '150'
+    nua_k: '120'
+    tu_k: '60'
+    ds: '210'
+    nua_ca: '270'
+  sua_de: Thêm "hai người góp ngang nhau, tạo ra trong thời gian ông Kỳ còn hôn nhân với bà Lý".
+  de: Ông Kỳ và bà Lý là vợ chồng, có hai con là Duyên và Duy; do bất đồng nên hai người ly thân. Năm 2016, ông Kỳ chung sống như vợ chồng với chị Mi (không đăng ký kết hôn) và có một con chung là Hoa. Ngày 05/5/2021, ông Kỳ qua đời, không để lại di chúc. Tài sản chung của ông Kỳ và bà Lý là {{Cv_t}} triệu đồng; tài sản chung của ông Kỳ và chị Mi là {{Ck_t}} triệu đồng (hai người góp ngang nhau, tạo ra trong thời gian ông Kỳ vẫn còn hôn nhân với bà Lý). Di sản thừa kế của ông Kỳ là bao nhiêu?
+  vi_tri: A
+  dap_an: '{{ds}} triệu đồng'
+  sai:
+  - chon: '{{nua_v}} triệu đồng'
+    vi_sao: Chỉ tính phần trong tài sản chung với bà Lý.
+  - chon: '{{nua_ca}} triệu đồng'
+    vi_sao: Lấy {{nua_v}} + {{nua_k}} mà quên {{nua_k}} triệu tạo ra trong thời kỳ hôn nhân là tài sản chung với bà Lý, phải chia đôi.
+  - chon: '{{Cv_t}} triệu đồng'
+    vi_sao: Lấy nguyên tài sản chung với bà Lý, không chia đôi.
+  giai_thich: 'Ly thân có làm chấm dứt hôn nhân không? Không, ông Kỳ và bà Lý vẫn là vợ chồng. Phần của ông Kỳ trong tài sản chung với bà Lý: {{Cv_t}}/2 = {{nua_v}} triệu. Phần của ông trong khối với chị Mi là của riêng ông không? Không hẳn: {{Ck_t}}/2 = {{nua_k}} triệu, có trong thời kỳ hôn nhân nên là tài sản chung với bà Lý (khoản 1 Điều 33 Luật HN&GĐ), ông chỉ có {{tu_k}} triệu. Di sản: {{nua_v}} + {{tu_k}} = {{ds}} triệu.'
+- id: c3-dc221-37-mat-nang-luc-lap-di-chuc
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-di-chuc-hop-phap
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 612
+    trich: Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác.
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  - van_ban: blds
+    dieu: 630
+    khoan: 1
+    diem: a
+    trich: Người lập di chúc minh mẫn, sáng suốt trong khi lập di chúc; không bị lừa dối, đe doạ, cưỡng ép;
+  tinh: tinh/211-37-mat-nang-luc.py
+  bien_the:
+  - D: 300
+    n: 3
+    D_t: '300'
+    suat: '100'
+    nua: '150'
+    bu_mot: 116,7
+    bu_hai: 233,3
+  - D: 360
+    n: 3
+    D_t: '360'
+    suat: '120'
+    nua: '180'
+    bu_mot: '140'
+    bu_hai: '280'
+  - D: 450
+    n: 3
+    D_t: '450'
+    suat: '150'
+    nua: '225'
+    bu_mot: '175'
+    bu_hai: '350'
+  sua_de: Đề gốc ghi "trở thành người mất năng lực hành vi dân sự"; thêm "bị Tòa án tuyên bố" vì chỉ Tòa án mới tuyên bố được (Điều 22). Thêm "cha mẹ ông đã mất trước".
+  de: Ông Mỹ và bà Xuân là vợ chồng, có con là Yến (20 tuổi); do bất đồng nên hai người ly thân. Năm 2016, ông Mỹ chung sống với bà Hoa (không đăng ký kết hôn) và có con chung là Vũ. Năm 2018, ông Mỹ bị tai nạn và bị Tòa án tuyên bố mất năng lực hành vi dân sự. Tháng 2/2021, ông Mỹ lập di chúc để lại toàn bộ di sản {{D_t}} triệu đồng cho bà Hoa và Vũ, rồi qua đời; cha mẹ ông đã mất trước. Vũ được hưởng bao nhiêu?
+  vi_tri: A
+  dap_an: '{{suat}} triệu đồng'
+  sai:
+  - chon: '{{nua}} triệu đồng'
+    vi_sao: Coi di chúc có hiệu lực và chia đôi cho bà Hoa, Vũ; người mất năng lực hành vi không minh mẫn nên di chúc không hợp pháp.
+  - chon: '{{bu_mot}} triệu đồng'
+    vi_sao: Coi di chúc có hiệu lực rồi trích bù 2/3 suất cho bà Xuân; di chúc không hợp pháp nên phải chia hết theo pháp luật.
+  - chon: '{{bu_hai}} triệu đồng'
+    vi_sao: Cộng phần của cả bà Hoa và Vũ theo cách tính có bù cho bà Xuân.
+  giai_thich: Di chúc của ông Mỹ có hợp pháp không? Không, người lập di chúc phải minh mẫn, sáng suốt (điểm a khoản 1 Điều 630), mà ông đã bị tuyên bố mất năng lực hành vi. Di chúc không hợp pháp thì chia theo pháp luật (điểm b khoản 1 Điều 650). Hàng thứ nhất gồm ai? Bà Xuân (vợ, ly thân vẫn là vợ), Yến, Vũ; bà Hoa không phải vợ. Mỗi suất {{D_t}}/3 = {{suat}} triệu.
+- id: c3-dc221-38-di-chuc-mieng
+  dang: chia-thua-ke
+  tinh_huong: true
+  the: c3-khong-phu-thuoc-di-chuc
+  muc: '3.5'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 629
+    khoan: 2
+    trich: Sau 03 tháng, kể từ thời điểm di chúc miệng mà người lập di chúc còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ.
+  - van_ban: blds
+    dieu: 651
+    khoan: 1
+    diem: a
+    trich: 'Hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết;'
+  tinh: tinh/211-38-di-chuc-mieng.py
+  bien_the:
+  - C: 540
+    tai_dc: 45
+    C_t: '540'
+    tai_dc_t: '45'
+    ds: '270'
+    suat: '90'
+    tai: '60'
+    hai_ba_c: '360'
+  - C: 720
+    tai_dc: 50
+    C_t: '720'
+    tai_dc_t: '50'
+    ds: '360'
+    suat: '120'
+    tai: '80'
+    hai_ba_c: '480'
+  - C: 630
+    tai_dc: 40
+    C_t: '630'
+    tai_dc_t: '40'
+    ds: '315'
+    suat: '105'
+    tai: '70'
+    hai_ba_c: '420'
+  sua_de: Giữ ngày như đề gốc (lập di chúc miệng tháng 7/2020, mất tháng 1/2021). Đáp án coi di chúc miệng đã mặc nhiên bị hủy (khoản 2 Điều 629). Nếu coi di chúc miệng còn hiệu lực thì ra [[B]]. Thêm "cha mẹ bà Thủy đã mất trước" và "sau đó bà vẫn minh mẫn".
+  de: Bà Thủy và ông Tài là vợ chồng, tài sản chung {{C_t}} triệu đồng, có hai con là Hạ và Thu (đều đã thành niên, có khả năng lao động). Tháng 7/2020, bà Thủy bị tai nạn; trong lúc nguy kịch, bà lập di chúc miệng để lại cho ông Tài {{tai_dc_t}} triệu, phần còn lại cho em gái là My. Sau đó bà qua khỏi, vẫn minh mẫn, và đến tháng 1/2021 mới qua đời; cha mẹ bà đã mất trước. Nếu có tranh chấp, ông Tài được hưởng bao nhiêu?
+  vi_tri: A
+  dap_an: '{{suat}} triệu đồng'
+  sai:
+  - chon: '{{tai}} triệu đồng'
+    vi_sao: Coi di chúc miệng còn hiệu lực rồi bù cho ông Tài đủ 2/3 suất. Nhưng bà Thủy còn sống, minh mẫn hơn 3 tháng sau khi lập nên di chúc miệng đã mặc nhiên bị hủy (khoản 2 Điều 629).
+  - chon: '{{hai_ba_c}} triệu đồng'
+    vi_sao: Không ra từ cách tính đúng nào (bằng 2/3 của {{C_t}} triệu tài sản chung).
+  - chon: '{{ds}} triệu đồng'
+    vi_sao: Đây là toàn bộ di sản của bà Thủy.
+  giai_thich: 'Di sản bà Thủy là bao nhiêu? {{C_t}}/2 = {{ds}} triệu. Di chúc miệng còn hiệu lực không? Bà lập tháng 7/2020, sau đó vẫn sống, minh mẫn đến tháng 1/2021, tức hơn 3 tháng, nên di chúc miệng mặc nhiên bị hủy bỏ (khoản 2 Điều 629). Vậy chia theo pháp luật: hàng thứ nhất là ông Tài, Hạ, Thu, mỗi suất {{ds}}/3 = {{suat}} triệu. My là em gái, thuộc hàng thứ hai, không được gì.'
+- id: c3-dc221-39-may-anh-tang-cho
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-lai-dong-san-khong-dk
+  muc: '3.4'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 167
+    trich: Chủ sở hữu có quyền đòi lại động sản không phải đăng ký quyền sở hữu từ người chiếm hữu ngay tình trong trường hợp người chiếm hữu ngay tình có được động sản này thông qua hợp đồng không có đền bù với người không có quyền định đoạt tài sản; trường hợp hợp đồng này là hợp đồng có đền bù thì chủ sở hữu có quyền đòi lại động sản nếu động sản đó bị lấy cắp, bị mất hoặc trường hợp khác bị chiếm hữu ngoài ý chí của chủ sở hữu.
+  de: Tháng 02/2021, Thu cho Cúc mượn máy ảnh để đi du lịch. Cúc tự ý tặng máy ảnh đó cho Bình và nói là tự mua làm quà. Thu phát hiện Bình đang dùng máy ảnh của mình nên yêu cầu Bình trả lại. Thu có quyền đòi lại máy ảnh từ Bình vì Bình chiếm hữu ngay tình nhưng không có căn cứ pháp luật, và Bình có máy ảnh thông qua
+  vi_tri: A
+  dap_an: hợp đồng không có đền bù.
+  sai:
+  - chon: hợp đồng có đền bù.
+    vi_sao: Bình được tặng, không trả tiền; và nếu có đền bù thì Thu lại không đòi được vì Thu tự nguyện cho mượn.
+  - chon: hợp đồng không có đền bù và máy ảnh rời khỏi Thu ngoài ý chí của Thu.
+    vi_sao: Thu tự cho Cúc mượn, tức máy ảnh rời khỏi Thu theo ý chí của Thu.
+  - chon: hợp đồng có đền bù và máy ảnh rời khỏi Thu ngoài ý chí của Thu.
+    vi_sao: 'Sai cả hai ý: Bình được tặng và Thu tự nguyện cho mượn.'
+  giai_thich: Máy ảnh thuộc loại tài sản nào? Động sản không phải đăng ký, nên xét theo Điều 167. Bình có được máy ảnh bằng hợp đồng gì? Tặng cho, tức không có đền bù. Khi đó chủ sở hữu đòi lại được, không cần xét tài sản rời khỏi chủ theo hay ngoài ý chí. Ở đây máy ảnh rời khỏi Thu theo ý chí (Thu cho mượn), nên phương án có chữ "ngoài ý chí" sai.
+- id: c3-dc221-40-xe-may-bi-trom
+  dang: khai-niem
+  tinh_huong: true
+  the: c3-doi-lai-bds
+  muc: '3.4'
+  nguon:
+    loai: luat
+  can_cu:
+  - van_ban: blds
+    dieu: 184
+    khoan: 1
+    trich: Người chiếm hữu được suy đoán là ngay tình; người nào cho rằng người chiếm hữu không ngay tình thì phải chứng minh.
+  - van_ban: blds
+    dieu: 168
+    trich: Chủ sở hữu được đòi lại động sản phải đăng ký quyền sở hữu hoặc bất động sản từ người chiếm hữu ngay tình, trừ trường hợp quy định tại khoản 2 Điều 133 của Bộ luật này.
+  de: Ông Tín gửi xe máy ở cổng trường học thì bị Nga lấy trộm. Nga bán chiếc xe cho chị Diệu với giá 3 triệu đồng. Một tháng sau, ông Tín phát hiện chị Diệu đang chạy chiếc xe của mình. Ông Tín có quyền đòi lại xe không?
+  vi_tri: B
+  dap_an: Có, vì Diệu chiếm hữu xe ngay tình nhưng không có căn cứ pháp luật; xe bị mất cắp.
+  sai:
+  - chon: Có, vì Diệu chiếm hữu xe không có căn cứ pháp luật và không ngay tình.
+    vi_sao: Người đang chiếm hữu được suy đoán là ngay tình (Điều 184); đề không chứng minh Diệu biết xe do trộm mà có, nên vế "không ngay tình" sai.
+  - chon: Không, vì Diệu chiếm hữu xe không có căn cứ pháp luật nhưng ngay tình.
+    vi_sao: Ngay tình chỉ bảo vệ người mua động sản không phải đăng ký (Điều 167); xe máy phải đăng ký nên vẫn bị đòi lại.
+  - chon: Phải xem Diệu có biết xe máy này không phải của Nga hay không.
+    vi_sao: Với động sản phải đăng ký, Diệu ngay tình hay không thì ông Tín vẫn đòi được, trừ ngoại lệ mua qua bán đấu giá hoặc theo bản án (khoản 2 Điều 133), không có ở đây.
+  giai_thich: 'Diệu có căn cứ pháp luật để chiếm hữu xe không? Không, vì Nga không có quyền bán xe. Diệu có ngay tình không? Người chiếm hữu được suy đoán là ngay tình, ai cho rằng không ngay tình phải chứng minh (Điều 184); đề không chứng minh, nên Diệu ngay tình. Ông Tín có đòi lại được từ người ngay tình không? Được: xe máy là động sản phải đăng ký quyền sở hữu nên chủ sở hữu đòi lại được (Điều 168). Xét theo Điều 167 cũng ra cùng kết quả, vì Diệu mua có trả tiền nhưng xe bị lấy cắp. Phương án đúng là [[B]], dù lý do "xe bị mất cắp" là lý do của Điều 167.'

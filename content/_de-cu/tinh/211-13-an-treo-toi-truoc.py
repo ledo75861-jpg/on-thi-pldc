@@ -1,6 +1,7 @@
-# Đề 211 câu 13. Đang hưởng án treo mà bị xét xử về tội thực hiện trước đó: chấp hành hình phạt tù của bản án treo và
-# tổng hợp (Điều 56 khoản 1, Điều 55); thời gian thử thách không trừ. Đơn vị năm. Án treo: tù không quá 3 năm, thử thách
-# 1 đến 5 năm (Điều 65). Phương án sai: lấy thời gian thử thách thay mức án, đảo mức án hai tội, không tổng hợp.
+# Đề 211 câu 13. Đang hưởng án treo mà bị xét xử về tội thực hiện trước đó. Đáp án theo khoản 2 Điều 7 NQ 02/2018:
+# không tổng hợp, chỉ xử riêng tội Y. Quan điểm tổng hợp theo khoản 1 Điều 56 (chung = treo + tu) cũng được thầy chấp nhận.
+# Đơn vị năm. Án treo: tù không quá 3 năm, thử thách 1 đến 5 năm (Điều 65). Phương án sai: lấy thời gian thử thách
+# thay mức án, đảo mức án hai tội.
 from fractions import Fraction as F
 
 def so(x):
