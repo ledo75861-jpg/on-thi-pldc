@@ -234,6 +234,10 @@ export function kiemCau(c, noi, ch, loi, ctx, tuy = {}) {
     for (const s of moiChu([c.de, c.dap_an, c.sai, c.giai_thich]))
       for (const m of String(s).matchAll(/\[\[([^\]]*)\]\]/g)) if (!/^[A-D]$/.test(m[1])) loi.them(noi, `"[[${m[1]}]]": trong [[ ]] chỉ được ghi một chữ cái A, B, C hoặc D`);
   } else if (moiChu([c.de, c.dap_an, c.sai, c.giai_thich]).some((s) => /\[\[/.test(String(s)))) loi.them(noi, '[[A]]…[[D]] chỉ dùng trong đề các năm trước');
+  // Trang xáo thứ tự câu mỗi lượt, nên đề không được dựa vào câu khác ("câu 14", "câu trên"): chép tóm tắt tình huống vào đề.
+  for (const s of moiChu([c.de, c.dap_an, c.sai?.map?.((x) => x?.chon)]))
+    if (/(?<![\p{L}\p{N}])câu\s+(số\s+)?(\d+|trên|trước|sau|kế|tiếp|vừa rồi)(?![\p{L}\p{N}])/iu.test(String(s)))
+      loi.them(noi, 'đề nhắc tới câu khác ("câu 14", "câu trên"); trang xáo thứ tự câu nên phải tóm tắt tình huống ngay trong đề');
   if (c.nhom !== undefined && !NHOM.includes(c.nhom)) loi.them(noi, `nhom phải là ${NHOM.join(' hoặc ')}`);
   if (!DANG.includes(c.dang)) loi.them(noi, `dang phải là một trong: ${DANG.join(', ')}`);
   if (c.do_kho !== undefined && ![1, 2, 3].includes(c.do_kho)) loi.them(noi, 'do_kho phải là 1, 2 hoặc 3');
